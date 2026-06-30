@@ -1,0 +1,240 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Maths Challenge 2</title>
+  <link rel="stylesheet" href="../packTemplateStyle.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>
+  <script src="../packTemplateJava.js"></script>
+</heading>
+<body>
+  <div>
+    <img class="aberLogo" src="../../../Images/AberLogo.png" width="35%">
+  </div>
+  <div class="lang">
+    <p><a class="langTab" href="./pack2Cy.html">Cymraeg</a></p>
+  </div>
+  <div class="header">
+    <h1>Maths Challenge 2</h1>
+  </div>
+  <br>
+      <div class="card">
+        <div class="card-header">
+          <a class="card-link" data-toggle="collapse" href="#collapseOne">
+            <h2>1: Riddles<a class="descript"><!--maths skill required-->Lateral Thinking</a><h2>
+          </a>
+        </div>
+        <div id="collapseOne" class="collapse">
+          <div class="card-body">
+            <!--Puzzle-->
+            <p>Below are five different questions - these are a modified sample from 'Mindtrap' by Spear's Games</p>
+            <br>
+            <div class="questionBox">
+              <h3>Writing Numbers</h3>
+              <p>If seven thousand, seven hundred and seven pounds is written as &pound;7,707, how should thirteen thousand, thirteen hundred and thirteen pounds be written?</p>
+            </div>
+            <br>
+            <div class="questionBox">
+              <h3>Bridge Design</h3>
+              <p>Imagine two bridges that are exactly alike except that every dimension of one bridge is twice as large as the other. Which of the two bridges would be stronger, or is their strength the same?</p>
+            </div>
+            <br>
+            <div class="questionBox">
+              <h3>Simple Fractions</h3>
+              <p>If you divide forty by a half and add ten, what is the answer?</p>
+            </div>
+            <br>
+            <div class="questionBox">
+              <h3>Birthday Conundrum</h3>
+              <p>The day before yesterday Jasmin was nine years old. Next year she will be twelve. How is this possible?</p>
+            </div>
+            <br>
+            <div class="questionBox">
+              <h3>No School for Ioan</h3>
+              <p>Ioan explained to his father that he would not be attending school anymore. He said he had been doing some figuring and found that he just didn't have the time for classes. He reasoned, "I sleep eight hours a day and that totals 2,920 hours or 122 days a year. Saturdays and Sundays add up to 104 days a year. If I allow three hours a day for meals, that comes to 45 days a year. The summer holidays add up to 60 days and if I allow just two hours a day for TV and recreation, this amounts to an additional 30 days. If I add all these days, they total 361 and that's not including Christmas, Easter and the other holiday's we get." What is the flaw in Ioan's reasoning?</p>
+            </div>
+            <p> <button onclick="showHint1()">Hints:</button> </p>
+            <div id="hint1">
+              <!--enter hint here-->
+              <h4>Writing Numbers</h4>
+              <p>You will need to do a sum</p>
+              <h4>Bridge Design</h4>
+              <p>What effect will doubling the dimensions have on the mass?</p>
+              <h4>Simple Fractions</h4>
+              <p>You need to remember the special rule for dividing by fractions</p>
+              <h4>Birthday Conundrum</h4>
+              <p>This can only be true on if her birthday falls on a specific day of the year</p>
+              <h4>No School for Ioan</h4>
+              <p>How many times has he counted each aspect?</p>
+            </div>
+            <p> <button onclick="showAnswer1()">Answer:</button> </p>
+            <div id="answer1">
+              <!--enter answer here-->
+              <h4>Writing Numbers</h4>
+              <p>13,000 + 1,300 + 13 = 14,313</p>
+              <h4>Bridge Design</h4>
+              <p>By multiplying all dimension by two you are causing a mass increase of x8. The larger bridge would therefore collapse under its own weight.</p>
+              <h4>Simple Fractions</h4>
+              <p>40 &divide; &frac12; + 10 = 90</p>
+              <h4>Birthday Conundrum</h4>
+              <p>It is the 1<sup>st</sup> January and Jasmin's birthday is on the 31<sup>st</sup> December. This means she was 9 on the 30<sup>th</sup> December, 10 on the 31<sup>st</sup> December, will be eleven at the end of this year and then 12 at the end of next.</p>
+              <h4>No School for Ioan</h4>
+              <p>The error in his logic is that he has counted certain activities multiple times. He didn't take into account the fact he'd already counted all meals, recreation and bed times for weekends and the summer holiday before counting them as complete days.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <a class="collapsed card-link" data-toggle="collapse" href="#collapseTwo">
+          <h2>2: A Mysterious Note<a class="descript"><!--maths skill required-->Basic Co-ordinates</a></h2>
+        </a>
+        </div>
+        <div id="collapseTwo" class="collapse">
+          <div class="card-body">
+            <!--Puzzle-->
+            <p>On clearing out her attic, Glenwyn found an old padlocked wooden crate.
+              <br>
+              The lock used on it was a number combination, it needed 4 digits to open.
+              <br>
+              An old, tattered piece of paper was pinned to the lid.
+              <br>
+              It read:</p>
+            <div class="letter1">
+              <p>To whomever finds this box.</p>
+              <p>I, Tobius Flint, have locked away my most treasured possession in this box. Only those that know the year of my birth shall be able to open it.</p>
+              <p>Yours Sincerely</p>
+              <p>T.Flint</p>
+              <p>30<sup>th</sup> March 1964</p>
+              <br>
+              <p>
+                (-3,4)(3,-4)(-3,2)(-1,-1)(2,2)(2,4)(1,-4)(-3,-4)(3,4)(-3,0)
+                <br>
+                (1,4)(2,-4)(-2,-2)(2,-2)(-3,1)(-1,4)(0,-4)(1,-2)(2,0)(-1,0)
+                <br>
+                (-2,4)(-1,-4)(-1,2)(3,2)(-1,1)(3,0)(-3,-2)(3,-2)(1,0)(-2,2)
+                <br>
+                (0,4)(-2,-4)(-2,2)(1,2)(-3-1)(-1,-2)
+                <br>
+                (3,1)(1,-1)(-2,0)
+              </p>
+            </div>
+            <div class="tallyFont">
+              <h4><em>What is the four digit number needed to unlock this padlock?</em></h4>
+            </div>
+            <p> <button onclick="showHint2()">Hints:</button> </p>
+            <div id="hint2">
+              <!--enter hint here-->
+              <p>Use squared paper and rather than plotting co-ordinates on vertices, try colouring in squares for a clearer picture</p>
+            </div>
+            <p> <button onclick="showAnswer2()">Answer:</button> </p>
+            <div id="answer2">
+              <!--enter answer here-->
+              <p>By plotting the co-ordinates into squares and colouring them according to the note you should have:</p>
+              <img src="../../../ImageLibrary/Maths/RandomPuzzles/ks3-9-answer.jpg" alt="The finished grid shows the number 82 with a line both over and under it" width="30%">
+              <br>
+              <p>This number could either be the man's age or the last two digits of his date of birth. Using the date on the letter, both approaches will reward you with the answer: 1882.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <a class="collapsed card-link" data-toggle="collapse" href="#collapseThree">
+            <h2>3: A Fibonacci Puzzle<a class="descript"><!--maths skill required-->Shape Areas</a></h2>
+          </a>
+        </div>
+        <div id="collapseThree" class="collapse">
+          <div class="card-body">
+            <!--Puzzle-->
+            <p>Draw an 8 by 8 square and subdivide it into four pieces as shown below. This square has area 64.</p>
+            <img src="./Images/FibSquare.jpg" alt="A square made up of an 8x8 grid. There are three division lines. The first travels from 3 grid squares down on the left edge to the top right corner. The second draws a horizontal line three grid squares down from the top. The last line runs from 3 grid squares in from the left on the second line down to the bottom, 5 grid squares along from the left.">
+            <p>If you rearrange the four pieces you can build a rectangle whose sides are 13 and 5. This rectangle has area 65. Where did we gain an extra square? That is, how did we gain more area simply by rearranging the pieces.</p>
+            <img src="./Images/FibRectangle.jpg" alt="A rectangle made up of a 13x5 grid. There are three division lines again. One travels straight down from 5 grid squares across the top (from the left) a total of 3 grid squares. The second runs from the bottom left corner to the top right. The third starts 8 grid squares along the base (from the left) and runs 3 grid squares straight up.">
+            <p class="imgRef">This puzzle was provided by NMSU and can be found at <a href="http://sofia.nmsu.edu/~pmorandi/math111f01/FibonacciPuzzle.html">sofia.nmsu.edu/~pmorandi/math111f01/FibonacciPuzzle.html</a></p>
+            <p> <button onclick="showHint3()">Hints:</button> </p>
+            <div id="hint3">
+              <!--enter hint here-->
+              <p>Draw or print out a copy of the square, accurately cut and rearrange to make the rectangle to see how this works.</p>
+            </div>
+            <p> <button onclick="showAnswer3()">Answer:</button> </p>
+            <div id="answer3">
+              <!--enter answer here-->
+              <p>We know that shapes have a set area no matter their arrangement, so what is happening here? By printing or drawing out the initial square and cutting the shapes as shown, by rearranging physically you can see that the fit is not perfect. There are gaps which seem really small but account for the extra square of area.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <a class="card-link" data-toggle="collapse" href="#collapseFour">
+            <h2>4: Fashionable Combinations<a class="descript"><!--maths skill required-->Combinatorics</a> </h2>
+          </a>
+        </div>
+        <div id="collapseFour" class="collapse">
+          <div class="card-body">
+            <!--Puzzle-->
+            <p>A fashionable shirt is manufactured in adult and child versions, 3 different sizes (S,M,L), 10 different colours and comes with 3 different accessories.</p>
+            <p>Accessories are not necessary, but can be used together in any combination.</p>
+            <p>How many different choices of shirt and accessories are available?</p>
+            <p> <button onclick="showHint4()">Hints:</button> </p>
+            <div id="hint4">
+              <!--enter hint here-->
+              <p>Number of accessory combinations are 8 (no accessories, one accessory (3 options), two accessories (3 combinations) and all accessories)</p>
+            </div>
+            <p> <button onclick="showAnswer4()">Answer:</button> </p>
+            <div id="answer4">
+              <!--enter answer here-->
+              <p>Choose either adult or child (2 options)
+                <br>
+                Choose size (3 options)
+                <br>
+                Choose colour (10 options)
+                <br>
+                Choose accessories (8 options) (none, one of three, two of three, or all three)
+                <br>
+                So total number of combinations = 2 x 3 x 10 x 8 = 480.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <a class="card-link" data-toggle="collapse" href="#collapseFive">
+            <h2>5: Walking through Paper<a class="descript"><!--maths skill required-->Fun for all Ages</a></h2>
+          </a>
+        </div>
+        <div id="collapseFive" class="collapse">
+          <div class="card-body">
+            <!--Puzzle-->
+            <p>For this exercise you will need a sheet of A4 paper and a pair of scissors.</p>
+            <h4><em>Challenge: Cut a hole in the A4 piece of paper that is large enough for you to step through!</em></h4>
+            <p> <button onclick="showHint5()">Hints:</button> </p>
+            <div id="hint5">
+              <!--enter hint here-->
+              <p>Consider how to cut the paper to make it into a long strip then cutting the hole.</p>
+            </div>
+            <p> <button onclick="showAnswer5()">Answer:</button> </p>
+            <div id="answer5">
+              <!--enter answer here-->
+              <p>This is an interesting challenge that may seem impossible at first, until you start thinking of how to make a loop rather than a hole.
+                <br>
+                The image below shows the cut lines for one way to complete this challenge.</p>
+                <br>
+                <img src="./Images/holeTemplate.jpg" alt="Template for how to make a loop out of A4 paper big enough to step through.">
+                <br>
+                <p>The closer together the lines on your paper the larger the loop you can make.
+                  <br>
+                  It is possible to make a loop big enough to drive a car through, using just A4 paper.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+  <div>
+    <br>
+    <p><center><button onclick="goBack()">Home</button></center></p>
+  </div>
+</body>
+</html>

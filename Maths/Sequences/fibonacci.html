@@ -1,0 +1,148 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Fibonacci</title>
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+
+  <link rel="stylesheet" href="../../Templates/Styles/generic.css">
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/banners.css">
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/tiles.css">  
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/grids.css">
+  <script src="../../Templates/Scripts/generic.js"></script>
+  <script type="text/javascript"
+  src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
+</script>
+  <!--collapsibles.js activated at bottom of page-->
+</heading>
+<body onload="activateJS('maths', 'underDev')">
+  <div id="aberLogoHeader"></div>
+  <div class="lang">
+    <p><a class="langTab" href="">Cymraeg</a></p>
+  </div>
+  <div id="banner"></div>
+  <div class="heading">
+    <h1>Exploring the Fibonacci Sequence</h1>
+    <p>We designed this activity to give learners a chance to explore the history, applications, and natural occurances of this special number pattern.</p>
+    <p>There are optional exercises and challenges included within the sections, alongside hints and answers.</p>
+    <p>Select a heading to get started.</p>
+  </div>
+  <button type="" class="collapsible">Who was Fibonacci?</button>
+  <div class="collapsibleContent">
+    <p>Fibonacci was a medieval Italian mathematician whose wrote "Liber abaci" in 1202. This book of research introduced Europe to using the decimal number system we still use today.</p>
+    <p>This book also included looking at a variety of solutions to different mathematical problems. One of these saw the creation of a number sequence as a possible model of rabbits breeding. Even though this solution did not work, the sequence was later studied by various other mathematicians and eventually (more than 600 years later) named the Fibonacci sequence.</p>
+    <p>It is amazing that a mathematician who has had such an impact on our numbering system, is best known for an answer that turned out to be incorrect for the problem he was trying to solve. Unbeknown to him, this sequence correctly applies to a lot of other mathematical observations in nature.</p>
+  </div>
+  <button type="" class="collapsible">What is the Fibonacci Sequence?</button>
+  <div class="collapsibleContent">
+    <center><p><strong>0, 1, 1, 2, 3, 5, 8, 13, 21, 34</strong></p></center>
+    <p>These are the first ten numbers of the Fibonacci sequence.</p>
+    <p class="exercise">Can you see the pattern?</p>
+    <button type="button" class="collapsibleAnswer">Answer</button>
+    <div class="collapsibleContent">
+      <p>The sequence starts with 0 and 1, then follows the rule that each number is the sum of the previous two.</p>
+      <p>0 + 1 = 1 <br>
+      1 + 1 = 2 <br>
+      1 + 2 = 3 <br>
+      2 + 3 = 5 <br>
+      3 + 5 = 8 <br>
+      5 + 8 = 13 <br>
+      8 + 13 = 21 <br>
+      13 + 21 = 34</p>
+      <!--
+        <p>The rule can be written as an equation:</p>
+        add equation here - will need to include MathJax on the page for this
+      -->
+    </div>
+    <p class="exercise">Can you work out the next 3 numbers in the sequence?</p>
+    <button type="button" class="collapsibleAnswer">Answer</button>
+    <div class="collapsibleContent">
+      <ul class="noDotList">
+        <li>21 + 34 = 55</li>
+        <li>34 + 55 = 89</li>
+        <li>89 + 55 = 144</li>
+      </ul>
+      <p>So the next three numbers are: <strong>55, 89, 144</strong>.</p>
+    </div>
+    <p>Any number that appears in this sequence is known as a Fibonacci number.</p>
+    <!--Perhaps add another exercise for identifying Fibonacci numbers?-->
+    <p>There are some mathematically interesting patterns that can be observed in this sequence.</p>
+    <p class="exercise">What do you notice about the numbers we get when adding together any three consecutive (next to each) numbers in the sequence? Why?</p>
+    <button type="button" class="collapsibleAnswer">Hints</button>
+    <div class="collapsibleContent">
+      <p>Start with adding together the first three numbers (0, 1, 1), then the next three (2, 3, 5), repeat until you've done this for the first 12 numbers of the sequence.</p>
+      <p>What do all the answers have in common?</p>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleAnswer">Answer</button>
+    <div class="collapsibleContent">
+      <p>When adding together any three consecutive numbers in the Fibonacci sequence, you will always get an even number.</p>
+      <p>No matter how you select three neighbouring numbers from this sequence, there will always be two odd numbers and one even number, meaning that when we add them together you will always get an even number.</p>
+      <!--Can we produce diagrams to show this focusing on the odd, odd, even pattern.-->
+      <!--Zero needs to be treated as an even number for this rule to universally apply.-->
+    </div>
+    <p class="exercise">Can you find the pattern for when you select six consecutive Fibonacci numbers, add them all together and then divide by four?</p>
+    <!--Hints and Answer needed-->
+    <p class="exercise">Now, investigate what happens when you take any four consecutive numbers from the Fibanacci sequence, add the first and last together and divide the total by 2.</p>
+    <!--Hints and Answer needed-->
+  </div>
+  <button type="button" class="collapsible">Fi-BAA-nacci</button>
+  <div class="collapsibleContent">
+    <p>Let us use Fibonacci to solve a fun sheep problem.</p>
+    <p>A sheep speak only using the letters A and B.</p>
+    <p>There is a set rule to their sequence of words.</p>
+    <p>The sequence starts with the letter A.</p>
+    <p>The rules are that the next word changings every A in the previous to B, and every B to an A <strong> and </strong>B.</p>
+    <p>So, the first four words are: A, B, AB, BAB</p>
+    <p class="exercise">Can you work out the next 6 words?</p>
+    <button type="button" class="collapsibleAnswer">Answer</button>
+    <div class="collapsibleContent">
+      <p>The sequence goes:</p>
+      <ul class="noDotList">
+        <li>A</li>
+        <li>B</li>
+        <li>AB</li>
+        <li>BAB</li>
+        <li>ABBAB</li>
+        <li>BABABBAB</li>
+        <li>ABBABBABABBAB</li>
+        <li>BABABBABABBABBABABBAB</li>
+        <li>ABBABBABABBABBABABBABABBABBABABBAB</li>
+        <li>BABABBABABBABBABABBABABBABBABABBABBABABBABABBABBABABBAB</li>
+      </ul>
+    </div>
+    <p>This sequence of words contains patterns in their lengths and the number of the letters A and B. You should be able to answer the following questions without working out the next word in the sequence.</p>
+    <p class="exercise">How many letters will the next word have?</p>
+    <!--Needs hints and answer (next in the Fibonacci series = 89)-->
+    <p class="exercise">In the next word, how many of the letters will be A?</p>
+    <!--Needs hints and answer (next in the Fibonacci series = 34)-->
+    <p class="exercise">In the next word, how many of the letters will be B?</p>
+    <!--Needs hints and answer (next in the Fibonacci series = 55)-->
+  </div>
+  <button type="" class="collapsible">Fibonacci Spiral</button>
+  <div class="collapsibleContent">
+    
+    <!--Still to write-->
+  </div>
+  <button type="" class="collapsible">Observing Fibonacci in Nature</button>
+  <div class="collapsibleContent">
+    <!--Still to write-->
+  </div>
+  <button type="" class="collapsible">Changing the Start Point</button>
+  <div class="collapsibleContent">
+    <!--Still to write-->
+  </div>
+  <div id="homePageButton">
+  </div>
+  <script src="../../Templates/Scripts/collapsibles.js"></script>
+</body>
+</html>

@@ -1,0 +1,226 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Painting</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
+
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../../../Templates/Styles/grids.css">
+  <script src="../../../../Templates/Scripts/guidePages.js"></script>
+  
+</heading>
+<body onload="activateJS('stem', 'done', '3', 'maySeren', 'seren')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div id="mainBody"></div>
+
+  <div id="cymraeg" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" href="./index.html?cy=0">English</a></p>
+    </div>
+    <h1>Peintio Gyda Rhifau</h1>
+    <div id="selectedContent"></div>
+    <div id="section0" style="display: none;">
+      <p>Mae gan y T&icirc;m Allgymorth broblem.</p>
+      <p>Maent wedi cael t&ycirc; p&acirc;r i'w droi'n "Hwb Galw Heibio STEM" newydd sbon, ond mae'r tu allan yn edrych... wel... heb ei baentio ers yr 1980au. Cyn yr agoriad mawreddog, mae angen cot newydd o baent ar yr holl le.</p>
+      <p>Dim ond un anhawster sydd: nid yw'r t&ycirc; yn un bocs syml. Mae gan y blaen ddau dalcen trionglog, mae gan y cefn ystafell wydr mewn si&acirc;p fel hanner octagon, a phenderfynodd rhywun yn y 1990au fod to hanner cromen yn syniad da. Dim ond tair wal y gellir eu paentio - mae'r bedwaredd wal yn sownd yn nh&ycirc;'r cymydog.</p>
+      <p>Eich tasg yw gweithio allan yn union faint o arwynebedd wal sydd angen ei baentio, er mwyn i'r t&icirc;m allu archebu'r swm cywir o baent (ac osgoi achos arall o "redeg allan hanner ffordd i fyny'r wal").</p>
+      <p>Cliciwch ar y botwm 'nesaf' isod i weld cynrychiolaeth fras o'r adeilad y mae angen ei beintio.</p>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section1" style="display: none;">
+      <h2>Dimensiynau Adeiladu</h2>
+      <p>Ein tasg gyntaf yw cyfrifo arwynebedd cyffredinol tu blaen, ochr a chefn yr adeilad.</p>
+      <p>Nid yw unrhyw un o'r delweddau wedi eu creu yn &ocirc;l graddfa.</p>
+      <p>Dewiswch wal i ddechrau arni:</p>
+      <div id="wallSelection"></div>
+      <div class="threeColumnGrid">
+        <div><button class="revealButton" onclick="contentSelection('frontWall', 'wallSelection')">Wal Flaen</button></div>
+        <div><button class="revealButton" onclick="contentSelection('sideWall', 'wallSelection')">Wal Ochr</button></div>
+        <div><button class="revealButton" onclick="contentSelection('backWall', 'wallSelection')">Wal Gefn</button></div>
+      </div>
+      
+      <div id="frontWall" style="display: none;">
+        <h3>Y Blaen:</h3>
+        <p>Yn wynebu'r stryd mae adeilad gyda dau dalcen si&acirc;p triongl isosgeles cyfartal eu maint, drws a thair ffenestr o wahanol gynllun.</p>
+        <img src="./Images/BuildingFront.png" width="50%" alt="Blaen t&ycirc; fel y disgrifir uchod gyda'r dimensiynau canlynol wedi'u labelu: 5m o'r ddaear i'r bondo (dechrau'r to), mae'r adeilad yn gyfanswm o 15 metr ar draws, mae'n 7m o'r ddaear i ben uchaf pob talcen, mae'r talcenni ar y naill ochr wedi'u gwahanu gan fwlch 5m (gan eu gwneud yn 5m o led yr un ar y gwaelod).">
+        <p>Gellir cyfrifo arwynebedd cyffredinol y wal (gan gynnwys yr holl nodweddion ychwanegol) trwy ddarganfod arwynebedd y blaen hirsgwar ac ychwanegu arwynebedd dau driongl isosgeles y talcennau.</p>
+      </div>
+      <div id="sideWall" style="display: none;">
+        <h3>Yr Ochr:</h3>
+        <p>Mae yna stryd fach sy'n mynd heibio i'r rhan hon o'r adeilad. Nid oes unrhyw ddrysau na ffenestri ynddi. Yn hytrach, mae cerfiad si&acirc;p cylch mawr boglynnog o logo'r Brifysgol. Gellir gweld hefyd bod y bondo (neu'r llinell doeau) ar uchder gwahanol ar flaen a chefn y t&ycirc;.</p>
+        <img src="./Images/BuildingSide.png" width="50%" alt="Mae ochr yr adeilad fel y disgrifir uchod a dangosir mai 6m yw'r lled cyffredinol ac amlygir bod brig y to yn y canol (3m o du blaen y t&ycirc;).">
+        <p>Mae ychydig o ddulliau y gallech eu defnyddio i rannu'r rhan hon yn siapiau symlach er mwyn cyfrifo arwynebedd cyffredinol y wal (gan gynnwys y cerfiad). Bydd yn rhaid i chi gyfeirio at yr ochrau eraill i gael yr holl ddimensiynau angenrheidiol.</p>
+      </div>
+      <div id="backWall" style="display: none;">
+        <h3>Y Cefn:</h3>
+        <p>Mae'r wal hon yn hirsgwar ac mae'n cynnwys ystafell wydr fawr gyda tho crwm.</p>
+        <img src="./Images/BuildingBack.png" width="50%" alt="Mae cefn yr adeilad hwn yn hirsgwar gydag ystafell wydr sy'n siâp hanner octagon gyda tho crwm. Mae un ffenestr ac un drws hefyd. Mae uchder y wal wedi'i labelu fel 6m, ac mae'r uchder llawn o'r ddaear i frig y to yn cael ei ddangos fel 8m.">
+        <p>Ar gyfer arwynebedd lawn y waliau, gan anwybyddu'r holl nodweddion, bydd angen i chi gyfrifo arwynebedd y petryal gan ddefnyddio'r dimensiynau a ddarperir (gall rhai fod ar ddiagramau'r ochrau eraill).</p>      
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section2" style="display: none;">
+      <h2>Lleihau Gwastraff</h2>
+      <p>Gallem arbed rhywfaint o amser i ni ein hunain a phrynu digon o baent i roi dwy got i'r arwynebedd cyffredinol.</p>
+      <p>Fodd bynnag, mae'r gyllideb yn dynn. Po fwyaf rydym ni'n ei wario ar y paent, y lleiaf o arian sydd ar &ocirc;l ar gyfer y gweithgareddau y byddwn yn eu cynnwys y tu mewn i'r adeilad.</p>
+      <h3>Dimensiynau'r Nodweddion</h3>
+      <p>Isod mae manylion pob un o'r nodweddion ar y waliau nad ydynt yn cael eu paentio.</p>
+      <ul>
+        <li><p>Mae'r 5 ffenestr lai ar y wal flaen yn mesur 1m x 1.5m yr un.</p></li>
+        <li><p>Mae'r ddwy ffenestr flaen fwyaf yn mesur 3m x 1.5m.</p></li>
+        <li><p>Mae'r ffenestri bwaog (un ar bob talcen) yr un dimensiynau &acirc;'r ffenestri llai ar y tu blaen ond gyda hanner cylch ar eu pennau.</p></li>
+        <li><p>Mae'r ddau ddrws yn yr adeilad yn 0.9m x 2.1m.</p></li>
+        <li><p>Mae diamedr o 1.6m i logo cylch y Brifysgol ar y wal ochr.</p></li>
+        <li><p>Mae'r ffenestr gefn yn 1.5m x 1.5m.</p></li>
+        <li><p>Mae'r ystafell wydr yn cynnwys hanner octagon rheolaidd lle mae hyd bob ochr yn 1.2m. Mae paneli'r ystafell wydr hefyd yn 2.6m o uchder.</p></li>
+        <li><p>Mae gan y gromen ar ben yr ystafell wydr yr un diamedr &acirc; lled yr ystafell wydr.</p></li>
+      </ul>
+      <p>I gael help gydag unrhyw ran o'r geometreg/trigonometreg sy'n gysylltiedig &acirc;'r cyfrifiadau arwynebedd hyn - defnyddiwch y botwm 'nesaf' ar waelod y dudalen hon.</p>
+      <h3>Eich Her:</h3>
+      <p>Nodir fod y paent maen a ddewiswyd yn gorchuddio 10m<sup>2</sup> y litr.</p>
+      <p>Bydd angen i ni roi dwy got o baent.</p>
+      <p><strong>Faint o litrau sydd eu hangen?</strong></p>
+      <p>Mae'r paent yn costio &pound;9.50 y litr.</p>
+      <p><strong>Faint ydyn ni wedi'i arbed o werth arwynebedd cyffredinol gwreiddiol y wal trwy ystyried y nodweddion?</strong></p>
+      <p>Bydd yr adran nesaf yn rhoi arweiniad ar sut i fynd i'r afael &acirc;'r broblem hon, os bydd ei angen arnoch.</p>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section3" style="display: none;">
+      <h2>Rhywfaint o Ganllawiau</h2>
+      <p>Rydym wedi llunio'r canllawiau canlynol ar sut i gyfrifo arwynebedd ar gyfer y siapiau angenrheidiol.</p>
+      <h3>Cyfrifiadau Arwynebedd:</h3>
+      <p><strong>Petryalau/Sgwariau:</strong> Gellir cyfrifo'r arwynebedd trwy luosi'r hyd a'r lled - neu, yn yr achos hwn, y lled a'r uchder.</p>
+      <p><strong>Trionglau Isosgeles:</strong> Lluoswch yr uchder gyda hanner y gwaelod.</p>
+      <p><strong>Trionglau Ongl Sgw&acirc;r:</strong> Lluoswch hyd y ddwy ochr sy'n gysylltiedig gyda'r ongl dde a rhannwch gyda 2.</p>
+      <p><strong>Cylchoedd a hanner cylchoedd:</strong> Gellir canfod arwynebedd cylch trwy ddefnyddio &pi;r<sup>2</sup> (pi (3.14) wedi'i luosi &acirc;'r radiws wedi'i sgwario). Yna gellir rhannu hyn gyda dau i roi arwynebedd hanner cylch.</p>
+      <h3>Yr Ystafell Wydr:</h3>
+      <p>Rydym wedi penderfynu ychwanegu hwn fel her ychwanegol. Bydd angen i chi ystyried croestoriad yr hanner octagon a'r gromen yn eu pwynt canolog gan mai dyma arwynebedd y wal y mae'n eu blocio. Pa siapiau fydden nhw'n eu creu?</p>
+      <p>I ddechrau, bydd angen i chi gyfrifo cyfanswm y lled ar draws canol octagon. I wneud hyn, defnyddiwch yr hafaliad: cyfanswm lled = 2.613 <em>s</em> lle mae <em>s</em> yn hyd un ochr. Mae'r rhif 2.613 yn gymhareb sefydlog ar gyfer pob octagon rheolaidd wrth gyfrifo'r lled ar draws y canol.</p>
+      <h3>Pwyntiau Ychwanegol</h3>
+      <ul>
+        <li><p>Rydym wedi rhannu'r holl wybodaeth angenrheidiol ar draws gwahanol adrannau a delweddau'r dudalen we hon - felly, efallai y bydd angen i chi fynd yn &ocirc;l ac ymlaen rhwng adrannau.</p></li>
+        <li><p>Gwnewch yn si&wcirc;r fod pob arwynebedd mewn metrau sgw&acirc;r cyn ichi gyfrifo faint o baent sydd ei angen.</p></li>
+        <li><p>Peidiwch &acirc; gwneud y cyfrifiad ar gyfer dwy got tan ar &ocirc;l i chi gael cyfanswm yr holl rannau perthnasol a chael gwared ar y nodweddion ychwanegol.</p></li>
+        <li><p>Mae'r wal sy'n cael ei chuddio gan yr ystafell wydr hanner octagon yn betryal gyda'r to crwm yn ychwanegu hanner cylch ar ei ben.</p></li>
+        <li><p>Gwerthir llawer o wahanol fathau a brandiau o baent. Mae bob un yn gorchuddio'n wahanol ac angen nifer gwahanol o gotiau, ar gyfer y gweithgaredd hwn rydym wedi dewis gwerthoedd realistig ar gyfer cost ac ansawdd y paent.</p></li>
+        <li><p>I addurno, argymhellir eich bod chi'n prynu 10% yn fwy o baent nag a gyfrifwyd - mae hyn yn rhoi digon o le ar gyfer gwallau ac yn sicrhau na fydd rhaid prynu paent ychwanegol yn nes ymlaen fydd yn dod o gymysgiad gwahanol (felly nid yw'n sicr o fod yr un lliw yn union).</p></li>
+      </ul>
+      <p class="lineBreak"></p>
+    </div>
+  </div>
+  <div id="english" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" href="./index.html?cy=1">Cymraeg</a></p>
+    </div>
+    <h1>Paint With Numbers</h1>
+    <div id="selectedContent"></div>
+    <div id="section0" style="display: none;">
+      <p>The Outreach Team has a problem.</p>
+      <p>They've been given a semi-detached house to convert into a brand-new "STEM Drop-In Hub", but the outside looks... well... like it hasn't been painted since the 1980s. Before the grand opening, the whole place needs a fresh coat of paint.</p>
+      <p>There's just one catch: the house isn't a simple box. The front has two gables (triangular peaks), the back has a conservatory shaped like half an octagon, and someone in the 1990s decided a half-dome roof was a good idea. Only three walls can be painted - the fourth is attached to the neighbour's house.</p>
+      <p>Your mission is to work out exactly how much wall area needs painting, so the team can order the right amount of paint (and avoid another "we ran out halfway up the wall" incident).</p>
+      <p>Click on the 'next' button below to see a rough representation of the building that needs painting.</p>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section1" style="display: none;">
+      <h2>Building Dimensions</h2>
+      <p>Our first task is to calculate the overall areas of the front, side, and back of the building.</p>
+      <p>None of the images provided are to scale.</p>
+      <p>Select a wall to get started:</p>
+      <div id="wallSelection"></div>
+      <div class="threeColumnGrid">
+        <div><button class="revealButton" onclick="contentSelection('frontWall', 'wallSelection')">Front Wall</button></div>
+        <div><button class="revealButton" onclick="contentSelection('sideWall', 'wallSelection')">Side Wall</button></div>
+        <div><button class="revealButton" onclick="contentSelection('backWall', 'wallSelection')">Back Wall</button></div>
+      </div>
+      
+      <div id="frontWall" style="display: none;">
+        <h3>The Front:</h3>
+        <p>Facing onto the street we have a building with two equal sized isosceles gables (triangular wall peaks), a door and three different designs of window.</p>
+        <img src="./Images/BuildingFront.png" width="50%" alt="A house frontage as described above with the following dimensions labelled: 5m from ground to eaves (start of roof), the building is a total of 15 metres across, it is 7m from ground to top of each gable, the gables are on either side separated by a 5m gap (making them each 5m wide at the base).">
+        <p>The overall wall area (including all the features) can be calculated by determining the area of the rectangular frontage and adding the area of the two isosceles triangles that make up the gables.</p>
+      </div>
+      <div id="sideWall" style="display: none;">
+        <h3>The Side:</h3>
+        <p>There's a smaller side-street that passes this section of the building. It has no doors or windows. Instead, it has a large embossed circular carving of the University's logo. You can also see that the eaves (or roofline) are at different heights for the front and back of the house.</p>
+        <img src="./Images/BuildingSide.png" width="50%" alt="The side of the building as described above with the overall width shown as 6m whilst the peak of the rook is highlighted as being central (3m from the front of the house).">
+        <p>There are a couple of approaches you could use to break this area into simpler shapes to calculate this overall wall area (including the embossing). You will have to refer to other sides to get all the necessary dimensions.</p>
+      </div>
+      <div id="backWall" style="display: none;">
+        <h3>The Back:</h3>
+        <p>This wall is rectangular and features a large conservatory with a domed roof.</p>
+        <img src="./Images/BuildingBack.png" width="50%" alt="The rear of this building is rectangular with a conservatory made up of a half octagon with a domed roof. There is also one window and a door. The height of the wall is labelled as 6m, whilst the full height from ground to the very top of the roof is shown as 8m.">
+        <p>For the full wall area, ignoring all the features, you will need to calculate the area of the rectangle using the provided dimensions (some may be on the diagrams of the other sides).</p>      
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section2" style="display: none;">
+      <h2>Minimising Wastage</h2>
+      <p>We could save ourselves some time and purchase paint enough to apply two coats to the overall areas.</p>
+      <p>However, we're on a tight budget. The more we spend on the paint, the less we have for the activities we'll be including inside.</p>
+      <h3>Feature Dimensions</h3>
+      <p>Below are the details of each of the features within the walls that are not painted.</p>
+      <ul>
+        <li><p>The 5 smaller windows on the front wall each measure 1m x 1.5m.</p></li>
+        <li><p>The two larger front windows measure 3m x 1.5m.</p></li>
+        <li><p>The arched windows (one in each gable) are the same dimensions as the smaller windows on the front but with a semi-circular area on top.</p></li>
+        <li><p>Both doors in the building are 0.9m x 2.1m.</p></li>
+        <li><p>The University's logo embossed on the side wall is a circular area with a diameter of 1.6m.</p></li>
+        <li><p>The back window is 1.5m x 1.5m.</p></li>
+        <li><p>The conservatory is made up of half a regular octagon where each side is 1.2m length. These conservatory panels are also 2.6m tall.</p></li>
+        <li><p>The dome on the top of the conservatory has the same diameter as the width of the conservatory.</p></li>
+      </ul>
+      <p>For help with any of the geometry/trigonometry involved in these area calculations - use the 'next' button at the bottom of this page.</p>
+      <h3>Your Challenge:</h3>
+      <p>The masonry paint we have selected states that it covers 10m<sup>2</sup> per litre.</p>
+      <p>We will need to apply two coats of paint.</p>
+      <p><strong>How many litres do we need?</strong></p>
+      <p>The paint costs &pound;9.50 per litre.</p>
+      <p><strong>How much have we saved from the original overall wall area values by taking the features into consideration?</strong></p>
+      <p>The next section will provide guidance for how to approach this problem, if you need it.</p>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section3" style="display: none;">
+      <h2>Some Guidance</h2>
+      <p>We've put together the following guidance for how to calculate areas for the necessary shapes.</p>
+      <h3>Area Calculations:</h3>
+      <p><strong>Rectangles/Squares:</strong> The area can be calculated by multiplying the width and the length - or, in this case, the width and the height.</p>
+      <p><strong>Isosceles Triangles:</strong> Multiply the height by half the base.</p>
+      <p><strong>Right-angled Triangles:</strong> Multiply the length of both sides connected by the right-angle and divide by 2.</p>
+      <p><strong>Circles and Semi-circles:</strong> The area of a circle is found using &pi;r<sup>2</sup> (pi (3.14) multiplied by the radius squared). This can then be divided by two to give the area of a semi-circle.</p>
+      <h3>The Conservatory:</h3>
+      <p>We decided to add this as an additional challenge. You will need to consider the cross-section of the half-octagon and the dome at their mid-points as this is the area of the wall blocked by it. What shapes would they create?</p>
+      <p>To get you started, you will need to calculate the total width across the middle of an octagon. To do this, use the equation: total width = 2.613<em>s</em> where <em>s</em> is the length of one side. The number 2.613 is a fixed ratio for all regular octagons when calculating the width across the middle.</p>
+      <h3>Additional Pointers</h3>
+      <ul>
+        <li><p>We have spread all the necessary information across the different sections and images of this webpage - so, you may need to flip back and forth between sections.</p></li>
+        <li><p>Make sure all your areas are in square metres before working out the paint needed.</p></li>
+        <li><p>Don't do the two-coat calculation until after you've totalled up all the relevant areas and removed the feature areas.</p></li>
+        <li><p>The wall area covered by the half-octagon conservatory is a rectangle with the domed roof adding a semi-circle on top.</p></li>
+        <li><p>Paints come in a number of different types and brands. Each has its own coverage and coat requirements, for this activity we've chosen realistic values for both cost and coverage.</p></li>
+        <li><p>If decorating it is recommended that you buy 10% more than calculated - this is to provide leeway for error and ensure you do not end up buying additional paint at a later date which is from a different batch (therefore not guaranteed to match exactly).</p></li>
+      </ul>
+      <p class="lineBreak"></p>
+    </div>
+  </div>
+  
+  <div id="homePageButton"></div>
+</body>
+</html>
+

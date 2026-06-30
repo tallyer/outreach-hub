@@ -1,0 +1,394 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Paddle Ball</title>
+  <link rel="stylesheet" href="../../../Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../../Templates/Styles/accordions.css">
+  <link rel="stylesheet" href="../../../Templates/Styles/grids.css">
+
+  <script src="../../../Templates/Scripts/hints.js"></script>
+  <script src="../../../Templates/Scripts/generic.js"></script>
+</heading>
+<body>
+  <div>
+    <img class="aberLogo" src="../../../Images/AberLogo.png" width="35%">
+  </div>
+  <div class="lang">
+    <p><a class="langTab" href="./paddleBallCy.html">Cymraeg</a></p>
+  </div>
+  <div class="heading">
+    <h1>Make Your Own Paddle Ball Game in Scratch</h1>
+    <p>This is a step-by-step guide for making a paddle ball game in Scratch. You can either complete the challenges (advanced users), attempt the challenges using hints (intermediate users), or use the video tutorials (beginners).</p>
+  </div>
+  <div class="before">
+    <h2>Getting Started</h2>
+    <p>You will need the Scratch software for this workshop. This is available free either in browser or as a desktop application. For the software and related information, go to <a href="https://scratch.mit.edu/">scratch.mit.edu</a></p>
+    <p>If you are new to Scratch, we'd advise you to have a look at the <a href="../SpaceGame/spaceGame.html">basic space game workshop</a> first.</p>
+    <p>Load up a new Scratch file and delete the default cat sprite to give you a completely empty project before starting on the challenges.</p>
+  </div>
+  <div class="heading">
+    <h2>Basic Game Structure</h2>
+    <p>The first section of challenges aim to help you recreate the basic game structure as shown below.</p>
+    <iframe alt="A paddle-ball game produced using this workshop. It has a space background, blue bricks to knock out and an orange paddle to bounce the yellow ball. The top left has a score box whilst the bottom left has number of lives indicated on a red bar across the bottom of the game screen." src="https://scratch.mit.edu/projects/414396294/embed" allowtransparency="true" width="40%" height="400rem" frameborder="0" scrolling="no" allowfullscreen></iframe>
+    <p>Select speed and press spacebar to start demo</p>
+  </div>
+
+    <div class="head1">
+      <h2>Challenge One: Bouncing a ball</h2>
+    </div>
+    <div class="twoColumnGrid2to1">
+      <div class="challenge1">
+        <p class="challenge">Make a ball sprite that, when spacebar is pressed, starts bouncing up and down the screen continuously.</p>
+        <!--Embed demonstration?-->
+        <p> <button class="hintButton" onclick="showHint1()">Hints:</button> </p>
+        <div id="hint1">
+          <!--enter hint here-->
+          <ol>
+            <li>The starter block needs to be set to the 'space' key</li>
+            <br>
+            <li>You will need to set the direction so the ball travels up first</li>
+            <br>
+            <li>Look for a block that will 'bounce' the ball off the edges instead of crashing into them</li>
+            <br>
+            <li>Ensure the ball travels continuously</li>
+          </ol>
+          <p> <button class="hintButton" onclick="showAnswer1()">Answer:</button> </p>
+        </div>
+          <div id="answer1">
+            <!--enter answer here-->
+            Below are the script blocks needed (in the same order as the Scratch menu - you will still need to work out how to connect them). For the completed script see the video tutorial opposite.
+            <ul>
+              <li><a class="motion">Move 10 steps</a></li>
+              <br>
+              <li><a class="motion">Point in direction 0</a></li>
+              <br>
+              <li><a class="motion">If on edge, bounce</a></li>
+              <br>
+              <li><a class="events">When space key pressed</a></li>
+              <br>
+              <li><a class="control">Forever</a></li>
+            </ul>
+          </div>
+        </div>
+      <div class="video1">
+        <!--Video tutorial needed here-->
+        <iframe width="100%" height="350rem" src="https://www.youtube.com/embed/Haj_iA-ht18" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+  </div>
+
+
+    <div class="head2">
+      <h2>Challenge Two: Making the paddle</h2>
+    </div>
+    <div class="twoColumnGrid2to1">
+    <div class="challenge2">
+      <p class="challenge">Produce a paddle that travels left and right, following the mouse, near the bottom of the screen</p>
+      <p> <button class="hintButton" onclick="showHint2()">Hints:</button> </p>
+      <div id="hint2">
+        <!--enter hint here-->
+        <ol>
+          <li>You will need to have a set value for 'y' (the up/down position)</li>
+          <br>
+          <li>There is a 'mouse x' variable, where 'x' is the left/right position...</li>
+          <br>
+          <li>You may need to stop any rotation of the paddle too</li>
+        </ol>
+        <p> <button class="hintButton" onclick="showAnswer2()">Answer:</button> </p>
+        <div id="answer2">
+          <!--enter answer here-->
+          Below are the script blocks needed (in the same order as the Scratch menu - you will still need to work out how to connect them). For the completed script see the video tutorial opposite.
+          <p>Script block for movement</p>
+          <ul>
+            <li><a class="motion">Go to x: ___ y: ___ </a></li>
+            <br>
+            <li><a class="events">When space key pressed</a></li>
+            <br>
+            <li><a class="control">Forever</a></li>
+            <br>
+            <li><a class="sensing">Mouse x</a></li>
+          </ul>
+          <p>Script block to stop rotation</p>
+          <ul>
+            <li><a class="motion">Set rotation style: Don't rotate</a></li>
+            <br>
+            <li><a class="events">When (flag) clicked</a></li>
+            <br>
+            <li><a class="control">Forever</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="video2">
+      <!--Video tutorial needed here-->
+      <iframe width="100%" height="350rem" src="https://www.youtube.com/embed/70_cYDAB-LA" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </div>
+
+    <div class="head3">
+      <h2>Challenge Three: Interaction of ball with paddle</h2>
+    </div>
+    <div class="twoColumnGrid2to1">
+    <div class="challenge3">
+      <p class="challenge">Program the ball to 'bounce' off the paddle</p>
+      <p> <button class="hintButton" onclick="showHint3()">Hints:</button> </p>
+      <div id="hint3">
+        <!--enter hint here-->
+        <ol>
+          <li>The ball needs to detect contact with the paddle</li>
+          <br>
+          <li>The simpler solution requires a suitable direction change on contact (190 works well)</li>
+          <br>
+          <li>For more realistic bouncing, see the extensions section</li>
+        </ol>
+        <p> <button class="hintButton" onclick="showAnswer3()">Answer:</button> </p>
+        <div id="answer3">
+          <!--enter answer here-->
+          <p>You will need to add the below code blocks to the ball script</p>
+          <ul>
+            <li><a class="motion">Turn ______ degrees</a></li>
+            <br>
+            <li><a class="control">If</a></li>
+            <br>
+            <li><a class="sensing">Touching _______ </a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="video3">
+      <!--Video tutorial needed here-->
+      <iframe width="100%" height="350rem" src="https://www.youtube.com/embed/pIYsegujA_E" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </div>
+
+    <div class="head4">
+      <h2>Challenge Four: Building bricks</h2>
+    </div>
+    <div class="twoColumnGrid2to1">
+    <div class="challenge4">
+      <p class="challenge">The game requires bricks that disappear when hit by the ball</p>
+      <p> <button class="hintButton" onclick="showHint4()">Hints:</button> </p>
+      <div id="hint4">
+        <!--enter hint here-->
+        <ol>
+          <li>Start with scripting one brick before duplicating</li>
+          <br>
+          <li>You will need to use 'show' and 'hide' code blocks</li>
+        </ol>
+        <p> <button class="hintButton" onclick="showAnswer4()">Answer:</button> </p>
+        <div id="answer4">
+          <!--enter answer here-->
+          <p>You will need to put the below code blocks together to form a script for a brick</p>
+          <ul>
+            <li><a class="looks">Hide</a></li>
+            <br>
+            <li><a class="looks">Show</a></li>
+            <br>
+            <li><a class="events">When (flag) clicked</a></li>
+            <br>
+            <li><a class="control">Stop this script</a></li>
+            <br>
+            <li><a class="control">Wait until ________</a></li>
+            <br>
+            <li><a class="sensing">Touching _______ </a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="video4">
+      <!--Video tutorial needed here-->
+      <iframe width="100%" height="350rem" src="https://www.youtube.com/embed/UpQd-wye2EQ" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </div>
+
+    <div class="head5">
+      <h2>Challenge Five: Scoring</h2>
+    </div>
+    <div class="twoColumnGrid2to1">
+    <div class="challenge5">
+      <p class="challenge">Introduce a score system that goes up each time a brick is 'destroyed'. Use this to also determine end of game once all blocks destroyed.</p>
+      <p> <button class="hintButton" onclick="showHint5()">Hints:</button> </p>
+      <div id="hint5">
+        <!--enter hint here-->
+        <ol>
+          <li>You will need to create a variable for 'score'</li>
+          <br>
+          <li>Make sure it goes up each time a brick is destroyed</li>
+          <br>
+          <li>Set a maximum score that ends game on destruction of last brick</li>
+        </ol>
+        <p> <button class="hintButton" onclick="showAnswer5()">Answer:</button> </p>
+        <div id="answer5">
+          <!--enter answer here-->
+          <p>You will need to find the right places to include the below coding blocks</p>
+          <ul>
+            <li><a class="events">When (flag) clicked</a></li>
+            <br>
+            <li><a class="control">Stop this script</a></li>
+            <br>
+            <li><a class="control">Wait until ________</a></li>
+            <br>
+            <li><a class="operators">_____ = _____</a></li>
+            <br>
+            <li><a class="variables">Score</a></li>
+            <br>
+            <li><a class="variables">Set score to 0</a></li>
+            <br>
+            <li><a class="variables">Change score by ______</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="video5">
+      <!--Video tutorial needed here-->
+      <iframe width="100%" height="350rem" src="https://www.youtube.com/embed/rIF-UOQtVZY" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </div>
+
+    <div class="head6">
+      <h2>Challenge Six: Variable ball speed</h2>
+    </div>
+    <div class="twoColumnGrid2to1">
+    <div class="challenge6">
+      <p class="challenge">We need a variable slider to set the ball speed for the game.</p>
+      <p> <button class="hintButton" onclick="showHint6()">Hints:</button> </p>
+      <div id="hint6">
+        <!--enter hint here-->
+        <ol>
+          <li>Right click on a variable on the stage to get options</li>
+          <br>
+          <li>Make sure this figure then feeds into the ball script</li>
+        </ol>
+        <p> <button class="hintButton" onclick="showAnswer6()">Answer:</button> </p>
+        <div id="answer6">
+          <!--enter answer here-->
+          <p>You will need to use the below blocks to complete this challenge.</p>
+          <ul>
+            <li><a class="variables">Hide variable ___________ </a></li>
+            <br>
+            <li><a class="variables">Ball Speed</a></li>
+            <br>
+            <li><a class="variables">Show variable ___________ </a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="video6">
+      <!--Video tutorial needed here-->
+      <iframe width="100%" height="350rem" src="https://www.youtube.com/embed/DmCnCt0BT-M" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </div>
+
+    <div class="head7">
+      <h2>Challenge Seven: Lives</h2>
+    </div>
+    <div class="twoColumnGrid2to1">
+    <div class="challenge7">
+      <p class="challenge">The player should have 3 lives. These need to be illustrated in the bottom left corner and one lost everytime the ball hits the bottom of the screen. Game should stop when all lives are lost.</p>
+      <p> <button class="hintButton" onclick="showHint7()">Hints:</button> </p>
+      <div id="hint7">
+        <!--enter hint here-->
+        <ol>
+          <li>You will need to use a sprite and costumes to show how many lives are left</li>
+          <br>
+          <li>A new variable of 'Lives' will be necessary</li>
+          <br>
+          <li>How will you mark out the bottom area for the program?</li>
+          <br>
+          <li>Need to deduct a live whenever the ball misses the paddle</li>
+          <br>
+          <li>You may need a slight delay before resuming to make sure only one live is lost each time.</li>
+        </ol>
+        <p> <button class="hintButton" onclick="showAnswer7()">Answer:</button> </p>
+        <div id="answer7">
+          <!--enter answer here-->
+          <p>You will need to find suitable homes with scripts for the below blocks:</p>
+          <ul>
+            <li><a class="looks">Switch costume to _____</a></li>
+            <br>
+            <li><a class="looks">Show</a></li>
+            <br>
+            <li><a class="looks">Switch costume to _____</a></li>
+            <br>
+            <li><a class="looks">Hide</a></li>
+            <br>
+            <li><a class="looks">Switch costume to _____</a></li>
+            <br>
+            <li><a class="events">When (flag) clicked</a></li>
+            <br>
+            <li><a class="events">When (flag) clicked</a></li>
+            <br>
+            <li><a class="control">If</a></li>
+            <br>
+            <li><a class="control">Wait until __________</a></li>
+            <br>
+            <li><a class="control">Wait ___ seconds</a></li>
+            <br>
+            <li><a class="control">Stop all</a></li>
+            <br>
+            <li><a class="control">Forever</a></li>
+            <br>
+            <li><a class="control">Wait until __________</a></li>
+            <br>
+            <li><a class="sensing">Touching color ____?</a></li>
+            <br>
+            <li><a class="operators">_____ = _____</a></li>
+            <br>
+            <li><a class="operators">_____ = _____</a></li>
+            <br>
+            <li><a class="operators">_____ = _____</a></li>
+            <br>
+            <li><a class="variables">Lives</a></li>
+            <br>
+            <li><a class="variables">Change Lives by -1</a></li>
+            <br>
+            <li><a class="variables">Lives</a></li>
+            <br>
+            <li><a class="variables">Set Lives to 3</a></li>
+            <br>
+            <li><a class="variables">Lives</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="video7">
+      <!--Video tutorial needed here-->
+      <iframe width="100%" height="350rem" src="https://www.youtube.com/embed/TtMbOXL7kVs" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </div>
+  <div class="summary">
+    <h2>Finishing Touches</h2>
+    <p>Having completed the basic scripts for an operational paddle-ball game, it is now time to add some finishing touches and personalise it.</p>
+    <p>Here is a list of things you may wish to consider doing:</p>
+    <ul>
+      <li>Resizing the sprites - you can do this in the costume tab of each sprite.</li>
+      <li>Adding more bricks and changing their placement - remember to adjust the end-game score to match the number of bricks x point value</li>
+      <li>Having bricks of different point values</li>
+      <li>Bouncing the ball off the bricks rather than just passing through them</li>
+      <li>Add a 'Game Over' and 'Victory' screens</li>
+      <li>Set start locations for the ball and paddle - attach a go to command for each to a 'When (flag) clicked' block</li>
+      <li>Set your own background - make sure the colour of the line is still unique</li>
+      <li>Add sound effects into the scripts</li>
+    </ul>
+    <!--Sounds, visuals, game over screen, victory screen, brick layout-->
+  </div>
+  <div class="ext">
+    <h2>Extension Activities</h2>
+    <center><p class="challenge">Make the ball bounce more realistically off the paddle and bricks.</p></center>
+    <p>In challenge 3 we made the ball 'bounce' of the paddle, the easiest way to do this was to change the direction by a set amount. This did not recreate a realistic bounce such as that seen when the ball hit the edges. So how can we correct this?</p>
+    <p>To do this we will need to replace the 'turn' motion with a 'point in direction' block. Then using an operator block set the direction to 180 - 'direction'.</p>
+    <p>The problem now is that the bounce will be realistic, but the ball will get stuck easily on a set route. To correct for this we need to change the block so it reads:</p>
+    <p><strong>Point in direction 180 - direction + pick random -10 to 10</strong></p>
+    <br>
+    <center><p class="challenge">Ping-Pong</p></center>
+    <p>Now that you have completed this workshop to create a paddle ball game, you should be able to take what you have learnt and use it to create your own version of 'Pong'.</p>
+  </div>
+  <div class="share">
+    <h2>Share your game</h2>
+    <p>If you are willing to share your final version with others, please upload your project to <a href="https://scratch.mit.edu/">Scratch</a> and send the link to <a href="mailto:nar25@aber.ac.uk"> nar25@aber.ac.uk</a></p>
+  </div>
+  <div>
+    <br>
+    <p><center><button class="homeButton" onclick="goBack2()">Home</button></center></p>
+  </div>
+</body>
+</html>

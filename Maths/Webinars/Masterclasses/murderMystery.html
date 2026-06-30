@@ -1,0 +1,88 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Solving a Murder Mystery</title>
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="A webinar entitled Differential Equations: Solving a Murder Mystery">
+  <meta name="keywords" content="">
+  <meta name="author" content="Dr Adam Vellender, edited by nar25">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Differential Equations: Solving a Murder Mystery">
+  <meta name="twitter:description" content="How to use differential equations to solve a Gruffalo inspired murder mystery">
+  <meta name="twitter:image" content="https://outreach-hub.aber.ac.uk/Maths/Icons/murder-mystery-icon.jpg">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
+  <!--Other groups including Google+-->
+  <meta itemprop='url' content=''/>
+  <meta itemprop="name" content="">
+  <meta itemprop='description' content='' />
+  <meta itemprop='image' content='' />
+
+  <link rel="stylesheet" href="../../../Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../../Templates/Styles/banners.css">
+  <link rel="stylesheet" href="../../../Templates/Styles/contentSelection.css">
+
+  <script src="../../../Templates/Scripts/generic.js"></script>
+  <script src="../../../Templates/Scripts/hints.js"></script>
+  <script>
+    MathJax = {
+      chtml: { displayAlign: 'left'}
+    }
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+</heading>
+<body>
+  <div>
+    <img class="aberLogo" src="../../../Images/AberLogo.png" width="35%">
+  </div>
+  <!--<div class="lang">
+    <p><a class="langTab" href="./testPageCy.html">Cymraeg</a></p>
+  </div>-->
+  <!--<div class="constructionBanner">
+    <p>THIS PAGE IS UNDERGOING CHANGES - PLEASE RETURN SHORTLY</p>
+  </div>-->
+  <div class="heading">
+    <h1>Differential Equations: Solving a Murder Mystery</h1>
+    <p>How to use differential equations to solve a Gruffalo inspired murder mystery.</p>
+    <p>The below video was originally produced as a Seren Network Masterclass organised by the <a href="https://0111.j2bloggy.com/seren/en_GB/our-hub/?doing_wp_cron=1643028002.5365819931030273437500" target="_blank" rel="nofollow noreferrer">Port Neath Talbot, Powys and Bridgend Hub</a>.</p>
+    <iframe width="700rem" height="350rem" src="https://www.youtube.com/embed/-XTQGciFmtw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  </div>
+  <div class="exercises">
+    <h2>Exercise:</h2>
+    <p>Test your understanding of the video with the following.</p>
+    <p>1. Solve the differential equation
+      \(\frac{dy}{dx} + 3x^2 y =6x^2\)
+    </p>
+    <p><button onclick="showOption1()">Hint:</button></p>
+    <p id="option1">
+      As this is already in the standard form of
+      \(\frac{dy}{dx} + P(x)y = Q(x)\)
+      you can start by multiplying both sides by the integrating factor
+      \(I(x) = e ^{\int P(x)dx}\)
+    </p>
+    <p><button onclick="showOption2()">Answer:</button></p>
+    <p id="option2">
+      \(y = 2 + Ce^{-x^3}\)
+    </p>
+    <p>2. After 10 minutes a cup of coffee has cooled from 100&deg;C to 40&deg;C. The room temperature is 25&deg;C. How much longer will it take for the coffee to cool to 35&deg;C?</p>
+    <p><button onclick="showOption3()">Hint:</button></p>
+    <p id="option3">
+      You will need to know Newton's Rule of Cooling (see above video).
+    </p>
+    <p><button onclick="showOption4()">Answer:</button></p>
+    <p id="option4">
+      \(\frac{10ln(\frac{15}{2})}{ln5} \approx 2.52 \textup{ minutes}\)
+    </p>
+  </div>
+  <div>
+    <br>
+    <p><center><button class="homeButton" onclick="goBack2()">Home</button></center></p>
+  </div>
+</body>
+</html>

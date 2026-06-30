@@ -1,0 +1,4203 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Robot sy'n Gyrru ei Hun</title>
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/generic.css">
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/banners.css">
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/tiles.css">  
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/grids.css">
+  <script src="../../../Templates/Scripts/generic.js"></script>
+  <!--Collapsibles.js is activated at the bottom of the body of this html-->
+</heading>
+<body onload="activateJS('compSciCy', 'awaitTrans')">
+  <div id="aberLogoHeader">
+    
+  </div>
+  <div class="lang">
+    <p><a class="langTab" href="./elegooRobotCar.html">English</a></p>
+  </div>
+  <div id="banner">
+
+  </div>
+  <div class="heading">
+    <h1>Rhaglennu Robot sy'n Gyrru ei Hun</h1>
+    <p>Mae'r gyfres fer hon yn arwain dysgwyr trwy fideos ac ymarferion ar raglennu cerbyd robot, yn yr achos hwn, an <a class="brandedLink" href="https://www.elegoo.com/en-gb/products/elegoo-smart-robot-car-kit-v-3-0-plus?_pos=4&_sid=6b152dcc0&_ss=r">Car Robot Clyfar Elegoo</a>.</p>
+    <p>Mae'r gyfres fach hon yn dilyn ymlaen o'n cyfres <a class="brandedLink" href="../../../Engineering/Tinkercad/electronicsSeriesCy.html">Electroneg</a> a <a class="brandedLink" href="./Intro2ArduinoCCy.html">Chyflwyniad i Arduino C</a>.</p>
+    <p>Dewiswch bennawd sesiwn i ddechrau arni.</p>
+  </div>
+  <button type="button" class="collapsible">Sesiwn Un: Cyflwyno Car Robot Clyfar Elegoo</button>
+  <div class="collapsibleContent">
+    <h3>Gwers Fideo</h3>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/SKtLKbfeLm0?si=fe5MUUO_r4r4HVWc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <h3>Adnoddau Tinkercad</h3>
+    <p>I gael atgoffa o sut i fewngofnodi a defnyddio Tinkercad, gweler Sesiwn Un o'n <a class="brandedLink" href="../../../Engineering/Tinkercad/electronicsSeriesCy.html" target="_blank" rel="nofollower noopener">Cyfres Electroneg Ar-lein</a></p>
+    <p>Rydym wedi dylunio a darparu <a class="brandedLink" href="https://www.tinkercad.com/things/dEurijDmFSB-template-simulated-elegoo-robot?sharecode=uo6fIrxAPtnA3ADhsSLhjXeUiSLY3Hsxk8rwqmvwSao">efelychiad Tinkercad o electroneg y car robot</a> ar gyfer yr ymarferion hyn.</p>
+    <p>Dewiswch yr opsiwn "Tinker This" i gadw'r dyluniad yn eich cyfrif i'w olygu.</p> 
+    <p>Mae yna rai newidiadau i'r cynllun ar gyfer y gylched hon. Dim ond dau fodur sydd gan yr efelychiad gan fod olwynion y robot mewn parau, ac mae'r synwyryddion sy'n dilyn y llinell wedi eu disodli gan Synwyryddion Is-goch Goddefol (SIG) sydd wedi'u rhaglennu yn yr un ffordd.</p>
+    <h3>Ymarferion</h3>
+    <p>Mae'r heriau hyn yn golygu dechrau ar raglennu ein Car Robot Clyfar Elegoo.</p>
+    <p>Dylai pob dysgwr ddechrau gyda'r lefel efydd a gweithio eu ffordd i fyny cyn belled ag y gallent.</p>
+    <p>Cliciwch ar bennawd pob her i'w ehangu.</p>
+    <button type="button" class="collapsibleH4">Lefel Efydd</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="bronzeLevel">
+        <p>Mae'r atebion ar gyfer pob cam yn dangos dim ond y rhan o'r cod sydd wedi'i newid. Gellir gweld y rhaglen lawn ar ddiwedd yr adran hon.</p>
+        <ol>
+          <li>
+            Dil&euml;wch gynnwys y void setup() a'r void loop().
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Cadwch y swyddogaethau setup a loop yn barod ar gyfer cynnwys newydd.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <p>Dylai eich rhaglen edrych fel hyn:</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  //C++ code
+  //
+  
+  void setup()
+  {
+
+  }
+
+  void loop()
+  {
+    
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <!--Insert info box re: driver board-->
+          <li>
+            Diffiniwch y cysonion canlynol: leftDrivePin ar bin 5, rightDrivePin ar bin 6, leftForwardPin ar bin 7, leftReversePin ar bin 8, rightForwardPin ar bin 11, a rightReversePin ar bin 9.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Dylid creu cysonion a newidynnau drwy'r cyfan cyn unrhyw swyddogaethau.</li>
+                <br>
+                <li>Defnyddiwch y strwythur isod i ddiffinio cysonyn:
+                  <br>
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  #define constantName value
+                      </code>
+                    </pre>
+                  </div>
+                </li>
+                <br>
+                <li>
+                  Nid oes gan y llinellau hyn hanner colon (;) ar y diwedd.
+                </li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  //C++ code
+  //
+
+  #define leftDrivePin 5
+  #define rightDrivePin 6
+  #define leftForwardPin 7
+  #define leftReversePin 8
+  #define rightForwardPin 11
+  #define rightReversePin 9
+
+  void setup() 
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Yn y void setup() bydd angen i chi osod pinMode ar gyfer pob un o'r cysonion hyn.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Dylid gosod y rhain i gyd i 'OUTPUT'.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  void setup()
+  {
+    pinMode(leftForwardPin, OUTPUT);
+    pinMode(leftReversePin, OUTPUT);
+    pinMode(rightReversePin, OUTPUT);
+    pinMode(rightForwardPin, OUTPUT);
+    pinMode(leftDrivePin, OUTPUT);
+    pinMode(rightDrivePin, OUTPUT);
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Cr&euml;wch newidyn math cyfanrif newydd o'r enw carSpeed. Gellir gosod hwn i unrhyw werth rhwng 0 (stop) a 255 (cyflymder llawn).
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>
+                  Dylid creu cysonion a newidynnau drwy'r cyfan cyn unrhyw swyddogaethau.
+                </li>
+                <br>
+                <li>
+                  Cofiwch, mae Arduino C yn defnyddio 'int' ar gyfer newidyn cyfanrif. Mae'r math hwn o newidyn yn storio rhif cyfan.
+                </li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  #define rightForwardPin 11
+
+  int carSpeed = 200;
+
+  void setup()
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Cr&euml;wch bum swyddogaeth newydd o'r enw: robotForward (), robotReverse(), robotLeft (), robotRight (), a robotStop ().
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Byddwn yn defnyddio'r swyddogaethau hyn yn y void loop(), felly'r arfer gorau fyddai ysgrifennu'r rhain uwch ei ben yn y rhaglen.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  int carSpeed = 200;
+
+  void robotForward()
+  {
+
+  }
+
+  void robotReverse()
+  {
+
+  }
+
+  void robotLeft()
+  {
+
+  }
+
+  void robotRight()
+  {
+
+  }
+
+  void robotStop()
+  {
+
+  }
+
+  void setup()
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Gan ddefnyddio'r enghraifft isod ar gyfer robotForward() fel templed, cwblhewch y swyddogaethau newydd hyn.
+            <br>
+            <br>
+            <div class="codingBox">
+              <pre>
+                <code>
+  void robotForward(){
+
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+    Serial.println("Forward");
+
+  }
+                </code>
+              </pre>
+            </div>
+            <p><em>Awgrym: Bydd angen i chi gychwyn y monitor cyfresol yn y void setup() wrth i ni argraffu iddo.</em></p>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Cofiwch, i droelli i'r dde, bydd angen i'r olwynion chwith fynd ymlaen tra bod yr olwynion dde yn mynd yn &ocirc;l. Mae'r gwrthwyneb yn wir er mwyn troelli i'r chwith.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  void robotForward()
+  {
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+    Serial.println("Forward");
+  }
+
+  void robotReverse()
+  {
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, HIGH);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, HIGH);
+    Serial.println("Reverse");
+  }
+
+  void robotLeft()
+  {
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, HIGH);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+    Serial.println("Spin Left");
+  }
+
+  void robotRight()
+  {
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, HIGH);
+    Serial.println("Spin Right");
+  }
+
+  void robotStop()
+  {
+    analogWrite(leftDrivePin, 0);
+    analogWrite(rightDrivePin, 0);
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, LOW);
+    Serial.println("Stop!");
+  }
+
+  void setup()
+  {
+    pinMode(leftForwardPin, OUTPUT);
+    pinMode(leftReversePin, OUTPUT);
+    pinMode(rightReversePin, OUTPUT);
+    pinMode(rightForwardPin, OUTPUT);
+    pinMode(leftDrivePin, OUTPUT);
+    pinMode(rightDrivePin, OUTPUT);
+    Serial.begin(9600);
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Yn y void loop(), cr&euml;wch raglen sy'n gwneud i'r robot deithio ymlaen am 2 eiliad, troi i'r chwith am 1 eiliad, stopio am 3 eiliad, bagio am 5 eiliad, troi i'r dde am 4 eiliad, ymlaen am 3 eiliad, ac yna stopio.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>I alw swyddogaeth, defnyddiwch enw'r swyddogaeth gyda chromfachau a gorffennwch y llinell gyda hanner colon (;).</li>
+                <br>
+                <li>Er enghraifft, i alw'r swyddogaeth gyrru ymlaen:
+                  <br>
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  void loop()
+  {
+    robotForward();
+  }
+                      </code>
+                    </pre>
+                  </div>
+                </li>
+                <br>
+                <li>Defnyddiwch y gorchymyn delay() i aros. Cofiwch, mae'r gwerth i mewn y cromfachau hyn yn cael ei fesur mewn milieiliadau. Felly, bydd delay(1000) yn aros am un eiliad cyn symud i'r cyfarwyddyd nesaf.</li>
+                <br>
+                <li>
+                  Mae'r rhaglen hon yn y void loop() a fydd yn parhau i ailadrodd y gyfres o symudiadau.
+                </li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  void loop()
+  {
+    robotForward();
+    delay(2000);
+    robotLeft();
+    delay(1000);
+    robotStop();
+    delay(3000);
+    robotReverse();
+    delay(5000);
+    robotRight();
+    delay (4000);
+    robotForward();
+    delay(3000);
+    robotStop();
+  }
+                    </code>
+                  </pre>
+                </div>
+                <br>
+                <br>
+                <button type="button" class="collapsibleAnswer">Ateb Llawn y Rhaglen</button>
+                <div class="collapsibleContent">
+                  <br>
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  //C++ code
+  //
+
+  #define leftDrivePin 5
+  #define rightDrivePin 6
+  #define leftForwardPin 7
+  #define leftReversePin 8
+  #define rightForwardPin 11
+  #define rightReversePin 9 
+  
+  int carSpeed = 200;
+
+  void robotForward()
+  {
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+    Serial.println("Forward");
+  }
+
+  void robotReverse()
+  {
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, HIGH);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, HIGH);
+    Serial.println("Reverse");
+  }
+
+  void robotLeft()
+  {
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, HIGH);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+    Serial.println("Spin Left");
+  }
+
+  void robotRight()
+  {
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, HIGH);
+    Serial.println("Spin Right");
+  }
+
+  void robotStop()
+  {
+    analogWrite(leftDrivePin, 0);
+    analogWrite(rightDrivePin, 0);
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, LOW);
+    Serial.println("Stop!");
+  }
+
+  void setup()
+  {
+    pinMode(leftForwardPin, OUTPUT);
+    pinMode(leftReversePin, OUTPUT);
+    pinMode(rightReversePin, OUTPUT);
+    pinMode(rightForwardPin, OUTPUT);
+    pinMode(leftDrivePin, OUTPUT);
+    pinMode(rightDrivePin, OUTPUT);
+    Serial.begin(9600);
+  }
+
+  void loop()
+  {
+    robotForward();
+    delay(2000);
+    robotLeft();
+    delay(1000);
+    robotStop();
+    delay(3000);
+    robotReverse();
+    delay(5000);
+    robotRight();
+    delay (4000);
+    robotForward();
+    delay(3000);
+    robotStop();
+  }
+                      </code>
+                    </pre>
+                  </div>
+                </div>      
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Lefel Arian</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="silverLevel">
+        <p>Mae'r ymarferion hyn yn parhau i adeiladu ar yr un rhaglen.</p>
+        <p>Mae'r atebion ar gyfer pob cam yn dangos dim ond y rhan o'r cod sydd wedi'i newid. Gellir gweld y rhaglen lawn ar ddiwedd yr adran hon.</p>
+        <ol>
+          <li>
+            Cr&euml;wch newidynnau math cyfanrif newydd o'r enw Echo a Trig. Gosodwch y rhain i'r gwerthoedd pin y maent yn cysylltu &acirc; nhw ar yr Arduino.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Caiff y rhain eu gosod yn yr un ffordd ac yn yr un rhan o'r rhaglen &acirc;'r newidyn carSpeed yn yr ymarferion Lefel Efydd.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  int carSpeed = 200;
+  int Echo = A4;
+  int Trig = A5;
+
+  void robotForward()
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Crewch pinModes yn y void setup() ar gyfer y rhain.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Mae'r Echo yn fewnbwn, ac mae'r sbardun yn allbwn.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  void setup()
+  {
+    pinMode(leftForwardPin, OUTPUT);
+    pinMode(leftReversePin, OUTPUT);
+    pinMode(rightReversePin, OUTPUT);
+    pinMode(rightForwardPin, OUTPUT);
+    pinMode(leftDrivePin, OUTPUT);
+    pinMode(rightDrivePin, OUTPUT);
+    Serial.begin(9600);
+    pinMode(Echo, INPUT);    
+    pinMode(Trig, OUTPUT); 
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            I ddefnyddio'r synhwyrydd uwchsain, mae angen swyddogaeth arbennig a fydd yn creu gwerth math cyfanrif ar gyfer y pellter a fesurir. Ychwanegwch y swyddogaeth isod i'ch rhaglen:
+            <br>
+            <div class="codingBox">
+              <pre>
+                <code>
+  int Distance_test(){
+
+    digitalWrite(Trig, LOW);
+    delayMicroseconds(2);
+    digitalWrite(Trig, HIGH);
+    delayMicroseconds(10);
+    digitalWrite(Trig, LOW);
+    float distance = pulseIn(Echo, HIGH);
+    distance = distance / 2 / 29;
+    return (int)distance;
+
+  }
+                </code>
+              </pre>
+            </div>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Rhowch y swyddogaeth hon cyn y ddolen void loop() yn eich rhaglen.</li>
+                <br>
+                <li>Gwnewch yn si&wcirc;r eich bod wedi defnyddio yr un enwau yn union ar gyfer y newidynnau ag a roddir yng ngham un, neu fydd y swyddogaeth ddim yn rhedeg.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  
+  int Distance_test()
+  {
+    digitalWrite(Trig, LOW);
+    delayMicroseconds(2);
+    digitalWrite(Trig, HIGH);
+    delayMicroseconds(10);
+    digitalWrite(Trig, LOW);
+    float distance = pulseIn(Echo, HIGH);
+    distance = distance / 2 / 29;
+    return (int)distance;
+  }
+  
+  void setup()
+
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>           
+          </li>
+          <br>
+          <li>
+            Yn eich void loop(), galwch y swyddogaeth newydd hon ac argraffwch y gwerth ar y monitor cyfresol. Hefyd, argraffwch "cm" ar ddiwedd y gwerth hwn yn y monitor cyfresol.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Gallwch alw'r swyddogaeth Distance_test() y tu mewn i gromfachau Serial.print().</li>
+                <br>
+                <li>Bydd angen ail orchymyn serial print ar gyfer llinyn "cm".</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  void loop()
+  {
+    robotForward();
+    delay(2000);
+    robotLeft();
+    delay(1000);
+    robotStop();
+    delay(3000);
+    robotReverse();
+    delay(5000);
+    robotRight();
+    delay (4000);
+    robotForward();
+    delay(3000);
+    robotStop();
+    Serial.print(Distance_test());
+    Serial.println("cm");
+  }
+                    </code>
+                  </pre>
+                </div>
+                <br>
+                <br>
+                <button type="button" class="collapsibleAnswer">Ateb Llawn y Rhaglen</button>
+                <div class="collapsibleContent">
+                  <br>
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  //C++ code
+  //
+
+  #define leftDrivePin 5
+  #define rightDrivePin 6
+  #define leftForwardPin 7
+  #define leftReversePin 8
+  #define rightForwardPin 11
+  #define rightReversePin 9 
+  
+  int carSpeed = 200;
+  int Echo = A4;
+  int Trig = A5;
+
+  void robotForward()
+  {
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+    Serial.println("Forward");
+  }
+
+  void robotReverse()
+  {
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, HIGH);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, HIGH);
+    Serial.println("Reverse");
+  }
+
+  void robotLeft()
+  {
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, HIGH);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+    Serial.println("Spin Left");
+  }
+
+  void robotRight()
+  {
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, HIGH);
+    Serial.println("Spin Right");
+  }
+
+  void robotStop()
+  {
+    analogWrite(leftDrivePin, 0);
+    analogWrite(rightDrivePin, 0);
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, LOW);
+    Serial.println("Stop!");
+  }
+
+  int Distance_test()
+  {
+    digitalWrite(Trig, LOW);
+    delayMicroseconds(2);
+    digitalWrite(Trig, HIGH);
+    delayMicroseconds(10);
+    digitalWrite(Trig, LOW);
+    float distance = pulseIn(Echo, HIGH);
+    distance = distance / 2 / 29;
+    return (int)distance;
+  }
+
+  void setup()
+  {
+    pinMode(leftForwardPin, OUTPUT);
+    pinMode(leftReversePin, OUTPUT);
+    pinMode(rightReversePin, OUTPUT);
+    pinMode(rightForwardPin, OUTPUT);
+    pinMode(leftDrivePin, OUTPUT);
+    pinMode(rightDrivePin, OUTPUT);
+    Serial.begin(9600);
+    pinMode(Echo, INPUT);    
+    pinMode(Trig, OUTPUT); 
+  }
+
+  void loop()
+  {
+    robotForward();
+    delay(2000);
+    robotLeft();
+    delay(1000);
+    robotStop();
+    delay(3000);
+    robotReverse();
+    delay(5000);
+    robotRight();
+    delay (4000);
+    robotForward();
+    delay(3000);
+    robotStop();
+    Serial.print(Distance_test());
+    Serial.println("cm");
+  }
+                      </code>
+                    </pre>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Lefel Aur</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="goldLevel">
+        <p>Mae'r ymarferion hyn yn parhau i adeiladu ar yr un rhaglen.</p>
+        <p>Mae'r atebion ar gyfer pob cam yn dangos dim ond y rhan o'r cod sydd wedi'i newid. Gellir gweld y rhaglen lawn ar ddiwedd yr adran hon.</p>
+        <ol>
+          <li>
+            Ychwanegwch y llyfrgell servo at eich rhaglen ac enwi eich servo yn myServo.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Dylid ychwanegu llyfrgelloedd ar ddechrau'r rhaglen.</li>
+                <br>
+                <li>I gael rhagor o wybodaeth, ewch yn &ocirc;l i'r deunyddiau yn Sesiwn Dau ein <a class="brandedLink" href="./Intro2ArduinoCCy.html">Cyflwyniad i Raglennu yng Nghyfres Arduino C</a></li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  //C++ code
+  //
+
+  #include &lt;Servo.h>
+  Servo myServo;  //creates a servo which can be called by name
+
+  #define leftDrivePin 5 
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Diffiniwch gysonyn newydd o'r enw servoPin a'i osod i'r gwerth pin y mae'r servo yn cysylltu iddo ar yr Arduino.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Gellir ychwanegu hwn at y rhestr o gysonion eraill a ddiffinnir yn eich rhaglen.</li>
+                <br>
+                <li>Cofiwch, peidiwch ag ychwanegu hanner colon ar ddiwedd y datganiad #define.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  #define rightReversePin 9
+  #define servoPin 3
+  
+  int carSpeed = 200;
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Bydd angen i chi osod pa bin y mae'r servo wedi ei gysylltu iddo yn y void setup().
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>
+                  Mae'r gorchymyn yn defnyddio'r templed canlynol:
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  servoName.attach(pinName);
+                      </code>
+                    </pre>
+                  </div>
+                </li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  void setup()
+  {
+    pinMode(leftForwardPin, OUTPUT);
+    pinMode(leftReversePin, OUTPUT);
+    pinMode(rightReversePin, OUTPUT);
+    pinMode(rightForwardPin, OUTPUT);
+    pinMode(leftDrivePin, OUTPUT);
+    pinMode(rightDrivePin, OUTPUT);
+    Serial.begin(9600);
+    pinMode(Echo, INPUT);    
+    pinMode(Trig, OUTPUT);
+    myServo.attach(servoPin);
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Cr&euml;wch dri newidyn math cyfanrif newydd o'r enw rightDistance, middleDistance, a leftDistance. Gosodwch bob un i 0.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Mae'r rhain i gyd yn newidynnau drwy'r cyfan.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  int Trig = A5;
+  int rightDistance = 0;
+  int middleDistance = 0;
+  int leftDistance = 0;
+
+  void robotForward()
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Y tu mewn i'ch void loop(), ysgrifennwch raglen a fydd yn symud y servo i 0&deg;, yn cymryd darlleniad uwchsain, ac yna'n ei storio yn y newidyn leftDistance. Defnyddiwch hwn i ddisodli'r llinellau a ychwanegwyd yn ymarfer pedwar y Lefel Arian.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Galwch swyddogaeth myServo.write() (o'r llyfrgell servo) gyda gwerth yr ongl yn y cromfachau.</li>
+                <br>
+                <li>Cofiwch, ychwanegu oediad (500 milieiliad) i roi amser i'r servo gwblhau'r symudiad cyn cymryd darlleniad.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  void loop()
+  {
+    robotForward();
+    delay(2000);
+    robotLeft();
+    delay(1000);
+    robotStop();
+    delay(3000);
+    robotReverse();
+    delay(5000);
+    robotRight();
+    delay (4000);
+    robotForward();
+    delay(3000);
+    robotStop();
+    myServo.write(0);
+    delay(500);
+    leftDistance = Distance_test();
+    Serial.print(leftDistance);
+    Serial.println("cm on left");
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Ailadroddwch hyn i symud y servo i 90&deg; ar gyfer y pellter canol (middleDistance), a 180&deg; ar gyfer y pellter i'r dde (rightDistance).
+            <br>
+            <br>            
+            <button type="button" class="collapsibleAnswer">Ateb</button>
+            <div class="collapsibleContent">
+              <br>
+              <div class="codingBox">
+                <pre>
+                  <code>
+  void loop()
+  {
+    robotForward();
+    delay(2000);
+    robotLeft();
+    delay(1000);
+    robotStop();
+    delay(3000);
+    robotReverse();
+    delay(5000);
+    robotRight();
+    delay (4000);
+    robotForward();
+    delay(3000);
+    robotStop();
+    myServo.write(0);
+    delay(500);
+    leftDistance = Distance_test();
+    Serial.print(leftDistance);
+    Serial.println("cm on left");
+    myServo.write(90);
+    delay(500);
+    middleDistance = Distance_test();
+    Serial.print(middleDistance);
+    Serial.println("cm ahead");
+    myServo.write(180);
+    delay(500);
+    rightDistance = Distance_test();
+    Serial.print(rightDistance);
+    Serial.println("cm on right");
+  }
+                  </code>
+                </pre>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Gan ddefnyddio os-ddatganiadau, canfyddwch pa gyfeiriad sydd &acirc;'r rhwystr agosaf, a pha un sydd &acirc;'r llwybr mwyaf clir. Argraffwch yr atebion yn y monitor cyfresol.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Bydd angen i chi feddwl sut i gymharu'r gwerthoedd i ganfod yr uchaf a'r isaf.</li>
+                <br>
+                <li>Cofiwch, gallwch bentyrru os ac arall ddatganiadau o fewn ei gilydd.</li>
+                <br>
+                <li>Gallwch ddefnyddio gweithredwr "and" Boole ar gyfer yr ymarfer hwn. Mae hyn yn ein galluogi i wirio yn erbyn dau opsiwn. Mae Arduino C yn defnyddio && yn lle'r gair "and" fel y dangosir isod:
+                  <br>
+                  <br>
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  if (rightDistance > middleDistance && rightDistance > leftDistance)
+  {
+    Serial.print("Right is the safest Direction");
+  }
+                      </code>
+                    </pre>
+                  </div>
+                </li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  if (rightDistance > middleDistance && rightDistance > leftDistance)
+  {
+    Serial.print("Right is the safest direction");
+    if (middleDistance < leftDistance)
+    {
+      Serial.print("Do not go forwards");
+    }
+    else
+    {
+      Serial.print("Do not go left");
+    }
+  } 
+  else if (leftDistance > middleDistance)
+  {
+    Serial.print("Left is the safest direction");
+    if (middleDistance < rightDistance)
+    {
+      Serial.print("Do not go forwards");
+    }
+    else
+    {
+      Serial.print("Do not go right");
+    }
+  }
+  else
+  {
+    Serial.print("Forwards is the safest direction");
+    if (leftDistance < rightDistance)
+    {
+      Serial.print("Do not go left");
+    }
+    else
+    {
+      Serial.print("Do not go right");
+    }
+  }
+                    </code>
+                  </pre>
+                </div>
+                <br>
+                <br>
+                <button type="button" class="collapsibleAnswer">Ateb Llawn y Rhaglen</button>
+                <div class="collapsibleContent">
+                  <br>
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  //C++ code
+  //
+
+  #include &lt;Servo.h>
+  Servo myServo;  //creates a servo which can be called by name
+
+  #define leftDrivePin 5
+  #define rightDrivePin 6
+  #define leftForwardPin 7
+  #define leftReversePin 8
+  #define rightForwardPin 11
+  #define rightReversePin 9 
+  #define servoPin 3
+  
+  int carSpeed = 200;
+  int Echo = A4;
+  int Trig = A5;
+  int rightDistance = 0;
+  int middleDistance = 0;
+  int leftDistance = 0;
+
+  void robotForward()
+  {
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+    Serial.println("Forward");
+  }
+
+  void robotReverse()
+  {
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, HIGH);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, HIGH);
+    Serial.println("Reverse");
+  }
+
+  void robotLeft()
+  {
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, HIGH);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+    Serial.println("Spin Left");
+  }
+
+  void robotRight()
+  {
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, HIGH);
+    Serial.println("Spin Right");
+  }
+
+  void robotStop()
+  {
+    analogWrite(leftDrivePin, 0);
+    analogWrite(rightDrivePin, 0);
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, LOW);
+    Serial.println("Stop!");
+  }
+
+  int Distance_test()
+  {
+    digitalWrite(Trig, LOW);
+    delayMicroseconds(2);
+    digitalWrite(Trig, HIGH);
+    delayMicroseconds(10);
+    digitalWrite(Trig, LOW);
+    float distance = pulseIn(Echo, HIGH);
+    distance = distance / 2 / 29;
+    return (int)distance;
+  }
+
+  void setup()
+  {
+    pinMode(leftForwardPin, OUTPUT);
+    pinMode(leftReversePin, OUTPUT);
+    pinMode(rightReversePin, OUTPUT);
+    pinMode(rightForwardPin, OUTPUT);
+    pinMode(leftDrivePin, OUTPUT);
+    pinMode(rightDrivePin, OUTPUT);
+    Serial.begin(9600);
+    pinMode(Echo, INPUT);    
+    pinMode(Trig, OUTPUT);
+    myServo.attach(servoPin);
+  }
+
+  void loop()
+  {
+    robotForward();
+    delay(2000);
+    robotLeft();
+    delay(1000);
+    robotStop();
+    delay(3000);
+    robotReverse();
+    delay(5000);
+    robotRight();
+    delay (4000);
+    robotForward();
+    delay(3000);
+    robotStop();
+    myServo.write(0);
+    delay(500);
+    leftDistance = Distance_test();
+    Serial.print(leftDistance);
+    Serial.println("cm on left");
+    myServo.write(90);
+    delay(500);
+    middleDistance = Distance_test();
+    Serial.print(middleDistance);
+    Serial.println("cm ahead");
+    myServo.write(180);
+    delay(500);
+    rightDistance = Distance_test();
+    Serial.print(rightDistance);
+    Serial.println("cm on right");
+    if (rightDistance > middleDistance && rightDistance > leftDistance)
+    {
+      Serial.print("Right is the safest direction");
+      if (middleDistance < leftDistance)
+      {
+        Serial.print("Do not go forwards");
+      }
+      else
+      {
+        Serial.print("Do not go left");
+      }
+    } 
+    else if (leftDistance > middleDistance)
+    {
+      Serial.print("Left is the safest direction");
+      if (middleDistance < rightDistance)
+      {
+        Serial.print("Do not go forwards");
+      }
+      else
+      {
+        Serial.print("Do not go right");
+      }
+    }
+    else
+    {
+      Serial.print("Forwards is the safest direction");
+      if (leftDistance < rightDistance)
+      {
+        Serial.print("Do not go left");
+      }
+      else
+      {
+        Serial.print("Do not go right");
+      }
+    }
+  }
+                      </code>
+                    </pre>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Estyniadau</button>
+    <div class="collapsibleContent">
+      <p>Os nad ydych chi wedi gwneud hynny'n barod, tynnwch y rhaglen symud y tu mewn i'r void loop() o'r ymarferion Lefel Efydd. Yna, rhowch gynnig ar ysgrifennu rhaglen sy'n peri i'r robot yrru ei hun ar hyd y llwybr mwyaf clir. Cofiwch, mae troi yn golygu troelli yn y fan, felly bydd angen i chi ganfod pa bryd i roi'r gorau i droi er mwyn parhau i symud ymlaen yn ddiogel.</p>
+    </div>
+  </div>
+  <br>
+  <button type="button" class="collapsible">Session Two: Following a Line</button>
+  <div class="collapsibleContent">
+    <h3>Video Lesson</h3>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/FjDB68BKbaU?si=fwLt1yDUqnZJCrBM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <h3>Exercises</h3>
+    <p>We shall be continuing with your program from last session.</p>
+    <p>Make sure you've finished Session One (up to and including Gold) before starting these.</p>
+    <p>These challenges involve programming our Elegoo Smart Robot Car to follow a line.</p>
+    <p>All learners should start with the bronze level and work their way up as far as they can.</p>
+    <p>Click on each challenge heading to expand.</p>
+    <button type="button" class="collapsibleH4">Bronze Level</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="bronzeLevel">
+        <p>The Elegoo Smart Robot Car has three line follow sensors - these are not available on Tinkercad. Instead, we have used three PIR sensors which work with the same programming.</p>
+        <ol>
+          <li>
+            Define global constants for the three PIR sensor pins.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Add these in the same section as the others from last session.</li>
+                <br>
+                <li>Possible names could be leftPIRPin, middlePIRPin, and rightPIRPin.</li>
+                <br>
+                <li>Look at the circuit to determine which pins they connect to.</li>
+                <br>
+                <li>Remember, when defining constants there is no semi-colon (;).</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  #define leftDrivePin 5
+  #define rightDrivePin 6
+  #define leftForwardPin 7
+  #define leftReversePin 8
+  #define rightForwardPin 11
+  #define rightReversePin 9 
+  #define servoPin 3
+  #define leftPIRPin 2
+  #define middlePIRPin 4
+  #define rightPIRPin 10
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Set the pinModes for each of these sensors.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>These are done in the void setup() function in the same format as the others.</li>
+                <br>
+                <li>PIR sensors are digital input devices.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  void setup()
+  {
+    pinMode(leftForwardPin, OUTPUT);
+    pinMode(leftReversePin, OUTPUT);
+    pinMode(rightReversePin, OUTPUT);
+    pinMode(rightForwardPin, OUTPUT);
+    pinMode(leftDrivePin, OUTPUT);
+    pinMode(rightDrivePin, OUTPUT);
+    Serial.begin(9600);
+    pinMode(Echo, INPUT);    
+    pinMode(Trig, OUTPUT);
+    myServo.attach(servoPin);
+    pinMode(leftPIRPin, INPUT);
+    pinMode(middlePIRPin, INPUT);
+    pinMode(rightPIRPin, INPUT);
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Create new functions to move the contents of the void loop() from last session to.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Consider a function for the movement program (Session One Bronze), and one for the ultrasonic obstacle detection and movement.</li>
+                <br>
+                <li>This will keep the code ready for calling if needed for later exercises.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <p>This is just one way you could split up the functions.</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  void setPath()
+  {
+    robotForward();
+    delay(2000);
+    robotLeft();
+    delay(1000);
+    robotStop();
+    delay(3000);
+    robotReverse();
+    delay(5000);
+    robotRight();
+    delay (4000);
+    robotForward();
+    delay(3000);
+    robotStop();
+    myServo.write(0);
+    delay(500);
+  }
+
+  void ultrasonicCheck()
+  {
+    leftDistance = Distance_test();
+    Serial.print(leftDistance);
+    Serial.println("cm on left");
+    myServo.write(90);
+    delay(500);
+    middleDistance = Distance_test();
+    Serial.print(middleDistance);
+    Serial.println("cm ahead");
+    myServo.write(180);
+    delay(500);
+    rightDistance = Distance_test();
+    Serial.print(rightDistance);
+    Serial.println("cm on right");
+    if (rightDistance > middleDistance && rightDistance > leftDistance)
+    {
+      Serial.print("Right is the safest direction");
+      if (middleDistance < leftDistance)
+      {
+        Serial.print("Do not go forwards");
+      }
+      else
+      {
+        Serial.print("Do not go left");
+      }
+    } 
+    else if (leftDistance > middleDistance)
+    {
+      Serial.print("Left is the safest direction");
+      if (middleDistance < rightDistance)
+      {
+        Serial.print("Do not go forwards");
+      }
+      else
+      {
+        Serial.print("Do not go right");
+      }
+    }
+    else
+    {
+      Serial.print("Forwards is the safest direction");
+      if (leftDistance < rightDistance)
+      {
+        Serial.print("Do not go left");
+      }
+      else
+      {
+        Serial.print("Do not go right");
+      }
+    }
+  }
+
+  void loop()
+  {
+    
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Add a new function called lineFollow() and call it in the void loop().
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Ateb</button>
+            <div class="collapsibleContent">
+              <br>
+              <div class="codingBox">
+                <pre>
+                  <code>
+  void lineFollow()
+  {
+
+  }
+
+  void loop ()
+  {
+    lineFollow();
+  }
+                  </code>
+                </pre>
+              </div>
+              <br>
+              <br>
+              <button type="button" class="collapsibleAnswer">Ateb Llawn y Rhaglen</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  //C++ code
+  //
+
+  #include &lt;Servo.h>
+  Servo myServo;  //creates a servo which can be called by name
+
+  #define leftDrivePin 5
+  #define rightDrivePin 6
+  #define leftForwardPin 7
+  #define leftReversePin 8
+  #define rightForwardPin 11
+  #define rightReversePin 9 
+  #define servoPin 3
+  #define leftPIRPin 2
+  #define middlePIRPin 4
+  #define rightPIRPin 10
+  
+  int carSpeed = 200;
+  int Echo = A4;
+  int Trig = A5;
+  int rightDistance = 0;
+  int middleDistance = 0;
+  int leftDistance = 0;
+
+  void robotForward()
+  {
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+    Serial.println("Forward");
+  }
+
+  void robotReverse()
+  {
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, HIGH);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, HIGH);
+    Serial.println("Reverse");
+  }
+
+  void robotLeft()
+  {
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, HIGH);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+    Serial.println("Spin Left");
+  }
+
+  void robotRight()
+  {
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, HIGH);
+    Serial.println("Spin Right");
+  }
+
+  void robotStop()
+  {
+    analogWrite(leftDrivePin, 0);
+    analogWrite(rightDrivePin, 0);
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, LOW);
+    Serial.println("Stop!");
+  }
+
+  int Distance_test()
+  {
+    digitalWrite(Trig, LOW);
+    delayMicroseconds(2);
+    digitalWrite(Trig, HIGH);
+    delayMicroseconds(10);
+    digitalWrite(Trig, LOW);
+    float distance = pulseIn(Echo, HIGH);
+    distance = distance / 2 / 29;
+    return (int)distance;
+  }
+
+  void setup()
+  {
+    pinMode(leftForwardPin, OUTPUT);
+    pinMode(leftReversePin, OUTPUT);
+    pinMode(rightReversePin, OUTPUT);
+    pinMode(rightForwardPin, OUTPUT);
+    pinMode(leftDrivePin, OUTPUT);
+    pinMode(rightDrivePin, OUTPUT);
+    Serial.begin(9600);
+    pinMode(Echo, INPUT);    
+    pinMode(Trig, OUTPUT);
+    myServo.attach(servoPin);
+    pinMode(leftPIRPin, INPUT);
+    pinMode(middlePIRPin, INPUT);
+    pinMode(rightPIRPin, INPUT);
+  }
+
+  void setPath()
+  {
+    robotForward();
+    delay(2000);
+    robotLeft();
+    delay(1000);
+    robotStop();
+    delay(3000);
+    robotReverse();
+    delay(5000);
+    robotRight();
+    delay (4000);
+    robotForward();
+    delay(3000);
+    robotStop();
+    myServo.write(0);
+    delay(500);
+  }
+
+  void ultrasonicCheck()
+  {
+    leftDistance = Distance_test();
+    Serial.print(leftDistance);
+    Serial.println("cm on left");
+    myServo.write(90);
+    delay(500);
+    middleDistance = Distance_test();
+    Serial.print(middleDistance);
+    Serial.println("cm ahead");
+    myServo.write(180);
+    delay(500);
+    rightDistance = Distance_test();
+    Serial.print(rightDistance);
+    Serial.println("cm on right");
+    if (rightDistance > middleDistance && rightDistance > leftDistance)
+    {
+      Serial.print("Right is the safest direction");
+      if (middleDistance < leftDistance)
+      {
+        Serial.print("Do not go forwards");
+      }
+      else
+      {
+        Serial.print("Do not go left");
+      }
+    } 
+    else if (leftDistance > middleDistance)
+    {
+      Serial.print("Left is the safest direction");
+      if (middleDistance < rightDistance)
+      {
+        Serial.print("Do not go forwards");
+      }
+      else
+      {
+        Serial.print("Do not go right");
+      }
+    }
+    else
+    {
+      Serial.print("Forwards is the safest direction");
+      if (leftDistance < rightDistance)
+      {
+        Serial.print("Do not go left");
+      }
+      else
+      {
+        Serial.print("Do not go right");
+      }
+    }
+  }
+
+  void lineFollow()
+  {
+
+  }
+
+  void loop ()
+  {
+    lineFollow();
+  }
+    
+                    </code>
+                  </pre>
+                </div>
+              </div>
+              
+            </div>  
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Silver Level</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="silverLevel">
+        <br>
+        <ol>
+          <li>
+            Create three local Boolean type variables, one for each PIR, inside the line following function.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>These are local variable besides we are creating them inside a function. This means they can only be used in the same function.</li>
+                <br>
+                <li>Remember, Boolean variables are either true (1), or false (0).</li>
+                <br>
+                <li>
+                  You can create a Boolean type variable without needing to set it to something immediately. Here is an example for how to create one:
+                  <br>
+                  <br>
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  bool variableName;
+                      </code>
+                    </pre>
+                  </div>
+                </li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  void lineFollow()
+  {
+    bool leftLine;
+    bool midLine;
+    bool rightLine;
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Now, set each of these new variables to the digital reading of the corresponding sensor's pin.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Here is an example of how to assign a digital reading to a variable:
+                  <br>
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  variableName = digitalRead(pinName);
+                      </code>
+                    </pre>
+                  </div>
+                </li>
+                <br>
+                <li>As these are local variables, we need to do this in the same function they were created in.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  void lineFollow()
+  {
+    bool leftLine;
+    bool midLine;
+    bool rightLine;
+    leftLine = digitalRead(leftPIRPin);
+    midLine = digitalRead(middlePIRPin);
+    rightLine = digitalRead(rightPIRPin);
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Print the values from these line sensors to the serial monitor.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>We have already initiated the serial monitor last session.</li>
+                <br>
+                <li>You will need two print statements, so you know which sensor reading is which in the monitor. One for a label, the other for the value.</li>
+                <br>
+                <li>For example:
+                  <br>
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  Serial.print("First Sensor: ");
+  Serial.println(variableName);
+                      </code>
+                    </pre>
+                  </div>
+                </li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  void lineFollow()
+  {
+    bool leftLine;
+    bool midLine;
+    bool rightLine;
+    leftLine = digitalRead(leftPIRPin);
+    midLine = digitalRead(middlePIRPin);
+    rightLine = digitalRead(rightPIRPin);
+    Serial.print("Left PIR: ");
+    Serial.println(leftLine);
+    Serial.print("Middle PIR: ");
+    Serial.println(midLine);
+    Serial.print("Right PIR: ");
+    Serial.println(rightLine);
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Create an if-statement inside your line follow function checking if the left reading is true whilst both the middle and right readings are negative.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Remember, if(booleanVariable) is checking if the value of the Boolean variable is true (1). Whilst if(!booleanVariable) is checking to see if it is false.</li>
+                <br>
+                <li>In Arduino C programming we use && for and inside a comparison.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  void lineFollow()
+  {
+    bool leftLine;
+    bool midLine;
+    bool rightLine;
+    leftLine = digitalRead(leftPIRPin);
+    midLine = digitalRead(middlePIRPin);
+    rightLine = digitalRead(rightPIRPin);
+    Serial.print("Left PIR: ");
+    Serial.println(leftLine);
+    Serial.print("Middle PIR: ");
+    Serial.println(midLine);
+    Serial.print("Right PIR: ");
+    Serial.println(rightLine);
+    if(leftLine && !midLine && !rightLine)
+    {
+
+    }
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Add an else-if statement for if the middle reading is true, whilst the other readings are false.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Ateb</button>
+            <div class="collapsibleContent">
+              <br>
+              <div class="codingBox">
+                <pre>
+                  <code>
+  void lineFollow()
+  {
+    bool leftLine;
+    bool midLine;
+    bool rightLine;
+    leftLine = digitalRead(leftPIRPin);
+    midLine = digitalRead(middlePIRPin);
+    rightLine = digitalRead(rightPIRPin);
+    Serial.print("Left PIR: ");
+    Serial.println(leftLine);
+    Serial.print("Middle PIR: ");
+    Serial.println(midLine);
+    Serial.print("Right PIR: ");
+    Serial.println(rightLine);
+    if(leftLine && !midLine && !rightLine)
+    {
+      
+    }
+    else if(!leftLine && midLine && !rightLine)
+    {
+
+    }
+  }
+                  </code>
+                </pre>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Do the same again for when the right sensor is positive whilst the other two are negative.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Ateb</button>
+            <div class="collapsibleContent">
+              <br>
+              <div class="codingBox">
+                <pre>
+                  <code>
+  void lineFollow()
+  {
+    bool leftLine;
+    bool midLine;
+    bool rightLine;
+    leftLine = digitalRead(leftPIRPin);
+    midLine = digitalRead(middlePIRPin);
+    rightLine = digitalRead(rightPIRPin);
+    Serial.print("Left PIR: ");
+    Serial.println(leftLine);
+    Serial.print("Middle PIR: ");
+    Serial.println(midLine);
+    Serial.print("Right PIR: ");
+    Serial.println(rightLine);
+    if(leftLine && !midLine && !rightLine)
+    {
+      
+    }
+    else if(!leftLine && midLine && !rightLine)
+    {
+      
+    }
+    else if(!leftLine && !midLine && rightLine)
+    {
+
+    }
+  }
+                  </code>
+                </pre>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Inside each of these if and else-if statements, call the appropriate movement functions to keep the robot following the line.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>We want to try and keep the line visible on the middle sensor.</li>
+                <br>
+                <li>You will need to add a delay and stop to the movement to check if you've moved enough or too far.</li>
+                <br>
+                <li>For this exercise, turn for 100ms before checking the sensors again.</li>
+                <br>
+                <li>We already created movement functions last session which we can call for this.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  if(leftLine && !midLine && !rightLine)
+  {
+    robotLeft();
+    delay(100);
+    robotStop();
+  }
+  else if(!leftLine && midLine && !rightLine)
+  {
+    robotForward();
+    delay(100);
+    robotStop();
+  }
+  else if(!leftLine && !midLine && rightLine)
+  {
+    robotRight();
+    delay(100);
+    robotStop();
+  }                   
+                    </code>
+                  </pre>
+                </div>
+                <br>
+                <br>
+                <button type="button" class="collapsibleAnswer">Ateb Llawn y Rhaglen</button>
+                <div class="collapsibleContent">
+                  <br>
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  //C++ code
+  //
+
+  #include &lt;Servo.h>
+  Servo myServo;  //creates a servo which can be called by name
+
+  #define leftDrivePin 5
+  #define rightDrivePin 6
+  #define leftForwardPin 7
+  #define leftReversePin 8
+  #define rightForwardPin 11
+  #define rightReversePin 9 
+  #define servoPin 3
+  #define leftPIRPin 2
+  #define middlePIRPin 4
+  #define rightPIRPin 10
+  
+  int carSpeed = 200;
+  int Echo = A4;
+  int Trig = A5;
+  int rightDistance = 0;
+  int middleDistance = 0;
+  int leftDistance = 0;
+
+  void robotForward()
+  {
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+    Serial.println("Forward");
+  }
+
+  void robotReverse()
+  {
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, HIGH);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, HIGH);
+    Serial.println("Reverse");
+  }
+
+  void robotLeft()
+  {
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, HIGH);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+    Serial.println("Spin Left");
+  }
+
+  void robotRight()
+  {
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, HIGH);
+    Serial.println("Spin Right");
+  }
+
+  void robotStop()
+  {
+    analogWrite(leftDrivePin, 0);
+    analogWrite(rightDrivePin, 0);
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, LOW);
+    Serial.println("Stop!");
+  }
+
+  int Distance_test()
+  {
+    digitalWrite(Trig, LOW);
+    delayMicroseconds(2);
+    digitalWrite(Trig, HIGH);
+    delayMicroseconds(10);
+    digitalWrite(Trig, LOW);
+    float distance = pulseIn(Echo, HIGH);
+    distance = distance / 2 / 29;
+    return (int)distance;
+  }
+
+  void setup()
+  {
+    pinMode(leftForwardPin, OUTPUT);
+    pinMode(leftReversePin, OUTPUT);
+    pinMode(rightReversePin, OUTPUT);
+    pinMode(rightForwardPin, OUTPUT);
+    pinMode(leftDrivePin, OUTPUT);
+    pinMode(rightDrivePin, OUTPUT);
+    Serial.begin(9600);
+    pinMode(Echo, INPUT);    
+    pinMode(Trig, OUTPUT);
+    myServo.attach(servoPin);
+    pinMode(leftPIRPin, INPUT);
+    pinMode(middlePIRPin, INPUT);
+    pinMode(rightPIRPin, INPUT);
+  }
+
+  void setPath()
+  {
+    robotForward();
+    delay(2000);
+    robotLeft();
+    delay(1000);
+    robotStop();
+    delay(3000);
+    robotReverse();
+    delay(5000);
+    robotRight();
+    delay (4000);
+    robotForward();
+    delay(3000);
+    robotStop();
+    myServo.write(0);
+    delay(500);
+  }
+
+  void ultrasonicCheck()
+  {
+    leftDistance = Distance_test();
+    Serial.print(leftDistance);
+    Serial.println("cm on left");
+    myServo.write(90);
+    delay(500);
+    middleDistance = Distance_test();
+    Serial.print(middleDistance);
+    Serial.println("cm ahead");
+    myServo.write(180);
+    delay(500);
+    rightDistance = Distance_test();
+    Serial.print(rightDistance);
+    Serial.println("cm on right");
+    if (rightDistance > middleDistance && rightDistance > leftDistance)
+    {
+      Serial.print("Right is the safest direction");
+      if (middleDistance < leftDistance)
+      {
+        Serial.print("Do not go forwards");
+      }
+      else
+      {
+        Serial.print("Do not go left");
+      }
+    } 
+    else if (leftDistance > middleDistance)
+    {
+      Serial.print("Left is the safest direction");
+      if (middleDistance < rightDistance)
+      {
+        Serial.print("Do not go forwards");
+      }
+      else
+      {
+        Serial.print("Do not go right");
+      }
+    }
+    else
+    {
+      Serial.print("Forwards is the safest direction");
+      if (leftDistance < rightDistance)
+      {
+        Serial.print("Do not go left");
+      }
+      else
+      {
+        Serial.print("Do not go right");
+      }
+    }
+  }
+
+  void lineFollow()
+  {
+    bool leftLine;
+    bool midLine;
+    bool rightLine;
+    leftLine = digitalRead(leftPIRPin);
+    midLine = digitalRead(middlePIRPin);
+    rightLine = digitalRead(rightPIRPin);
+    Serial.print("Left PIR: ");
+    Serial.println(leftLine);
+    Serial.print("Middle PIR: ");
+    Serial.println(midLine);
+    Serial.print("Right PIR: ");
+    Serial.println(rightLine);
+    if(leftLine && !midLine && !rightLine)
+    {
+      robotLeft();
+      delay(100);
+      robotStop();
+    }
+    else if(!leftLine && midLine && !rightLine)
+    {
+      robotForward();
+      delay(100);
+      robotStop();
+    }
+    else if(!leftLine && !midLine && rightLine)
+    {
+      robotRight();
+      delay(100);
+      robotStop();
+    } 
+  }
+
+  void loop ()
+  {
+    lineFollow();
+  }
+                      </code>
+                    </pre>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Gold Level</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="goldLevel">
+        <br>
+        <ol>
+          <li>
+            At the moment, our line following function is only looking for when a single sensor is reading as true. But what if the line is visible to two of the sensors? Add new else-if statements for these conditions to move the robot appropriately.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>If two sensors are both detecting the line, then we need a smaller adjustment than for just the left or the right.</li>
+                <br>
+                <li>Halve the turning time used in the previous if and else-if statements.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  else if(leftLine && midLine && !rightLine)
+  {
+    robotLeft();
+    delay(50);
+    robotStop();
+  }
+  else if(!leftLine && midLine && rightLine)
+  {
+    robotRight();
+    delay(50);
+    robotStop();
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Add statements and programs for if none or all three sensors are detecting a line.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>If none of the sensors are detecting the line, you may want to consider setting a spin direction and doubling the duration before each check to try and relocate the line.</li>
+                <br>
+                <li>All three sensors detecting the line means that either you are crossing it, it's detecting more than one section of the line, or the line is thick enought to register across all 3 sensors.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  else if (!leftLine && !midLine && !rightLine)
+  {
+    robotRight();
+    delay(200);
+    robotStop();
+  }                
+  else if (leftLine && midLine && rightLine)
+  {
+    robotForward();
+    delay(100);
+    robotStop();
+  }
+                    </code>
+                  </pre>
+                </div>
+                <div class="warningBack">
+                  <p><a class="yellowFont">Bug Alert:</a> The above answer is correct. However, there is a bug within Tinkercad that means the comparison for all three being positive, triggers an error that stops us from running the simulator.</p>
+                  <p>Be aware the error does not point to this, but to another part of the program that is not related.</p>
+                  <p>To fix this bug, use the below version of the answer. The extra pair of brackets makes no difference to the comparison but allows Tinkercad to run the code successfully.</p>
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  else if (!leftLine && !midLine && !rightLine)
+  {
+    robotRight();
+    delay(200);
+    robotStop();
+  }                
+  else if ((leftLine && midLine) && rightLine)
+  {
+    robotForward();
+    delay(100);
+    robotStop();
+  }
+                      </code>
+                    </pre>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Finally, add an else statement to the end of all these comparisons to capture anything missed. Inside this include an error message which prints in the serial monitor.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Try to make error messages that help you detect the problem. Do not just have the message "Error" for every catch point or you will struggle to find the source of the problem.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+    else
+    {
+      Serial.print("Error: Unexpected PIR readings");
+    }
+                    </code>
+                  </pre>
+                </div>
+                <br>
+                <br>
+                <button type="button" class="collapsibleAnswer">Ateb Llawn y Rhaglen</button>
+                <div class="collapsibleContent">
+                  <br>
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  //C++ code
+  //
+
+  #include &lt;Servo.h>
+  Servo myServo;  //creates a servo which can be called by name
+
+  #define leftDrivePin 5
+  #define rightDrivePin 6
+  #define leftForwardPin 7
+  #define leftReversePin 8
+  #define rightForwardPin 11
+  #define rightReversePin 9 
+  #define servoPin 3
+  #define leftPIRPin 2
+  #define middlePIRPin 4
+  #define rightPIRPin 10
+  
+  int carSpeed = 200;
+  int Echo = A4;
+  int Trig = A5;
+  int rightDistance = 0;
+  int middleDistance = 0;
+  int leftDistance = 0;
+
+  void robotForward()
+  {
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+    Serial.println("Forward");
+  }
+
+  void robotReverse()
+  {
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, HIGH);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, HIGH);
+    Serial.println("Reverse");
+  }
+
+  void robotLeft()
+  {
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, HIGH);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+    Serial.println("Spin Left");
+  }
+
+  void robotRight()
+  {
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, HIGH);
+    Serial.println("Spin Right");
+  }
+
+  void robotStop()
+  {
+    analogWrite(leftDrivePin, 0);
+    analogWrite(rightDrivePin, 0);
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, LOW);
+    Serial.println("Stop!");
+  }
+
+  int Distance_test()
+  {
+    digitalWrite(Trig, LOW);
+    delayMicroseconds(2);
+    digitalWrite(Trig, HIGH);
+    delayMicroseconds(10);
+    digitalWrite(Trig, LOW);
+    float distance = pulseIn(Echo, HIGH);
+    distance = distance / 2 / 29;
+    return (int)distance;
+  }
+
+  void setup()
+  {
+    pinMode(leftForwardPin, OUTPUT);
+    pinMode(leftReversePin, OUTPUT);
+    pinMode(rightReversePin, OUTPUT);
+    pinMode(rightForwardPin, OUTPUT);
+    pinMode(leftDrivePin, OUTPUT);
+    pinMode(rightDrivePin, OUTPUT);
+    Serial.begin(9600);
+    pinMode(Echo, INPUT);    
+    pinMode(Trig, OUTPUT);
+    myServo.attach(servoPin);
+    pinMode(leftPIRPin, INPUT);
+    pinMode(middlePIRPin, INPUT);
+    pinMode(rightPIRPin, INPUT);
+  }
+
+  void setPath()
+  {
+    robotForward();
+    delay(2000);
+    robotLeft();
+    delay(1000);
+    robotStop();
+    delay(3000);
+    robotReverse();
+    delay(5000);
+    robotRight();
+    delay (4000);
+    robotForward();
+    delay(3000);
+    robotStop();
+    myServo.write(0);
+    delay(500);
+  }
+
+  void ultrasonicCheck()
+  {
+    leftDistance = Distance_test();
+    Serial.print(leftDistance);
+    Serial.println("cm on left");
+    myServo.write(90);
+    delay(500);
+    middleDistance = Distance_test();
+    Serial.print(middleDistance);
+    Serial.println("cm ahead");
+    myServo.write(180);
+    delay(500);
+    rightDistance = Distance_test();
+    Serial.print(rightDistance);
+    Serial.println("cm on right");
+    if (rightDistance > middleDistance && rightDistance > leftDistance)
+    {
+      Serial.print("Right is the safest direction");
+      if (middleDistance < leftDistance)
+      {
+        Serial.print("Do not go forwards");
+      }
+      else
+      {
+        Serial.print("Do not go left");
+      }
+    } 
+    else if (leftDistance > middleDistance)
+    {
+      Serial.print("Left is the safest direction");
+      if (middleDistance < rightDistance)
+      {
+        Serial.print("Do not go forwards");
+      }
+      else
+      {
+        Serial.print("Do not go right");
+      }
+    }
+    else
+    {
+      Serial.print("Forwards is the safest direction");
+      if (leftDistance < rightDistance)
+      {
+        Serial.print("Do not go left");
+      }
+      else
+      {
+        Serial.print("Do not go right");
+      }
+    }
+  }
+
+  void lineFollow()
+  {
+    bool leftLine;
+    bool midLine;
+    bool rightLine;
+    leftLine = digitalRead(leftPIRPin);
+    midLine = digitalRead(middlePIRPin);
+    rightLine = digitalRead(rightPIRPin);
+    Serial.print("Left PIR: ");
+    Serial.println(leftLine);
+    Serial.print("Middle PIR: ");
+    Serial.println(midLine);
+    Serial.print("Right PIR: ");
+    Serial.println(rightLine);
+    if(leftLine && !midLine && !rightLine)
+    {
+      robotLeft();
+      delay(100);
+      robotStop();
+    }
+    else if(!leftLine && midLine && !rightLine)
+    {
+      robotForward();
+      delay(100);
+      robotStop();
+    }
+    else if(!leftLine && !midLine && rightLine)
+    {
+      robotRight();
+      delay(100);
+      robotStop();
+    }
+    else if(leftLine && midLine && !rightLine)
+    {
+      robotLeft();
+      delay(50);
+      robotStop();
+    }
+    else if(!leftLine && midLine && rightLine)
+    {
+      robotRight();
+      delay(50);
+      robotStop();
+    }
+    else if (!leftLine && !midLine && !rightLine)
+    {
+      robotRight();
+      delay(200);
+      robotStop();
+    }                
+    else if (leftLine && midLine && rightLine)
+    {
+      robotForward();
+      delay(100);
+      robotStop();
+    }
+    else
+    {
+      Serial.print("Error: Unexpected PIR readings")
+    }
+  }
+
+  void loop ()
+  {
+    lineFollow();
+  }
+                      </code>
+                    </pre>
+  
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Extensions</button>
+    <div class="collapsibleContent">
+      <br>
+      <ul>
+        <li>
+          We can use these line following sensors to do more. Create a new function which detects when the robot goes over a line. Can you have the program count how many lines it has driven over? 
+        </li>
+        <br>
+        <li>
+          Have the robot perform different behaviours determined by the number of lines it has gone over.
+        </li>
+        <br>
+        <li>
+          Consider how you could turn the robot into a barcode reader.
+        </li>
+      </ul>
+      
+    </div>
+  </div>
+  <br>
+  <button type="button" class="collapsible">Session Three: IR Remote</button>
+  <div class="collapsibleContent">
+    <h3>Video Lesson</h3>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/pv6sGlTOAEQ?si=YUSBAZRKKdFzd-8q" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <h3>Exercises</h3>
+    <p>We shall be continung with your program from last session.</p>
+    <p>Make sure you've finished Gold Level for both Session One and Two before starting these.</p>
+    <p>These challenges involve programming our Elegoo Smart Robot Car to respond to an IR remote control.</p>
+    <p>All learners should start with the bronze level and work their way up as far as they can.</p>
+    <p>Click on each challenge heading to expand.</p>
+    <button type="button" class="collapsibleH4">Bronze Level</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="bronzeLevel">
+        <br>
+        <ol>
+          <li>
+            Define a constant for the IR receiver which is set to the correct pin on the Arduino.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Ateb</button>
+            <div class="collapsibleContent">
+              <br>
+              <div class="codingBox">
+                <pre>
+                  <code>
+  #define irReceiverPin 12
+                  </code>
+                </pre>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            To use the IR remote, you will need to include its library of functions.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Use the <code>#include</code> command as we did for the servo library.</li>
+                <br>
+                <li>The IR remote library is call <code>IRremote.hpp</code></li>
+                <br>
+                <li>Do not include a semi-colon at the end of a <code>#include</code> instruction.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  #include &lt;IRremote.hpp>
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            In your void setup(), initialise the IR receiver.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>This function is from the IR remote library and replaces the need to set a <code>pinMode</code> for the receiver.</li>
+                <br>
+                <li>Use this function template:
+                  <br>
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  IrReceiver.begin(pinName, ENABLE_LED_FEEDBACK);
+                      </code>
+                    </pre>
+                  </div>
+                </li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  IrReceiver.begin(irReceiverPin, ENABLE_LED_FEEDBACK);
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Inside your loop function, add an if statement to detect if a signal has been received from the remote.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>The IR remote library includes a function called <code>IrReceiver.decode()</code> for checking if a signal is received.</li>
+                <br>
+                <li>This function returns TRUE if a signal is detected.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  if (IrReceiver.decode())
+  {
+
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Have the command received from the remote print into the serial monitor.
+            <br>
+            <br>
+            <div class="warningBack">
+              <p><a class="yellowFont">Hex Values:</a> Until now, we have been only working with the decimal counting system, using the digits 0-9. The Hex system has 16 digits in it's counting instead of 10, these are; 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, and F.</p>
+              <p>Remember, that to identify a hex value inside our Arduino C code, we need to put a '0x' before the value.</p>
+            </div>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>The necessary <code>Serial.print()</code> line needs to be inside the if statement for when an IR signal is received.</li>
+                <br>
+                <li>
+                  This uses another of the IR remote library's instructions - called <code>IrReceiver.decodedIRData.command</code>.
+                </li>
+                <br>
+                <li>
+                  The commands are sent as HEX values which we need to include in the print instruction:
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  Serial.println(value, HEX);
+                      </code>
+                    </pre>
+                  </div>
+                </li>
+                <br>
+                <li>
+                  To use HEX values, you will need to add 0x to the start of the value. For example if the command returns 18, the true value for comparisons in your program is 0x18.
+                </li>
+                <br>
+                <li>
+                  You may wish to include some text before your value to identify it in the serial monitor, as well as to remind you that the value should start "0x" when applying it later.
+                </li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  if (IrReceiver.decode())
+  {
+    Serial.print("IR command received: 0x");
+    Serial.println(IrReceiver.decodedIRData.command, HEX);
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Currently, the program listens for only the first command sent. We need to resume the IR receiver after printing its value to the serial monitor.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>This uses another function from the IR remote library:
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  IrReceiver.resume();
+                      </code>
+                    </pre>
+                  </div>
+                </li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  if (IrReceiver.decode())
+  {
+    Serial.print("IR command received: 0x");
+    Serial.println(IrReceiver.decodedIRData.command, HEX);
+    IrReceiver.resume();
+  }
+                    </code>
+                  </pre>
+                </div>
+                <br>
+                <button type="button" class="collapsibleAnswer">Ateb Llawn y Rhaglen</button>
+                <div class="collapsibleContent">
+                  <br>
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  //C++ code
+  //
+  
+  #include &lt;Servo.h>
+  #include &lt;IRremote.hpp>
+  Servo myServo;  //creates a servo which can be called by name
+  
+  #define leftDrivePin 5
+  #define rightDrivePin 6
+  #define leftForwardPin 7
+  #define leftReversePin 8
+  #define rightForwardPin 11
+  #define rightReversePin 9 
+  #define servoPin 3
+  #define leftPIRPin 2
+  #define middlePIRPin 4
+  #define rightPIRPin 10
+  #define irReceiverPin 12
+  
+  int carSpeed = 200;
+  int Echo = A4;
+  int Trig = A5;
+  int rightDistance = 0;
+  int middleDistance = 0;
+  int leftDistance = 0;
+  
+  void robotForward()
+  {
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+    Serial.println("Forward");
+  }
+  
+  void robotReverse()
+  {
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, HIGH);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, HIGH);
+    Serial.println("Reverse");
+  }
+  
+  void robotLeft()
+  {
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, HIGH);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+    Serial.println("Spin Left");
+  }
+  
+  void robotRight()
+  {
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, HIGH);
+    Serial.println("Spin Right");
+  }
+  
+  void robotStop()
+  {
+    analogWrite(leftDrivePin, 0);
+    analogWrite(rightDrivePin, 0);
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, LOW);
+    Serial.println("Stop!");
+  }
+  
+  int Distance_test()
+  {
+    digitalWrite(Trig, LOW);
+    delayMicroseconds(2);
+    digitalWrite(Trig, HIGH);
+    delayMicroseconds(10);
+    digitalWrite(Trig, LOW);
+    float distance = pulseIn(Echo, HIGH);
+    distance = distance / 2 / 29;
+    return (int)distance;
+  }
+  
+  void setup()
+  {
+    pinMode(leftForwardPin, OUTPUT);
+    pinMode(leftReversePin, OUTPUT);
+    pinMode(rightReversePin, OUTPUT);
+    pinMode(rightForwardPin, OUTPUT);
+    pinMode(leftDrivePin, OUTPUT);
+    pinMode(rightDrivePin, OUTPUT);
+    Serial.begin(9600);
+    pinMode(Echo, INPUT);    
+    pinMode(Trig, OUTPUT);
+    myServo.attach(servoPin);
+    pinMode(leftPIRPin, INPUT);
+    pinMode(middlePIRPin, INPUT);
+    pinMode(rightPIRPin, INPUT);
+    IrReceiver.begin(irReceiverPin, ENABLE_LED_FEEDBACK);
+  }
+  
+  void setPath()
+  {
+    robotForward();
+    delay(2000);
+    robotLeft();
+    delay(1000);
+    robotStop();
+    delay(3000);
+    robotReverse();
+    delay(5000);
+    robotRight();
+    delay (4000);
+    robotForward();
+    delay(3000);
+    robotStop();
+    myServo.write(0);
+    delay(500);
+  }
+  
+  void ultrasonicCheck()
+  {
+    leftDistance = Distance_test();
+    Serial.print(leftDistance);
+    Serial.println("cm on left");
+    myServo.write(90);
+    delay(500);
+    middleDistance = Distance_test();
+    Serial.print(middleDistance);
+    Serial.println("cm ahead");
+    myServo.write(180);
+    delay(500);
+    rightDistance = Distance_test();
+    Serial.print(rightDistance);
+    Serial.println("cm on right");
+    if (rightDistance > middleDistance && rightDistance > leftDistance)
+    {
+      Serial.print("Right is the safest direction");
+      if (middleDistance < leftDistance)
+      {
+        Serial.print("Do not go forwards");
+      }
+      else
+      {
+        Serial.print("Do not go left");
+      }
+    } 
+    else if (leftDistance > middleDistance)
+    {
+      Serial.print("Left is the safest direction");
+      if (middleDistance < rightDistance)
+      {
+        Serial.print("Do not go forwards");
+      }
+      else
+      {
+        Serial.print("Do not go right");
+      }
+    }
+    else
+    {
+      Serial.print("Forwards is the safest direction");
+      if (leftDistance < rightDistance)
+      {
+        Serial.print("Do not go left");
+      }
+      else
+      {
+        Serial.print("Do not go right");
+      }
+    }
+  }
+  
+  void lineFollow()
+  {
+    bool leftLine;
+    bool midLine;
+    bool rightLine;
+    leftLine = digitalRead(leftPIRPin);
+    midLine = digitalRead(middlePIRPin);
+    rightLine = digitalRead(rightPIRPin);
+    Serial.print("Left PIR: ");
+    Serial.println(leftLine);
+    Serial.print("Middle PIR: ");
+    Serial.println(midLine);
+    Serial.print("Right PIR: ");
+    Serial.println(rightLine);
+    if(leftLine && !midLine && !rightLine)
+    {
+      robotLeft();
+      delay(100);
+      robotStop();
+    }
+    else if(!leftLine && midLine && !rightLine)
+    {
+      robotForward();
+      delay(100);
+      robotStop();
+    }
+    else if(!leftLine && !midLine && rightLine)
+    {
+      robotRight();
+      delay(100);
+      robotStop();
+    }
+    else if(leftLine && midLine && !rightLine)
+    {
+      robotLeft();
+      delay(50);
+      robotStop();
+    }
+    else if(!leftLine && midLine && rightLine)
+    {
+      robotRight();
+      delay(50);
+      robotStop();
+    }
+    else if (!leftLine && !midLine && !rightLine)
+    {
+      robotRight();
+      delay(200);
+      robotStop();
+    }                
+    else if (leftLine && midLine && rightLine)
+    {
+      robotForward();
+      delay(100);
+      robotStop();
+    }
+    else
+    {
+      Serial.print("Error: Unexpected PIR readings");
+    }
+  }
+  
+  void loop ()
+  {
+    //lineFollow(); blocked out to allow easy read of remote values in serial monitor.
+    if (IrReceiver.decode())
+    {
+    Serial.print("IR command received: 0x");
+      Serial.println(IrReceiver.decodedIRData.command, HEX);
+      IrReceiver.resume();
+    }
+  }                      
+                      </code>
+                    </pre>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Silver Level</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="silverLevel">
+        <br>
+        <ol>
+          <li>
+            Using your current program, identify which commands are sent by each button on the controller.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Ateb</button>
+            <div class="collapsibleContent">
+              <p>Here are the HEX values for some of the buttons on the IR remote:</p>
+              <ul>
+                <li>Button 5 = 0x15</li>
+                <li>VOL+ = 0x1</li>
+                <li>Button 9 = 0x1A</li>
+                <li>EQ = 0xD</li>
+              </ul>              
+            </div>
+          </li>
+          <br>
+          <li>
+            Create a program in the void loop() to activate a different function according to IR commands for the following:
+            <br>
+            <br>
+            <ul>
+              <li>
+                Line Following - the program from Session Two
+              </li>
+              <br>
+              <li>
+                Obstacle Avoidance - the program from Gold Level of Session One
+              </li>
+              <br>
+              <li>
+                Driving pattern - the program created in Bronze Level of Session One
+              </li>
+              <br>
+              <li>
+                Remote control - a new function you will be writing in Gold Level of Session Three
+              </li>
+            </ul>
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>You will need to create the necessary if/else if statements inside the if signal received to identify the command and run the correct function.</li>
+                <br>
+                <li>You will be comparing the IR command received to HEX values. Here is an example:
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  if (IrReceiver.decodedIRData.command == 0x15) 
+  {
+    chosenAction();
+  }
+                      </code>
+                    </pre>
+                  </div>
+                </li>
+                <br>
+                <li>
+                  You will also need to create a new function for the remote control program ready.
+                </li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <p>New function:</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  void remoteControl()
+  {
+
+  }
+                    </code>
+                  </pre>
+                </div>
+                <p>Remote command if statement:</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  if (IrReceiver.decode())
+  {
+	  Serial.print("IR command received: 0x");
+    Serial.println(IrReceiver.decodedIRData.command, HEX);
+    if (IrReceiver.decodedIRData.command == 0xC) // button 0 on remote
+    {
+      lineFollow();
+    }
+    else if (IrReceiver.decodedIRData.command == 0x10) // button 1 on remote
+    {
+      ultrasonicCheck();
+    }
+    else if (IrReceiver.decodedIRData.command == 0x18) // button 7 on remote
+    {
+      setPath();
+    }
+    else if (IrReceiver.decodedIRData.command == 0x1A) // button 9 on remote
+    {
+      remoteControl();
+    }
+    IrReceiver.resume();
+  }
+                    </code>
+                  </pre>
+                </div>
+                <button type="button" class="collapsibleAnswer">Ateb Llawn y Rhaglen</button>
+                <div class="collapsibleContent">
+                  <br>
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  //C++ code
+  //
+  
+  #include &lt;Servo.h>
+  #include &lt;IRremote.hpp>
+  Servo myServo;  //creates a servo which can be called by name
+  
+  #define leftDrivePin 5
+  #define rightDrivePin 6
+  #define leftForwardPin 7
+  #define leftReversePin 8
+  #define rightForwardPin 11
+  #define rightReversePin 9 
+  #define servoPin 3
+  #define leftPIRPin 2
+  #define middlePIRPin 4
+  #define rightPIRPin 10
+  #define irReceiverPin 12
+  
+  int carSpeed = 200;
+  int Echo = A4;
+  int Trig = A5;
+  int rightDistance = 0;
+  int middleDistance = 0;
+  int leftDistance = 0;
+  
+  void robotForward()
+  {
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+    Serial.println("Forward");
+  }
+  
+  void robotReverse()
+  {
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, HIGH);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, HIGH);
+    Serial.println("Reverse");
+  }
+  
+  void robotLeft()
+  {
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, HIGH);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+    Serial.println("Spin Left");
+  }
+  
+  void robotRight()
+  {
+    analogWrite(leftDrivePin, carSpeed);
+    analogWrite(rightDrivePin, carSpeed);
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, HIGH);
+    Serial.println("Spin Right");
+  }
+  
+  void robotStop()
+  {
+    analogWrite(leftDrivePin, 0);
+    analogWrite(rightDrivePin, 0);
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, LOW);
+    Serial.println("Stop!");
+  }
+  
+  int Distance_test()
+  {
+    digitalWrite(Trig, LOW);
+    delayMicroseconds(2);
+    digitalWrite(Trig, HIGH);
+    delayMicroseconds(10);
+    digitalWrite(Trig, LOW);
+    float distance = pulseIn(Echo, HIGH);
+    distance = distance / 2 / 29;
+    return (int)distance;
+  }
+  
+  void setup()
+  {
+    pinMode(leftForwardPin, OUTPUT);
+    pinMode(leftReversePin, OUTPUT);
+    pinMode(rightReversePin, OUTPUT);
+    pinMode(rightForwardPin, OUTPUT);
+    pinMode(leftDrivePin, OUTPUT);
+    pinMode(rightDrivePin, OUTPUT);
+    Serial.begin(9600);
+    pinMode(Echo, INPUT);    
+    pinMode(Trig, OUTPUT);
+    myServo.attach(servoPin);
+    pinMode(leftPIRPin, INPUT);
+    pinMode(middlePIRPin, INPUT);
+    pinMode(rightPIRPin, INPUT);
+    IrReceiver.begin(irReceiverPin, ENABLE_LED_FEEDBACK);
+  }
+  
+  void setPath()
+  {
+    robotForward();
+    delay(2000);
+    robotLeft();
+    delay(1000);
+    robotStop();
+    delay(3000);
+    robotReverse();
+    delay(5000);
+    robotRight();
+    delay (4000);
+    robotForward();
+    delay(3000);
+    robotStop();
+    myServo.write(0);
+    delay(500);
+  }
+  
+  void ultrasonicCheck()
+  {
+    leftDistance = Distance_test();
+    Serial.print(leftDistance);
+    Serial.println("cm on left");
+    myServo.write(90);
+    delay(500);
+    middleDistance = Distance_test();
+    Serial.print(middleDistance);
+    Serial.println("cm ahead");
+    myServo.write(180);
+    delay(500);
+    rightDistance = Distance_test();
+    Serial.print(rightDistance);
+    Serial.println("cm on right");
+    if (rightDistance > middleDistance && rightDistance > leftDistance)
+    {
+      Serial.print("Right is the safest direction");
+      if (middleDistance < leftDistance)
+      {
+        Serial.print("Do not go forwards");
+      }
+      else
+      {
+        Serial.print("Do not go left");
+      }
+    } 
+    else if (leftDistance > middleDistance)
+    {
+      Serial.print("Left is the safest direction");
+      if (middleDistance < rightDistance)
+      {
+        Serial.print("Do not go forwards");
+      }
+      else
+      {
+        Serial.print("Do not go right");
+      }
+    }
+    else
+    {
+      Serial.print("Forwards is the safest direction");
+      if (leftDistance < rightDistance)
+      {
+        Serial.print("Do not go left");
+      }
+      else
+      {
+        Serial.print("Do not go right");
+      }
+    }
+  }
+  
+  void lineFollow()
+  {
+    bool leftLine;
+    bool midLine;
+    bool rightLine;
+    leftLine = digitalRead(leftPIRPin);
+    midLine = digitalRead(middlePIRPin);
+    rightLine = digitalRead(rightPIRPin);
+    Serial.print("Left PIR: ");
+    Serial.println(leftLine);
+    Serial.print("Middle PIR: ");
+    Serial.println(midLine);
+    Serial.print("Right PIR: ");
+    Serial.println(rightLine);
+    if(leftLine && !midLine && !rightLine)
+    {
+      robotLeft();
+      delay(100);
+      robotStop();
+    }
+    else if(!leftLine && midLine && !rightLine)
+    {
+      robotForward();
+      delay(100);
+      robotStop();
+    }
+    else if(!leftLine && !midLine && rightLine)
+    {
+      robotRight();
+      delay(100);
+      robotStop();
+    }
+    else if(leftLine && midLine && !rightLine)
+    {
+      robotLeft();
+      delay(50);
+      robotStop();
+    }
+    else if(!leftLine && midLine && rightLine)
+    {
+      robotRight();
+      delay(50);
+      robotStop();
+    }
+    else if (!leftLine && !midLine && !rightLine)
+    {
+      robotRight();
+      delay(200);
+      robotStop();
+    }                
+    else if (leftLine && midLine && rightLine)
+    {
+      robotForward();
+      delay(100);
+      robotStop();
+    }
+    else
+    {
+      Serial.print("Error: Unexpected PIR readings");
+    }
+  }
+  
+  void remoteControl()
+  {
+
+  }
+
+  void loop ()
+  {
+    if (IrReceiver.decode())
+    {
+      Serial.print("IR command received: 0x");
+      Serial.println(IrReceiver.decodedIRData.command, HEX);
+      if (IrReceiver.decodedIRData.command == 0xC) // button 0 on remote
+      {
+        lineFollow();
+      }
+      else if (IrReceiver.decodedIRData.command == 0x10) // button 1 on remote
+      {
+        ultrasonicCheck();
+      }
+      else if (IrReceiver.decodedIRData.command == 0x18) // button 7 on remote
+      {
+        setPath();
+      }
+      else if (IrReceiver.decodedIRData.command == 0x1A) // button 9 on remote
+      {
+        remoteControl();
+      }
+      IrReceiver.resume();
+    }
+  }                      
+                      </code>
+                    </pre>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Gold Level</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="goldLevel">
+        <br>
+        <ol>
+          <li>
+            Write the program for your new remote control function. This will need to include different remote commands for forwards, backwards, left, right, and stop.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>This will use the motor functions we created in Session One.</li>
+                <br>
+                <li>Including the same serial print commands for the receiver as in the <code>void loop()</code>, will assist with any debugging and checks.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  void remoteControl()
+  {
+    if (IrReceiver.decode())
+    {
+      Serial.print("IR command received: 0x");
+      Serial.println(IrReceiver.decodedIRData.command, HEX);
+      if (IrReceiver.decodedIRData.command == 0x11) // button 2 on remote
+      {
+        robotForward();
+      }
+      else if (IrReceiver.decodedIRData.command == 0x14) // button 4 on remote
+      {
+        robotLeft();
+      }
+      else if (IrReceiver.decodedIRData.command == 0x15) // button 5 on remote
+      {
+        robotStop();
+      }
+      else if (IrReceiver.decodedIRData.command == 0x16) // button 6 on remote
+      {
+        robotRight();
+      }
+      else if (IrReceiver.decodedIRData.command == 0x19) // button 8 on remote
+      {
+        robotReverse();
+      }
+    }
+    IrReceiver.resume();
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            There is currently a problem with this program. The remote control function can only run once before exiting that mode because it returns to the <code>void loop()</code> after each action. Let us create a global variable we can use to store the mode selected in and use this to tell it when to exit the remote control program.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>You can use an integer type variable with a number to represent each robot mode.</li>
+                <br>
+                <li>We will need to relocate where we resume the IR receiver to before the if statements of what to do according to the command. This means we need to create a local variable to store the command in before resuming. This will be a byte variable:
+                  <br>
+                  <br>
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  byte variableName = 0x0;
+                      </code>
+                    </pre>
+                  </div>
+                  <p>This type of variable is needed to hold the HEX command value.</p>
+                </li>
+                <li>We can then add additional else if statements for the <code>if (IrReceiver.decode)</code> to keep the selected mode operating.</li>
+                <br>
+                <li>Select a different button on the IR remote to use for stopping and exiting a mode.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <p>Global variable:</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  int robotMode = 0;
+                    </code>
+                  </pre>
+                </div>
+                <p>The <code>if (IrReceiver.decode)</code> statement using new command and mode variables:</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+if (IrReceiver.decode())
+{
+  Serial.print("IR command received: 0x");
+  Serial.println(IrReceiver.decodedIRData.command, HEX);
+  byte cmd = IrReceiver.decodedIRData.command;
+  IrReceiver.resume();
+  if (cmd == 0xC) // button 0 on remote
+  {
+    robotMode = 1;
+    lineFollow();
+  }
+  else if (cmd == 0x10) // button 1 on remote
+  {
+    robotMode = 2;
+    ultrasonicCheck();
+  }
+  else if (cmd == 0x18) // button 7 on remote
+  {
+    robotMode = 3;
+    setPath();
+  }
+  else if (cmd == 0x1A) // button 9 on remote
+  {
+    robotMode = 4;
+      remoteControl();
+  }
+  else if (cmd == 0x2) // FUNC/STOP on remote
+  {
+    robotMode = 0;
+  }
+}   
+                    </code>
+                  </pre>
+                </div>
+                <p>New else if statements:</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  else if(robotMode == 1){
+    lineFollow();
+  }
+  else if(robotMode == 2){
+    ultrasonicCheck();
+  }
+  else if(robotMode == 3){
+    setPath();
+  }
+  else if(robotMode == 4){
+    remoteControl();
+  }                    
+                    </code>
+                  </pre>
+                </div>
+                <br>
+                <button type="button" class="collapsibleAnswer">Ateb Llawn y Rhaglen</button>
+                <div class="collapsibleContent">
+                  <br>
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+//C++ code
+//
+
+#include <Servo.h>
+#include <IRremote.hpp>
+Servo myServo;  //creates a servo which can be called by name
+
+#define leftDrivePin 5
+#define rightDrivePin 6
+#define leftForwardPin 7
+#define leftReversePin 8
+#define rightForwardPin 11
+#define rightReversePin 9 
+#define servoPin 3
+#define leftPIRPin 2
+#define middlePIRPin 4
+#define rightPIRPin 10
+#define irReceiverPin 12
+
+int carSpeed = 200;
+int Echo = A4;
+int Trig = A5;
+int rightDistance = 0;
+int middleDistance = 0;
+int leftDistance = 0;
+int robotMode = 0;
+
+void robotForward()
+{
+  analogWrite(leftDrivePin, carSpeed);
+  analogWrite(rightDrivePin, carSpeed);
+  digitalWrite(leftForwardPin, HIGH);
+  digitalWrite(leftReversePin, LOW);
+  digitalWrite(rightForwardPin, HIGH);
+  digitalWrite(rightReversePin, LOW);
+  Serial.println("Forward");
+}
+
+void robotReverse()
+{
+  analogWrite(leftDrivePin, carSpeed);
+  analogWrite(rightDrivePin, carSpeed);
+  digitalWrite(leftForwardPin, LOW);
+  digitalWrite(leftReversePin, HIGH);
+  digitalWrite(rightForwardPin, LOW);
+  digitalWrite(rightReversePin, HIGH);
+  Serial.println("Reverse");
+}
+
+void robotLeft()
+{
+  analogWrite(leftDrivePin, carSpeed);
+  analogWrite(rightDrivePin, carSpeed);
+  digitalWrite(leftForwardPin, LOW);
+  digitalWrite(leftReversePin, HIGH);
+  digitalWrite(rightForwardPin, HIGH);
+  digitalWrite(rightReversePin, LOW);
+  Serial.println("Spin Left");
+}
+
+void robotRight()
+{
+  analogWrite(leftDrivePin, carSpeed);
+  analogWrite(rightDrivePin, carSpeed);
+  digitalWrite(leftForwardPin, HIGH);
+  digitalWrite(leftReversePin, LOW);
+  digitalWrite(rightForwardPin, LOW);
+  digitalWrite(rightReversePin, HIGH);
+  Serial.println("Spin Right");
+}
+
+void robotStop()
+{
+  analogWrite(leftDrivePin, 0);
+  analogWrite(rightDrivePin, 0);
+  digitalWrite(leftForwardPin, LOW);
+  digitalWrite(leftReversePin, LOW);
+  digitalWrite(rightForwardPin, LOW);
+  digitalWrite(rightReversePin, LOW);
+  Serial.println("Stop!");
+}
+
+int Distance_test()
+{
+  digitalWrite(Trig, LOW);
+  delayMicroseconds(2);
+  digitalWrite(Trig, HIGH);
+  delayMicroseconds(10);
+  digitalWrite(Trig, LOW);
+  float distance = pulseIn(Echo, HIGH);
+  distance = distance / 2 / 29;
+  return (int)distance;
+}
+
+void setup()
+{
+  pinMode(leftForwardPin, OUTPUT);
+  pinMode(leftReversePin, OUTPUT);
+  pinMode(rightReversePin, OUTPUT);
+  pinMode(rightForwardPin, OUTPUT);
+  pinMode(leftDrivePin, OUTPUT);
+  pinMode(rightDrivePin, OUTPUT);
+  Serial.begin(9600);
+  pinMode(Echo, INPUT);    
+  pinMode(Trig, OUTPUT);
+  myServo.attach(servoPin);
+  pinMode(leftPIRPin, INPUT);
+  pinMode(middlePIRPin, INPUT);
+  pinMode(rightPIRPin, INPUT);
+  IrReceiver.begin(irReceiverPin, ENABLE_LED_FEEDBACK);
+}
+
+void setPath()
+{
+  robotForward();
+  delay(2000);
+  robotLeft();
+  delay(1000);
+  robotStop();
+  delay(3000);
+  robotReverse();
+  delay(5000);
+  robotRight();
+  delay (4000);
+  robotForward();
+  delay(3000);
+  robotStop();
+  myServo.write(0);
+  delay(500);
+}
+
+void ultrasonicCheck()
+{
+  leftDistance = Distance_test();
+  Serial.print(leftDistance);
+  Serial.println("cm on left");
+  myServo.write(90);
+  delay(500);
+  middleDistance = Distance_test();
+  Serial.print(middleDistance);
+  Serial.println("cm ahead");
+  myServo.write(180);
+  delay(500);
+  rightDistance = Distance_test();
+  Serial.print(rightDistance);
+  Serial.println("cm on right");
+  if (rightDistance > middleDistance && rightDistance > leftDistance)
+  {
+    Serial.print("Right is the safest direction");
+    if (middleDistance < leftDistance)
+    {
+      Serial.print("Do not go forwards");
+    }
+    else
+    {
+      Serial.print("Do not go left");
+    }
+  } 
+  else if (leftDistance > middleDistance)
+  {
+    Serial.print("Left is the safest direction");
+    if (middleDistance < rightDistance)
+    {
+      Serial.print("Do not go forwards");
+    }
+    else
+    {
+      Serial.print("Do not go right");
+    }
+  }
+  else
+  {
+    Serial.print("Forwards is the safest direction");
+    if (leftDistance < rightDistance)
+    {
+      Serial.print("Do not go left");
+    }
+    else
+    {
+      Serial.print("Do not go right");
+    }
+  }
+}
+
+void lineFollow()
+{
+  bool leftLine;
+  bool midLine;
+  bool rightLine;
+  leftLine = digitalRead(leftPIRPin);
+  midLine = digitalRead(middlePIRPin);
+  rightLine = digitalRead(rightPIRPin);
+  Serial.print("Left PIR: ");
+  Serial.println(leftLine);
+  Serial.print("Middle PIR: ");
+  Serial.println(midLine);
+  Serial.print("Right PIR: ");
+  Serial.println(rightLine);
+  if(leftLine && !midLine && !rightLine)
+  {
+    robotLeft();
+    delay(100);
+    robotStop();
+  }
+  else if(!leftLine && midLine && !rightLine)
+  {
+    robotForward();
+    delay(100);
+    robotStop();
+  }
+  else if(!leftLine && !midLine && rightLine)
+  {
+    robotRight();
+    delay(100);
+    robotStop();
+  }
+  else if(leftLine && midLine && !rightLine)
+  {
+    robotLeft();
+    delay(50);
+    robotStop();
+  }
+  else if(!leftLine && midLine && rightLine)
+  {
+    robotRight();
+    delay(50);
+    robotStop();
+  }
+  else if (!leftLine && !midLine && !rightLine)
+  {
+    robotRight();
+    delay(200);
+    robotStop();
+  }                
+  else if ((leftLine && midLine) && rightLine)
+  {
+    robotForward();
+    delay(100);
+    robotStop();
+  }
+  else
+  {
+    Serial.print("Error: Unexpected PIR readings");
+  }
+
+}
+
+void remoteControl()
+{
+  if (IrReceiver.decode())
+  {
+	Serial.print("IR command received: 0x");
+    Serial.println(IrReceiver.decodedIRData.command, HEX);
+    if (IrReceiver.decodedIRData.command == 0x11) // button 2 on remote
+    {
+      robotForward();
+    }
+    else if (IrReceiver.decodedIRData.command == 0x14) // button 4 on remote
+    {
+      robotLeft();
+    }
+    else if (IrReceiver.decodedIRData.command == 0x15) // button 5 on remote
+    {
+      robotStop();
+    }
+    else if (IrReceiver.decodedIRData.command == 0x16) // button 6 on remote
+    {
+      robotRight();
+    }
+    else if (IrReceiver.decodedIRData.command == 0x19) // button 8 on remote
+    {
+      robotReverse();
+    }
+    else if (IrReceiver.decodedIRData.command == 0x2) // FUNC/STOP on remote
+    {
+      robotMode = 0;
+    }
+    IrReceiver.resume();
+  }
+}
+
+void loop ()
+{
+  if (IrReceiver.decode())
+  {
+    Serial.print("IR command received: 0x");
+    Serial.println(IrReceiver.decodedIRData.command, HEX);
+    byte cmd = IrReceiver.decodedIRData.command;
+    IrReceiver.resume();
+    if (cmd == 0xC) // button 0 on remote
+    {
+      robotMode = 1;
+      lineFollow();
+    }
+    else if (cmd == 0x10) // button 1 on remote
+    {
+      robotMode = 2;
+      ultrasonicCheck();
+    }
+    else if (cmd == 0x18) // button 7 on remote
+    {
+      robotMode = 3;
+      setPath();
+    }
+    else if (cmd == 0x1A) // button 9 on remote
+    {
+      robotMode = 4;
+        remoteControl();
+    }
+    else if (cmd == 0x2) // FUNC/STOP on remote
+    {
+    	robotMode = 0;
+    }
+  }
+  else if(robotMode == 1){
+    lineFollow();
+  }
+  else if(robotMode == 2){
+    ultrasonicCheck();
+  }
+  else if(robotMode == 3){
+    setPath();
+  }
+  else if(robotMode == 4){
+    remoteControl();
+  }
+}
+
+
+                      </code>
+                    </pre>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Extensions</button>
+    <div class="collapsibleContent">
+      <div>
+        <ul>
+          <li>
+            Consider which buttons you have used for each control on the remote. Are they easy to operate? Rearrange if necessary. For example, is the reverse control under the forwards? is the left control on the left?  
+          </li>
+          <br>
+          <li>
+            Add controls for increasing and decreasing the motor speeds whilst using the remote control.
+          </li>
+          <br>
+          <li>
+            Can you think of other behaviours you could create functions for and add remote control commands to activate?
+          </li>          
+        </ul>
+      </div>
+    </div>
+  </div>
+
+<!--<button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+    <div class="collapsibleContent">
+      <br>
+      <ul>
+        <li></li>
+        <br>
+        <li></li>
+      </ul>
+      <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+      <button type="button" class="collapsibleAnswer">Ateb</button>
+      <div class="collapsibleContent">
+        <br>
+        <div class="codingBox">
+          <pre>
+            <code>
+              
+            </code>
+          </pre>
+        </div>
+      </div>
+    </div>--> 
+
+  <div id="homePageButton">
+    
+  </div>
+  <script src="../../../Templates/Scripts/collapsibles.js"></script>
+</body>
+</html>

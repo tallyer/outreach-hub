@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>How to not build a robot</title>
+        <link rel="stylesheet" href="./style.css"> 
+        <script src="./script.js"></script>
+    </head>
+    <body>
+        <div class="grid-container">
+            <div class="pageTitle">
+                <h1>How not to build a robot</h1>
+            </div>
+            <div class="pageIntro">
+                
+                <p>Yn diweddar, darganfodais nid wyf yn dda iawn am dylinio 3d, a hefyd fod hi'n anodd iawn i cael tyllau sgriw yn yr lle cywir </p>
+                <p>Rydym wedi bod yn defnyddio yr meddalwedd <a href="https://Tinkercad.com" target="_blank">Tinkercad </a>ar gyfer dylinio ein robotiaid, ond mae'r gwefan hefyd ym defnyddiol am creu cylchedau electronig sy'n gallu fod yn cymleth iawn. Mae o hefyd yn possib i rhaglenni dyfeisiau ar yr platfform, fel <a href="https://arduino.cc" target="_blank">Arduino</a> a <a href="https://Microbit.org" target="_blank">Microbit</a></p>
+                
+            </div>
+            <div class="imageButtons">
+            <button id="b1" onclick="showV1()">Version 1</button>
+            <button id="b2" onclick="showV2()">Version 2</button>
+            <button id="b3" onclick="showV3()">Version 3</button>
+            </div>  
+            <div class="imageSection">
+                <div id="version1">
+                    <img src="./Images/Davy1.png" alt="An absolutely awful robot with terrible colour schemes and dumb design choices"width="95%"> 
+   
+                </div>
+                <div id="version2"> 
+                    <img src="./Images/Davy2.png" alt="An absolutely awful robot with terrible colour schemes and dumb design choices"width="95%"> 
+                    
+                </div>
+                <div id="version3"> 
+                    <img src="./Images/Davy3.png" alt="An absolutely awful robot with terrible colour schemes and dumb design choices"width="95%"> 
+                   
+                </div>
+                
+            </div>
+            <div class="componentList">
+                
+                <ul>
+                    <li>2x Modified Hobby motor with screw holes</li>
+                    <li>2x Accu 18650 3.7V battery</li>
+                    <li>2x All-Terrain Robot tyre</li>
+                    <li>1x Tri-caster wheel</li>
+                    <li>1x Arduino Uno</li>
+                    <li>1x H-Bridge Motor Driver Board</li>
+                    <li>A large amount of plastic filament for 3D Printing</li>
+                </ul>    
+            </div>
+            <div class="wiringInstructions">
+                <!--This is an extension section - only to be done once everything else is finished-->
+                <!--You will need to create your robot's circuit in Tinkercad and once complete include a screenshot on your page-->The Image to the right shows the necessary wiring to connect all the components together. Always make sure to securely attatch the wires, and ensure that the correct type are used for each connection(Male-Male, Male-Female and Female-Female).
+            </div>
+            <div class="wiringDiagram">
+                <!--This image needs to be allocated a larger area so users can see the pins and labels-->
+                <img src="./Images/davyWiringDiagram.png"alt="A diagram showing the wiring needed to make the robot actually work"width="95%">
+            </div>
+           
+            <div class="programmingGuide">
+                <!--This is an extension section - only to be done once everything else is finished-->
+                <!--Include programming ideas and guides for how to program your robot-->
+                The following code assumes that you are using the same pins and wiring as shown in the wiring section, and defines four functions for driving, reversing, and turning, all documented
+                <pre>
+// Define pin numbers for motor control
+const int leftForwardPin = 10;
+const int leftBackwardPin = 11;
+const int rightForwardPin = 6;
+const int rightBackwardPin = 9;
+
+void setup(){
+  // Set the pins as outputs
+  pinMode(leftForwardPin ,OUTPUT);
+  pinMode(leftBackwardPin ,OUTPUT);
+  pinMode(rightForwardPin ,OUTPUT);
+  pinMode(rightBackwardPin ,OUTPUT);
+  
+  // Initialize serial communication
+  Serial.begin(9600);
+}
+
+// Stop all motors
+void stopDrive(){
+  digitalWrite(leftForwardPin ,LOW);
+  digitalWrite(leftBackwardPin ,LOW);
+  digitalWrite(rightForwardPin ,LOW);
+  digitalWrite(rightBackwardPin ,LOW);
+  Serial.println("Stopped All Motors");
+}
+
+<!--For the below functions you are only setting 2 of the 4 pins - this could create some unwanted behaviours-->
+// Move the robot forward
+void forwardDrive(){
+  stopDrive(); // Stop any previous motion
+  digitalWrite(leftForwardPin, HIGH);
+  digitalWrite(rightForwardPin, HIGH);
+  digitalWrite(leftBackwardPin, LOW);
+  digitalWrite(rightBackwardPin, LOW);
+  Serial.println("Driving Forward");
+}
+
+// Move the robot backward
+void reverseDrive(){
+  stopDrive(); // Stop any previous motion
+  digitalWrite(leftForwardPin, LOW);
+  digitalWrite(rightForwardPin, LOW);
+  digitalWrite(leftBackwardPin, HIGH);
+  digitalWrite(rightBackwardPin, HIGH);
+  Serial.println("Reversing");
+}
+
+// Turn the robot left
+void turnLeft(){
+  stopDrive(); // Stop any previous motion
+  digitalWrite(leftForwardPin, LOW);
+  digitalWrite(rightForwardPin, HIGH);
+  digitalWrite(leftBackwardPin, HIGH);
+  digitalWrite(rightBackwardPin, LOW);
+  Serial.println("Turning Left");
+}
+
+// Turn the robot right
+void turnRight(){
+  stopDrive(); // Stop any previous motion
+  digitalWrite(leftForwardPin, HIGH);
+  digitalWrite(rightForwardPin, LOW);
+  digitalWrite(leftBackwardPin, LOW);
+  digitalWrite(rightBackwardPin, HIGH);
+  Serial.println("Turning Right");
+}
+
+              </pre>
+            </div>
+            <div class="moreInfo">
+                <!--About the Robotics Club with a link to the webpage-->
+                <p>The<a href="https://Aberrobotics.club" target="_blank"> Aber Robotics Club(ARC)</a>
+                is a weekly online session covering various aspects of robotics and programming. It's a great oppertunity to learn and explore robotics, but most importantly have fun, especially with challenge days every half term!</p>
+                <!--Include why you joined and why you think others should too-->
+                <p>I joined in September of 2021 after I got into programming but needed a bit of direction to better my skills. I have loads of fun and so will you!</p> 
+            </div>
+            <div class="buttondiv"><button class="buttone" onclick="arcLink()">Robotics Club Website</button></div> 
+        </div>
+    </body>
+</html>

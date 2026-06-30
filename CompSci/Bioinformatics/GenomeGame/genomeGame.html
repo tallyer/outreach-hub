@@ -1,0 +1,89 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Genome Game</title>
+  <link rel="stylesheet" href="../../../Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../../Templates/Styles/grids.css">
+  <script src="../../../Templates/Scripts/generic.js"></script>
+</heading>
+<body onload="activateJS('compSci', 'done')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div class="lang">
+    <p><a class="langTab" href="./genomeGameCy.html">Cymraeg</a></p>
+  </div>
+  <div>
+    <h1>Genome Game</h1>
+    <p>This exercise is to help students understand about the basics of genetics and apply their learning to a game created by staff at Aberystwyth University's Computer Science Department.
+      <br>
+      This is aimed at KS3 and GCSE, fitting into the WJEC biology/science curriculum for both
+    </p>
+    <br>
+    <h2>Animal and Plant Cells</h2>
+    <p>Below is a labelled image comparing an animal cell to a plant cell</p>
+    <img alt="A labelled diagram of an animal cell compared to a plant cell" class="framedImage" src="../../../ImageLibrary/CompSci/Bioinformatics/GenomeGame/cellComparison.jpg" width=50%>
+    <p class="imgRef">https://www.bbc.co.uk/bitesize/topics/znyycdm/articles/zr69dxs</p>
+    <p>Draw a table that includes the name of each cell part labelled above, whether they are present in animal cells, plant cells or both, and what they do (their <a class="workshopTerminology">function</a>). If you are stuck for how to design such a table here is a <a href="./cellPartTable.jpg">pre-made table template</a>. You may need to research their functions if you haven't previously covered this topic.</p>
+    <p> <a class="workshopQuestion">Hint: If you don't know where to find the information to complete your table try <a href="https://www.bbc.co.uk/bitesize/guides/z77kkmn/revision/1" target="_blank" rel="nofollow noreferrer"><em>BBC Bitesize: What are cells?</em></a></a></p>
+    <h2>Inside the Nucleus</h2>
+    <div class="twoColumnGrid2to1">
+      <div>
+        <ul>
+          <li><p>The nucleus is referred to as the control centre for the cell.</p></li>
+          <li><p>It contains structures called <a class="workshopTerminology">chromosomes</a>.</p></li>
+          <li><p>Chromosomes come in pairs. One from the mother, one from the father.</p></li>
+          <li><p>Humans have 46 chromosomes in total (or 23 pairs).</p></li>
+          <li><p>A chromosome contains coiled up strands of <a class="workshopTerminology">DNA</a> (<strong>D</strong>eoxyribo<strong>N</strong>ucleic <strong>A</strong>cid).</p></li>
+          <li><p>Our DNA is made of lots of smaller sections called <a class="workshopTerminology">genes</a>.</p></li>
+          <li><p>Humans have between 20,000 and 25,000 different genes <strong>each</strong>.</p></li>
+          <li><p>Each gene is like a section of code (written in chemicals called <a class="workshopTerminology">bases</a>)</p></li>
+          <li><p>The complete code on these genes is referred to as a <a class="workshopTerminology">genetic code</a>.</p></li>
+          <li><p>A human's genetic code is unique to the person (and their identical twin, if they have one).</p></li>
+          <li><p>The genetic code therefore determines the characteristics of a cell and the <a class="workshopTerminology">organism</a> (the plant or animal) as a whole.</p></li>
+          <li><p>An organism's complete genetic code is called their <a class="workshopTerminology">genome</a>. </p></li>
+        </ul>
+      </div>
+      <div>
+        <img class="workshopRightImage" src="./nucleusToGene.png" alt="Image of relationship between nucleus, chromosome and gene" width=95%>
+    
+    <p class="imgRefRight">WJEC GCSE Science; Pollard and Schmit; 2011; p40</p>
+      </div>
+    </div>
+  
+    
+    <h3>Summary Exercise</h3>
+    <p>Ok, that was a lot of information to take in at once. Therefore, let us do a little exercise of fill-the-blanks to help us check our understanding of this.</p>
+    <p>Copy and complete the following paragraph using the information above.</p>
+    <p><em>A genome is an ________________ complete set of genetic ________________.
+      <br>This is made up of 20,000 to 25,000 different ________________.
+      <br>The code in these is written in ________________ called bases.
+      <br>All of this is stored in our ________________ inside the chromosomes.
+      <br>These, in turn, are inside the ________________ of each cell.</em></p>
+    <p class="workshopQuestion">Hint - The missing words are; genes, nucleus, organism's, DNA, code, chemicals.</p>
+    <h2>The Genome Game</h2>
+    <p>Staff at Aberystwyth University have developed an in-browser activity called <a href="https://genome-game.dcs.aber.ac.uk/game/">the Genome Game</a>. This looks at how different genomes (or sets of genes) can change characteristics of a creature. It then challenges you to use this knowledge to determine which characteristic each gene controls and how.</p>
+    <p> See below for how to navigate the start screen.</p>
+    <center><img class="framedImage" src="./gameStartScreen.jpg" alt="Screenshot of the game screen with labels" width=50%></center>
+    <p>To make it slightly easier there are only two options for each gene, 1 or 0, this is called a <a class="workshopTerminology">binary system</a>. We are also only looking at sets of 4 genes at a time, each of which has an obvious effect on the appearance of the creature created.</p>
+    <p>If you click on the bottom labelled 'Show Gene Rules', a table will load up that will allow you to change what each gene does and how. Here's the first challenge; try to recreate the below creature, matching both appearance and the genome code.</p>
+    <center><img class="framedImage" src="./genomeChallenge.jpg" alt="An image of creature produced with a set genome of 0101 with a red head, yellow eyes, yellow body and six legs"></center>
+    <p>The button labelled as 'Make Population' will create a small sample population of creatures from the gene rules it's been given. The 'Hide Population' button removes these samples from your screen.</p>
+    <p>Once you are feeling confident with how the genes effect the creature, click on the button marked 'Start Game'. This will load up a sample population of creatures and you will need to work out and enter the gene rules that created them. See if you can beat the clock.</p>
+    <h2>Decoding the Human Genome</h2>
+    <p>Human genes are not binary. There are 4 different bases that make up the genetic code and each gene contains a large number of these (from a few hundred to over two million).</p>
+    <p>If you look at the Genome Game above, the 4 binary codes that made up the genome provide only 16 different combinations. If there were four options for each gene (like the four options for each base in humans) the number of possible combinations would be 256 and you wouldn't be able to determine the effects of each gene through the sample size of 5 given in the game.</p>
+    <p>The Human genome contains a total of approximately 3 billion (3,000,000,000) bases. To print out a human genome, in standard size font, would take about 750,000 sheets of A4.  The task of decoding the Human genome is therefore dealing with incomprehensibly massive numbers and would be impossible to do without the use of computers.</p>
+    <p>To analyse these huge amounts of data in an attempt to 'crack' the code that makes us, requires a specialism called Bioinformatics. These specialists have to use biology, computer science, information engineering, mathematics and statistics to even have a chance of assisting with the global effort to solve the riddle of our genetics.</p>
+    <p>Can you think of any reasons why we would want to decode the human genome?</p>
+    <h2>Answers</h2>
+    <p>Here is a link to the <a href="./genomeGameAnswers.html">answer sheet</a> for this exercise. Please only use it once you have attempted all the activities.</p>
+  </div>
+
+  <div>
+    <br>
+    <center><a href="./genomeGame.pdf">Downloadable pdf version</a></center>
+    <br>
+    <p><center><button onclick="goBack()">Home</button></center></p>
+  </div>
+</body>
+</html>

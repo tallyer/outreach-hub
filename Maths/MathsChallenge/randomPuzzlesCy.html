@@ -1,0 +1,482 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Mathemateg ar Hap</title>
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/generic.css">
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/banners.css">
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/tiles.css">  
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/grids.css">
+  <link rel="stylesheet" href="../../Templates/Styles/tables.css">
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <script src="https://outreach-hub.aber.ac.uk/Templates/Scripts/generic.js"></script>
+  <script src="./randomPuzzles.js"></script>
+</heading>
+<body onload="activateJS('mathsCy', 'awaitTrans')">
+  <div id="aberLogoHeader"></div>
+  <div class="lang">
+    <p><a class="langTab" href="./randomPuzzles.html">English</a></p>
+  </div>
+  <div id="banner"></div>
+
+  <div class="heading">
+    <h1>Random Mathematical Puzzle</h1>
+    <p>A selection of mathematical puzzles, conundrums, and challenges for all ages.</p>
+  </div>
+  <div id="current">
+    <h2>Select your challenge</h2>
+    <p>Please select a suitable maximum level of difficulty for you. All puzzles come with hints, explanations, and answers.</p>
+  </div>
+  <br>
+  <br>
+  <p>Clicking on a button will randomly select the next puzzle for you.</p>
+    <div class="fiveColumnGrid">
+        <div><button onclick="randomPuzzle(1)" class="homeButton">Key Stage 2</button></div>
+        <div><button onclick="randomPuzzle(2)" class="homeButton">Key Stage 3</button></div>
+        <div><button onclick="randomPuzzle(3)" class="homeButton">GCSE</button></div>
+        <div><button onclick="randomPuzzle(4)" class="homeButton">A-Level</button></div>
+        <div><button onclick="randomPuzzle(5)" class="homeButton">University</button></div>
+    </div>
+  <div id="homePageButton"></div>
+
+  <!--Puzzles HTML goes below here - remember to add id to relevant array in randomPuzzles.js-->
+  
+  <!--KS2-->
+
+  <!--Translated--><div id="ks2.1" style="display: none;">
+    <h2>Ysgrifennu Rhifau</h2>
+    <p>Os yw saith mil, saith cant a saith o bunnoedd yn cael ei ysgrifennu fel  &pound;7,707, sut byddai un deg tri mil, un deg tri cant ac un deg tri punt yn cael ei ysgrifennu?</p>
+    <button onclick="reveal('ks2.1H')" class="collapsibleAnswer">Awgrymiadau</button>
+    <div id="ks2.1H" style="display: none;">
+      <p>Bydd angen i chi wneud swm.</p>
+      <button onclick="reveal('ks2.1A')" class="collapsibleAnswer">Ateb</button>
+      <div id="ks2.1A" style="display: none;">
+        <p>13,000 + 1,300 + 13 = 14,313</p>
+      </div>
+    </div>
+  </div>
+  <!--Translated--><div id="ks2.2" style="display: none;">
+    <h2>Beth ddaw nesaf?</h2>
+    <p>1, 4, 7, 10, 13 ...</p>
+    <p>Beth yw'r ddau rif nesaf yn y dilyniant hwn?</p>
+    <p>Pa rif sy'n dod ar &ocirc;l 40?</p>
+    <button onclick="reveal('ks2.2H')" class="collapsibleAnswer">Awgrymiadau</button>
+    <div id="ks2.2H" style="display: none;">
+      <p>Beth yw'r gwahaniaeth cyffredin rhwng pob rhif?</p>      
+      <button onclick="reveal('ks2.2A')" class="collapsibleAnswer">Ateb</button>
+      <div id="ks2.2A" style="display: none;">
+        <p>Beth yw'r gwahaniaeth cyffredin rhwng pob rhif?:</p>
+        <p>1, 4, 7, 10, 13, <strong>16, 19,</strong> 22, 25, 28, 31, 34, 37, 40, <strong>43</strong></p>
+      </div>
+    </div>
+  </div>
+  <!--Translated--><div id="ks2.3" style="display: none;">
+    <h2>Beth ddaw nesaf?</h2>
+    <p>1, 3, 9, 27, 81 ...</p>
+    <p>Beth yw'r ddau rif nesaf yn y dilyniant hwn?</p>
+    <p>Pa rif sy'n dod ar &ocirc;l 6,561?</p>
+    <button onclick="reveal('ks2.3H')" class="collapsibleAnswer">Awgrymiadau</button>
+    <div id="ks2.3H" style="display: none;">
+      <p>Beth sy'n rhaid i chi ei wneud i'r rhif blaenorol i gael y rhif nesaf?</p>
+      <button onclick="reveal('ks2.3A')" class="collapsibleAnswer">Ateb</button>
+      <div id="ks2.3A" style="display: none;">
+        <p>Lluoswch gyda 3 bob tro:</p>
+        <p>1, 3, 9, 27, 81, <strong>243, 729,</strong> 2187, 6561, <strong>19683</strong></p>            
+      </div>
+    </div>
+  </div>
+  <!--Partially translated--><div id="ks2.4" style="display: none;">
+    <h2>Beth ddaw nesaf?</h2>
+    <p>1, 3, 6, 10, 15 ...</p>
+    <p>Beth yw'r ddau rif nesaf yn y dilyniant hwn?</p>
+    <p>Pa rif sy'n dod ar &ocirc;l 45?</p>
+    <button onclick="reveal('ks2.4H')" class="collapsibleAnswer">Awgrymiadau</button>
+    <div id="ks2.4H" style="display: none;">
+      <p>Either:</p>
+      <ul>
+        <li>Consider the pattern of the numbers being added each time.</li>
+        <p>or</p>
+        <li>Think about triangles</li>
+      </ul>
+      <br>
+      <button onclick="reveal('ks2.4A')" class="collapsibleAnswer">Ateb</button>
+      <div id="ks2.4A" style="display: none;">
+        <p>Rhifau trionglog neu +1, +2, +3, +4, +5 ...</p>
+        <p>1, 3, 6, 10, 15, <strong>21, 28,</strong> 36,  45, <strong>55</strong></p>
+      </div>
+    </div>
+  </div>
+  <!--Translated--><div id="ks2.5" style="display: none;">
+    <h2>Pos Pen-blwydd</h2>
+    <p>Echdoe roedd Jasmin yn naw mlwydd oed. Y flwyddyn nesaf mi fydd hi'n ddeuddeg oed. Sut mae hynny'n bosib?</p>
+    <button onclick="reveal('ks2.5H')" class="collapsibleAnswer">Awgrymiadau</button>
+    <div id="ks2.5H" style="display: none;">
+      <p>Dim ond os yw ei phen-blwydd yn digwydd ar ddiwrnod penodol o'r flwyddyn y gall hyn fod yn wir.</p>
+      <button onclick="reveal('ks2.5A')" class="collapsibleAnswer">Ateb</button>
+      <div id="ks2.5A" style="display: none;">
+        <p>Mae'n Ionawr 1<sup>af</sup> ac mae pen-blwydd Jasmin ar Ragfyr 31<sup>ain</sup>. Mae hyn yn golygu ei bod hi'n 9 oed ar Ragfyr 30ain, 10 oed ar Ragfyr 31<sup>ain</sup>, mi fydd yn un ar ddeg oed ddiwedd eleni ac yna'n ddeuddeg oed ddiwedd y flwyddyn nesaf.</p>
+      </div>
+    </div>
+  </div>
+  <!--Translated--><div id="ks2.6" style="display: none;">
+    <h2>Cerdded trwy bapur</h2>
+    <p>Bydd angen dalen o bapur A4 a siswrn arnoch chi i wneud yr ymarfer hwn.</p>
+    <p><b><em>Her: Torrwch dwll yn y darn papur A4 sy'n ddigon mawr ichi gamu drwyddo!</em></b></p>
+    <button onclick="reveal('ks2.6H')" class="collapsibleAnswer">Awgrymiadau</button>
+    <div id="ks2.6H" style="display: none;">
+      <p>Ystyriwch sut i dorri'r papur i'w wneud yn stribyn hir, ac wedyn torri'r twll.</p>
+      <button onclick="reveal('ks2.6A')" class="collapsibleAnswer">Ateb</button>
+      <div id="ks2.6A" style="display: none;">
+        <p>Dyma her ddiddorol all ymddangos yn amhosib i ddechrau, tan i chi ddechrau meddwl sut i greu dolen yn hytrach na thwll. Mae'r llun isod yn dangos y llinellau a dorrir ar gyfer un ffordd o gwblhau'r her yma.</p>
+        <img src="../../ImageLibrary/Maths/RandomPuzzles/ks2-6-answer.jpg" alt="Templed er mwyn gwneud dolen o bapur A4 sy'n ddigon mawr i gamu drwyddi. Tynnwch linell i lawr y papur, 1cm o'r ymyl chwith, yn cychwyn 5mm o'r top ac yn gorffen 5mm o'r gwaelod. Bob 1cm (yn fras) i lawr y llinell hon, tynnwch linell lorweddol o'r llinell gyntaf i 1cm cyn yr ymyl dde. Yn y canol ar y pwyntiau sy'n union rhwng bob un o'r llinellau hyn, tynnwch linell o'r ymyl dde i 1cm oddi wrth eich llinell fertigol. Ar ôl gorffen, torrwch ar hyd y llinellau hyn.">
+        <p>Po fwyaf agos at ei gilydd fydd y llinellau ar eich papur, mwyaf fydd y ddolen y gallwch ei chreu. Mae'n bosib creu dolen sy'n ddigon mawr i yrru car drwyddi trwy ddefnyddio papur A4 yn unig.</p>
+      </div>
+    </div>
+  </div>
+
+  <!--KS3-->
+
+  <!--Partially translated--><div id="ks3.1" style="display: none;">
+    <h2>Arbrawf Rygbi</h2>
+    <p>Fel arbrawf, gofynnodd Ffred i'r cefnogwyr rygbi ar ddiwedd dwy g&ecirc;m wahanol am wirfoddolwyr i roi cynnig ar gic adlam. Roedd am weld a oedd bod ar gae'r t&icirc;m cartref o fantais. He made the below results tables to show the number of volunteers and their success at the end of each match.</p>
+    <div class="twoColumnGrid">
+        <div>
+            <p><strong>Home Team Fans</strong></p>
+            <table width="100%" class="resultsTable">
+                <tr>
+                    <th>G&ecirc;m</th>
+                    <th>Gwirfoddolwyr</th>
+                    <th>Cyfradd Llwyddiant</th>
+                </tr>
+                <tr>
+                    <td>Cyntaf</td>
+                    <td>100</td>
+                    <td>40%</td>
+                </tr>
+                <tr>
+                    <td>Ail</td>
+                    <td>50</td>
+                    <td>10%</td>
+                </tr>
+            </table>
+        </div>
+        <div>
+            <p><strong>Away Team Fans</strong></p>
+            <table width="100%" class="resultsTable">
+                <tr>
+                    <th>G&ecirc;m</th>
+                    <th>Gwirfoddolwyr</th>
+                    <th>Cyfradd Llwyddiant</th>
+                </tr>
+                <tr>
+                    <td>Cyntaf</td>
+                    <td>50</td>
+                    <td>44%</td>
+                </tr>
+                <tr>
+                    <td>Ail</td>
+                    <td>100</td>
+                    <td>12%</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+    <p>Roedd Ffred yn hapus i gael ei brofi'n gywir, roedd y cefnogwyr ar gae'r t&icirc;m cartref yn well na'r cefnogwyr oddi cartref. Sut gall ef brofi hyn?</p>
+    <button onclick="reveal('ks3.1H')" class="collapsibleAnswer">Awgrymiadau</button>
+    <div id="ks3.1H" style="display: none;">
+      <p>Bydd yn rhaid i chi weithio allan faint o gefnogwyr oedd yn llwyddiannus ar gyfer y cefnogwyr cartref a'r cefnogwyr oddi cartref.</p>
+        <button onclick="reveal('ks3.1A')" class="collapsibleAnswer">Ateb</button>
+        <div id="ks3.1A" style="display: none;">
+            <p>Drwy edrych ar faint o bob gr&wcirc;p cefnogwyr oedd yn llwyddiannus, gwelodd fod <sup>45</sup>&frasl;<sub>150</sub> (30%) o'r cefnogwyr cartref yn llwyddiannus, ac mai dim ond <sup>34</sup>&frasl;<sub>150</sub> (22.67%) o'r cefnogwyr oddi cartref oedd yn llwyddiannus.</p>
+        </div>
+    </div>
+  </div>
+  <!--Partially translated--><div id="ks3.2" style="display: none;">
+    <h2>Beth ddaw nesaf?</h2>
+    <p>1, 8, 27, 64, 125 ...</p>
+    <p>Beth yw'r ddau rif nesaf yn y dilyniant hwn?</p>
+    <p>Pa rif sy'n dod ar &ocirc;l 729?</p>
+    <button onclick="reveal('ks3.2H')" class="collapsibleAnswer">Awgrymiadau</button>
+    <div id="ks3.2H" style="display: none;">
+      <p>Think about the volume of cubes.</p>
+      <button onclick="reveal('ks3.2A')" class="collapsibleAnswer">Ateb</button>
+      <div id="ks3.2A" style="display: none;">
+        <p>Rhifau ciwb neu 1<sup>3</sup>, 2<sup>3</sup>, 3<sup>3</sup>, 4<sup>3</sup>, 5<sup>3</sup>...
+        </p>
+        <p>1, 8, 27,  64, 125, <strong>216, 343,</strong> 512, 729, <strong>1000</strong></p>            
+      </div>
+    </div>
+  </div>
+  <!--Translated--><div id="ks3.3" style="display: none;">
+    <h2>Beth ddaw nesaf?</h2>
+    <p>0, 1, 1, 2, 3, 5, 8 ...</p>
+    <p>Beth yw'r ddau rif nesaf yn y dilyniant hwn?</p>
+    <p>Pa rif sy'n dod ar &ocirc;l 55?</p>
+    <button onclick="reveal('ks3.3H')" class="collapsibleAnswer">Awgrymiadau</button>
+    <div id="ks3.3H" style="display: none;">
+      <p>Mae'r dilyniant hwn yn cynnwys adio 2 rif at ei gilydd</p>
+      <button onclick="reveal('ks3.3A')" class="collapsibleAnswer">Ateb</button>
+      <div id="ks3.3A" style="display: none;">
+        <p><a href="../Sequences/fibonacciCy.html" class="brandedLink" target="_blank">Cyfres Fibonacci</a> (adiwch y rhifau olaf gyda'i gilydd er mwyn cael y rhif nesaf)</p>
+        <p>0, 1, 1, 2, 3, 5, 8,<strong> 13, 21,</strong> 34, 55, <strong>89</strong</p>
+      </div>
+    </div>
+  </div>
+  <!--Translated--><div id="ks3.4" style="display: none;">
+    <h2>Beth ddaw nesaf?</h2>
+    <p>4, 9, 25, 49 ...</p>
+    <p>Beth yw'r ddau rif nesaf yn y dilyniant hwn?</p>
+    <p>Pa rif sy'n dod ar &ocirc;l 961?</p>
+    <button onclick="reveal('ks3.4H')" class="collapsibleAnswer">Awgrymiadau</button>
+    <div id="ks3.4H" style="display: none;">
+      <p>Mae'n cynnwys sgwariau rhifau penodol</p>
+      <button onclick="reveal('ks3.4A')" class="collapsibleAnswer">Ateb</button>
+      <div id="ks3.4A" style="display: none;">
+        <p>Sgwariau rhifau cysefin:</p>
+        <p>4, 9, 25, 49,<strong> 121, 169,</strong> 289, 361, 529, 841, 961, <strong>1369</strong></p>
+      </div>
+    </div>
+  </div>
+  <!--Translated--><div id="ks3.5" style="display: none;">
+    <h2>The price of pizza</h2>
+    <p>Mae tri o bobl yn rhannu t&ycirc; ac maent yn archebu pitsa. Pan gyrhaeddodd, gwnaeth y dyn dosbarthu pitsas godi &pound;25 arnyn nhw amdano. Rhoddodd pob un o'r tri &pound;10 iddo. Rhoddodd y dyn dosbarthu newid iddynt, sef pum darn &pound;1. Gan nad oedden nhw'n gallu rhannu hynny'n gyfartal, fe gymerodd pawb un darn &pound;1, gan roi'r &pound;2 arall i'r dyn dosbarthu. Wedyn fe wnaethan nhw sylweddoli bod pob un ohonynt wedi talu &pound;9 i gyd am y pitsa, sy'n golygu bod y cyfanswm wedi dod i &pound;27 ac wedyn eu bod wedi rhoi tip, &pound;2, i'r dyn dosbarthu, sy'n dod i &pound;29 i gyd. I ble aeth y &pound;1 arall?</p>
+    <button onclick="reveal('ks3.5H')" class="collapsibleAnswer">Awgrymiadau</button>
+    <div id="ks3.5H" style="display: none;">
+      <p>Sawl gwaith maen nhw'n cynnwys y cildwrn wrth gyfrifo?</p>
+      <button onclick="reveal('ks3.5A')" class="collapsibleAnswer">Ateb</button>
+      <div id="ks3.5A" style="display: none;">
+        <p>Fe wnaethant dalu &pound;27 am y pitsa <strong>a'r tip</strong>. Yna fe gawsant newid o &pound;3 gan wneud cyfanswm o &pound;30. Mae eu rhesymu'n ddiffygiol am iddynt adio'r tip ddwywaith ond nid gwerth y newid.</p>
+      </div>
+    </div>
+  </div>
+  <!--Translated--><div id="ks3.6" style="display: none;">
+    <h2>Cynllun Pont</h2>
+    <p>Dychmygwch ddwy bont sydd union yr un fath ond bod pob dimensiwn un o'r pontydd ddwywaith mor fawr &acirc;'r llall. Pa un o'r ddwy bont fyddai'n gryfach, neu ai'r un yw eu cryfder?</p>
+    <button onclick="reveal('ks3.6H')" class="collapsibleAnswer">Awgrymiadau</button>
+    <div id="ks3.6H" style="display: none;">
+      <p>Os ydych chi'n dyblu'r dimensiynau, beth fydd yr effaith ar y m&agrave;s?</p>
+      <button onclick="reveal('ks3.6A')" class="collapsibleAnswer">Ateb</button>
+      <div id="ks3.6A" style="display: none;">
+        <p>Trwy luosi pob dimensiwn &acirc; dau rydych yn cynyddu'r m&agrave;s x8. Byddai'r bont fwyaf, felly yn dymchwel o dan ei phwysau ei hun.</p>
+      </div>
+    </div>
+  </div>
+  <!--Partially translated--><div id="ks3.7" style="display: none;">
+    <h2>Ffracsiynau Syml</h2>
+    <p>Os ydych yn rhannu pedwar deg &acirc; hanner ac yn ychwanegu deg, beth yw'r ateb? </p>
+    <button onclick="reveal('ks3.7H')" class="collapsibleAnswer">Hints</button>
+    <div id="ks3.7H" style="display: none;">
+      <p>Bydd angen i chi gofio'r rheol arbennig ar gyfer rhannu &acirc; ffracsiynau.</p>
+      <p>Remember: Division is done before addition.</p>
+      <button onclick="reveal('ks2.4A')" class="collapsibleAnswer">Answer</button>
+      <div id="ks3.7A" style="display: none;">
+        <p>(40 &divide; &frac12;) + 10 = 90</p>
+      </div>
+    </div>
+  </div>
+  <!--Translated--><div id="ks3.8" style="display: none;">
+    <h2>Dim amser i'r ysgol</h2>
+    <p>Eglurodd Ioan wrth ei dad na fyddai'n mynd i'r ysgol eto. Dywedodd ei fod wedi bod yn gwneud symiau ac nad oedd ganddo amser i fynd i'w ddosbarthiadau. Rhesymodd, "Rwy'n cysgu wyth awr y dydd ac mae hynny'n gyfanswm o 2,920 awr neu 122 diwrnod y flwyddyn. Mae cyfrif pob dydd Sadwrn a dydd Sul yn gyfanswm o 104 diwrnod y flwyddyn. Os ydw i'n neilltuo tair awr y dydd ar gyfer prydau bwyd, mae hynny'n 45 diwrnod y flwyddyn. Mae gwyliau'r haf yn 60 diwrnod ac os ydw i'n neilltuo dwy awr yn unig bob dydd ar gyfer teledu a hamdden, mae hynny'n ychwanegu 30 diwrnod arall. Os ydw i'n cyfrif yr holl ddyddiau hyn, mae'n dod i gyfanswm o 361 heb gynnwys y Nadolig, y Pasg a'r gwyliau eraill." Beth yw'r gwendid yn rhesymu Ioan? </p>
+    <button onclick="reveal('ks3.8H')" class="collapsibleAnswer">Awgrymiadau</button>
+    <div id="ks3.8H" style="display: none;">
+      <p>Sawl gwaith y mae ef wedi cyfrif pob agwedd?</p>
+      <button onclick="reveal('ks3.8A')" class="collapsibleAnswer">Ateb</button>
+      <div id="ks3.8A" style="display: none;">
+        <p>Camgymeriad rhesymeg Ioan yw ei fod wedi cyfrif rhai gweithgareddau sawl gwaith. Ni wnaeth gymryd i ystyriaeth ei fod eisoes wedi cyfrif pob pryd bwyd, amser hamdden ac amser gwely ar gyfer penwythnosau a gwyliau'r haf cyn eu cyfrif yn ddiwrnodau llawn.</p>
+      </div>
+    </div>
+  </div>
+  <!--Translated--><div id="ks3.9" style="display: none;">
+    <h2>A mysterious note</h2>
+    <p>Wrth glirio'r atig, daeth Glenwyn o hyd i gr&ecirc;t pren a chlo arno. Cyfuniad o rifau oedd y clo a ddefnyddiwyd, ac roedd angen 4 digid i'w agor. Roedd hen ddarn o bapur drylliog ar y clawr ac arno'r geiriau:</p>
+    <div class="oldLetter">
+      <p>I bwy bynnag ddaw o hyd i'r blwch hwn. </p>
+      <p>Yr wyf i, Tobius Flint, wedi cloi fy nhrysor pennaf yn y blwch hwn. Dim ond y rhai sy'n gwybod blwyddyn fy ngeni fydd yn gallu ei agor.</p>
+      <p>Yn gywir</p>
+      <p>T.Flint</p>
+      <p>Mawrth 30<sup>ain</sup> 1964</p>
+      <br>
+      <p>
+        (-3,4)(3,-4)(-3,2)(-1,-1)(2,2)(2,4)(1,-4)(-3,-4)(3,4)(-3,0)
+        <br>
+        (1,4)(2,-4)(-2,-2)(2,-2)(-3,1)(-1,4)(0,-4)(1,-2)(2,0)(-1,0)
+        <br>
+        (-2,4)(-1,-4)(-1,2)(3,2)(-1,1)(3,0)(-3,-2)(3,-2)(1,0)(-2,2)
+        <br>
+        (0,4)(-2,-4)(-2,2)(1,2)(-3-1)(-1,-2)
+        <br>
+        (3,1)(1,-1)(-2,0)
+      </p>
+    </div>        
+    <p><b><em>Beth yw'r rhif pedwar digid sy'n angenrheidiol ar gyfer agor y clo?</em></b></p>
+    <button onclick="reveal('ks2.4H')" class="collapsibleAnswer">Awgrymiadau</button>
+    <div id="ks2.4H" style="display: none;">
+      <p>Defnyddiwch bapur sgwariau ac, yn hytrach na phlotio'r cyfesurynnau ar fertigau, ceisiwch liwio'r sgwariau i mewn er mwyn cael darlun cliriach</p>
+      <button onclick="reveal('ks2.4A')" class="collapsibleAnswer">Ateb</button>
+      <div id="ks2.4A" style="display: none;">
+        <p>Trwy blotio'r cyfesurynnau mewn sgwariau a'u lliwio yn unol &acirc;'r nodyn, dylai fod gennych:</p>
+        <img src="./Images/coOrdAnswer.jpg" alt="Mae'r grid gorffenedig yn dangos y rhif 82 gyda llinell drosto ac oddi tano" width="30%"
+        <br>
+        <p>Gallai'r rhif hwn un ai fod yn oed y dyn neu ddau ddigid olaf ei ddyddiad geni. Trwy ddefnyddio'r dyddiad ar y llythyr, bydd y ddau ddull yn rhoi'r ateb i chi: 1882.</p>  
+      </div>
+    </div>
+  </div>
+
+  <!--GCSE-->
+
+  <!--Translated--><div id="gcse.1" style="display: none;">
+    <h2>Pos Einstein</h2>
+    <p>Mae'n debyg fod y Albert Einstein wedi creu'r pos hwn pan oedd yn blentyn. Gellir goresgyn yr her yma trwy ddefnyddio rhesymeg yn unig.</p>
+            <p>Mae pum t&ycirc; drws nesaf i'w gilydd, sydd wedi'u paentio'n bum gwahanol liw. Mae person o genedl wahanol yn byw ym mhob t&ycirc;. Mae pum perchennog y tai yn yfed gwahanol fath o ddiod, yn chwarae math penodol o chwaraeon, ac yn cadw anifail anwes penodol. Nid oes gan yr un perchennog yr un anifail anwes, nac yn chwarae'r un math o chwaraeon, nac yn yfed yr un diod.</p>
+            <p> <strong>Pwy biau'r pysgodyn?</strong> </p>
+            <p>Bydd yn rhaid i chi ddefnyddio'r ffeithiau isod i ganfod yr ateb.</p>
+            <ol>
+              <li>Mae'r Prydeinwr yn byw yn y t&ycirc; coch.</li>
+              <li>Mae'r Swediad yn cadw c&wcirc;n yn anifeiliaid anwes.</li>
+              <li>Mae'r Daniad yn yfed te.</li>
+              <li>Mae'r t&ycirc; gwyrdd ar y chwith i'r t&ycirc; gwyn.</li>
+              <li>Mae perchennog y t&ycirc; gwyrdd yn yfed coffi.</li>
+              <li>Mae'r person sy'n chwarae p&ecirc;l-droed yn magu adar.</li>
+              <li>Mae perchennog y t&ycirc; melyn yn chwarae p&ecirc;l fas.</li>
+              <li>Mae'r dyn sy'n byw yn y t&ycirc; canol yn yfed llaeth.</li>
+              <li>Mae'r Norwyad yn byw yn y t&ycirc; cyntaf.</li>
+              <li>Mae'r dyn sy'n chwarae p&ecirc;l foli yn byw drws nesaf i'r sawl sy'n cadw cathod.</li>
+              <li>Mae'r dyn sy'n cadw'r ceffyl yn byw drws nesaf i'r dyn sy'n chwarae p&ecirc;l fas.</li>
+              <li>Mae'r perchennog sy'n chwarae tennis yn yfed cwrw. </li>
+              <li>Mae'r Almaenwr yn chwarae hoci.</li>
+              <li>Mae'r Norwyad yn byw drws nesaf i'r t&ycirc; glas.</li>
+              <li>Mae cymydog y dyn sy'n chwarae p&ecirc;l foli yn yfed d&wcirc;r.</li>
+            </ol>
+    <button onclick="reveal('gcse.1H')" class="collapsibleAnswer">Awgrymiadau</button>
+    <div id="gcse.1H" style="display: none;">
+      <p>Bydd yn rhaid i chi ddefnyddio'r <a href="../../../ResourceLibrary/Maths/PuzzlePacks/PP1-Einstein-Grid.pdf">Grid Rhesymu</a> (yn Saesneg). Os nad ydych yn gwybod sut i ddefnyddio grid rhesymu, gallwch wylio tiwtorial ar y <a href="https://logic.puzzlebaron.com/how-to-solve-a-logic-puzzle.php">wefan posau rhesymu</a> hon.</p>
+      <button onclick="reveal('gcse.1A')" class="collapsibleAnswer">Ateb</button>
+      <div id="gcse.1A" style="display: none;">
+        <table width="100%" class="resultsTable">
+          <tr>
+            <th></th>
+            <th>T&ycirc; 1</th>
+            <th>T&ycirc; 2</th>
+            <th>T&ycirc; 3</th>
+            <th>T&ycirc; 4</th>
+            <th>T&ycirc; 5</th>
+          </tr>
+          <tr>
+            <td>Cenedligrwydd</td>
+            <td>Norwyaidd</td>
+            <td>Danaidd</td>
+            <td>Prydeinig</td>
+            <td>Almaenaidd</td>
+            <td>Swedaidd</td>
+          </tr>
+          <tr>
+            <td>Lliw</td>
+            <td>melyn</td>
+            <td>glas</td>
+            <td>coch</td>
+            <td>gwyrdd</td>
+            <td>gwyn</td>
+          </tr>
+          <tr>
+            <td>Diod</td>
+            <td>d&wcirc;r</td>
+            <td>te</td>
+            <td>llaeth</td>
+            <td>coffi</td>
+            <td>cwrw</td>
+          </tr>
+          <tr>
+            <td>Chwaraeon</td>
+            <td>p&ecirc;l fas</td>
+            <td>p&ecirc;l foli</td>
+            <td>p&ecirc;l droed</td>
+            <td>hoci</td>
+            <td>tenis</td>
+          </tr>
+          <tr>
+            <td>Anifail Anwes</td>
+            <td>cath</td>
+            <td>ceffyl</td>
+            <td>aderyn</td>
+            <td>pysgodyn</td>
+            <td>ci</td>
+          </tr>
+        </table>
+        <br>
+        <br>
+        <strong>Felly, yr Almaenwr sy'n berchen ar y Pysgodyn</strong>
+      </div>
+    </div>
+  </div>
+  <!--Translated--><div id="gcse.2" style="display: none;">
+    <h2>Cyfuniadau Ffasiynol</h2>
+    <p>Caiff crys ffasiynol ei gynhyrchu mewn fersiynau i oedolion a phlant mewn 3 maint gwahanol (bach, canolig a mawr), mewn 10 lliw gwahanol ac mae ganddo 3 o ategolion gwahanol.</p>
+    <p>Nid yw'r ategolion yn angenrheidiol ond gellir eu defnyddio gyda'i gilydd mewn unrhyw gyfuniad.</p>
+    <p><b><em>Faint o wahanol ddewisiadau o grys ac ategolion sydd ar gael?</em></b></p>
+    <button onclick="reveal('gcse.2H')" class="collapsibleAnswer">Awgrymiadau</button>
+    <div id="gcse.2H" style="display: none;">
+      <p>Y nifer o gyfuniadau o ategolion yw 8 (dim ategolyn, un ategolyn (3 opsiwn), dau ategolyn (3 chyfuniad) a'r ategolion i gyd)</p>
+      <button onclick="reveal('gcse.2A')" class="collapsibleAnswer">Ateb</button>
+      <div id="gcse.2A" style="display: none;">
+        <p>Dewiswch un ai oedolyn neu blentyn (2 ddewis)
+          <br>
+          Dewiswch faint (3 dewis)
+          <br>
+          Dewiswch liw (10 dewis)
+          <br>
+          Dewiswch ategolion (8 dewis) (dim, un o dri, dau o dri, neu'r tri)
+          <br>
+          Felly, cyfanswm y cyfuniadau yw = 2 x 3 x 10 x 8 = 480.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!--A-Level-->
+
+  <!--Translated--><div id="a.1" style="display: none;">
+    <h2>Her y Crocodeil</h2>
+    <p><em>Daw'r broblem fathemateg hon o Arholiad Uwch yr Alban gan Awdurdod Cymwysterau'r Alban (2015, Papur 2, Cwestiwn 8).</em></p>
+    <p>Mae crocodeil yn hela ysglyfaeth sydd 20 metr i fyny'r afon ar lan arall afon.</p>
+    <p>Mae crocodeilod yn teithio ar wahanol gyflymdra ar dir ac yn y d&wcirc;r. </p>
+    <p>Gellir lleihau'r amser mae'n ei gymryd i'r crocodeil gyrraedd ei ysglyfaeth os yw'n nofio at fan penodol, P, <em>x</em> metrau i fyny'r afon ar ochr arall yr afon fel sy'n cael ei ddangos yn y diagram.</p>
+    <center><img width="75%" src="../../ImageLibrary/Maths/RandomPuzzles/Croc-Challenge.png" alt="Mae afon, ac ar y lan agosaf tua'r chwith mae crocodeil. Ar lan bellaf yr afon ac 20 metr i'r dde o'r crocodeil, mae sebra."></center>
+    <p>Mae'r amser mae'n ei gymryd, <em>T</em>, yn cael ei fesur mewn degfed ran o eiliad, ac yn cael ei roi trwy</p>
+    <p class="equation">\[T(x) = 5\sqrt{36 + x^2} + 4(20 - x)\]</p>
+    <ol>
+      <li>Gyfrifo'r amser a gymerir os nad yw'r crocodeil yn teithio ar y tir. </li>
+      <li>Cyfrifo'r amser a gymerir os yw'r crocodeil yn nofio'r pellter byrraf posibl.</li>
+      <li>Rhwng y ddau eithaf hyn, ceir un gwerth o <em>x</em> sy'n lleihau'r amser a gymerir. Canfyddwch werth <em>x</em> gan felly gyfrifo'r amser lleiaf posibl.</li>
+    </ol>
+    <button onclick="reveal('a.1H')" class="collapsibleAnswer">Awgrymiadau</button>
+    <div id="a.1H" style="display: none;">
+      <p>Mae'r hafaliad yn rhoi lled yr afon i chi, chwiliwch am hafaliad Pythagoras.</p>
+      <button onclick="reveal('a.1A')" class="collapsibleAnswer">Ateb</button>
+      <div id="a.1A" style="display: none;">
+        <ol>
+          <li>10.4 eiliad</li>
+          <br>
+          <li>11 eiliad</li>
+          <br>
+          <li><em>x</em> = 8, felly T = 9.8 eiliad</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <!--Uni-->
+
+
+</body>
+</html>
+

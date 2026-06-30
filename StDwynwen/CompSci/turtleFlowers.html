@@ -1,0 +1,608 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Turtle Flowers</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+  <meta name="description" content="Free online educational activities and resources from Aberystwyth University">
+  <meta name="keywords" content="Aberystwyth University, Computer Science, programming, scratch, block programming, logo, Turtle, Maths, shapes, geometry, home-schooling, classroom resources, educational material, workshops, outreach, Santes Dwynwen, St. Dwynwen, Valentines, flowers, Turtle Blocks">
+  <meta name="author" content="Ms Natalie Roberts (nar25@aber.ac.uk), 'Extension for Circles 1' was provided by Dr Patricia Shaw">
+  <meta name="references" content="https://turtle.sugarlabs.org">
+  <link rel="stylesheet" href="../snowTest.css">
+  <link rel="stylesheet" href="../loveWorkshops.css">
+  <script src="../LoveWorkshops.js"></script>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>
+  <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <script>
+    MathJax = {
+        chtml: { displayAlign: 'left' }
+    };
+</script>
+</heading>
+<body>
+  <div>
+    <img class="aberLogo" src="../Images/AberLogo.png" width="35%">
+  </div>
+  <div id="snowOff">
+    <center><p><button class="snowButton" onclick="snowOff()">Turn hearts off</button></p></center>
+  </div>
+  <div id="snowOn">
+    <center><p><button class="snowButton" onclick="snowOn()">Turn hearts on</button></p></center>
+  </div>
+  <div class="lang">
+    <p><a class="langTab" href="./turtleFlowersCy.html">Cymraeg</a></p>
+  </div>
+  <!--<div class="constructionBanner">
+    <p>THIS PAGE IS UNDERGOING CHANGES - PLEASE RETURN SHORTLY</p>
+  </div>-->
+  <div class="heading">
+    <h1>Turtle Flowers</h1>
+    <p>The aim of this workshop is to design your own flowers using a block-based programming language.</p>
+    <div class="flowerGrid">
+      <img class="flower1" src="./Images/flower1.jpg" alt="Example flower drawn using 'Turtle Blocks'">
+      <img class="flower2" src="../../ImageLibrary/Seasonal/StDwynwen/TurtleFlowers/flower2.jpg" alt="Example flower drawn using 'Turtle Blocks'">
+      <img class="flower3" src="../../ImageLibrary/Seasonal/StDwynwen/TurtleFlowers/flower3.jpg" alt="Example flower drawn using 'Turtle Blocks'">
+      <img class="flower4" src="./Images/flower4.jpg" alt="Example flower drawn using 'Turtle Blocks'">
+      <img class="flower5" src="./Images/flower5.jpg" alt="Example flower drawn using 'Turtle Blocks'">
+      <img class="flower6" src="./Images/flower6.jpg" alt="Example flower drawn using 'Turtle Blocks'">
+    </div>
+    <p>We have designed this workshop to provide challenges for all ages who wish to learn more about programming.</p>
+    <p>To help reach this goal we shall look at the mathematics and coding required to draw various different shapes, leading up to the knowledge needed to create petals.</p>
+    <p>You can do as many (or as few) of the exercises below as you need to reach the goal of flower design.</p>
+    <p>If you do get stuck on a section, have a look at the next - it might help you figure it out.</p>
+    <p>We have also included a number of extension activities in various sections to challenge more experienced programmers too.</p>
+    <p>For this workshop we shall use an in-browser based software called <a href="https://turtle.sugarlabs.org" target="_blank" rel="noopener noreferrer">Turtle Blocks</a>. This is free and does not require a download, installation or log-in.</p>
+  </div>
+  <div class="intro2TurtleBlocks">
+    <h2>What is Turtle Blocks?</h2>
+    <p>Turtle Blocks is a software that uses basic coding blocks to drive a 'turtle' around the screen. Using a pen function, the turtle can draw its path to create shapes and patterns.</p>
+
+    <div class="card">
+      <div class="card-header">
+        <a class="card-link" data-toggle="collapse" href="#collapseInterface">
+          A tour of the interface
+        </a>
+      </div>
+      <div id="collapseInterface" class="collapse">
+        <div class="card-body">
+          <p>Here, we have provided a screenshot of the start-screen with a key.</p>
+          <center><p><img src="./Images/Interface.png" alt="The interface for Turtle Blocks with numbers to identify the areas mentioned in the key. Numbers 1,2 and 3 are associated with the block menu on the left of the screen (1. points at the pen tab, 2. at the movement tab and 3. is referring to the resultant options list). Number 4 refers to the script on the screen, whilst number 5 is the turtle the script will move. Number 6 is in the top right of the screen with the play and stop controls. 7 is alongside the stage menu icons for clear screen, zoom and add grids. Number 8 is in the bottom right corner with the block appearance controls. Finally, number 9 is in the top right alongside the main menu options for producing new projects, saving, loading and sharing." width="75%"></p></center>
+          <br>
+          <h4>Key</h4>
+          <p> <ol>
+            <li>This selects the menu for programming blocks related to the pen function</li>
+            <li>Changes the programming blocks menu to those for movement</li>
+            <li>Shows the currently selected programming blocks menu</li>
+            <li>The default starting program</li>
+            <li>This is the 'Turtle' that the program controls</li>
+            <li>These are the play and stop controls for the program</li>
+            <li>The stage controls - the main one for this workshop is the middle icon which clears the stage area</li>
+            <li>Block display controls</li>
+            <li>Main menu including options to create a new project, save a project and explore already existing programs.</li>
+          </ol> </p>
+          <p>If you are unsure about an icon's usage or the purpose of any of the blocks you can hover the mouse over them to obtain more details</p>
+          </div>
+        </div>
+      </div>
+  <div class="creatingShapes">
+    <h2>Drawing different shapes</h2>
+    <p>To draw something as complex as a flower using this program, we first need to look at how to draw different shapes. </p>
+    <div class="card">
+      <div class="card-header">
+        <a class="card-link" data-toggle="collapse" href="#collapseSquares">
+          Squares
+        </a>
+      </div>
+      <div id="collapseSquares" class="collapse">
+        <div class="card-body">
+          <p><a class="question">What is a square?</a> - A square is a shape with four equal length sides and four right-angled (90&deg;) corners.</p>
+          <p>When you load up a new project on Turtle Blocks it comes with a small code block. Have a look at this and see if you can figure out what shape this will draw before pressing play.</p>
+          <p>Let us take a closer look at this program:</p>
+          <div class="exampleProgram">
+            <p><a class="yellowBlock">start</a><a class="descript"> - This block holds the programming that is triggered when we click on play.</a></p>
+            <p><a class="brownBlock">repeat</a> <a class="redBlock">4</a><a class="descript"> - This line tells the program to repeat the prodram inside to repeat four times.</a> </p>
+            <p><a class="blueBlock">forward</a> <a class="redBlock">100</a><a class="descript"> - This instructs the turtle to move forward a distance of 100 units.</a></p>
+            <p><a class="blueBlock">right</a> <a class="redBlock">90</a><a class="descript"> - This instructs the turtle to turn 90&deg;s to the right.</a></p>
+          </div>
+          <p>So the complete program is telling the turtle to travel forward 100 units, turn 90&deg; and repeat the action 3 more times - this makes a square.</p>
+          <h3>Challenges for Squares:</h3>
+          <p class="question">1. Change the program to make the square different sizes</p>
+          <p class="question">2. Change the program so as the turtle is starting in the bottom right corner of the square (rather than the bottom left as with the above example)</p>
+          <p class="question">3. Add the necessary blocks to make the turtle draw both of the squares in challenges 1 and 2 in a single program</p>
+          <h4>Extension Challenges for Squares:</h4>
+          <p class="question">Try to recreate the below images:</p>
+          <div class="sqExtGrid">
+            <img class="sqExt1" src="./Images/sqExt1.jpg" alt="four identically sized squares connected to form a larger square">
+            <img class="sqExt2" src="./Images/sqExt2.jpg" alt="six different sizes of square, all sharing the same bottom left corner">
+            <img class="sqExt3" src="./Images/sqExt3.jpg" alt="five different sizes of square, all sharing the same centre point">
+          </div>
+          <p>For at least one of these; you will need to use the 'pen up' block to allow movement without drawing, and the 'pen down' block to start drawing again.</p>
+          <p class="question">For an extra challenge, try to recreate the colours too (these all used colour values that are factors of 10)</p>
+          <h3>Making flowers using squares</h3>
+          <p>It is possible to produce patterns of squares in Turtle Blocks that form a flower-like appearance, as demonstrated below:</p>
+          <div class="sqFlowerGrid">
+            <img class="sqFlower1" src="../../Seasonal/StDwynwen/TurtleFlowers/Images/sqFlower1.jpg" alt="five squares rotated around the same point to produce a flower-like design">
+            <img class="sqFlower2" src="./Images/sqFlower2.jpg" alt="ten squares rotated around the same point to produce a flower-like design">
+            <img class="sqFlower3" src="./Images/sqFlower3.jpg" alt="twenty squares rotated around the same point to produce a flower-like design">
+            <img class="sqFlower4" src="./Images/sqFlower4.jpg" alt="fifty squares rotated around the same point to produce a flower-like design">
+          </div>
+        </div>
+      </div>
+    </div>
+    <br>
+    <div class="card">
+      <div class="card-header">
+        <a class="card-link" data-toggle="collapse" href="#collapsePentagon">
+          Pentagons
+        </a>
+      </div>
+      <div id="collapsePentagon" class="collapse">
+        <div class="card-body">
+          <p>Squares are nice simple shapes to produce, but it is rather difficult to design flowers with them. Therefore, let's start building up our ability to make other shapes.</p>
+          <p>Let us now look at how we can change the program to draw regular pentagons instead. These shall have five equal length sides and five matching corners.</p>
+          <p><a class="question">What is the angle needed for a pentagon?</a> Let us share a method we can use to work out the angles that make up any shape.</p>
+          <p class="statement">To complete a shape the turtle must travel a total of 360&deg;</p>
+          <p>This means that the angle needed to draw a regular pentagon is:</p>
+          <p class="equation">\[360 &divide; 5 = 72&deg;\] which can also be written as \[{360 \over 5} = 72&deg;\]</p>
+          <p>You will need to start a new project to return to the default square drawing program. Which numbers do we need to change to make it draw a pentagon?</p>
+          <div class="card">
+            <div class="card-header">
+              <a class="card-link" data-toggle="collapse" href="#collapseSolution1">
+                Click here to reveal solution
+              </a>
+            </div>
+            <div id="collapseSolution1" class="collapse">
+              <div class="card-body">
+                <div class="exampleProgram">
+                  <p><a class="yellowBlock">start</a></p>
+                  <p><a class="brownBlock">repeat</a> <a class="redBlock">5</a><a class="descript"> - Changing this to match the number of sides our shape has.</a> </p>
+                  <p><a class="blueBlock">forward</a> <a class="redBlock">100</a><a class="descript"> - We've kept the sides the same length.</a></p>
+                  <p><a class="blueBlock">right</a> <a class="redBlock">72</a><a class="descript"> - This is the angle size we worked out with the above sum.</a></p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <h3>Challenges for Pentagons:</h3>
+          <p class="question">1. Produce a pentagon half the size of the one produced in the above solution.</p>
+          <p class="question">2. How would we change what we've done to make a hexagon (six sided shape) or an octagon (eight sided shape)?</p>
+          <h4>Extension Challenges for Pentagons:</h4>
+          <p class="question">Try to reproduce these pentagon designs:</p>
+          <div class="pentExtGrid">
+            <center><img class="pentExt1" src="./Images/pentExt1.jpg" alt="four pentagons arranged to touch corner to corner with a square 'hole' in the middle"></center>
+            <center><img class="pentExt2" src="./Images/pentExt2.jpg" alt="six pentagons arranged with one in the centre whilst the other five each share one side of it."></center>
+            <center><img class="pentExt3" src="./Images/pentExt3.jpg" alt="five pentagons overlapping and rotated around a single corner"></center>
+          </div>
+        </div>
+      </div>
+    </div>
+    <br>
+    <div class="card">
+      <div class="card-header">
+        <a class="card-link" data-toggle="collapse" href="#collapseRotation">
+          Rotating shapes around a point
+        </a>
+      </div>
+      <div id="collapseRotation" class="collapse">
+        <div class="card-body">
+        <p>We have provided examples of both squares and pentagons drawn in a manner where they rotate on one corner to produce a flower-like design in the previous sections. This can be repeated with any shape:</p>
+          <div class="geoFlowerGrid">
+            <img class="sqFlower" src="../../Seasonal/StDwynwen/TurtleFlowers/Images/sqFlower1.jpg" alt="five squares rotated around the same point to produce a flower-like design" width="10%">
+            <img class="pentFlower" src="./Images/pentExt3.jpg" alt="five pentagons overlapping and rotated around a single corner" width="10%">
+            <img class="hexFlower" src="./Images/hexFlower.jpg" alt="five hexagons overlapping and rotated around a single corner" width="10%">
+            <img class="septFlower" src="./Images/septFlower.jpg" alt="five septagons overlapping and rotated around a single corner" width="10%">
+            <img class="octFlower" src="../../ImageLibrary/Seasonal/StDwynwen/TurtleFlowers/octFlower.jpg" alt="fiveoctagons overlapping and rotated around a single corner" width="10%">
+          </div>
+          <p class="question">How do we make these rotational patterns?</p>
+          <p>Let us show you. First, here is the program for making one with squares:</p>
+          <img width="25%" src="./Images/sqFlowerCode.jpg" alt="The block program used to produce five squares connected to a single rotational point by one corner. Inside the start block there is a repeat five times block which contains a set colour to random (min value of 0, max value of 100) followed by a repeat 4 times command of forward 100 units and turn right 90&deg;, then a turn right 72&deg; command.">
+          <h3>Challenges for Rotational Patterns:</h3>
+          <p class="question">Can you identify the section of the above program that draws a square?</p>
+          <p class="question">Which block instructs the program to create five squares?</p>
+          <p class="question">Why is the value of the second turn right block set to 72?</p>
+          <p class="question">When does the colour change during the pattern?</p>
+          <div class="card">
+            <div class="card-header">
+              <a class="card-link" data-toggle="collapse" href="#collapseSqFlowerDescript">
+                Click here to check your answers
+              </a>
+            </div>
+            <div id="collapseSqFlowerDescript" class="collapse">
+              <div class="card-body">
+                <div class="exampleProgram">
+                  <p><a class="yellowBlock">start</a><a class="descript"> - tells the program to run the included blocks on start</a></p>
+                  <p><a class="brownBlock">repeat</a><a class="redBlock">5</a><a class="descript"> - this instructs the program to repeat the included blocks 5 times. As this includes the instruction for drawing a square, this means 5 squares will be drawn</a></p>
+                  <p class="tab1"><a class="blueBlock">set color</a><a class="redBlock">random min 0</a><a class="descript"> - this is telling the program to change the colour before drawing each square. In Turtle blocks, colours have a numerical value between 0 and 100. This sets the program to select a random value with a minimum of 0 for the colour.</a></p>
+                  <p class="tab1"><a class="greyBlock">&darr;</a><a class="redBlock">random max 100</a><a class="descript"> - the grey block acts as a spacer to make the code tidier, it has no effect on the program. The rest of the line is filled with the setting of 100 as a maximum vaue for the colour the random selector wil use.</a></p>
+                  <p class="tab1"><a class="brownBlock">repeat</a><a class="redBlock">4</a><a class="descript"> - this is the repeat block that draws a single sqare by repeating the code inside four times, once for each side.</a></p>
+                  <p class="tab2"><a class="blueBlock">forward</a><a class="redBlock">100</a><a class="descript"> - draws a straight line of length 100 units</a></p>
+                  <p class="tab2"><a class="blueBlock">right</a><a class="redBlock">90</a><a class="descript"> - turns the turtle 90&deg; to the right (90&deg; because of the rule that to complete a shape the turtle must travel 360&deg; in total - there are four corners to a square and therefore each turn needs be 360 &divide; 4 = 90&deg;)</a></p>
+                  <p class="tab1"><a class="blueBlock">right</a><a class="redBlock">72</a><a class="descript"> - this instruction tells the turtle to turn an extra 72&deg; to the right after each square. This is because we are producing a complete rotation (360&deg;) of a point whilst drawing five evenly spaced squares. 360&deg; &divide; 5 squares = 72&deg; between each one.</a></p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="question">Using this code, make the necessary changes to recreate the same pattern with pentagons, heaxons and octagons.</p>
+          <p class="question">Now, produce the same rotational pattern with 10 hexagons</p>
+          <h4>Extension Challenges for Rotational Patterns:</h4>
+          <p class="question">Look for the division number block and use it to accurately produce five septagons (7-sided shapes) in this rotational pattern</p>
+          <p class="question">Investigate creating variables for number of sides and number of shapes to make inputting changes easier</p>
+          <p class="question">Try to recreate the below:</p>
+          <div class="rotFlowerGrid">
+            <img class="rotFlower1" src="./Images/rotFlower1.jpg" alt="The five squares connected by a corner to a rotational point as given above, overlaid with a larger version">
+            <img class="rotFlower2" src="./Images/rotFlower2.jpg" alt="The five squares connected by a corner to a rotational point as given above, overlaid with a larger version made up of hexagons">
+            <img class="rotFlower3" src="./Images/rotFlower3.jpg" alt="Five hexagons connected to the rotational point overlaid by five larger octagons in the same arrangement">
+          </div>
+        </div>
+      </div>
+    </div>
+    <br>
+    <div class="card">
+      <div class="card-header">
+        <a class="card-link" data-toggle="collapse" href="#collapseCircles">
+          Circles 1
+        </a>
+      </div>
+      <div id="collapseCircles" class="collapse">
+        <div class="card-body">
+          <p>Now we have explored shapes with straight edges, let us look at creating cirlces.</p>
+          <h3>Challenges for Circles:</h3>
+          <p class="question">Using what we've learnt so far, make a regular 360-sided shape (known as a 360-gon or a triacosiahexecontagon) with each side 2 units in length?</p>
+          <p class="question">What does it look like?</p>
+          <div class="card">
+            <div class="card-header">
+              <a class="card-link" data-toggle="collapse" href="#collapse360gon">
+                Click to reveal a 360 sided shape:
+              </a>
+            </div>
+            <div id="collapse360gon" class="collapse">
+              <div class="card-body">
+                <img width="30%" src="./Images/360gon.jpg" alt="A regular 360-gon as specified above, due to the number of sides and its size we are unable to distinguish it from a circle">
+              </div>
+            </div>
+          </div>
+          <p class="question">Why did we need to reduce the length of the sides?</p>
+          <p class="question">Does the same optical illusion occur for a 300, 250 or 200 sided-shape? You may need to increase the length of the sides again to investigate</p>
+          <p class="question">Produce this design in whichever colours you like:</p>
+          <img width="20%" src="./Images/circleFlower1.jpg" alt="five 360-gons evenly spaced around a single point - using the same rotational pattern as shown in the previous section">
+          <h4>Extension Challenges for Circles 1</h4>
+          <p class="question">Recreate the following design of twelve 360-gons:</p>
+          <img width="20%" src="../../Seasonal/StDwynwen/TurtleFlowers/Images/circleFlower2.jpg" alt="twelve 360-gons evenly spaced around a single point of rotation. Each circle is made up of a rainbow of colours - each side done with the a +1 to the colour value, resetting to zero everytime it exceeds 100.">
+          <p class="question">Using variables and maths blocks, try to also recreate the colour scheme.</p>
+        </div>
+      </div>
+    </div>
+    <br>
+    <div class="card">
+      <div class="card-header">
+        <a class="card-link" data-toggle="collapse" href="#collapseCircles2">
+          Circles 2
+        </a>
+      </div>
+      <div id="collapseCircles2" class="collapse">
+        <div class="card-body">
+          <p>Turtle Blocks provides us with a simpler way to draw a circle using a single code block:</p>
+          <img width="25%" src="./Images/arcBlock1.jpg" alt="A program that consists of a programming block with arc written on. The angle value is set to 360 and the radius to 100 units.">
+          <p>This program is telling the turtle to draw an arc that travels 360&deg; around a circle with a radius of 100 units.</p>
+          <p>If we increase the radius, the circle we get is larger. If we decrease the angle, less of the circle's circumference is drawn.</p>
+          <h3>Challenges for Circles 2:</h3>
+          <p class="question">Why do you think the program runs faster than drawing 360-gons?</p>
+          <p class="question">Recreate the below pattern (there are five red circles, ten green and fifteen blue):</p>
+          <img src="./Images/circleFlower3.jpg" alt="Five small circles, ten medium circles and fifteen large circles equally spaced around a single contact point that marks the start and end of each.">
+          <h4>Extension Challenges for Circles 2:</h4>
+          <p class="question">Try to recreate the following:</p>
+          <img width="20%" src="./Images/circleExt1.jpg" alt="five small circles, ten hexagons and fifteen large squares all in evenly spaced rotation around their contact point (the start and end point of each shape)">
+          <img width="20%" src="./Images/circleExt2.jpg" alt="five circles forming a ring around the turtle">
+          <img width="20%" src="./Images/circleExt3.jpg" alt="An emoji like design, a circular face with a round left eye, an arc for the right eye to denote winking and a semi-circle for a grin">
+          <p>The first of these is just an evolution on last exercise above, where the green circles have been replaced by hexagons, whilst the blue have been replaced with squares.</p>
+          <p>The second involves the use of 'pen up' and 'pen down' to change the starting point for each circle.</p>
+          <p>The third is a combination of shapes, movements and pen usage - all arcs used are either 360&deg; or 180&deg;.</p>
+        </div>
+      </div>
+    </div>
+    <br>
+    <div class="card">
+      <div class="card-header">
+        <a class="card-link" data-toggle="collapse" href="#collapsePetals">
+          Petals
+        </a>
+      </div>
+      <div id="collapsePetals" class="collapse">
+        <div class="card-body">
+          <p>The arc block we were using in Circles 2, can be used to draw curves of any type.</p>
+          <p>This allows us to form a petal shape using this basic program:</p>
+          <img width="40%" src="./Images/petalCode.jpg" alt="The program for drawing a simple petal. This involves a repeat twice block containing an arc command with and 90&deg; angle and 100 unit radius and a turn right command set to 90&deg;">
+          <p>You can change either of the arc values to adjust the curve and size of the petal. However, whenever you change the angle you will also need to change the turn right command value. The turn right value is calculated using 180 &minus; the arc angle</p>
+          <p>So, if you change the arc angle to 45&deg;, the turn right value change to 180 &minus; 45 = 135&deg;.</p>
+          <h3>Challenges for Petals:</h3>
+          <p class="question">Try drawing a petal shape with an arch angle of 67&deg;.</p>
+          <p class="question">Create the below pattern with a petal shape of your choosing:</p>
+          <img width="20%" src="./Images/petalFlower1.jpg" alt="six petals evenly arranged in a rotation from the starting point for each one.">
+          <p class="question">Practise layering petals as demonstrated here:</p>
+          <img width="20%" src="./Images/petalFlower2.jpg" alt="a rotational arrangement of five of one style of petal overlaid onto the same pattern made up of eleven petals of a different size">
+          <h4>Extension Challenges for Petals</h4>
+          <p class="question">Using the 'store in' block, create a variable for the arc angle of your petal that will allow you to change this value and have the right turn angle correctly adjusted at the same time.</p>
+          <p class="question">Can you make the petal shapes used vary randomly? For this you will need to consider the value ranges for the arc angle and the radius.</p>
+          <p class="question">Try and see if you can create a flower generator that produces a random flower everytime.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="flowerChallenge">
+    <h2>Producing a flower</h2>
+    <p>We hope you have taken the opportunity in the above sections to explore the software to a point where you can combine all your knowledge to produce a variety of flowers.</p>
+    <p>Now it is your turn to experiment with what flowers you can produce and the method you prefer</p>
+    <p>Consider adding extra finishing touches such as stems, leaves or even putting multiple flowers in a bouquet.</p>
+    <p>We would really like to see your finished designs and share them here to help inspire others. Please send your Turtle Blocks file to <a href="mailto:nar25@aber.ac.uk">nar25@aber.ac.uk</a></p>
+  </div>
+  <div>
+    <br>
+    <p><center><button onclick="goBackCS()">Home</button></center></p>
+  </div>
+  <!--<div class="card">
+    <div class="card-header">
+      <a class="card-link" data-toggle="collapse" href="#collapseOne">
+        Heading
+      </a>
+    </div>
+    <div id="collapseOne" class="collapse">
+      <div class="card-body">
+      Body
+      </div>
+    </div>
+  </div>-->
+  <div id="snowfall" class="snowfall">
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+  </div>
+</body>
+</html>

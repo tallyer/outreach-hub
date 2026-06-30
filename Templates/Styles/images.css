@@ -1,0 +1,8 @@
+.workshopLeftImage {
+  float:left;
+}
+.workshopRightImage {
+  float: right;
+  margin-left: 2rem;
+  margin-right: 2rem;
+}

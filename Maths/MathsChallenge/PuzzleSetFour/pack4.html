@@ -1,0 +1,367 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Maths Challenge 4</title>
+  <link rel="stylesheet" href="./pack4Style.css">
+  <link rel="stylesheet" href="../../../Templates/Styles/generic.css">
+  <script src="../../../Templates/Scripts/generic.js"></script>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>
+  <script src="./pack4Java.js"></script>
+</heading>
+<body onload="activateJS('maths', 'done')">
+  <div id="aberLogoHeader"></div>
+  <div class="lang">
+    <p><a class="langTab" href="./pack4Cy.html">Cymraeg</a></p>
+  </div>
+  <div id="banner"></div>
+  <div class="header">
+    <h1>Maths Challenge 4</h1>
+  </div>
+  <br>
+  <div class="card">
+    <div class="card-header">
+      <a class="card-link" data-toggle="collapse" href="#collapseOne">
+        <h2>1: Planetary Racing <a class="descript">Speed</a></h2>
+        </a>
+      </div>
+      <div id="collapseOne" class="collapse">
+        <div class="card-body">
+          <p>
+            The Earth is 93 million miles from the sun.
+            <br>
+            This distance is called an <a class="workshopTerminology">Astronomical Unit</a> (AU).
+            <br>
+            Below is a table of the planets in our solar system, their distance from the sun and the length of their years in Earth time.
+          </p>
+          <table>
+            <tr>
+              <th>Planet</th>
+              <th>Distance from the Sun (AU)</th>
+              <th>Year length in Earth time</th>
+            </tr>
+            <tr>
+              <td>Mercury</td>
+              <td>0.39</td>
+              <td>88 days</td>
+            </tr>
+            <tr>
+              <td>Venus</td>
+              <td>0.723</td>
+              <td>225 days</td>
+            </tr>
+            <tr>
+              <td>Earth</td>
+              <td>1</td>
+              <td>365 days</td>
+            </tr>
+            <tr>
+              <td>Mars</td>
+              <td>1.524</td>
+              <td>687 days</td>
+            </tr>
+            <tr>
+              <td>Jupiter</td>
+              <td>5.203</td>
+              <td>11.86 years</td>
+            </tr>
+            <tr>
+              <td>Saturn</td>
+              <td>9.539</td>
+              <td>29.5 years</td>
+            </tr>
+            <tr>
+              <td>Uranus</td>
+              <td>19.18</td>
+              <td>84 years</td>
+            </tr>
+            <tr>
+              <td>Neptune</td>
+              <td>30.06</td>
+              <td>165 years</td>
+            </tr>
+          </table>
+          <p>
+            Using this information, whilst assuming all orbits are circular, which planet is moving the fastest and which is the slowest?
+          </p>
+          <p><button onclick="showHint1()">Hints:</button></p>
+          <p id="hint1">speed = distance &divide; time.
+            <br>
+            orbit/distance = circumference = 2&pi;r (where r = distance from the sun)
+          </p>
+          <p> <button onclick="showAnswer1()">Answer:</button> </p>
+          <div id="answer1">
+          <!--enter answer here-->
+          Using &pi; = 3.14 and year = 365 days
+          <br>
+          speed (in AU per day) = circumference &divide; time in days
+          <br>
+          <strong>Mercury is the fastest planet travelling at 0.28AU a day.</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-header">
+      <a class="collapsed card-link" data-toggle="collapse" href="#collapseTwo">
+        <h2>2: Number Crossword <a class="descript">Basic Operations</a></h2>
+      </a>
+    </div>
+    <div id="collapseTwo" class="collapse">
+      <div class="card-body">
+        <center><p>To make this more challenging, do <strong><em>not</em></strong> use a calculator.</p>
+          <br>
+          <br>
+          <center>
+            <img src="./Images/mathsCrossword.jpg" alt="Crossword grid">
+            <br>
+            <a class="accessLink" href="../Accessibility/PP4_2Puzzle.xlsx">Excel version of the crossword grid for screen readers</a>
+          </center>
+        </div>
+        <div class="workshopFont">
+          <br>
+          <br>
+          <center><table>
+            <tr>
+              <th class="xWordClues">ACROSS</th>
+              <th class="xWordClues">DOWN</th>
+            </tr>
+            <tr>
+              <td class="xWordClues">1. 1790 + 2686</td>
+              <td class="xWordClues">1. 40433 x 1</td>
+            </tr>
+            <tr>
+              <td class="xWordClues">4. 8880 &divide; 10</td>
+              <td class="xWordClues">2. 94 - 29</td>
+            </tr>
+            <tr>
+              <td class="xWordClues">6. 318 x 161</td>
+              <td class="xWordClues">3. 14 - 3</td>
+            </tr>
+            <tr>
+              <td class="xWordClues">9. 480 &divide; 10</td>
+              <td class="xWordClues">4. 359 x 247</td>
+            </tr>
+            <tr>
+              <td class="xWordClues">11. 1122 &divide; 17</td>
+              <td class="xWordClues">5. 94 x 86</td>
+            </tr>
+            <tr>
+              <td class="xWordClues">12. 415 &divide; 5</td>
+              <td class="xWordClues">7. 16 - 4</td>
+            </tr>
+            <tr>
+              <td class="xWordClues">14. 70 x 43</td>
+              <td class="xWordClues">8. 3564 + 6061</td>
+            </tr>
+            <tr>
+              <td class="xWordClues">16. 727 x 1</td>
+              <td class="xWordClues">10. 32 + 48</td>
+            </tr>
+            <tr>
+              <td class="xWordClues">17. 280 &divide; 7</td>
+              <td class="xWordClues">13. 2464 &divide; 8</td>
+            </tr>
+            <tr>
+              <td class="xWordClues">18. 936 - 283</td>
+              <td class="xWordClues">15. 390 + 704</td>
+            </tr>
+            <tr>
+              <td class="xWordClues">19. 36 + 63</td>
+              <td class="xWordClues">16. 1087 - 319</td>
+            </tr>
+            <tr>
+              <td class="xWordClues">21. 6 +12</td>
+              <td class="xWordClues">20. 83 x 11</td>
+            </tr>
+            <tr>
+              <td class="xWordClues">23. 5741 x 1</td>
+              <td class="xWordClues">21. 281 - 82</td>
+            </tr>
+            <tr>
+              <td class="xWordClues">24. 3598 -999</td>
+              <td class="xWordClues">22. 356 + 535</td>
+            </tr>
+            <tr>
+              <td class="xWordClues">25. 5360 - 1576</td>
+              <td class="xWordClues">23. 57780 &divide; 10</td>
+            </tr>
+            <tr>
+              <td class="xWordClues">27. 7304 &divide; 8</td>
+              <td class="xWordClues">24. 344 - 104</td>
+            </tr>
+            <tr>
+              <td class="xWordClues">28. 1584 &divide; 22</td>
+              <td class="xWordClues">26. 820 &divide; 10</td>
+            </tr>
+            <tr>
+              <td class="xWordClues">30. 19 x 11</td>
+              <td class="xWordClues">29. 71 + 135</td>
+            </tr>
+            <tr>
+              <td class="xWordClues">32. 11264 - 3218</td>
+              <td class="xWordClues">31. 1683 &divide; 17</td>
+            </tr>
+            <tr>
+              <td class="xWordClues">34. 3378 + 5744</td>
+              <td class="xWordClues">33. 23 x 3</td>
+            </tr>
+            <tr>
+              <td class="xWordClues">36. 3533 + 6361</td>
+              <td class="xWordClues">35. 29 x 1</td>
+            </tr>
+          </table>
+          <p><a class="pageLink" href="../../../ResourceLibrary/Maths/PuzzlePacks/PP4-xWord.pdf">Pdf Version Available</a></p></center>
+          <p> <button onclick="showHint2()">Hints:</button> </p>
+          <p id="hint2"><img src="./Images/mathsXwordHint.jpg" width="25%" alt="6 across is 51198 and 25 across is 3784"></p>
+          <p> <button onclick="showAnswer2()">Answer:</button> </p>
+          <div id="answer2">
+            <!--enter answer here-->
+            <img src="./Images/mathsXwordAnswer.jpg" width="25%">
+            <br>
+            <a class="accessLink" href="../Accessibility/PP4_2Answer.xlsx">Excel version of the completed crossword for screen readers</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <a class="collapsed card-link" data-toggle="collapse" href="#collapseThree">
+          <h2>3: Fractions of Fractions<a class="descript">Fractions</a></h2>
+        </a>
+      </div>
+      <div id="collapseThree" class="collapse">
+        <div class="card-body">
+          <p>What is the value of one-half of two-thirds of three-quarters of four-fifths of five-sixths of six-sevenths of seven-eighths of eight-ninths of nine-tenths of one thousand?</p>
+          <p> <button onclick="showHint3()">Hints:</button> </p>
+          <p id="hint3">The trick is to work backwards through this problem, so start with <sup>9</sup>/<sub>10</sub> of 1000. </p>
+          <p> <button onclick="showAnswer3()">Answer:</button> </p>
+          <div id="answer3">
+            <!--enter answer here-->
+            nine-tenths of 1000 = 900
+            <br>
+            eight-ninths of 900 = 800
+            <br>
+            seven-eighths of 800 = 700
+            <br>
+            six-sevenths of 700 = 600
+            <br>
+            five-sixths of 600 = 500
+            <br>
+            four-fifths of 500 = 400
+            <br>
+            three-quarters of 400 = 300
+            <br>
+            two-thirds of 300 = 200
+            <br>
+            one-half of 200 = 1000
+            <br>
+            <strong>The answer is 100</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <a class="card-link" data-toggle="collapse" href="#collapseFour">
+          <h2>4: Magic Square<a class="descript">Addition</a> </h2>
+        </a>
+      </div>
+      <div id="collapseFour" class="collapse">
+        <div class="card-body">
+          <center><p>
+            You need to fill in the empty spaces with integers between 0 and 9.
+            <br>
+            The numbers in each row add up to the totals on the right.
+            <br>
+            The numbers in each column add up to the totals along the bottom.
+            <br>
+            The diagonal lines also add up to the totals on the right-hand corners.
+          </p>
+          <br>
+          <img src="./Images/magicSquare.png" alt="A magic square number grid" width="30%">
+          <p>
+            <a class="accessLink" href="../Accessibility/magicSquare.xlsx">Excel version of the 'Magic Square' grid</a></p></center>
+            <p> <button onclick="showHint4()">Hints:</button> </p>
+            <p id="hint4">Start with the rows and columns that already have four numbers.
+              <br>
+              This means the bottom row reads 2, 7, 8, 0, 2 which when added together makes 19.
+              <br>
+              So, to work out the missing number in the first column (on the left) you need to calculate 18 - (5 + 9 + 2 + 2)</p>
+              <p> <button onclick="showAnswer4()">Answer:</button> </p>
+              <div id="answer4">
+                <!--enter answer here-->
+                <img src="./Images/magicSquareAnswer.png" alt="Solution to puzzle">
+                <br>
+                <a class="accessLink" href="../Accessibility/magicSquareAnswer.xlsx">Excel version of the completed 'Magic Square'</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header">
+            <a class="card-link" data-toggle="collapse" href="#collapseFive">
+              <h2>5: Factorisation<a class="descript">Higher GCSE/A-Level</a></h2>
+            </a>
+          </div>
+          <div id="collapseFive" class="collapse">
+            <div class="card-body">
+              <p>Find the values of <strong><em>x</em></strong> for each of the below</p>
+              <ol type="a">
+                <li>8<strong><em>x</em></strong><sup>2</sup> - <strong><em>x</em></strong> = 0</li>
+                <br>
+                <li>9<strong><em>x</em></strong><sup>2</sup> - 49 = 0</li>
+                <br>
+                <li><strong><em>x</em></strong><sup>2</sup> - 9<strong><em>x</em></strong> + 20 = 0</li>
+                <br>
+                <li><strong><em>x</em></strong><sup>2</sup> + 4<strong><em>x</em></strong> - 12 = 0</li>
+                <br>
+                <li>8<strong><em>x</em></strong><sup>2</sup> + 15 = 22<strong><em>x</em></strong></li>
+                <br>
+                <li>20<strong><em>x</em></strong><sup>2</sup> = 9 + 31<strong><em>x</em></strong></li>
+              </ol>
+              <p> <button onclick="showHint5()">Hints:</button> </p>
+              <div id="hint5">Work-through Examples:
+                <br>
+                <p>Find the values of <strong><em>x</em></strong> when  3<strong><em>x</em></strong><sup>2</sup> - 2<strong><em>x</em></strong> = 0</p>
+                <p>Step 1: Factorise</p>
+                <p><strong><em>x</em></strong>(3<strong><em>x</em></strong> - 2) = 0</p>
+                <p>Step 2: Solve
+                  <p><strong><em>x</em></strong> = 0 or <strong><em>x</em></strong> = <sup>2</sup>/<sub>3</sub></p>
+                  <p><strong>Note:</strong> This method only works for the format a<strong><em>x</em></strong><sup>2</sup> + b<strong><em>x</em></strong> = 0. Otherwise, see below.</p>
+                  <br>
+                  <p>Find the values of <strong><em>x</em></strong> when 6<strong><em>x</em></strong><sup>2</sup> - 5<strong><em>x</em></strong> - 4 = 0</p>
+                  <p>Step 1: Factorise</p>
+                  <p>(2<strong><em>x</em></strong> + 1)(3<strong><em>x</em></strong> - 4)</p>
+                  <p>Step 2: Solve</p>
+                  <p>Either 2<strong><em>x</em></strong> + 1 = 0 or 3<strong><em>x</em></strong> - 4 = 0</p>
+                  <p>So, <strong><em>x</em></strong> = -<sup>1</sup>/<sub>2</sub> or <strong><em>x</em></strong> = <sup>4</sup>/<sub>3</sub> </p>
+                  <br>
+                  <p><strong>Note:</strong> If this didn't help, please visit the <a class="pageLink" href="https://www.mathsisfun.com/algebra/factoring-quadratics.html">Maths is Fun website</a> for a more in-depth tutorial.</p>
+                </div>
+                  <p> <button onclick="showAnswer5()">Answer:</button> </p>
+                  <div id="answer5">
+                    <!--enter answer here-->
+                    <ol type="a">
+                      <li>0 or <sup>1</sup>/<sub>8</sub></li>
+                      <br>
+                      <li><sup>7</sup>/<sub>3</sub> or <sup>-7</sup>/<sub>3</sub></li>
+                      <br>
+                      <li>4 or 5</li>
+                      <br>
+                      <li>2 or -6</li>
+                      <br>
+                      <li><sup>5</sup>/<sub>4</sub> or <sup>3</sup>/<sub>2</sub></li>
+                      <br>
+                      <li><sup>9</sup>/<sub>5</sub> or <sup>-1</sup>/<sub>4</sub></li>
+                    </ol>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="homePageButton"></div>
+        </body>
+        </html>

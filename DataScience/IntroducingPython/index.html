@@ -1,0 +1,1217 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Introducing Python</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
+
+  <link rel="stylesheet" href="../../../Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../../Templates/Styles/tables.css">
+  <script src="https://outreach-hub.aber.ac.uk/Templates/Scripts/genericV2.js"></script>
+  
+</heading>
+<body onload="activateJS('dataSci', 'underDev', 'guide')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div id="mainBody"></div>
+
+  <div id="cymraeg" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" href="./index.html?cy=0">English</a></p>
+    </div>
+    <h1>Cyflwyno Python ar gyfer Gwyddor Data</h1>
+    <div id="selectedContent"></div>
+    <div id="intro" style="display: none;">
+      <p>Y gweithgaredd hwn yw’r cam cyntaf wrth ddefnyddio Python i archwilio data.</p>
+      <p>Byddwn yn gweithio drwy bopeth gyda’n gilydd: cyflwyno taenlen i’ch rhaglen, deall sut mae’r data yn cael ei storio ac ysgrifennu cod syml i gael gafael ar y wybodaeth sydd o ddiddordeb i chi. Mae pob enghraifft yn datblygu’n raddol o’r un flaenorol, gan eich helpu i feithrin eich hyder gam wrth gam.</p>
+      <p>Drwy weithio drwy’r gweithgaredd hwn, byddwch yn dysgu:</p>
+      <ul>
+        <li>Sut i gyflwyno taenlen i Python er mwyn ei harchwilio yn eich rhaglen.</li>
+        <li>Deall sut mae Python yn storio pob rhes o ddata a sut i weithio â’r data.</li>
+        <li>Ysgrifennu pytiau o god sy’n eich helpu i archwilio a dadansoddi eich set ddata.</li>
+        <li>Meithrin hyder gyda syniadau craidd Python fel newidynnau, dolennau a datganiadau ‘os’.</li>
+      </ul>
+      <p>Cliciwch ar y botwm ‘Nesaf’ i gychwyn.</p>
+      <p class="lineBreak"></p>
+      <div class="navBar">
+        <div></div>
+        <div><button class="largeRevealButton" onclick="navTo('div1')">Nesaf &nbsp;&nbsp;&nbsp;&nbsp;&rArr;</button></div>
+      </div>
+    </div>
+    <div id="div1" style="display: none;">
+      <h2>Gweithgaredd: Archebion Pecynnau STEM</h2>
+      <p>Mae Tîm Allgymorth STEM Cymru wedi bod yn rhedeg rhaglen newydd lle mae ysgolion yn gallu archebu pecynnau dosbarth ymarferol i gefnogi gwersi gwyddoniaeth a thechnoleg. Mae pob pecyn yn canolbwyntio ar faes gwahanol o ddysgu STEM – Electroneg, Roboteg a Gwyddoniaeth Gyffredinol.</p>
+      <p>Dros yr wythnosau diwethaf, mae ysgolion wedi bod yn cyflwyno archebion, naill ai ar-lein neu wyneb yn wyneb mewn digwyddiadau cymunedol. Nawr, mae angen help ar y tîm i drefnu a dadansoddi’r wybodaeth hon er mwyn deall y galw, trefnu lefelau stoc a pharatoi danfoniadau yn y dyfodol.</p>
+      <h3>Y Data</h3>
+      <p>Rydych chi wedi derbyn sampl fach o archebion diweddar.</p>
+      <p>Mae pob rhes yn y tabl isod yn cynrychioli un archeb o un ysgol, sy’n dangos:</p>
+      <ul>
+        <li>y <strong>Rhif Archeb</strong></li>
+        <li>y <strong>Sianel</strong> a ddefnyddiwyd i archebu (naill ai ar-lein neu wyneb yn wyneb)</li>
+        <li>nifer y <strong>Pecynnau Electroneg</strong> a archebwyd</li>
+        <li>nifer y <strong>Pecynnau Roboteg</strong> a archebwyd</li>
+        <li>nifer y <strong>Pecynnau Gwyddoniaeth</strong> a archebwyd</li>
+      </ul>
+      <br>
+      <center>
+        <table class="resultsTable" width="75%">
+          <tr>
+            <th>RhifArcheb</th>
+            <th>Sianel</th>
+            <th>PecynnauElectroneg</th>
+            <th>PecynnauRoboteg</th>
+            <th>PecynnauGwyddoniaeth</th>
+          </tr>
+          <tr>
+            <td>201</td>
+            <td>ArLein</td>
+            <td>42</td>
+            <td>15</td>
+            <td>63</td>
+          </tr>
+          <tr>
+            <td>202</td>
+            <td>WynebYnWyneb</td>
+            <td>58</td>
+            <td>22</td>
+            <td>41</td>
+          </tr>
+          <tr>
+            <td>203</td>
+            <td>ArLein</td>
+            <td>37</td>
+            <td>18</td>
+            <td>55</td>
+          </tr>
+          <tr>
+            <td>204</td>
+            <td>WynebYnWyneb</td>
+            <td>12</td>
+            <td>47</td>
+            <td>72</td>
+          </tr>
+          <tr>
+            <td>205</td>
+            <td>ArLein</td>
+            <td>29</td>
+            <td>33</td>
+            <td>88</td>
+          </tr>
+          <tr>
+            <td>206</td>
+            <td>WynebYnWyneb</td>
+            <td>64</td>
+            <td>11</td>
+            <td>49</td>
+          </tr>
+          <tr>
+            <td>207</td>
+            <td>ArLein</td>
+            <td>23</td>
+            <td>9</td>
+            <td>70</td>
+          </tr>
+          <tr>
+            <td>208</td>
+            <td>ArLein</td>
+            <td>51</td>
+            <td>27</td>
+            <td>46</td>
+          </tr>
+          <tr>
+            <td>209</td>
+            <td>WynebYnWyneb</td>
+            <td>34</td>
+            <td>14</td>
+            <td>39</td>
+          </tr>
+          <tr>
+            <td>210</td>
+            <td>WynebYnWyneb</td>
+            <td>19</td>
+            <td>31</td>
+            <td>77</td>
+          </tr>
+        </table>
+      </center>
+      <p><strong>Sylwer:</strong> Gan ein bod yn bwriadu defnyddio’r set ddata hon o fewn rhaglen Python, mae’r holl fylchau wedi cael eu dileu. Fel dewis amgen, gallech ddefnyddio tanlinellu yn lle unrhyw fwlch, er enghraifft ‘Wyneb_yn_wyneb’/‘In_Person’.</p>
+      <h3>Ymarfer</h3>
+      <p>1. Copïwch y tabl uchod i daenlen.</p>
+      <p>2. Pa archeb sy’n cynnwys y nifer uchaf o Becynnau Roboteg?</p>
+      <p>3. Faint o Becynnau Gwyddoniaeth a archebwyd i gyd?</p>
+      <p>4. Faint o archebion a drefnwyd ar-lein o’i gymharu â wyneb yn wyneb?</p>
+      <!--ANSWERS REQUIRED-->
+      <p class="lineBreak"></p>
+      <div class="navBar">
+        <div><button class="largeRevealButton" onclick="navTo('intro')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Ar &ocirc;l</button></div>
+        <div><button class="largeRevealButton" onclick="navTo('div2')">Nesaf &nbsp;&nbsp;&nbsp;&nbsp;&rArr;</button></div>
+      </div>
+    </div>
+    <div id="div2" style="display: none;"> 
+      <h2>Gweithgaredd: Archebion Pecynnau STEM</h2>
+      <p>Nid yw rhaglen Python yn gallu cyrchu data yn ein taenlen gyfredol. Mae angen i ni felly newid y fformat i rywbeth o’r enw ffeil .csv – fformat y mae Python yn gallu ei ddarllen.</p>
+      <h3>Beth yw ffeil CSV?</h3>
+      <p>Ffeil gwerthoedd wedi’u gwahanu ag atalnod yw ffeil CSV. </p>
+      <p>Yn hytrach na storio data gyda lliwiau, ffiniau, fformiwlâu neu fformat (fel y mae Excel yn ei wneud), mae ffeil CSV yn storio testun crai y tabl yn unig:</p>
+      <ul>
+        <li>Mae pob <strong>rhes</strong> o’r tabl yn cael ei hysgrifennu ar linell newydd</li>
+        <li>Mae atalnod yn gwahanu pob <strong>cell</strong> yn y rhes</li>
+      </ul>
+      <p>A dyna ni. Dim nodweddion cudd. Dim nodweddion arddull. Dim ond testun plaen.</p>
+      <p>Oherwydd ei fod mor syml, mae bron pob iaith raglennu – gan gynnwys Python – yn ei chael hi’n hawdd i ddarllen ffeiliau CSV.</p>
+      <p>Mae hefyd yn lleihau maint y ffeil yn sylweddol o’i gymharu â maint taenlen.</p>
+      <h3>Trosi i CSV</h3>
+      <p>Yn ôl â ni at ein taenlen, a gwneud yn siŵr ein bod ni wedi dileu unrhyw ychwanegiadau (fel swyddogaethau, cyfrifiadau neu gyfansymiau), ac yna dewis yr opsiwn Cadw copi/Save as o’r ddewislen ffeiliau.</p>
+      <p>Mae angen creu ffolder ar gyfer ffeiliau’r gweithgaredd hwn mewn man cofiadwy.</p>
+      <p>Yn y gwymplen, dewiswch Cadw copi/Save as type: <strong>CSV(comma delimited)</strong></p>
+      <p>Rhowch enw i’ch ffeil (heb fylchau), fel stem_orders.csv</p>
+      <p>Cliciwch i arbed y ffeil.</p>
+      <p>Os ydych chi’n cael neges yn rhybuddio am golli nodweddion, mae hyn yn normal (dim ond testun plaen y mae ffeiliau CSV yn ei storio), a dewis Ie/Yes i barhau.</p>
+      <h3>Edrych ar ffeil CSV</h3>
+      <p>Os ydych chi’n chwilfrydig ynghylch sut mae’r data mewn ffeil CSV yn wahanol i’r data mewn taenlen, gallwch agor eich ffeil gan ddefnyddio Notepad.</p>
+      <p class="lineBreak"></p>
+      <div class="navBar">
+        <div><button class="largeRevealButton" onclick="navTo('div1')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Ar &ocirc;l</button></div>
+        <div><button class="largeRevealButton" onclick="navTo('div3')">Nesaf &nbsp;&nbsp;&nbsp;&nbsp;&rArr;</button></div>
+      </div>
+    </div>
+    <div id="div3" style="display: none">
+      <h2>Gweithgaredd: Archebion Pecynnau STEM</h2>
+      <p>Rydyn ni nawr yn mynd i edrych ar osod rhaglen Python i ddefnyddio ein ffeil CSV ond yn gyntaf, rydyn ni am drafod opsiynau meddalwedd ar gyfer ysgrifennu rhaglen Python.</p>
+      <p>Os oes gennych chi feddalwedd golygu eisoes, mae croeso i chi sgrolio i lawr i waelod yr adran hon i glicio ar y botwm ‘Nesaf’.</p>
+      <h3>Opsiynau Meddalwedd</h3>
+      <p>Mae nifer fawr o ddulliau golygu Python ar gael.</p>
+      <p>Gwnewch yn siŵr bod gennych chi ganiatâd i wneud hynny cyn gosod meddalwedd newydd. Mae yna opsiynau mewn porwyr hefyd lle nad oes angen caniatâd gweinyddol.</p>
+      <p>Dyma ein hargymhellion ni:</p>
+      <ol>
+        <li>
+          <strong>Thonny</strong>
+          <p>Golygydd glân a syml sy’n berffaith ar gyfer dechreuwyr llwyr.</p>
+          <p>Mae angen ei osod o <a href="https://thonny.org/" target="_blank" class="brandedLink">thonny.org</a>.</p>
+        </li>
+        <li>
+          <strong>VS Code</strong>
+          <p>Amgylchedd codio mwy modern a hyblyg sy’n aml wedi’i osod yn barod ar systemau Microsoft.</p>
+          <p>Mae ganddo ddewis da o offer ac ychwanegiadau ar gyfer dechreuwyr ac arbenigwyr (ysgrifennwyd y wefan hon yn ei chyfanrwydd gan ddefnyddio’r golygydd VS Code).</p>
+          <p>Mae modd ei lawrlwytho a’i osod o <a href="https://code.visualstudio.com/download" target="_blank" class="brandedLink">Visual Studio</a>. Sylwch y bydd angen i chi osod yr estyniad Python hefyd.</p>
+          <p>Mae fersiwn mewn porwr ar gael ar <a href="https://vscode.dev/" target="_blank" class="brandedLink">vscode.dev</a> os nad ydych chi’n gallu ei osod.</p>
+        </li>
+        <li>
+          <strong>Spyder</strong>
+          <p>Dewis gwyddonwyr data sydd â phrofiad blaenorol o godio a Python.</p>
+          <p>Mae angen ei osod o <a href="https://www.spyder-ide.org/" target="_blank" class="brandedLink">spyder-ide.org</a>.</p>
+        </li>
+        <li>
+          <strong>Jupyter Notebook</strong>
+          <p>Dewis amgen i Spyder ar gyfer gwyddonwyr data gyda phrofiad blaenorol o Python.</p>
+          <p>Mae modd ei lawrlwytho a’i osod o <a href="https://jupyter.org/" target="_blank" class="brandedLink">jupyter.org</a> neu ddefnyddio fersiwn mewn porwr (fersiwn brawf) o’r un ddolen.</p>
+          <p>Mae hefyd yn bosib ei ddefnyddio ar-lein fel rhan o Google Collaboration heb ei osod.</p>
+        </li>
+      </ol>
+      <p>Dewiswch yr un sy’n gweddu orau i’ch anghenion a’ch hawliau gosod chi.</p>
+      <p class="lineBreak"></p>
+      <div class="navBar">
+        <div><button class="largeRevealButton" onclick="navTo('div2')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Ar &ocirc;l</button></div>
+        <div><button class="largeRevealButton" onclick="navTo('div4')">Nesaf &nbsp;&nbsp;&nbsp;&nbsp;&rArr;</button></div>
+      </div>
+    </div>
+    <div id="div4" style="display: none;">
+      <h2>Gweithgaredd: Archebion Pecynnau STEM</h2>
+      <p>Nawr eich bod chi wedi dewis golygydd Python, mae’n amser i ni edrych ar sut i fewnforio data o ffeil CSV i’ch rhaglen.</p>
+      <h3>Cychwyn rhaglen Python ar gyfer data</h3>
+      <p>Y peth cyntaf i’w wneud yw creu ffeil Python newydd a’i harbed yn yr un ffolder â’ch ffeil CSV.</p>
+      <p>Byddwn yn creu’r rhaglen fesul cam, gan esbonio beth mae pob rhan yn ei wneud a sut i brofi bod popeth yn gweithio.</p>
+      <p>I gyrraedd y rhaglen lawn heb esboniad, sgroliwch i lawr i Gam 5.</p>
+      <p><strong>Cam 1: Mewnforio adnoddau/llyfrgelloedd</strong></p>
+      <p>Mae rhaglenni Python yn aml yn defnyddio adnoddau ychwanegol, o’r enw llyfrgelloedd, i’w helpu i wneud tasgau penodol.</p>
+      <p>Yn yr achos hwn, mae angen i ni fewnforio (defnyddio) llyfrgell o’r enw ‘csv’ er mwyn i ni gyrchu’r cod i drin ein ffeil CSV.</p>
+      <div class="codingBox">
+        <pre>
+          <code>
+  <a class="grayFont">1</a> <a class="purpleFont"><strong>import</strong></a> csv
+          </code>
+        </pre>
+      </div>
+      <strong>Cam 2: Ychwanegu newidyn</strong>
+      <p>Y cam nesaf yw creu newidyn (lle penodol i storio’r data). Byddwn yn enwi’r newidyn hwn yn ‘stem_orders’ ac yn dweud wrth y rhaglen y bydd y newidyn hwn yn rhestr sy’n defnyddio cromfachau sgwâr gwag.</p>
+      <div class="codingBox">
+        <pre>
+          <code>
+  <a class="grayFont">1</a> <a class="purpleFont"><strong>import</strong></a> csv
+  <a class="grayFont">2</a>
+  <a class="grayFont">3</a> stem_orders = []
+          </code>
+        </pre>
+      </div>
+      <strong>Cam 3: Cyrchu ein ffeil CSV</strong>
+      <p>Nawr, rydyn ni’n barod i ddweud wrth ein rhaglen am y ffeil CSV sydd angen ei defnyddio ar gyfer hyn.</p>
+      <p>Cyn mewnbynnu’r darn nesaf hwn o god, bydd angen i chi wneud yn siŵr bod eich ffeil Python wedi’i harbed yn yr un ffolder â’r ffeil CSV rydych chi eisoes wedi’i chreu.</p>
+      <p>Bydd angen i chi hefyd wybod yr union enw a roddwyd i’ch ffeil CSV. Ar gyfer yr enghreifftiau hyn, enw’r ffeil oedd ‘Stem_Orders.csv’.</p>
+      <p>Mae’r cod isod yn ychwanegu tair llinell newydd.
+        <ul>
+          <li>Mae’r llinell gyntaf yn agor y ffeil CSV a’i storio mewn newidyn o’r enw ‘file’.</li>
+          <li>Mae’r ail linell yn creu gwrthrych ‘darllenydd’ sy’n gadael i Python ddarllen y ffeil CSV un rhes ar y tro.</li>
+          <li>Mae’r drydedd linell yn hepgor rhes gyntaf y ffeil – penawdau’r golofn – oherwydd dydyn ni ddim eisiau eu trin nhw fel data.</li>
+        </ul> 
+      </p>
+      <div class="codingBox">
+        <pre>
+          <code>
+  <a class="grayFont">1</a> <a class="purpleFont"><strong>import</strong></a> csv
+  <a class="grayFont">2</a>
+  <a class="grayFont">3</a> stem_orders = []
+  <a class="grayFont">4</a>
+  <a class="grayFont">5</a> <a class="purpleFont"><strong>with</strong> open</a>("Stem_Orders.csv", newline="") <a class="purpleFont"><strong>as</strong></a> file:
+  <a class="grayFont">6</a>     reader = csv.reader(file)
+  <a class="grayFont">7</a>     <a class="purpleFont">next</a>(reader) 
+          </code>
+        </pre>
+      </div>
+      <p><strong>Cilosodiadau:</strong> Mae llinellau 6 a 7 wedi’u cilosod oherwydd eu bod yn perthyn i’r bloc ‘with’ sydd uwch eu pennau. Yn Python, mae cilosod yn dangos pa gyfarwyddiadau sydd wedi’u grwpio gyda’i gilydd.</p>
+      <p>Y rheol bwysicaf yw defnyddio bylchau yn unig <strong>neu</strong> dabiau yn unig, ond byth cymysgedd o’r ddau.</p>
+      <strong>Cam 4: Creu’r rhestr</strong>
+      <p>Nawr bod ein rhaglen wedi agor y ffeil CSV, mae angen iddo ddarllen pob rhes, deall beth mae pob gwerth yn ei gynrychioli, ac ychwanegu’r gwerthoedd hynny at ein rhestr ‘stem_orders’.</p>     
+      <p>Byddwn hefyd yn rhoi enw newidyn clir i bob gwerth, fel bod ein rhaglen yn haws i’w darllen a’i deall yn nes ymlaen.</p>
+      <!--Explanation of naming list items and how numbering starts at 0-->
+      <div class="codingBox">
+        <pre>
+          <code>
+  <a class="grayFont">1</a> <a class="purpleFont"><strong>import</strong></a> csv
+  <a class="grayFont">2</a>
+  <a class="grayFont">3</a> stem_orders = []
+  <a class="grayFont">4</a>
+  <a class="grayFont">5</a> <a class="purpleFont"><strong>with</strong> open</a>("Stem_Orders.csv", newline="") <a class="purpleFont"><strong>as</strong></a> file:
+  <a class="grayFont">6</a>     reader = csv.reader(file)
+  <a class="grayFont">7</a>     <a class="purpleFont">next</a>(reader)
+  <a class="grayFont">8</a>     
+  <a class="grayFont">9</a>     <a class="purpleFont"><strong>for</strong></a> row <a class="purpleFont"><strong>in</strong></a> reader:
+  <a class="grayFont">10</a>         order_id = <a class="purpleFont">int</a>(row[<a class="brownFont">0</a>])
+  <a class="grayFont">11</a>         channel = row[<a class="brownFont">1</a>]
+  <a class="grayFont">12</a>         electronics = <a class="purpleFont">int</a>(row[<a class="brownFont">2</a>])
+  <a class="grayFont">13</a>         robotics = <a class="purpleFont">int</a>(row[<a class="brownFont">3</a>])
+  <a class="grayFont">14</a>         science = <a class="purpleFont">int</a>(row[<a class="brownFont">4</a>])
+  <a class="grayFont">15</a>         stem_orders.append((order_id, channel, electronics, robotics, science))
+          </code>
+        </pre>
+      </div>
+      <p><strong>Dolennau ailadrodd:</strong> Mae llinell 9 yn dechrau dolen ailadrodd. Mae hyn yn dweud wrth Python i fynd drwy’r ffeil CSV un rhes ar y tro. Ar gyfer pob rhes, mae’n adfer y gwerthoedd, yn trosi’r rhai sydd eu hangen fel rhifau, ac yn ychwanegu popeth at ein rhestr. Mae’r ddolen yn ailadrodd nes bod dim rhesi ar ôl.</p>
+      <p><strong>Trefn Rhestr:</strong> Mae Python yn dechrau cyfrif ar 0. Mae hyn yn golygu mai: 
+      <ul>
+        <li>rhes[0] yw’r golofn gyntaf</li>
+        <li>rhes[1] yw’r ail</li>
+        <li>rhes[2] yw’r drydedd</li>
+        <li>ac yn y blaen...</li>
+      </ul></p>
+      <p><strong>Cyfanrif a Llinyn:</strong>Pan fydd Python yn darllen data o ffeil CSV, mae’n trin popeth fel llinyn – testun mewn dyfynodau. Ond mae rhai o’n gwerthoedd yn rhifau sydd angen eu defnyddio ar gyfer cyfrifiadu. I droi llinyn yn rhif cyfan, rydyn ni’n defnyddio int(). Dydyn ni ddim yn trosi’r sianel oherwydd ei fod yn cynnwys geiriau (“Online” neu “In_Person”), nid rhifau.</p>
+      <strong>Cam 5: Profi</strong>
+      <p>Ar hyn o bryd, dydy’r rhaglen yn dangos dim byd pan fyddwn ni’n ei rhedeg. Mae hynny oherwydd bod popeth y mae wedi’i wneud hyd yma yn digwydd yn y cefndir.</p>
+      <p>Mae profi yn rhan bwysig o raglennu. Cyn i ni symud ymlaen, rydyn ni eisiau gwirio bod ein rhaglen wedi agor y ffeil yn gywir ac wedi storio’r data yn ein rhestr.</p>
+      <p>I wirio ein gwaith, rydyn ni’n gallu defnyddio’r gorchymyn ‘print()’. Mae hyn yn dweud wrth Python i arddangos rhywbeth yn y gragen neu’r derfynell – yn yr achos hwn, cynnwys ein rhestr ‘stem_orders’.</p>
+      <div class="codingBox">
+        <pre>
+          <code>
+  <a class="grayFont">1</a> <a class="purpleFont"><strong>import</strong></a> csv
+  <a class="grayFont">2</a>
+  <a class="grayFont">3</a> stem_orders = []
+  <a class="grayFont">4</a>
+  <a class="grayFont">5</a> <a class="purpleFont"><strong>with</strong> open</a>("Stem_Orders.csv", newline="") <a class="purpleFont"><strong>as</strong></a> file:
+  <a class="grayFont">6</a>     reader = csv.reader(file)
+  <a class="grayFont">7</a>     <a class="purpleFont">next</a>(reader)
+  <a class="grayFont">8</a>     
+  <a class="grayFont">9</a>     <a class="purpleFont"><strong>for</strong></a> row <a class="purpleFont"><strong>in</strong></a> reader:
+  <a class="grayFont">10</a>         order_id = <a class="purpleFont">int</a>(row[<a class="brownFont">0</a>])
+  <a class="grayFont">11</a>         channel = row[<a class="brownFont">1</a>]
+  <a class="grayFont">12</a>         electronics = <a class="purpleFont">int</a>(row[<a class="brownFont">2</a>])
+  <a class="grayFont">13</a>         robotics = <a class="purpleFont">int</a>(row[<a class="brownFont">3</a>])
+  <a class="grayFont">14</a>         science = <a class="purpleFont">int</a>(row[<a class="brownFont">4</a>])
+  <a class="grayFont">15</a>         stem_orders.append((order_id, channel, electronics, robotics, science))
+  <a class="grayFont">16</a>
+  <a class="grayFont">17</a> <a class="purpleFont">print</a><a class="blueFont">(</a>stem_orders<a class="blueFont">)</a>
+          </code>
+        </pre>
+      </div>
+      <p>Os ydych chi nawr yn clicio ar y gorchymyn ‘run’ yn eich meddalwedd golygu, dylech weld y data o’r ffeil CSV wedi’i atgynhyrchu yn ffenestr y gragen/ffenestr derfynell eich rhaglen olygu. Dylai edrych fel hyn:</p>
+      <div class="codingBox">
+        <pre>
+          <code>
+  [(201, 'Online', 42, 15, 63), (202, 'InPerson', 58, 22, 41), (203, 'Online', 37, 18, 55), 
+  (204, 'InPerson', 12, 47, 72), (205, 'Online', 29, 33, 88), (206, 'InPerson', 64, 11, 49), 
+  (207, 'Online', 23, 9, 70), (208, 'Online', 51, 27, 46), (209, 'InPerson', 34, 14, 39), 
+  (210, 'InPerson', 19, 31, 77)]
+          </code>
+        </pre>
+      </div>
+      <p>Yn dibynnu ar eich golygydd, bydd yr allbwn yn ymddangos ar un llinell hir neu’n lapio ar draws sawl llinell. Mae’r ddwy ffurf yn normal.</p>
+      <strong>Cam 6: Dadfygio</strong>
+      <p>Anaml iawn y mae rhaglen yn gweithio’n berffaith ar y cynnig cyntaf, yn enwedig pan fydd y rhaglen yn ddieithr i chi.</p>
+      <p>Rydyn ni wedi crynhoi’r gwallau cyffredin a allai atal eich cod rhag gweithio gan ddefnyddio’r negeseuon gwall sy’n cael eu creu gan raglen olygu Thonny.</p>
+      <ul>
+        <li>
+          <strong>FileNotFoundError:</strong> Mae Python yn methu dod o hyd i’ch ffeil CSV.
+          <br>
+          Gwiriwch:
+          <ul>
+            <li>bod eich ffeil CSV a’r ffeil Python yn yr un ffolder.</li>
+            <li>bod enw’r ddwy ffeil yn cyfateb yn union (gan gynnwys priflythrennau).</li>
+            <li>nad oes bylchau yn enw’r ffeil.</li>
+            <li>os ydych chi’n defnyddio VS Code, eich bod chi wedi agor y ffolder, nid dim ond y ffeil.</li>
+          </ul> 
+        </li>
+        <li><strong>NameError:</strong> Mae hyn yn digwydd pan fydd Python yn gweld enw newidyn nad yw’n ei adnabod.
+          <br>
+            Yr achosion arferol yw:
+          <ul>
+            <li>camgymeriad sillafu</li>
+            <li>priflythrennau gwahanol</li>
+            <li>defnyddio newidyn cyn i chi ei greu</li>
+          </ul>
+        </li>
+        <li><strong>IndentationError:</strong> Mae Python yn defnyddio cilosod i ddangos pa linellau sy’n perthyn gyda’i gilydd. 
+          <br>
+          Gwnewch yn siŵr eich bod yn defnyddio <strong>bylchau neu dabiau yn unig</strong>, ond nid cymysgedd o’r ddau.
+        </li>
+        <li><strong>SyntaxError:</strong>Mae Python wedi dod o hyd i rywbeth nad oedd yn ei ddeall.
+          <br>
+          Yr achos mwyaf cyffredin yn y rhaglen hon yw ‘:’ ar goll ar ôl ‘for’ neu ‘with’, ond mae hefyd yn gallu digwydd os oes cromfachau neu atalnodau ar goll.
+        </li>
+      </ul>
+      <p>Mae llawer o raglenni golygu Python yn rhoi gwybodaeth ychwanegol fel rhif llinell, awgrym o gystrawen neu’r newidyn sy’n achosi’r broblem er mwyn eich helpu i ddod o hyd i’r gwall.</p>
+      <p>Mae dadfygio yn rhan arferol o raglennu. Os ydych chi’n dod ar draws gwall, darllenwch y geiriad yn araf – mae’n aml yn dweud wrthych yn union ble i edrych.</p>
+      <p class="lineBreak"></p>
+      <div class="navBar">
+        <div><button class="largeRevealButton" onclick="navTo('div3')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Ar &ocirc;l</button></div>
+        <div><button class="largeRevealButton" onclick="navTo('div5')">Nesaf &nbsp;&nbsp;&nbsp;&nbsp;&rArr;</button></div>
+      </div>
+    </div>
+    <div id="div5" style="display: none;">
+      <h2>Gweithgaredd: Archebion Pecynnau STEM</h2>
+      <p>Nawr bod eich data wedi’i storio mewn rhestr, gallwch ddolennu drwyddo i gyfrifo cyfansymiau neu ateb cwestiynau. Mae pob rhes yn cynnwys gwerthoedd un archeb, a thrwy ddefnyddio’r safle cywir (mynegai) gallwch ddewis pa golofn rydych chi am weithio arni. Bydd Python wedyn yn gwneud y gwaith adio, cyfrif neu gymharu ar eich rhan.</p>
+      <h3>Enghraifft o Adfer Data</h3>
+      <p>Cyn i ni ddechrau, mae angen dileu llinell 17 o’r cod – y cyfarwyddyd profi i argraffu’r set ddata gyfan. Mae’n ddiangen bellach – rydyn ni’n gwybod bod y data yno erbyn hyn.</p>
+      <p><strong>Nodyn atgoffa:</strong> Mae pob pennawd yn ein rhestr ‘stem_orders’ yn edrych fel (rhif archeb, sianel, electroneg, roboteg, gwyddoniaeth), gyda order[0] yn cyfeirio at rhif archeb, order[1] at sianel, order[2] at electroneg, ac yn y blaen...</p>
+      <ol>
+        <li>
+          <p><strong>Cyfanswm y pecynnau electroneg a archebwyd</strong></p>
+          <p>Sut allwn ni ddefnyddio ein rhaglen i ddarganfod cyfanswm y Pecynnau Electroneg a archebwyd?</p>
+          <p>Bydd angen creu newidyn newydd i storio’r cyfanswm hwn. I ddechrau, byddwn yn pennu ei werth i 0..</p>
+          <p>Gallwn wedyn ddefnyddio dolen ailadrodd i fynd drwy bob rhes o ddata yn ein rhestr, gan ychwanegu’r rhif o’r golofn electroneg at ein newidyn newydd, gan gynhyrchu cyfanswm.</p>
+          <p>Yn olaf, mae angen argraffu’r newidyn hwnnw er mwyn i ni ei weld a chael llinyn o eiriau o’i flaen, fel ein bod ni’n gwybod beth sy’n cael ei argraffu yn y gragen/terfynell.</p>
+          <div class="codingBox">
+            <pre>
+              <code>
+  <a class="grayFont">17</a> total_electronics = <a class="brownFont">0</a>
+  <a class="grayFont">18</a>
+  <a class="grayFont">19</a> <a class="purpleFont"><strong>for</strong></a> order <a class="purpleFont"><strong>in</strong></a> stem_orders:
+  <a class="grayFont">20</a>     total_electronics += order[<a class="brownFont">2</a>]
+  <a class="grayFont">21</a>
+  <a class="grayFont">22</a> <a class="purpleFont">print</a>(<a class="greenFont">"Total electronics kits:"</a>, total_electronics)
+              </code>
+            </pre>
+          </div>
+          <p>Ar gyfer yr enghraifft hon, dewiswyd defnyddio’r gair ‘order’ yn hytrach na ‘row’ yn y ddolen ailadrodd, gan fod pob set o ddata o fewn y rhestr ‘stem_orders’ yn cynrychioli archeb. Mae hefyd yn gwahanu’r defnydd o’r data oddi wrth y broses o fewnforio’r data.</p>
+          <p>Wrth greu neu newid newidyn, rydyn ni’n defnyddio arwydd hafal. Fodd bynnag, os ydyn ni eisiau ychwanegu at werth/rhestr/llinyn presennol newidyn, rydyn ni’n defnyddio +=, sydd hyn yn haws nag ysgrifennu:</p>
+          <div class="codingBox">
+            <pre>
+              <code>
+  <a class="grayFont">20</a>      total_electronics = total_electronics + order[<a class="brownFont">2</a>]
+              </code>
+            </pre>
+          </div>
+          <p>Unwaith y byddwch yn barod, rhedwch y rhaglen a dylech weld y canlynol yn eich ffenestr cragen/terfynell:</p>
+          <div class="codingBox">
+            <pre>
+              <code>
+  <a class="purpleFont"><strong>>>></strong></a> <a class="grayFont">%Run stem_orders.py</a>
+
+   Total electronics kits: 369
+
+  <a class="purpleFont"><strong>>>></strong></a>
+              </code>
+            </pre>
+          </div>
+        </li>
+        <li>
+          <p><strong>Cyfanswm nifer y pecynnau roboteg</strong></p>
+          <p>Gallwn ddefnyddio’r un strwythur gyda newidyn a llinyn gydag enw newydd.</p>
+          <p><strong>Cofiwch:</strong> mae’r pecynnau roboteg mewn colofn wahanol o’r set ddata.</p>
+          <div class="codingBox">
+            <pre>
+              <code>
+  <a class="grayFont">24</a> total_robotics = <a class="brownFont">0</a>
+  <a class="grayFont">25</a>
+  <a class="grayFont">26</a> <a class="purpleFont"><strong>for</strong></a> order <a class="purpleFont"><strong>in</strong></a> stem_orders:
+  <a class="grayFont">27</a>     total_robotics += order[<a class="brownFont">3</a>]
+  <a class="grayFont">28</a>
+  <a class="grayFont">29</a> <a class="purpleFont">print</a>(<a class="greenFont">"Total robotics kits:"</a>, total_robotics)
+              </code>
+            </pre>
+          </div>
+          <!--Can repeat use of the variable name 'order' as redefining in a new block-->
+          <div class="codingBox">
+            <pre>
+              <code>
+  <a class="purpleFont"><strong>>>></strong></a> <a class="grayFont">%Run stem_orders.py</a>
+
+   Total electronics kits: 369
+   Total robotics kits: 227
+   
+  <a class="purpleFont"><strong>>>></strong></a>
+              </code>
+            </pre>
+          </div>
+        </li>
+        <li>
+          <p><strong>Cymharu nifer yr archebion ar-lein ac archebion wyneb yn wyneb</strong></p>
+          <p>Er mwyn gallu cymharu nifer yr archebion ar-lein â’r archebion wyneb yn wyneb, mae angen i ni ddysgu sut i wirio am linynnau.</p>
+          <p>Rydyn ni’n gwybod mai dim ond dau opsiwn sydd i’r data yn y golofn hon: “Online” neu “InPerson”. Mae hyn yn golygu ein bod ni’n gallu defnyddio datganiad ‘os’ gydag opsiwn ‘fel arall’</p>
+          <p>Bydd angen dau newidyn i storio’r cyfansymiau ar gyfer pob un a rhifydd sy’n ychwanegu un at y newidyn perthnasol.</p>
+          <div class="codingBox">
+            <pre>
+              <code>
+  <a class="grayFont">31</a> online_count = <a class="brownFont">0</a>
+  <a class="grayFont">32</a> inperson_count = <a class="brownFont">0</a>
+  <a class="grayFont">33</a> 
+  <a class="grayFont">34</a> <a class="purpleFont"><strong>for</strong></a> order <a class="purpleFont"><strong>in</strong></a> stem_orders:
+  <a class="grayFont">35</a>     <a class="purpleFont"><strong>if</strong></a> order[<a class="brownFont">1</a>] == <a class="greenFont">"Online"</a>:
+  <a class="grayFont">36</a>         online_count += <a class="brownFont">1</a>
+  <a class="grayFont">37</a>     <a class="purpleFont"><strong>else</strong></a>:
+  <a class="grayFont">38</a>         inperson_count += <a class="brownFont">1</a>
+  <a class="grayFont">39</a> 
+  <a class="grayFont">40</a> <a class="purpleFont">print</a>(<a class="greenFont">"Online orders:"</a>, online_count)
+  <a class="grayFont">41</a> <a class="purpleFont">print</a>(<a class="greenFont">"In-person orders:"</a>, inperson_count)
+              </code>
+            </pre>
+          </div>
+          <p>Dylai rhedeg y rhaglen hon nawr gynhyrchu’r canlynol yn eich cragen/terfynell.</p>
+          <div class="codingBox">
+            <pre>
+              <code>
+  <a class="purpleFont"><strong>>>></strong></a> <a class="grayFont">%Run stem_orders.py</a>
+
+   Total electronics kits: 369
+   Total robotics kits: 227
+   Online orders: 5
+   In-person orders: 5
+   
+  <a class="purpleFont"><strong>>>></strong></a>
+              </code>
+            </pre>
+          </div>        
+          <!--Weakness of this if else statement...-->
+          <p>Mae’r datganiad ‘os’ rydyn ni wedi’i ddefnyddio yma yn gwirio ein data yn erbyn y gair “Online” yn unig, heb ailwirio ei fod yn gorfod bod yn “InPerson” os nad yw’n hynny wir. Er enghraifft, pe bai rhywun wedi camdeipio “Online” fel “online” yn y daenlen wreiddiol, nid yw hyn yn cyd-fynd â’r datganiad ‘os’ ac felly byddai’n cael ei gyfrif fel archeb wyneb yn wyneb.</p>
+          <p>Er mwyn sylwi ar enwau sianeli sydd wedi’u mewnbynnu’n anghywir heb ystumio’r cyfrif, gallech ddefnyddio datganiad ‘os’ gydag adran ‘fel arall os’ ac adran ‘fel arall’:</p>
+          <div class="codingBox">
+            <pre>
+              <code>
+  <a class="purpleFont"><strong>if</strong></a> order[<a class="brownFont">1</a>] == <a class="greenFont">"Online"</a>:
+      online_count += <a class="brownFont">1</a>
+  <a class="purpleFont"><strong>elif</strong></a> order[<a class="brownFont">1</a>] == <a class="greenFont">"InPerson"</a>:
+      inperson_count += <a class="brownFont">1</a>
+  <a class="purpleFont"><strong>else</strong></a>:
+      <a class="purpleFont">print</a>(<a class="greenFont">"Unknown order type detected"</a>)
+              </code>
+            </pre>
+          </div>
+        </li>
+        <li>
+          <p><strong>Y nifer uchaf o becynnau gwyddoniaeth mewn un archeb</strong></p>
+          <p>Yn hytrach na nodi cyfanswm data mewn colofn, byddwn yn ysgrifennu rhaglen sy’n dod o hyd i’r gwerth uchaf yn y golofn honno.</p>
+          <p>Gan ddefnyddio’r un strwythur dolen ailadrodd â’r holl enghreifftiau blaenorol ynghyd â datganiad ‘os’ unigol, gallwn greu darn byr o god i ganfod yr ateb.</p>
+          <div class="codingBox">
+            <pre>
+              <code>
+  <a class="grayFont">43</a> highest_science = <a class="brownFont">0</a>
+  <a class="grayFont">44</a>
+  <a class="grayFont">45</a> <a class="purpleFont"><strong>for</strong></a> order <a class="purpleFont"><strong>in</strong></a> stem_orders:
+  <a class="grayFont">46</a>     <a class="purpleFont"><strong>if</strong></a> order[<a class="brownFont">4</a>] > highest_science:
+  <a class="grayFont">47</a>         highest_science = order[<a class="brownFont">4</a>]
+  <a class="grayFont">48</a>
+  <a class="grayFont">49</a> <a class="purpleFont">print</a>(<a class="greenFont">"Highest science order:"</a>, highest_science)
+              </code>
+            </pre>
+          </div>
+          <p>Dim ond os yw gwerth yr archebion cyfredol yn uwch na’r gwerth blaenorol y mae’r rhaglen hon yn newid y newidyn ‘highest_science’.</p>
+          <p>Pan fyddwch chi’n rhedeg eich rhaglen nawr, dylai’r neges ar sgrin y gragen/terfynell gynnwys y canlynol:</p>
+          <div class="codingBox">
+            <pre>
+              <code>
+  <a class="purpleFont"><strong>>>></strong></a> <a class="grayFont">%Run stem_orders.py</a>
+
+   Total electronics kits: 369
+   Total robotics kits: 227
+   Online orders: 5
+   In-person orders: 5
+   Highest science order: 88
+   
+  <a class="purpleFont"><strong>>>></strong></a>
+              </code>
+            </pre>
+          </div>
+        </li>
+      </ol>
+      <p class="lineBreak"></p>
+      <div class="navBar">
+        <div><button class="largeRevealButton" onclick="navTo('div4')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Ar &ocirc;l</button></div>
+        <div><button class="largeRevealButton" onclick="navTo('div7')">Nesaf &nbsp;&nbsp;&nbsp;&nbsp;&rArr;</button></div>
+      </div>
+    </div>
+    <div id="div6" style="display: none;">
+      <!--This div is currently skipped over until I've finished writing it... See the python file in outreach/website/resoures/dataScience for possible solutions/approaches-->
+      <h2>Your Turn...</h2>
+      <p>In this section we will provide you with additional challenges using the same dataset. It is your decision whether to use our hints, walk-throughs and/or answers to assist.</p>
+      <h3>Exercise 1</h3>
+      <p><strong>How many science kits have been ordered in total?</strong></p>
+      <!--Repeating step one of our workthrough examples-->
+      <h3>Exercise 2</h3>
+      <p><strong>Which order id has the most items</strong></p>
+      <!--Method 1: Without new column-->
+      <!--Method 2: With new column-->
+      <h3>Exercise 3</h3>
+      <p><strong>If electronics kits cost £45.49, science kits cost £39.26, and robotics kits cost £54.98 - How much is the most expensive order?</strong></p>
+      <!--Method 1: Without new columns-->
+      <!--Method 2: With new columns-->
+      <!--Use of the round function to correct errors caused by binary conversion failures...-->
+      <h3>Exercise 4</h3>
+      <p><strong>Using the same cost values, what is the average spend for each kit type?</strong></p>
+      <!--Method 1: Without new columns-->
+      <!--Method 2: With new columns-->
+      <h3>Exercise 5</h3>
+      <p><strong>Which in-person order id has the highest total cost?</strong></p>
+      <!--Method 1: Without new columns-->
+      <!--Method 2: With new columns-->
+      <h3>Exercise 6</h3>
+      <p><strong>What is the total amount spent across all orders?</strong></p>
+      <p class="lineBreak"></p>
+      <div class="navBar">
+        <div><button class="largeRevealButton" onclick="navTo('div5')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Back</button></div>
+        <div><button class="largeRevealButton" onclick="navTo('div7')">Next &nbsp;&nbsp;&nbsp;&nbsp;&rArr;</button></div>
+      </div>
+    </div>
+    <div id="div7" style="display: none;">
+      <h2>Crynodeb</h2>
+      <p>Mae’n bosib bod y gweithgaredd hwn wedi teimlo fel troi rhywbeth cyflym a syml mewn taenlen yn broses llawer mwy cymhleth a llafurus.</p>
+      <p>Ond mae yna resymau da pam mae dysgu gweithio gyda ffeiliau CSV a Python yn werth chweil:</p>
+      <ol>
+        <li>Unwaith y byddwch chi’n gwybod sut i fewnforio ffeil CSV i Python, mae’r broses yr un fath bob tro – rydych chi’n meithrin sgil ailadroddadwy sy’n gweithio gyda llawer o setiau data.</li><br>
+        <li>Mae uchafswm i nifer y rhesi mewn taenlen, ond nid mewn ffeiliau CSV – mae hyn yn golygu bod Python yn gallu trin setiau data llawer mwy nag unrhyw daenlen.</li><br>
+        <li>Fe wnaethon ni ddefnyddio sampl fach o set ddata fwy – mae hon yn ffordd ddiogel a chall o brofi’ch cod cyn gweithio gyda’r data llawn.</li><br>
+        <li>Mae ffeiliau CSV yn llawer llai na ffeiliau taenlen – maen nhw’n haws i’w storio, eu rhannu a’u prosesu.</li><br>
+        <li>Mae Python yn meddu ar lyfrgelloedd ac adnoddau pwerus ar gyfer dadansoddi data – unwaith mae eich data wedi llwytho, gallwch greu ystadegau, graffiau a mwy, hyd yn oed gyda setiau data mawr iawn.</li>
+      </ol>
+      <p>I grynhoi: er bod yr ymgais gyntaf yn gallu teimlo’n araf neu’n gymhleth, bydd y sgiliau rydych chi’n eu datblygu yma yn eich helpu i weithio’n hyderus gyda setiau data llawer mwy, o ran maint a chymhlethdod, yn y dyfodol.</p>
+      <p class="lineBreak"></p>
+      <div class="navBar">
+        <div><button class="largeRevealButton" onclick="navTo('div5')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Ar &ocirc;l</button></div>
+      </div>
+    </div>
+  </div>
+  <div id="english" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" href="./index.html?cy=1">Cymraeg</a></p>
+    </div>
+    <h1>Introducing Python for Data Science</h1>
+    <div id="selectedContent"></div>
+    <div id="intro" style="display: none;">
+      <p>This activity is your first step into using Python to explore data.</p>
+      <p>We'll work through everything together: bringing a spreadsheet into your program, understanding how the data is stored, and writing simple code to pull out the information you're interested in. Each example builds gently on the last, helping you grow your confidence as you go.</p>
+      <p>By working through this activity, you'll learn how to:</p>
+      <ul>
+        <li>Bring a spreadsheet into Python so you can explore it in your program.</li>
+        <li>Understand how Python stores each row of data and how to work with it.</li>
+        <li>Write small pieces of code that help you explore and analyse your dataset.</li>
+        <li>Build confidence with core Python ideas like variables, loops, and if-statements.</li>
+      </ul>
+      <p>Click on the next button to get started.</p>
+      <p class="lineBreak"></p>
+      <div class="navBar">
+        <div></div>
+        <div><button class="largeRevealButton" onclick="navTo('div1')">Next &nbsp;&nbsp;&nbsp;&nbsp;&rArr;</button></div>
+      </div>
+    </div>
+    <div id="div1" style="display: none;">
+      <h2>Work-Through: STEM Kit Orders</h2>
+      <p>A Welsh STEM Outreach Team has been running a new programme where schools can order hands-on classroom kits to support science and technology lessons. Each kit focuses on a different area of STEM learning - Electronics, Robotics, and General Science.</p>
+      <p>Over the past few weeks, schools have been placing orders either online or in person at community events. The team now needs help organising and analysing this information so they can understand demand, plan stock levels, and prepare future deliveries.</p>
+      <h3>The Data</h3>
+      <p>You've been given a small sample of recent orders.</p>
+      <p>Each row in the below table represents one order from one school, showing:</p>
+      <ul>
+        <li>the <strong>Order ID</strong></li>
+        <li>the <strong>Channel</strong> used to place the order (either online or in-person)</li>
+        <li>the number of <strong>Electronics Kits</strong> ordered</li>
+        <li>the number of <strong>Robotics Kits</strong> ordered</li>
+        <li>the number of <strong>Science Kits</strong> ordered</li>
+      </ul>
+      <br>
+      <center>
+        <table class="resultsTable" width="75%">
+          <tr>
+            <th>OrderID</th>
+            <th>Channel</th>
+            <th>ElectronicsKits</th>
+            <th>RoboticsKits</th>
+            <th>ScienceKits</th>
+          </tr>
+          <tr>
+            <td>201</td>
+            <td>Online</td>
+            <td>42</td>
+            <td>15</td>
+            <td>63</td>
+          </tr>
+          <tr>
+            <td>202</td>
+            <td>InPerson</td>
+            <td>58</td>
+            <td>22</td>
+            <td>41</td>
+          </tr>
+          <tr>
+            <td>203</td>
+            <td>Online</td>
+            <td>37</td>
+            <td>18</td>
+            <td>55</td>
+          </tr>
+          <tr>
+            <td>204</td>
+            <td>InPerson</td>
+            <td>12</td>
+            <td>47</td>
+            <td>72</td>
+          </tr>
+          <tr>
+            <td>205</td>
+            <td>Online</td>
+            <td>29</td>
+            <td>33</td>
+            <td>88</td>
+          </tr>
+          <tr>
+            <td>206</td>
+            <td>InPerson</td>
+            <td>64</td>
+            <td>11</td>
+            <td>49</td>
+          </tr>
+          <tr>
+            <td>207</td>
+            <td>Online</td>
+            <td>23</td>
+            <td>9</td>
+            <td>70</td>
+          </tr>
+          <tr>
+            <td>208</td>
+            <td>Online</td>
+            <td>51</td>
+            <td>27</td>
+            <td>46</td>
+          </tr>
+          <tr>
+            <td>209</td>
+            <td>InPerson</td>
+            <td>34</td>
+            <td>14</td>
+            <td>39</td>
+          </tr>
+          <tr>
+            <td>210</td>
+            <td>InPerson</td>
+            <td>19</td>
+            <td>31</td>
+            <td>77</td>
+          </tr>
+        </table>
+      </center>
+      <p><strong>Please Note:</strong> As we are planning to use this dataset inside a Python program, all spaces have been removed. As an alternative you could replace them with underscores, for example 'In_Person'.</p>
+      <h3>Exercise</h3>
+      <p>1. Copy the above table into a spreadsheet.</p>
+      <p>2. Which order includes the highest number of Robotics Kits?</p>
+      <p>3. How many Science Kits were ordered in total?</p>
+      <p>4. How many orders were placed online vs in-person?</p>
+      <!--ANSWERS REQUIRED-->
+      <p class="lineBreak"></p>
+      <div class="navBar">
+        <div><button class="largeRevealButton" onclick="navTo('intro')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Back</button></div>
+        <div><button class="largeRevealButton" onclick="navTo('div2')">Next &nbsp;&nbsp;&nbsp;&nbsp;&rArr;</button></div>
+      </div>
+    </div>
+    <div id="div2" style="display: none;"> 
+      <h2>Work-Through: STEM Kit Orders</h2>
+      <p>A Python program cannot access data in our current spreadsheet. So, we need to change the format into something called a .csv file - which Python can read.</p>
+      <h3>What is a CSV file?</h3>
+      <p>CSV stands for <strong>Comma-Separated Values</strong>.</p>
+      <p>Instead of storing data with colours, borders, formulas, or formatting (like Excel does), a CSV stores only the raw text of the table:</p>
+      <ul>
+        <li>each <strong>row</strong> of the table is written on a new line</li>
+        <li>each <strong>cell</strong> in the row is separated by a comma</li>
+      </ul>
+      <p>That's it. No hidden features. No styling. Just plain text.</p>
+      <p>Because it's so simple, almost every programming language - including Python - can read CSV files easily</p>
+      <p>It also reduces the file size substantially from that of a spreadsheet.</p>
+      <h3>Converting to CSV</h3>
+      <p>Let's return to our spreadsheet, make sure we've removed any additions (such as functions, calculations, or totals), and then select the 'save as' option from the file menu.</p>
+      <p>Create a folder for this activity's files in a place you'll remember.</p>
+      <p>In the 'save as type' dropdown menu, select: <strong>CSV(comma delimited)</strong></p>
+      <p>Give your file a name (without spaces), such as stem_orders.csv</p>
+      <p>Click save.</p>
+      <p>If you get a warning message warning about the loss of features, this is normal (CSV files only store plain text), choose yes to continue.</p>
+      <h3>Viewing a CSV</h3>
+      <p>If you are curious about how the data in a CSV file differs from that in a spreadsheet, you can open your file using notepad.</p>
+      <p class="lineBreak"></p>
+      <div class="navBar">
+        <div><button class="largeRevealButton" onclick="navTo('div1')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Back</button></div>
+        <div><button class="largeRevealButton" onclick="navTo('div3')">Next &nbsp;&nbsp;&nbsp;&nbsp;&rArr;</button></div>
+      </div>
+    </div>
+    <div id="div3" style="display: none">
+      <h2>Work-Through: STEM Kit Orders</h2>
+      <p>We are now going to look at setting up a Pyton program to use our CSV file but first, let us run through some options for software in which to write a Python program.</p>
+      <p>If you already have an editor, feel free to scroll down to the bottom of this section to click on the next button.</p>
+      <h3>Software Options</h3>
+      <p>There are a large number of Python editors available.</p>
+      <p>Please make sure you have permission before installing new software. There are also in-browser options that do not require admin permissions.</p>
+      <p>Here are our recommendations:</p>
+      <ol>
+        <li>
+          <strong>Thonny</strong>
+          <p>This is a clean, simple editor perfect for complete beginners.</p>
+          <p>It requires installation from <a href="https://thonny.org/" target="_blank" class="brandedLink">thonny.org</a>.</p>
+        </li>
+        <li>
+          <strong>VS Code</strong>
+          <p>A more modern, flexible coding environment that is often already installed on Microsoft systems.</p>
+          <p>Has a good selection of tools and add-ins for beginners through to experts (this whole website was written using the VS Code editor).</p>
+          <p>Can be downloaded and installed from <a href="https://code.visualstudio.com/download" target="_blank" class="brandedLink">Visual Studio</a>. Please note that you will also need to install the Python extension.</p>
+          <p>Has an in-browser version available at <a href="https://vscode.dev/" target="_blank" class="brandedLink">vscode.dev</a> if unable to install.</p>
+        </li>
+        <li>
+          <strong>Spyder</strong>
+          <p>Preferred by data scientists with previous experience of coding and Python.</p>
+          <p>Requires installation from <a href="https://www.spyder-ide.org/" target="_blank" class="brandedLink">spyder-ide.org</a>.</p>
+        </li>
+        <li>
+          <strong>Jupyter Notebook</strong>
+          <p>An alternative to Spyder for data scientists with previous Python experience.</p>
+          <p>Can be downloaded and installed from <a href="https://jupyter.org/" target="_blank" class="brandedLink">jupyter.org</a> or used in-browser (test version) from the same link.</p>
+          <p>It is also possible to use online as part of a Google Collaboration without installation.</p>
+        </li>
+      </ol>
+      <p>Please choose the one that best suits your needs and installation permissions.</p>
+      <p class="lineBreak"></p>
+      <div class="navBar">
+        <div><button class="largeRevealButton" onclick="navTo('div2')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Back</button></div>
+        <div><button class="largeRevealButton" onclick="navTo('div4')">Next &nbsp;&nbsp;&nbsp;&nbsp;&rArr;</button></div>
+      </div>
+    </div>
+    <div id="div4" style="display: none;">
+      <h2>Work-Through: STEM Kit Orders</h2>
+      <p>Now that you've chosen a Python editor, let's look at how to import data from a CSV file into your program</p>
+      <h3>Starting a Python program for data</h3>
+      <p>First thing to do is to create a new python file and save it in the same folder as your CSV file.</p>
+      <p>We'll build the program step by step, explaining what each part does and how to test that everything is working.</p>
+      <p>For the full program without explanation, please scroll down to step 5.</p>
+      <p><strong>Step 1: Importing tools/libraries</strong></p>
+      <p>Python programs often use extra tools, called libraries, to help them do specific jobs.</p>
+      <p>In this case we need to import (use) a library called 'csv' to provide us with the code to handle our CSV file.</p>
+      <div class="codingBox">
+        <pre>
+          <code>
+  <a class="grayFont">1</a> <a class="purpleFont"><strong>import</strong></a> csv
+          </code>
+        </pre>
+      </div>
+      <strong>Step 2: Adding a variable</strong>
+      <p>We then need to create a variable (a named place to store the data). We shall call this variable stem_orders and tell the program this variable will be a list using empty square brackets.</p>
+      <div class="codingBox">
+        <pre>
+          <code>
+  <a class="grayFont">1</a> <a class="purpleFont"><strong>import</strong></a> csv
+  <a class="grayFont">2</a>
+  <a class="grayFont">3</a> stem_orders = []
+          </code>
+        </pre>
+      </div>
+      <strong>Step 3: Accessing our CSV</strong>
+      <p>Now we're ready to tell our program about the CSV file it will need to use for this.</p>
+      <p>Before entering this next snippet of code, you will need to make sure that your Python file is saved in the same folder as the CSV you've already created.</p>
+      <p>You will also need to know the exact name you gave your CSV file. For these examples the file was called 'Stem_Orders.csv'.</p>
+      <p>The code below adds three new lines.
+        <ul>
+          <li>The first opens the CSV and stores it in a variable called 'file'.</li>
+          <li>The second creates a 'reader' object that lets Python read the CSV one row at a time.</li>
+          <li>The third skips the first row of the file - the column headings - because we don't want to treat them as data.</li>
+        </ul> 
+      </p>
+      <div class="codingBox">
+        <pre>
+          <code>
+  <a class="grayFont">1</a> <a class="purpleFont"><strong>import</strong></a> csv
+  <a class="grayFont">2</a>
+  <a class="grayFont">3</a> stem_orders = []
+  <a class="grayFont">4</a>
+  <a class="grayFont">5</a> <a class="purpleFont"><strong>with</strong> open</a>("Stem_Orders.csv", newline="") <a class="purpleFont"><strong>as</strong></a> file:
+  <a class="grayFont">6</a>     reader = csv.reader(file)
+  <a class="grayFont">7</a>     <a class="purpleFont">next</a>(reader) 
+          </code>
+        </pre>
+      </div>
+      <p><strong>Indentations:</strong> Lines 6 and 7 are indented because they belong to the 'with' block above them. In Python, indentation shows which instructions are grouped together.</p>
+      <p>The most important rule is to use only spaces <strong>or</strong> only tabs, never a mix.</p>
+      <strong>Step 4: Creating the list</strong>
+      <p>Now that our program has opened the CSV file, it needs to read each row, understand what each value represents, and add those values to our 'stem_orders' list.</p>     
+      <p>We shall also give each value a clear variable name, so our program is easier to read and understand later.</p>
+      <!--Explanation of naming list items and how numbering starts at 0-->
+      <div class="codingBox">
+        <pre>
+          <code>
+  <a class="grayFont">1</a> <a class="purpleFont"><strong>import</strong></a> csv
+  <a class="grayFont">2</a>
+  <a class="grayFont">3</a> stem_orders = []
+  <a class="grayFont">4</a>
+  <a class="grayFont">5</a> <a class="purpleFont"><strong>with</strong> open</a>("Stem_Orders.csv", newline="") <a class="purpleFont"><strong>as</strong></a> file:
+  <a class="grayFont">6</a>     reader = csv.reader(file)
+  <a class="grayFont">7</a>     <a class="purpleFont">next</a>(reader)
+  <a class="grayFont">8</a>     
+  <a class="grayFont">9</a>     <a class="purpleFont"><strong>for</strong></a> row <a class="purpleFont"><strong>in</strong></a> reader:
+  <a class="grayFont">10</a>         order_id = <a class="purpleFont">int</a>(row[<a class="brownFont">0</a>])
+  <a class="grayFont">11</a>         channel = row[<a class="brownFont">1</a>]
+  <a class="grayFont">12</a>         electronics = <a class="purpleFont">int</a>(row[<a class="brownFont">2</a>])
+  <a class="grayFont">13</a>         robotics = <a class="purpleFont">int</a>(row[<a class="brownFont">3</a>])
+  <a class="grayFont">14</a>         science = <a class="purpleFont">int</a>(row[<a class="brownFont">4</a>])
+  <a class="grayFont">15</a>         stem_orders.append((order_id, channel, electronics, robotics, science))
+          </code>
+        </pre>
+      </div>
+      <p><strong>For loops</strong>: Line 9 starts a 'for loop'. This tells Python to go through the CSV one row at a time. For each row, it retrieves the values, converts the ones we need as numbers, and adds everything to our list. The loop repeats until there are no rows left.</p>
+      <p><strong>List Order:</strong> Python starts counting at 0. This means: 
+      <ul>
+        <li>row[0] is the first column</li>
+        <li>row[1] is the second</li>
+        <li>row[2] is the third</li>
+        <li>and so on...</li>
+      </ul></p>
+      <p><strong>Integer vs String:</strong>When Python reads data from a CSV, it treats everything as a <em>string</em> - text inside quotes.
+      But some of our values are numbers that we want to use for calculations. To turn a string into a whole number, we use int().
+      We don't convert channel because it contains words ("Online" or "In_Person"), not numbers.</p>
+      <strong>Step 5: Testing</strong>
+      <p>At the moment, our program doesn't show anything when we run it. That's because everything it has done so far happens in the background.</p>
+      <p>Testing is an important part of programming. Before we move on, we want to check that our program has opened the file correctly and stored the data in our list</p>
+      <p>To check our work, we can use the 'print()' command. This tells Python to display something in the shell or terminal - in this case, the contents of our 'stem_orders' list.</p>
+      <div class="codingBox">
+        <pre>
+          <code>
+  <a class="grayFont">1</a> <a class="purpleFont"><strong>import</strong></a> csv
+  <a class="grayFont">2</a>
+  <a class="grayFont">3</a> stem_orders = []
+  <a class="grayFont">4</a>
+  <a class="grayFont">5</a> <a class="purpleFont"><strong>with</strong> open</a>("Stem_Orders.csv", newline="") <a class="purpleFont"><strong>as</strong></a> file:
+  <a class="grayFont">6</a>     reader = csv.reader(file)
+  <a class="grayFont">7</a>     <a class="purpleFont">next</a>(reader)
+  <a class="grayFont">8</a>     
+  <a class="grayFont">9</a>     <a class="purpleFont"><strong>for</strong></a> row <a class="purpleFont"><strong>in</strong></a> reader:
+  <a class="grayFont">10</a>         order_id = <a class="purpleFont">int</a>(row[<a class="brownFont">0</a>])
+  <a class="grayFont">11</a>         channel = row[<a class="brownFont">1</a>]
+  <a class="grayFont">12</a>         electronics = <a class="purpleFont">int</a>(row[<a class="brownFont">2</a>])
+  <a class="grayFont">13</a>         robotics = <a class="purpleFont">int</a>(row[<a class="brownFont">3</a>])
+  <a class="grayFont">14</a>         science = <a class="purpleFont">int</a>(row[<a class="brownFont">4</a>])
+  <a class="grayFont">15</a>         stem_orders.append((order_id, channel, electronics, robotics, science))
+  <a class="grayFont">16</a>
+  <a class="grayFont">17</a> <a class="purpleFont">print</a><a class="blueFont">(</a>stem_orders<a class="blueFont">)</a>
+          </code>
+        </pre>
+      </div>
+      <p>If you now click the run command inside your editor you <em>should</em> see the data from our CSV reproduced in the shell/terminal window of your editor. It should look like this:</p>
+      <div class="codingBox">
+        <pre>
+          <code>
+  [(201, 'Online', 42, 15, 63), (202, 'InPerson', 58, 22, 41), (203, 'Online', 37, 18, 55), 
+  (204, 'InPerson', 12, 47, 72), (205, 'Online', 29, 33, 88), (206, 'InPerson', 64, 11, 49), 
+  (207, 'Online', 23, 9, 70), (208, 'Online', 51, 27, 46), (209, 'InPerson', 34, 14, 39), 
+  (210, 'InPerson', 19, 31, 77)]
+          </code>
+        </pre>
+      </div>
+      <p>Depending on your editor, the output may appear on one long line or wrap across several lines. Both are normal.</p>
+      <strong>Step 6: Debugging</strong>
+      <p>It is very rare for a program to work perfectly on the first try, especially when you're new to it.</p>
+      <p>We have put together the common errors which may stop your code from working using the error messages produced inside the Thonny editor.</p>
+      <ul>
+        <li>
+          <strong>FileNotFoundError:</strong> Python cannot find your CSV file.
+          <br>
+          Check that:
+          <ul>
+            <li>your CSV and Python file are in the same folder</li>
+            <li>the filename matches exactly (including capital letters)</li>
+            <li>there are no spaces in the filename</li>
+            <li>if using VS Code, you have opened the folder, not just the file</li>
+          </ul> 
+        </li>
+        <li><strong>NameError:</strong> This happens when Python sees a variable name it doesn't recognise.
+          <br>
+            The usual causes are:
+          <ul>
+            <li>a spelling mistake</li>
+            <li>different capital letters</li>
+            <li>using a variable before you've created it</li>
+          </ul>
+        </li>
+        <li><strong>IndentationError:</strong> Python uses indentation to show which lines belong together.
+          <br>
+          Make sure you use <strong>only spaces or only tabs</strong>, not both.
+        </li>
+        <li><strong>SyntaxError:</strong>Python found something it couldn't understand.
+          <br>
+          The most common cause in this program is a missing ':' after for or with, but it can also happen if brackets or commas are missing.
+        </li>
+      </ul>
+      <p>Many Python editors give additional information such as line number, suggested syntax, or the problem variable to help you locate the error.</p>
+      <p>Debugging is a normal part of programming. If you get an error, read it slowly - it often tells you exactly where to look.</p>
+      <p class="lineBreak"></p>
+      <div class="navBar">
+        <div><button class="largeRevealButton" onclick="navTo('div3')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Back</button></div>
+        <div><button class="largeRevealButton" onclick="navTo('div5')">Next &nbsp;&nbsp;&nbsp;&nbsp;&rArr;</button></div>
+      </div>
+    </div>
+    <div id="div5" style="display: none;">
+      <h2>Work-Through: STEM Kit Orders</h2>
+      <p>Now that your data is stored in a list, you can loop through it to calculate totals or answer questions. Each row contains the values from one order, and by using the correct position (index) you can choose which column you want to work with. Python will then do the adding, counting, or comparing for you.</p>
+      <h3>Example Data Retrieval</h3>
+      <p>Before we start, let us remove line 17 from our code - the testing instruction to print the whole dataset. This is no longer needed - we know the data is there now.</p>
+      <p><strong>Reminder:</strong> Each order in our stem_orders list looks like (order_id, channel, electronics, robotics, science), with order[0] referring to order_id, order[1] being channel, order[2] is electronics, and so on...</p>
+      <ol>
+        <li>
+          <p><strong>Total number of electronic kits ordered</strong></p>
+          <p>How can we use our program to find out the total number of Electronics Kits ordered?</p>
+          <p>We will need to create a new variable to store this total in. Initially we shall set its value to 0.</p>
+          <p>We can then use a for loop to go through each row of data within our list, adding the number from the electronics column to our new variable, producing a total.</p>
+          <p>Finally, we need to have that variable printed so we can see it and have a <em>string</em> of words in front of it, so we know what is being printed in the shell/terminal.</p>
+          <div class="codingBox">
+            <pre>
+              <code>
+  <a class="grayFont">17</a> total_electronics = <a class="brownFont">0</a>
+  <a class="grayFont">18</a>
+  <a class="grayFont">19</a> <a class="purpleFont"><strong>for</strong></a> order <a class="purpleFont"><strong>in</strong></a> stem_orders:
+  <a class="grayFont">20</a>     total_electronics += order[<a class="brownFont">2</a>]
+  <a class="grayFont">21</a>
+  <a class="grayFont">22</a> <a class="purpleFont">print</a>(<a class="greenFont">"Total electronics kits:"</a>, total_electronics)
+              </code>
+            </pre>
+          </div>
+          <p>For this example, we chose to use the word 'order' instead of 'row' in the for loop as each set of data within the stem_orders list represents an order. It also separates our usage of the data from our importing of it.</p>
+          <p>When creating or changing a variable we use an equals sign. However, if we want to add to a variable's existing value/list/string we use +=, this is easier than writing:</p>
+          <div class="codingBox">
+            <pre>
+              <code>
+  <a class="grayFont">20</a>      total_electronics = total_electronics + order[<a class="brownFont">2</a>]
+              </code>
+            </pre>
+          </div>
+          <p>Once ready, run your program and hopefully you should see the following in your shell/terminal window:</p>
+          <div class="codingBox">
+            <pre>
+              <code>
+  <a class="purpleFont"><strong>>>></strong></a> <a class="grayFont">%Run stem_orders.py</a>
+
+   Total electronics kits: 369
+
+  <a class="purpleFont"><strong>>>></strong></a>
+              </code>
+            </pre>
+          </div>
+        </li>
+        <li>
+          <p><strong>Total number of robotics kits</strong></p>
+          <p>We can use the same structure with a renamed variable and string.</p>
+          <p><strong>Remember:</strong> the robotics kits are in a different column of the dataset.</p>
+          <div class="codingBox">
+            <pre>
+              <code>
+  <a class="grayFont">24</a> total_robotics = <a class="brownFont">0</a>
+  <a class="grayFont">25</a>
+  <a class="grayFont">26</a> <a class="purpleFont"><strong>for</strong></a> order <a class="purpleFont"><strong>in</strong></a> stem_orders:
+  <a class="grayFont">27</a>     total_robotics += order[<a class="brownFont">3</a>]
+  <a class="grayFont">28</a>
+  <a class="grayFont">29</a> <a class="purpleFont">print</a>(<a class="greenFont">"Total robotics kits:"</a>, total_robotics)
+              </code>
+            </pre>
+          </div>
+          <!--Can repeat use of the variable name 'order' as redefining in a new block-->
+          <div class="codingBox">
+            <pre>
+              <code>
+  <a class="purpleFont"><strong>>>></strong></a> <a class="grayFont">%Run stem_orders.py</a>
+
+   Total electronics kits: 369
+   Total robotics kits: 227
+   
+  <a class="purpleFont"><strong>>>></strong></a>
+              </code>
+            </pre>
+          </div>
+        </li>
+        <li>
+          <p><strong>Number of online vs in-person orders</strong></p>
+          <p>To determine the number of online vs in-person orders we need to learn how to check for <em>strings</em>.</p>
+          <p>We know that our data only has two options within this column: "Online" or "InPerson". This means we can use an if statement with an else option.</p>
+          <p>We will need two variables to store the totals for each and have a counter that adds one to the correct variable.</p>
+          <div class="codingBox">
+            <pre>
+              <code>
+  <a class="grayFont">31</a> online_count = <a class="brownFont">0</a>
+  <a class="grayFont">32</a> inperson_count = <a class="brownFont">0</a>
+  <a class="grayFont">33</a> 
+  <a class="grayFont">34</a> <a class="purpleFont"><strong>for</strong></a> order <a class="purpleFont"><strong>in</strong></a> stem_orders:
+  <a class="grayFont">35</a>     <a class="purpleFont"><strong>if</strong></a> order[<a class="brownFont">1</a>] == <a class="greenFont">"Online"</a>:
+  <a class="grayFont">36</a>         online_count += <a class="brownFont">1</a>
+  <a class="grayFont">37</a>     <a class="purpleFont"><strong>else</strong></a>:
+  <a class="grayFont">38</a>         inperson_count += <a class="brownFont">1</a>
+  <a class="grayFont">39</a> 
+  <a class="grayFont">40</a> <a class="purpleFont">print</a>(<a class="greenFont">"Online orders:"</a>, online_count)
+  <a class="grayFont">41</a> <a class="purpleFont">print</a>(<a class="greenFont">"In-person orders:"</a>, inperson_count)
+              </code>
+            </pre>
+          </div>
+          <p>Running this program should now produce the following in your shell/terminal.</p>
+          <div class="codingBox">
+            <pre>
+              <code>
+  <a class="purpleFont"><strong>>>></strong></a> <a class="grayFont">%Run stem_orders.py</a>
+
+   Total electronics kits: 369
+   Total robotics kits: 227
+   Online orders: 5
+   In-person orders: 5
+   
+  <a class="purpleFont"><strong>>>></strong></a>
+              </code>
+            </pre>
+          </div>        
+          <!--Weakness of this if else statement...-->
+          <p>The if-statement we've used here only checks our data against the word "Online", with no double checking that if it's not that, it must be "InPerson". For example, if someone had mistyped "Online" as "online" in the original spreadsheet, this does not match with the if statement and would therefore be counted as an In-person order.</p>
+          <p>To catch these incorrectly entered channel names without skewing the counts, you could use an if-statement with an else if and an else section:</p>
+          <div class="codingBox">
+            <pre>
+              <code>
+  <a class="purpleFont"><strong>if</strong></a> order[<a class="brownFont">1</a>] == <a class="greenFont">"Online"</a>:
+      online_count += <a class="brownFont">1</a>
+  <a class="purpleFont"><strong>elif</strong></a> order[<a class="brownFont">1</a>] == <a class="greenFont">"InPerson"</a>:
+      inperson_count += <a class="brownFont">1</a>
+  <a class="purpleFont"><strong>else</strong></a>:
+      <a class="purpleFont">print</a>(<a class="greenFont">"Unknown order type detected"</a>)
+              </code>
+            </pre>
+          </div>
+        </li>
+        <li>
+          <p><strong>Highest number of science kits in a single order</strong></p>
+          <p>Instead of totalling the data in a column, we shall write a program that finds the highest value in it.</p>
+          <p>Using the same for loop structure as all the previous examples along with a single if-statement, we can produce this short bit of code to reach the answer.</p>
+          <div class="codingBox">
+            <pre>
+              <code>
+  <a class="grayFont">43</a> highest_science = <a class="brownFont">0</a>
+  <a class="grayFont">44</a>
+  <a class="grayFont">45</a> <a class="purpleFont"><strong>for</strong></a> order <a class="purpleFont"><strong>in</strong></a> stem_orders:
+  <a class="grayFont">46</a>     <a class="purpleFont"><strong>if</strong></a> order[<a class="brownFont">4</a>] > highest_science:
+  <a class="grayFont">47</a>         highest_science = order[<a class="brownFont">4</a>]
+  <a class="grayFont">48</a>
+  <a class="grayFont">49</a> <a class="purpleFont">print</a>(<a class="greenFont">"Highest science order:"</a>, highest_science)
+              </code>
+            </pre>
+          </div>
+          <p>This program only changes the 'highest_science' variable if the current orders value is higher than the previous.</p>
+          <p>When you run your program now, the resulting shell/terminal screen should contain the following:</p>
+          <div class="codingBox">
+            <pre>
+              <code>
+  <a class="purpleFont"><strong>>>></strong></a> <a class="grayFont">%Run stem_orders.py</a>
+
+   Total electronics kits: 369
+   Total robotics kits: 227
+   Online orders: 5
+   In-person orders: 5
+   Highest science order: 88
+   
+  <a class="purpleFont"><strong>>>></strong></a>
+              </code>
+            </pre>
+          </div>
+        </li>
+      </ol>
+      <p class="lineBreak"></p>
+      <div class="navBar">
+        <div><button class="largeRevealButton" onclick="navTo('div4')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Back</button></div>
+        <div><button class="largeRevealButton" onclick="navTo('div7')">Next &nbsp;&nbsp;&nbsp;&nbsp;&rArr;</button></div>
+      </div>
+    </div>
+    <div id="div6" style="display: none;">
+      <!--This div is currently skipped over until I've finished writing it... See the python file in outreach/website/resoures/dataScience for possible solutions/approaches-->
+      <h2>Your Turn...</h2>
+      <p>In this section we will provide you with additional challenges using the same dataset. It is your decision whether to use our hints, walk-throughs and/or answers to assist.</p>
+      <h3>Exercise 1</h3>
+      <p><strong>How many science kits have been ordered in total?</strong></p>
+      <!--Repeating step one of our workthrough examples-->
+      <h3>Exercise 2</h3>
+      <p><strong>Which order id has the most items</strong></p>
+      <!--Method 1: Without new column-->
+      <!--Method 2: With new column-->
+      <h3>Exercise 3</h3>
+      <p><strong>If electronics kits cost £45.49, science kits cost £39.26, and robotics kits cost £54.98 - How much is the most expensive order?</strong></p>
+      <!--Method 1: Without new columns-->
+      <!--Method 2: With new columns-->
+      <!--Use of the round function to correct errors caused by binary conversion failures...-->
+      <h3>Exercise 4</h3>
+      <p><strong>Using the same cost values, what is the average spend for each kit type?</strong></p>
+      <!--Method 1: Without new columns-->
+      <!--Method 2: With new columns-->
+      <h3>Exercise 5</h3>
+      <p><strong>Which in-person order id has the highest total cost?</strong></p>
+      <!--Method 1: Without new columns-->
+      <!--Method 2: With new columns-->
+      <h3>Exercise 6</h3>
+      <p><strong>What is the total amount spent across all orders?</strong></p>
+      <p class="lineBreak"></p>
+      <div class="navBar">
+        <div><button class="largeRevealButton" onclick="navTo('div5')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Back</button></div>
+        <div><button class="largeRevealButton" onclick="navTo('div7')">Next &nbsp;&nbsp;&nbsp;&nbsp;&rArr;</button></div>
+      </div>
+    </div>
+    <div id="div7" style="display: none;">
+      <h2>Summary</h2>
+      <p>This activity might have felt like turning something quick and simple in a spreadsheet into a much more complex and time-consuming process.</p>
+      <p>However, there are good reasons why learning to work with CSVs and Python is worthwhile:</p>
+      <ol>
+        <li>Once you know how to import a CSV into Python, the process is the same every time - You build a repeatable skill that works across many datasets.</li><br>
+        <li>Spreadsheets have a maximum number of rows, but CSV files don't - This means Python can handle much larger datasets than a spreadsheet ever could.</li><br>
+        <li>We used a small sample of a larger dataset - This is a safe and sensible way to test your code before working with the full data.</li><br>
+        <li>CSV files are much smaller than spreadsheet files - They're easier to store, share, and process.</li><br>
+        <li>Python has powerful libraries and tools for analysing data - Once your data is loaded, you can create statistics, graphs, and more - even with very large datasets.</li>
+      </ol>
+      <p>In short: Although the first attempt may feel slow or complicated, the skills you've developed here will help you work confidently with much bigger and more complex datasets in the future.</p>
+      <p class="lineBreak"></p>
+      <div class="navBar">
+        <div><button class="largeRevealButton" onclick="navTo('div5')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Back</button></div>
+      </div>
+    </div>
+  </div>
+  <div id="homePageButton"></div>
+</body>
+</html>
+

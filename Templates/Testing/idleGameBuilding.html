@@ -1,0 +1,285 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Creating an Idle Game</title>
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/generic.css">
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/banners.css">
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/tiles.css">  
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/grids.css">
+  <script src="https://outreach-hub.aber.ac.uk/Templates/Scripts/generic.js"></script>
+  <!--collapsibles.js activated at bottom of page-->
+  <script src="./testPage.js"></script>
+  <link rel="stylesheet" href="./testPage.css">
+</heading>
+<body onload="activateJS('compSci', 'testPage')">
+  <div id="aberLogoHeader"></div>
+  <div class="lang">
+    <p><a class="langTab" href="">Cymraeg</a></p>
+  </div>
+  <div id="banner"></div>
+
+  <div class="heading">
+    <h1>Making your own idle game</h1>
+    <p>We have created our own example <a href="./idleGame.html">text-based idle RPG</a>.</p>
+    <p>This page takes you through the process of the game's creation.</p>
+    <p>Click on the Contents heading to get started.</p>
+  </div>
+  <button type="button" class="collapsible">Contents</button>
+  <div class="collapsibleContent">
+    <!--The reveal() function used in the contents cancels out the use of collapsibles elsewhere-->
+    <br>
+    <ol>
+        <li>
+            <a class="brandedLink" onclick="reveal('step1', 'selectedStep')">Getting Started</a>
+        </li>
+        <li>
+            <a class="brandedLink" onclick="reveal('step2', 'selectedStep')">Creating the first button</a>
+        </li>
+        <li>
+            <a class="brandedLink" onclick="reveal('step3', 'selectedStep')">Creating an inventory system</a>
+        </li>
+    </ol> 
+  </div>
+  <div id="selectedStep"></div>
+  <div id="step1" style="display: none;">
+    <h2>Getting Started</h2>
+    <p>Before starting any programming, you need a basic plan.</p>
+    <p>What will your game look like?</p>
+    <p>In this case, we have chosen a text based idle clicker game.</p>
+    <p>What is the aim of the game?</p>
+    <p>To collect resources, build up skills, and evolve over time.</p>
+    <p>What language will you be programming in?</p>
+    <p>We shall be making this in a web-browser using HTML, CSS, and JavaScript.</p>
+    <p>Is it in your skillset to attempt this?</p>
+    <p>By keeping it as text-based, we will be building on the skills learned through our <a href="">HTML mini-series</a>, <a href="">CSS mini-series</a>, and <a href="">JavaScript mini-series</a>.</p>
+    <p>Now, we can start to look at getting the files we will need set-up.</p>
+    <p>We will need to create a new HTML for this game, and link it to both a new styling sheet and a script.</p>
+    <button onclick="reveal('html1', 'answer1-1')">Show HTML</button>
+    <div id="answer1-1"></div>
+    <center><button onclick="reveal('step2', 'selectedStep')">Next</button></center>
+  </div>
+  <div id="step2" style="display: none;">
+    <h2>Creating the first button</h2>
+    <p>As our player is just starting out, the only action they have available is to forage (collect surface materials).</p>
+    <p>This action could result in the player collecting a stick, a stone, a piece of flint, some grass, or some dirt.</p>
+    <p>We need a button which activates a function when clicked in our HTML</p>
+    <button onclick="reveal('html2', 'answer2-1')">Show HTML</button>
+    <div id="answer2-1"></div>
+    <p>Now to write the script for this new <code>forage()</code> function in JavaScript.</p>
+    <p>We used an array and then had the function select a random item from the array before printing that item into the console (right click on the game's webpage and select 'inspect the page' to view this console).</p>
+    <button onclick="reveal('js1', 'answer2-2')">Show JS</button>
+    <div id="answer2-2"></div>
+    <p>This is a good proof of concept which we now need to make more user friendly - We cannot expect our player to use the inspect panel as part of their experience.</p>
+    <p>So, we then created a starting framework for an inventory.</p>
+    <center><button onclick="reveal('step1', 'selectedStep')">Prev</button><button onclick="reveal('step3', 'selectedStep')">Next</button></center>
+  </div>
+  <div id="step3" style="display: none;">
+    <h2>Creating an inventory system</h2>
+    <p>At this stage, the button is simply calling a random word from an array and printing it in the console.</p>
+    <p>We need to make it save each outcome and stack the items in an inventory.</p>
+    <p>We are not yet interested in styling or the GUI (Graphical User Interface). Instead, we focused on getting some starter scripts working.</p>
+    <p>We currently have five different resources that can be collected using the forage button. For each of these we created a global variable, matching the naming used in the array, and assigned them to zero to start.</p>
+    <p>Please note: Global variables in JavaScript are considered bad coding practice, but are useful during design and testing phases.</p>
+    <p>Initially we used the console log to track if the script works and that the inventory values are being stored correctly.</p>
+    <button onclick="reveal('js2', 'answer3-1')">Show JS</button>
+    <div id="answer3-1"></div>
+    <p>Surely there is a way to use the array names to set the inventory amount, instead of a large if statement and lots of individual variables?</p>
+    <p>Our currrent issue is that our array is made up of string values, whilst our variables of the same name are integer values.</p>
+    <p>So, let's do some refactoring (restructuring without altering the outcome), and create a single global variable object (or dictionary) of the strings (called keys in this context) with their assigned values. This will replace the individual global variables for these items.</p>
+    <button onclick="reveal('js3', 'answer3-2')">Show JS</button>
+    <div id="answer3-2"></div>
+    <p>We can now use this new JavaScript object with its keys in the <code>forage()</code> function to replace both the array generation and the if statement.</p>
+    <button onclick="reveal('js4', 'answer3-3')">Show JS</button>
+    <div id="answer3-3"></div>
+    <p>To have the player see their inventory on the screen we added a new division to the HTML for the inventory.</p>
+    <button onclick="reveal('html3', 'answer3-4')">Show HTML</button>
+    <div id="answer3-4"></div>
+    <!--Next: Add how to show the player inventory information using js to insert content to the html-->
+
+
+    <center><button onclick="reveal('step2', 'selectedStep')">Prev</button><button onclick="reveal('step4', 'selectedStep')">Next</button></center>
+  </div>
+  <div id="step4" style="display: none;">
+    <h2>Coming Soon...</h2>
+    <!--Saving the inventory. Need to find out how. Just basic non-encrypted saving at the moment. Can look at file encryption and cheat prevention later.-->
+  </div>
+  <div id="step5" style="display: none;">
+    <h2>Coming Soon...</h2>
+    <!--CSS time. Specialist grids, accessibility, dark/light mode.-->
+  </div>
+<!--HTML Sections-->
+<div id="html1" style="display: none;">
+    <div class="codingBox">
+        <pre>
+            <code>
+    &lt;html>
+        &lt;header>
+            &lt;title>Idle Game&lt;/title>
+            &lt;link rel="stylesheet" href="./idleGame.css">
+            &lt;script src="./idleGame.js">&lt;/script>
+        &lt;/header>
+        &lt;body>
+            
+        &lt;/body>
+    &lt;/html>
+            </code>
+        </pre>
+    </div>
+</div>
+<div id="html2" style="display: none;">
+    <div class="codingBox">
+        <pre>
+            <code>
+    &lt;body>
+        &lt;h1>Idle Game&lt;/h1>
+        &lt;div id="div1">
+            &lt;button onclick="forage()">Forage&lt;/button>
+        &lt;/div>
+    &lt;/body>
+            </code>
+        </pre>
+    </div>
+</div>
+<div id="html3" style="display: none;">
+    <div class="codingBox">
+        <pre>
+            <code>
+    &lt;body>
+        &lt;h1>Idle Game&lt;/h1>
+        &lt;div id="div1">
+            &lt;button onclick="forage()">Forage&lt;/button>
+        &lt;/div>
+        &lt;div id="inventory">
+            
+        &lt;/div>
+    &lt;/body>
+            </code>
+        </pre>
+    </div>
+</div>
+
+<!--JS Sections-->
+<div id="js1" style="display: none;">
+    <div class="codingBox">
+        <pre>
+            <code>
+    function forage() 
+    {
+        var forageArray = ['dirt', 'stone', 'stick', 'flint', 'grass'];
+        const randomForage = Math.floor(Math.random() * forageArray.length);
+        var collected = forageArray[randomForage];
+        console.log("collected " +  collected);
+    }
+            </code>
+        </pre>
+    </div>
+</div>
+<div id="js2" style="display: none;">
+    <div class="codingBox scroll">
+        <pre>
+            <code>
+    var dirt = 0;
+    var stone = 0;
+    var stick = 0;
+    var flint = 0;
+    var grass = 0;
+    
+    
+    function forage() 
+    {
+        var forageArray = ["dirt", "stone", "stick", "flint", "grass"];
+        const randomForage = Math.floor(Math.random() * forageArray.length);
+        var collected = forageArray[randomForage];
+        console.log("collected " +  collected);
+        if (collected === "dirt"){dirt++;}
+        else if (collected === "stone"){stone++;}
+        else if (collected === "stick"){stick++;}
+        else if (collected === "flint"){flint++;}
+        else if (collected === "grass"){grass++;}
+        console.log("inventory contents: dirt: " + dirt + " stone: " + stone +" stick: " + stick + " flint: " + flint + " grass: " + grass);
+    }                
+            </code>
+        </pre>
+    </div>
+</div>
+<div id="js3" style="display: none;">
+    <div class="codingBox">
+        <pre>
+            <code>
+    <s>var dirt = 0;</s>
+    <s>var stone = 0;</s>
+    <s>var stick = 0;</s>
+    <s>var flint = 0;</s>
+    <s>var grass = 0;</s>
+    
+    var forageDictionary = {
+        "dirt": 0,
+        "stone": 0,
+        "stick": 0,
+        "flint": 0,
+        "grass": 0
+    };               
+            </code>
+        </pre>
+    </div>
+</div>
+<div id="js4" style="display: none;">
+    <div class="codingBox scroll">
+        <pre>
+            <code>
+    function forage() 
+    {
+        <s>var forageArray = ["dirt", "stone", "stick", "flint", "grass"];</s>
+        var forageArray = Object.keys(forageDictionary);
+
+        const randomForage = Math.floor(Math.random() * forageArray.length);
+        var collected = forageArray[randomForage];
+        console.log("collected " +  collected);
+
+        <s>if (collected === "dirt"){dirt++;}</s>
+        <s>else if (collected === "stone"){stone++;}</s>
+        <s>else if (collected === "stick"){stick++;}</s>
+        <s>else if (collected === "flint"){flint++;}</s>
+        <s>else if (collected === "grass"){grass++;}</s>
+        forageDictionary[collected]++;
+
+        console.log("inventory contents: dirt: " + forageDictionary["dirt"] + " stone: " + forageDictionary["stone"] +" stick: " + forageDictionary["stick"] + " flint: " + forageDictionary["flint"] + " grass: " + forageDictionary["grass"]);
+    }                
+            </code>
+        </pre>
+    </div>
+</div>
+
+
+
+
+<div id="homePageButton"></div>
+<script src="../Scripts/collapsibles.js"></script>
+</body>
+</html>
+
+<!--
+    <button type="button" class="collapsible"></button>
+    <div class="collapsibleContent">
+
+    </div>
+-->
+
+  <!--
+    <div class="tile">
+      <a class="tileAgeKS3" href=""></a>
+      <a href=""><img class="tileImage" src="" alt=""></a>
+      <a class="tileTextKS3" href=""></a>
+    </div>
+  -->

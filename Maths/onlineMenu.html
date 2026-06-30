@@ -1,0 +1,231 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Online Activities</title>
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="Menu of free online Maths Activities for all ages of independent learner">
+  <meta name="keywords" content="Maths, Mathematics, online, free, educational, resources, KS3, primary, GCSE, A-Level, activities, exercises, practice">
+  <meta name="author" content="nar25">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Online Maths Activities">
+  <meta name="twitter:description" content="Menu of free online Maths Activities for all ages of independent learner">
+  <meta name="twitter:image" content="https://www.aber.ac.uk/en/maths/outreach/Maths---PhD-Projects.jpg">
+
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/generic.css">
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/banners.css">
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/tiles.css">  
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/grids.css">
+  <script src="https://outreach-hub.aber.ac.uk/Templates/Scripts/generic.js"></script>
+  <script src="https://outreach-hub.aber.ac.uk/Templates/Scripts/contentSelection.js"></script>
+</heading>
+<body>
+  <div>
+    <img class="aberLogo" src="https://outreach-hub.aber.ac.uk/Images/AberLogo.png" width="35%">
+  </div>
+  <div class="lang">
+    <p><a class="langTab" href="./onlineMenuCy.html">Cymraeg</a></p>
+  </div>
+  <!--<div class="constructionBanner">
+    <p>THIS PAGE IS UNDERGOING CHANGES - PLEASE RETURN SHORTLY</p>
+  </div>-->
+  <div class="heading">
+    <h1>Online Activities</h1>
+  </div>
+  <div class="subjectLinks">
+    <div class="sixColumnGrid">
+        <div>
+            <button class="ageSelect" onclick="location.href='https://outreach-hub.aber.ac.uk/Business/onlineMenu.html'">Business</button>
+        </div>
+        <div>
+            <button class="ageSelect" onclick="location.href='https://outreach-hub.aber.ac.uk/CompSci/onlineMenu.html'">Computer Science</button>
+        </div>
+        <div>
+          <button class="ageSelect" onclick="location.href='https://outreach-hub.aber.ac.uk/Engineering/onlineMenu.html'">Engineering</button>
+        </div>
+        <div>
+            <button class="ageSelect" onclick="location.href='https://outreach-hub.aber.ac.uk/DIS/onlineMenu.html'">Information Studies</button>
+        </div>
+        <div>
+            <button class="ageSelectCurrent" onclick="location.href='https://outreach-hub.aber.ac.uk/Maths/onlineMenu.html'">Mathematics</button>
+        </div>
+        <div>
+            <button class="ageSelect" onclick="location.href='https://outreach-hub.aber.ac.uk/Physics/onlineMenu.html'">Physics</button>
+        </div>
+    </div>
+  </div>
+  <br>
+  <br>
+  <div class="ageSelection">
+    <div class="fiveColumnGrid">
+        <div>
+            <button class="ageSelect" onclick="showOption1()">Primary</button>
+        </div>
+        <div>
+            <button class="ageSelect" onclick="showOption2()">KS3 (11-14)</button>
+        </div>
+        <div>
+            <button class="ageSelect" onclick="showOption3()">GCSE</button>
+        </div>
+        <div>
+            <button class="ageSelect" onclick="showOption4()">A-Level</button>
+        </div>
+        <div>
+            <button class="ageSelect" onclick="showOptionAll()">All</button>
+        </div>
+    </div>
+  </div>
+  <br>
+  <br>
+  <div class="tileArea">
+    <div id="option5">
+      <div class="fiveColumnGrid">
+        <div class="tile">
+          <a href="https://outreach-hub.aber.ac.uk/Maths/MathsAtHome/mathsInTheHome.html" class="tileAgeAllAges">All Ages</a>
+          <a href="https://outreach-hub.aber.ac.uk/Maths/MathsAtHome/mathsInTheHome.html"> <img class="tileImage" src="../ImageLibrary/Tiles/Maths/WorkshopIcons/Maths-at-Home-Icon.jpg" alt=""> </a>
+          <a href="https://outreach-hub.aber.ac.uk/Maths/MathsAtHome/mathsInTheHome.html" class="tileTextAllAges">Mathematics in the Home</a>
+        </div>
+        <div class="tile">
+          <a href="https://outreach-hub.aber.ac.uk/Maths/MathsChallenge/PuzzleSetOne/pack1.html" class="tileAgeAllAges">All Ages</a>
+          <a href="https://outreach-hub.aber.ac.uk/Maths/MathsChallenge/PuzzleSetOne/pack1.html"> <img class="tileImage" src="https://outreach-hub.aber.ac.uk/Maths/Icons/Puzzle-Pack-1-Icon.jpg" alt=""> </a>
+          <a href="https://outreach-hub.aber.ac.uk/Maths/MathsChallenge/PuzzleSetOne/pack1.html" class="tileTextAllAges">Maths Challenge 1</a>
+        </div>
+        <div class="tile">
+          <a href="https://outreach-hub.aber.ac.uk/Maths/MathsChallenge/PuzzleSetTwo/pack2.html" class="tileAgeAllAges">All Ages</a>
+          <a href="https://outreach-hub.aber.ac.uk/Maths/MathsChallenge/PuzzleSetTwo/pack2.html"> <img class="tileImage" src="https://outreach-hub.aber.ac.uk/Maths/Icons/Puzzle-Pack-2-Icon.jpg" alt=""> </a>
+          <a href="https://outreach-hub.aber.ac.uk/Maths/MathsChallenge/PuzzleSetTwo/pack2.html" class="tileTextAllAges">Maths Challenge 2</a>
+        </div>
+        <div class="tile">
+          <a href="https://outreach-hub.aber.ac.uk/Maths/MathsChallenge/PuzzleSetThree/pack3.html" class="tileAgeAllAges">All Ages</a>
+          <a href="https://outreach-hub.aber.ac.uk/Maths/MathsChallenge/PuzzleSetThree/pack3.html"> <img class="tileImage" src="https://outreach-hub.aber.ac.uk/Maths/Icons/Puzzle-Pack-3-Icon.jpg" alt=""> </a>
+          <a href="https://outreach-hub.aber.ac.uk/Maths/MathsChallenge/PuzzleSetThree/pack3.html" class="tileTextAllAges">Maths Challenge 3</a>
+        </div>
+        <div class="tile">
+          <a href="https://outreach-hub.aber.ac.uk/Maths/MathsChallenge/PuzzleSetFour/pack4.html" class="tileAgeAllAges">All Ages</a>
+          <a href="https://outreach-hub.aber.ac.uk/Maths/MathsChallenge/PuzzleSetFour/pack4.html"> <img class="tileImage" src="https://outreach-hub.aber.ac.uk/Maths/Icons/Puzzle-Pack-4-Icon.jpg" alt=""> </a>
+          <a href="https://outreach-hub.aber.ac.uk/Maths/MathsChallenge/PuzzleSetFour/pack4.html" class="tileTextAllAges">Maths Challenge 4</a>
+        </div>
+        <div class="tile">
+          <a href="https://outreach-hub.aber.ac.uk/Maths/MathsChallenge/PuzzleSetFive/pack5.html" class="tileAgeAllAges">All Ages</a>
+          <a href="https://outreach-hub.aber.ac.uk/Maths/MathsChallenge/PuzzleSetFive/pack5.html"> <img class="tileImage" src="https://outreach-hub.aber.ac.uk/Maths/Icons/Puzzle-Pack-5-Icon.jpg" alt=""> </a>
+          <a href="https://outreach-hub.aber.ac.uk/Maths/MathsChallenge/PuzzleSetFive/pack5.html" class="tileTextAllAges">Maths Challenge 5</a>
+        </div>
+        <div class="tile">
+          <a href="https://outreach-hub.aber.ac.uk/Maths/MathsChallenge/PuzzleSetSix/pack6.html" class="tileAgeAllAges">All Ages</a>
+          <a href="https://outreach-hub.aber.ac.uk/Maths/MathsChallenge/PuzzleSetSix/pack6.html"> <img class="tileImage" src="https://outreach-hub.aber.ac.uk/Maths/Icons/Puzzle-Pack-6-Icon.jpg" alt=""> </a>
+          <a href="https://outreach-hub.aber.ac.uk/Maths/MathsChallenge/PuzzleSetSix/pack6.html" class="tileTextAllAges">Maths Challenge 6</a>
+        </div>
+        <div class="tile">
+          <a href="https://outreach-hub.aber.ac.uk/Maths/MathsChallenge/PP7/pack7.html" class="tileAgeAllAges">All Ages</a>
+          <a href="https://outreach-hub.aber.ac.uk/Maths/MathsChallenge/PP7/pack7.html"> <img class="tileImage" src="https://outreach-hub.aber.ac.uk/Maths/Icons/Puzzle-Pack-7-Icon.jpg" alt=""> </a>
+          <a href="https://outreach-hub.aber.ac.uk/Maths/MathsChallenge/PP7/pack7.html" class="tileTextAllAges">Maths Challenge 7</a>
+        </div>
+        <div class="tile">
+          <a href="https://outreach-hub.aber.ac.uk/Maths/MathsChallenge/PP8/pack8.html" class="tileAgeAllAges">All Ages</a>
+          <a href="https://outreach-hub.aber.ac.uk/Maths/MathsChallenge/PP8/pack8.html"> <img class="tileImage" src="https://outreach-hub.aber.ac.uk/Maths/Icons/Puzzle-Pack-8-Icon.jpg" alt=""> </a>
+          <a href="https://outreach-hub.aber.ac.uk/Maths/MathsChallenge/PP8/pack8.html" class="tileTextAllAges">Maths Challenge 8</a>
+        </div>
+      </div>
+    </div>
+    <br>
+    <div id="option1">
+      <div class="fiveColumnGrid">
+        <div class="tile">
+          <a href="https://outreach-hub.aber.ac.uk/Maths/DiceGames/dragonRacing.html" class="tileAgePrimary">Primary</a>
+          <a href="https://outreach-hub.aber.ac.uk/Maths/DiceGames/dragonRacing.html"> <img class="tileImage" src="https://outreach-hub.aber.ac.uk/Maths/Icons/Dragon-Racing-Icon.jpg" alt=""> </a>
+          <a href="https://outreach-hub.aber.ac.uk/Maths/DiceGames/dragonRacing.html" class="tileTextPrimary">Dragon Racing</a>
+        </div>
+      </div>
+    </div>
+    <br>
+    <div id="option2">
+      <div class="fiveColumnGrid">
+        <div class="tile">
+          <a href="https://outreach-hub.aber.ac.uk/Maths/DiceGames/diceCombo.html" class="tileAgeKS3">KS3</a>
+          <a href="https://outreach-hub.aber.ac.uk/Maths/DiceGames/diceCombo.html"> <img class="tileImage" src="../ImageLibrary/Tiles/Maths/WorkshopIcons/Investigating-Dice-Combinations-Icon.jpg" alt=""> </a>
+          <a href="https://outreach-hub.aber.ac.uk/Maths/DiceGames/diceCombo.html" class="tileTextKS3">Investigating Dice Combinations</a>
+        </div>
+        <div class="tile">
+          <a href="https://outreach-hub.aber.ac.uk/Maths/DiceGames/diceDueling.html" class="tileAgeKS3">KS3</a>
+          <a href="https://outreach-hub.aber.ac.uk/Maths/DiceGames/diceDueling.html"> <img class="tileImage" src="https://outreach-hub.aber.ac.uk/Maths/Icons/Dice-Duelling-Icon.jpg" alt=""> </a>
+          <a href="https://outreach-hub.aber.ac.uk/Maths/DiceGames/diceDueling.html" class="tileTextKS3">Dice Duelling</a>
+        </div>
+        <div class="tile">
+          <a href="https://outreach-hub.aber.ac.uk/Maths/MathsAtHome/Kitchen/Topics/edibleMaths.html" class="tileAgeKS3">KS3</a>
+          <a href="https://outreach-hub.aber.ac.uk/Maths/MathsAtHome/Kitchen/Topics/edibleMaths.html"> <img class="tileImage" src="https://outreach-hub.aber.ac.uk/Maths/Icons/Edible-Maths-Icon.jpg" alt=""> </a>
+          <a href="https://outreach-hub.aber.ac.uk/Maths/MathsAtHome/Kitchen/Topics/edibleMaths.html" class="tileTextKS3">Edible Mathematics</a>
+        </div>
+        <div class="tile">
+          <a href="./FunMaths/mobiusStrips.html" class="tileAgeKS3">KS3</a>
+          <a href="./FunMaths/mobiusStrips.html"> <img class="tileImage" src="./Icons/Mobius-Strips-Icon.jpg" alt=""> </a>
+          <a href="./FunMaths/mobiusStrips.html" class="tileTextKS3">M&ouml;bius Strips</a>
+        </div>           
+      </div>
+    </div>
+    <br>
+    <div id="option3">
+      <div class="fiveColumnGrid">
+        <!--<div class="tile">
+          <a href="https://outreach-hub.aber.ac.uk/Maths/Fractals/IntroToFractals/fractalIntro.html" class="tileAgeGCSE">GCSE</a>
+          <a href="https://outreach-hub.aber.ac.uk/Maths/Fractals/IntroToFractals/fractalIntro.html"> <img class="tileImage" src="https://outreach-hub.aber.ac.uk/Maths/Icons/What-is-a-Fractal-Icon.jpg" alt=""> </a>
+          <a href="https://outreach-hub.aber.ac.uk/Maths/Fractals/IntroToFractals/fractalIntro.html" class="tileTextGCSE">Introduction to Fractals</a>
+        </div>-->
+        <div class="tile">
+          <a href="https://outreach-hub.aber.ac.uk/STEM/WomenInStem/adaLovelaceDay.html" class="tileAgeGCSE">GCSE</a>
+          <a href="https://outreach-hub.aber.ac.uk/STEM/WomenInStem/adaLovelaceDay.html"> <img class="tileImage" src="https://outreach-hub.aber.ac.uk/Maths/Icons/Women-in-STEM-Icon.jpg" alt=""> </a>
+          <a href="https://outreach-hub.aber.ac.uk/STEM/WomenInStem/adaLovelaceDay.html" class="tileTextGCSE">Women in STEM</a>
+        </div>
+      </div>
+    </div>
+    <br>
+    <div id="option4">
+      <div class="fiveColumnGrid">
+        <div class="tile">
+          <a href="https://mathematicsplayground.dcs.aber.ac.uk/" target="_blank" rel="noopener noreferrer" class="tileAgeA-Level">A-Level</a>
+          <a href="https://mathematicsplayground.dcs.aber.ac.uk/" target="_blank" rel="noopener noreferrer"> <img class="tileImage" src="https://outreach-hub.aber.ac.uk/Maths/Icons/Playground-Icon.jpg" alt=""> </a>
+          <a href="https://mathematicsplayground.dcs.aber.ac.uk/" target="_blank" rel="noopener noreferrer" class="tileTextA-Level">Mathematics Playground</a>
+        </div>
+        <div class="tile">
+          <a href="https://users.aber.ac.uk/itd/MATHS-BUBBLES/" target="_blank" rel="noopener noreferrer" class="tileAgeA-Level">A-Level</a>
+          <a href="https://users.aber.ac.uk/itd/MATHS-BUBBLES/" target="_blank" rel="noopener noreferrer"> <img class="tileImage" src="https://outreach-hub.aber.ac.uk/Maths/Icons/Bubbles-Icon.jpg" alt=""> </a>
+          <a href="https://users.aber.ac.uk/itd/MATHS-BUBBLES/" target="_blank" rel="noopener noreferrer" class="tileTextA-Level">Mathematics with Bubbles</a>
+        </div>
+        <div class="tile">
+          <a href="https://users.aber.ac.uk/itd/mathemateg-chwaraeon/" target="_blank" rel="noopener noreferrer" class="tileAgeA-Level">A-Level</a>
+          <a href="https://users.aber.ac.uk/itd/mathemateg-chwaraeon/" target="_blank" rel="noopener noreferrer"> <img class="tileImage" src="../ImageLibrary/Tiles/Maths/Racing-Maths-Icon.jpg"> </a>
+          <a href="https://users.aber.ac.uk/itd/mathemateg-chwaraeon/" target="_blank" rel="noopener noreferrer" class="tileTextA-Level">Mathematics in Motor Racing</a>
+        </div>
+        <div class="tile">
+          <a href="https://outreach-hub.aber.ac.uk/Maths/Webinars/Masterclasses/murderMystery.html" class="tileAgeA-Level">Webinar</a>
+          <a href="https://outreach-hub.aber.ac.uk/Maths/Webinars/Masterclasses/murderMystery.html"> <img class="tileImage" src="https://outreach-hub.aber.ac.uk/Maths/Icons/murder-mystery-icon.jpg" alt=""> </a>
+          <a href="https://outreach-hub.aber.ac.uk/Maths/Webinars/Masterclasses/murderMystery.html" class="tileTextA-Level">Differential Equations: Solving a Murder Mystery</a>
+        </div>
+        <div class="tile">
+          <a href="https://outreach-hub.aber.ac.uk/Maths/Webinars/Masterclasses/minimalSurfaces.html" class="tileAgeA-Level">Webinar</a>
+          <a href="https://outreach-hub.aber.ac.uk/Maths/Webinars/Masterclasses/minimalSurfaces.html"> <img class="tileImage" src="https://outreach-hub.aber.ac.uk/Maths/Icons/minimal-surfaces-icon.jpg" alt=""> </a>
+          <a href="https://outreach-hub.aber.ac.uk/Maths/Webinars/Masterclasses/minimalSurfaces.html" class="tileTextA-Level">Geometry of Minimal Surface</a>
+        </div>
+        <div class="tile">
+          <a href="https://outreach-hub.aber.ac.uk/Maths/Webinars/Masterclasses/stochasticFrog.html" class="tileAgeA-Level">Webinar</a>
+          <a href="https://outreach-hub.aber.ac.uk/Maths/Webinars/Masterclasses/stochasticFrog.html"> <img class="tileImage" src="https://outreach-hub.aber.ac.uk/Maths/Icons/stochastic-frog-icon.jpg" alt=""> </a>
+          <a href="https://outreach-hub.aber.ac.uk/Maths/Webinars/Masterclasses/stochasticFrog.html" class="tileTextA-Level">The Stochastic Frog in an Infinite Well</a>
+        </div>
+        <div class="tile">
+          <a href="https://www.aber.ac.uk/en/undergrad/hub/thechallengesof2030/#mathematics:-quantum-computation" target="_blank" rel="noopener noreferrer" class="tileAgeA-Level">Webinar</a>
+          <a href="https://www.aber.ac.uk/en/undergrad/hub/thechallengesof2030/#mathematics:-quantum-computation" target="_blank" rel="noopener noreferrer"> <img class="tileImage" src="../ImageLibrary/Tiles/Webinars/Challenge-2030-Webinar-Icon.jpg" alt=""> </a>
+          <a href="https://www.aber.ac.uk/en/undergrad/hub/thechallengesof2030/#mathematics:-quantum-computation" target="_blank" rel="noopener noreferrer" class="tileTextA-Level">Quantum Computation</a>
+        </div>
+        <div class="tile">
+          <a href="https://www.aber.ac.uk/en/undergrad/hub/atasteof/#a-taste-of-mathematics-and-statistics:-modelling-and-testing-the-spread-of-disease-in-a-population" target="_blank" rel="noopener noreferrer" class="tileAgeA-Level">Webinar</a>
+          <a href="https://www.aber.ac.uk/en/undergrad/hub/atasteof/#a-taste-of-mathematics-and-statistics:-modelling-and-testing-the-spread-of-disease-in-a-population" target="_blank" rel="noopener noreferrer"> <img class="tileImage" src="https://outreach-hub.aber.ac.uk/Maths/Icons/Taste-Of-Webinar-Icon.jpg" alt=""> </a>
+          <a href="https://www.aber.ac.uk/en/undergrad/hub/atasteof/#a-taste-of-mathematics-and-statistics:-modelling-and-testing-the-spread-of-disease-in-a-population" target="_blank" rel="noopener noreferrer" class="tileTextA-Level">Modelling and Testing the Spread of Disease</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div>
+    <br>
+    <p><center><button class="homeButton" onclick="location.href='https://outreach-hub.aber.ac.uk/Maths/homePage.html'">Mathematics Outreach</button></center></p>
+  </div>
+</body>
+</html>

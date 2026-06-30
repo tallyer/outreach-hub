@@ -1,0 +1,224 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Snowman Challenge</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
+
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../../../Templates/Styles/grids.css">
+  <script src="https://outreach-hub.aber.ac.uk/Templates/Scripts/genericV2.js"></script>
+  
+</heading>
+<body onload="activateJS('advent', 'done'); contentSelection('part1', 'shownText')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div id="mainBody"></div>
+
+  <div id="cymraeg" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" href="./index.html?cy=0">English</a></p>
+    </div>
+    <h1>Ymgyrch Ymdoddi: Achub y Dyn Eira</h1>
+    <div id="shownText"></div>
+    <div id="part1" style="display: none;">
+      <p>Mae gwasanaeth dosbarthu dynion eira Si&ocirc;n Corn mewn trafferth! Mae'r dynion eira yn toddi cyn iddynt gyrraedd eu cyrchfannau. A all eich t&icirc;m ddylunio'r cynhwysydd wedi'i inswleiddio gorau i gadw dyn eira (ciwb i&acirc;) rhag toddi?</p>
+      <p>Yr her heddiw yw edrych ar wahanol ddeunyddiau inswleiddio a fyddai'n gwneud i'r eira/i&acirc; doddi'n arafach.</p>
+      <br>
+      <br>
+      <div class="lineBreak"></div>
+      <br>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div></div>
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('part2','shownText')">Nesaf</button></div>
+        <div></div>
+      </div>
+    </div>
+    <div id="part2" style="display: none;">
+      <h2>Offer</h2>
+      <p>Ar gyfer yr arbrawf cartref hwn bydd arnoch angen:</p>
+      <ul>
+        <li>Ciwbiau i&acirc; (pob un o'r un si&acirc;p a maint)</li>
+        <br>
+        <li>Cwpanau plastig / papur</li>
+        <br>
+        <li>Detholiad o wahanol ddeunyddiau (e.e. ffoil, gwl&acirc;n cotwm, deunydd lapio &acirc; swigod, ffabrig, cardbord)</li>
+        <br>
+        <li>Siswrn, pen marcio, a th&acirc;p</li>
+        <br>
+        <li>Amserydd / watsh amseru</li>
+        <br>
+        <li>Ffordd o fesur d&wcirc;r (clorian, silindr mesur, a/neu bren mesur)</li>
+      </ul>
+      <br>
+      <br>
+      <div class="lineBreak"></div>
+      <br>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('part1','shownText')">&Ocirc;l</button></div>
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('part3','shownText')">Nesaf</button></div>
+        <div></div>
+      </div>
+    </div>
+    <div id="part3" style="display: none;">
+      <h2>Dull</h2>
+      <p>Mae'r enghraifft hon yn defnyddio tri deunydd gwahanol - gwl&acirc;n cotwm, deunydd lapio &acirc; swigod, cardbord.</p>
+      <ol>
+        <li>Trefnwch bedwar cwpan papur, un wedi'i lapio &acirc; phob deunydd ac un heb ei lapio (hwn yw'r rheolydd). Gwnewch orchuddion / caeadau cyfatebol ar gyfer y cwpanau hefyd.</li>
+        <br>
+        <li>Rhowch giwb i&acirc; ym mhob cwpan, rhowch y gorchuddion drostynt, a dechreuwch amserydd.</li>
+        <br>
+        <li>Pan fydd yr amserydd yn cyrraedd 45 munud, tynnwch y ciwbiau i&acirc; a'u rhoi ar bl&acirc;t neu ddraeniwr.</li>
+        <br>
+        <li>Gallwn naill ai gymharu maint y ciwbiau i&acirc; (y deunydd gorau ar gyfer hyn fydd &acirc;'r ciwb i&acirc; mwyaf) neu faint o dd&wcirc;r sydd yn y cwpanau (y deunydd gorau ar gyfer hyn fydd &acirc;'r lleiaf o dd&wcirc;r).</li>
+      </ol>
+      <br>
+      <br>
+      <div class="lineBreak"></div>
+      <br>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('part2','shownText')">&Ocirc;l</button></div>
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('part4','shownText')">Nesaf</button></div>
+        <div></div>
+      </div>
+    </div>
+    <div id="part4" style="display: none;">
+      <h2>Cwestiynau Ymchwilio</h2>
+      <p>Pa ddeunydd oedd yn amddiffyn y ciwb i&acirc; orau?</p>
+      <p>A wnaeth unrhyw ddeunydd doddi'r ciwb i&acirc; yn gyflymach na pheidio &acirc; rhoi unrhyw ddeunydd?</p>
+      <p>Ydych chi wedi ailadrodd yr arbrawf i wirio'r canlyniadau?</p>
+      <p>A yw cynyddu faint o ddeunydd sydd wedi'i lapio o amgylch y cwpan yn gwella'r canlyniadau?</p>
+      <p>Ai'r deunydd buddugol oedd yr un yr oeddech chi'n ei ddisgwyl?</p>
+      <br>
+      <br>
+      <div class="lineBreak"></div>
+      <br>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('part3','shownText')">&Ocirc;l</button></div>
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+    </div>
+  </div>
+  <div id="english" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" href="./index.html?cy=1">Cymraeg</a></p>
+    </div>
+    <h1>Meltdown Mission: Save the Snowman</h1>
+    <div id="shownText"></div>
+    <div id="part1" style="display: none;">
+      <p>Santa's snowman delivery service is in trouble! The snowmen are melting before they reach their destinations. Can your team design the best insulated container to keep a snowman (ice cube) from melting?</p>
+      <p>The challenge today, is to investigate different insulation materials that would slow the melting of snow/ice.</p>
+      <br>
+      <br>
+      <div class="lineBreak"></div>
+      <br>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div></div>
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('part2','shownText')">Next</button></div>
+        <div></div>
+      </div>
+    </div>
+    <div id="part2" style="display: none;">
+      <h2>Equipment</h2>
+      <p>For this home experiment you will need:</p>
+      <ul>
+        <li>Ice cubes (all the same shape and size)</li>
+        <br>
+        <li>Plastic/Paper cups</li>
+        <br>
+        <li>Selection of different materials (e.g. foil, cotton wool, bubble wrap, fabric, cardboard)</li>
+        <br>
+        <li>Scissors, marker pen, and tape</li>
+        <br>
+        <li>Timer/stopwatch</li>
+        <br>
+        <li>A way to measure water (scales, measuring cylinder, and/or a ruler)</li>
+      </ul>
+      <br>
+      <br>
+      <div class="lineBreak"></div>
+      <br>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('part1','shownText')">Prev</button></div>
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('part3','shownText')">Next</button></div>
+        <div></div>
+      </div>
+    </div>
+    <div id="part3" style="display: none;">
+      <h2>Method</h2>
+      <p>This example method uses three different materials - cotton wool, bubble wrap, and cardboard.</p>
+      <ol>
+        <li>Set up four paper cups, one wrapped with each material and one with no wrap (this is the control). Make matching covers/lids for the cups too.</li>
+        <br>
+        <li>Place an ice cube in each cup, put the covers over, and start a timer.</li>
+        <br>
+        <li>Once the timer reaches 45 minutes, remove the ice cubes and place on a plate or drainer.</li>
+        <br>
+        <li>We can either compare ice cube size (the best material for this will have the largest ice cube) or the amount of water in the cup (the best material for this will have the least amount of water).</li>
+      </ol>
+      <br>
+      <br>
+      <div class="lineBreak"></div>
+      <br>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('part2','shownText')">Prev</button></div>
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('part4','shownText')">Next</button></div>
+        <div></div>
+      </div>
+    </div>
+    <div id="part4" style="display: none;">
+      <h2>Investigation Questions</h2>
+      <p>Which material protected the ice cube best?</p>
+      <p>Did any material melt the ice cube faster than having none?</p>
+      <p>Have you repeated the experiment to check the results?</p>
+      <p>Does increasing the amount of material wrapped around the cup improve the results?</p>
+      <p>Was the winning material the one you expected?</p>
+      <br>
+      <br>
+      <div class="lineBreak"></div>
+      <br>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('part3','shownText')">Prev</button></div>
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+    </div>
+    
+    
+  </div>
+  
+  <div id="homePageButton"></div>
+</body>
+</html>
+

@@ -1,0 +1,302 @@
+<!doctype html>
+<html>
+<heading>
+  <title></title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
+
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/generic.css">
+  <link rel="stylesheet" href="./blocks.css">
+  <link rel="stylesheet" href="../../../../../../../Templates/Styles/grids.css">
+  <script src="../../../../../../../Templates/Scripts/guidePages.js"></script>
+  <script src="./blocks.js"></script>
+  
+</heading>
+<body onload="activateJS('compSci', 'done', '14')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div id="mainBody"></div>
+
+  <div id="cymraeg" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" href="./index.html?cy=0">English</a></p>
+    </div>
+    <!--Welsh content here-->
+  </div>
+  <div id="english" style="display: none;">
+    <div class="lang">
+      <!--<p><a class="langTab" href="./index.html?cy=1">Cymraeg</a></p>-->
+    </div>
+    <h1>Introduction to BBC Micro:Bits</h1>
+    <div id="selectedContent">
+
+    </div>
+    <div id="section0" style="display: none;">
+      <p>This activity has been designed for use within our Introduction to Micro:Bits workshop.</p>
+      <p>For any other learners we have a <a class="brandedLink" href="../../../../../../BBCMicroBit/microBitSeries.html">Micro:Bit Online Workshop Series</a>.</p>
+      <p>Click on the next button below to get started.</p>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section1" style="display: none;">
+      <h2>Makecode</h2>
+      <p>You will need to have Makecode open in a different tab or window so you can switch back and forth as needed between the exercises and your program.</p>
+      <p>If you haven't already, open <a href="https://makecode.microbit.org" target="_blank">Makecode</a>. This link will open it in a new tab.</p>
+      <p>On Makecode you can then select the blue square labelled 'New Project'.</p>
+      <p>It should then ask for a project name - we advise you use your first name(s) to help identify files later.</p>
+      <p>Click on create and it should open the programming screen and simulator.</p>
+      <p>If you get stuck at anytime - please ask a member of staff to help you.</p>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section2" style="display: none;">
+      <h2>Bronze Challenge 1</h2>
+      <div class="bronzeLevel">
+        <p><strong>Have a picture inside the 'on start' block.</strong></p>
+        <button id="button1" style="display: block;" class="revealButton" onclick="reveal('button1'); reveal('helpMe');  showLEDs(
+        'off', 'off', 'off', 'off', 'off', 
+        'off', 'off', 'off', 'off', 'off', 
+        'off', 'off', 'off', 'off', 'off', 
+        'off', 'off', 'off', 'off', 'off', 
+        'off', 'off', 'off', 'off', 'off', 'code1'); showIcon('heart', 'code2')">Click here for help</button>
+        <div id="helpMe" style="display: none;">
+          <p>Inside the <em>Basics</em> menu there are two blocks you can choose from:</p>
+          <div class="twoColumnGridLeft">
+            <div>
+              <p>Creating your own image using the 'show leds' block and clicking on the individual squares to select which are lit.</p>
+              <center><div id="code1"></div></center>
+            </div>
+            <div>
+              <p>Selecting a pre-made image using the 'show icon' block. The down triangle allows you to select from a range of different images.</p>
+              <center><div id="code2"></div></center>
+            </div>            
+          </div>        
+        </div>
+        <br>
+      </div>
+      <p class="lineBreak"></p>
+    </div>    
+    <div id="section3" style="display: none;">
+      <h2>Bronze Challenge 2</h2>
+      <div class="bronzeLevel">
+        <p><strong>Add an <em>animation</em> to the 'forever' block.</strong></p>
+        <button id="button1" style="display: block;" class="revealButton" onclick="reveal('button1'); reveal('helpMe'); forever('notch1', 'basic', 'code4'); showIcon('heart', 'notch1'); showIcon('littleHeart', 'notch1'); forever('notch2', 'basic', 'code3'); showLEDs(
+        'off', 'off', 'off', 'off', 'off', 
+        'off', 'off', 'off', 'off', 'off', 
+        'on', 'off', 'off', 'off', 'off', 
+        'off', 'off', 'off', 'off', 'off', 
+        'off', 'off', 'off', 'off', 'off', 'notch2'); showLEDs(
+        'off', 'off', 'off', 'off', 'off', 
+        'off', 'off', 'off', 'off', 'off', 
+        'on', 'off', 'on', 'off', 'off', 
+        'off', 'off', 'off', 'off', 'off', 
+        'off', 'off', 'off', 'off', 'off', 'notch2'); showLEDs(
+        'off', 'off', 'off', 'off', 'off', 
+        'off', 'off', 'off', 'off', 'off', 
+        'on', 'off', 'on', 'off', 'on', 
+        'off', 'off', 'off', 'off', 'off', 
+        'off', 'off', 'off', 'off', 'off', 'notch2')">Click here for help</button>
+        <div id="helpMe" style="display: none;">
+          <p>An animation is two or more pictures that when repeated in the forever loop creates the idea of a moving image.</p>
+          <p>Here are a couple of examples you can try out:</p>
+          <div class="twoColumnGrid">
+            <div>
+              <center><div id="code3"></div></center>
+            </div>
+            <div>
+              <center><div id="code4"></div></center>
+            </div>
+          </div>
+          <p><em><strong>Tip:</strong></em> Although we show two different options above - you should only have one 'forever' loop inside a program.</p>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section4" style="display: none;">
+      <h2>Bronze Challenge 3</h2>
+      <div class="bronzeLevel">
+        <p><strong>Have a different picture appear when you press button A.</strong></p>
+        <button id="button1" style="display: block;" class="revealButton" onclick="reveal('button1'); reveal('helpMe'); buttonPress('A', 'notch3', 'empty', 'code5'); ifStatement('para1', 'notch4', 'empty', 'noExt', 'code6'); inputPara('A', 'para1')">Click here for help</button>
+        <div id="helpMe" style="display: none;">
+          <p>There are two ways to do this:</p>
+          <div class="twoColumnGridLeft">
+            <div>
+              <p><strong>The Quick Way</strong></p>
+              <center><div id="code5"></div></center>
+              <p>This block stands on its own - it does not go inside the 'on start' block or 'forever' loop.</p>
+              <p>This method works for adding a single instruction for when a button is pressed. However, if you add more than one the program may behave funny as both the button program and the forever loop will try to run at the same time.</p>
+            </div>
+            <div>
+              <p><strong>The Clever Way</strong></p>
+              <center><div id="code6"></div></center>
+              <p>This block will need to be added to your program inside the 'forever' loop.</p>
+              <p>This method is a little bit more fiddly but worth it later. This allows any program you write for the button to finish <strong>before</strong> returning to the rest of the program inside the 'forever' loop</p>
+            </div>
+          </div>
+          <p>You can then choose to use either the 'show icon' or 'show leds' block inside your chosen method.</p>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section5" style="display: none;">
+      <h2>Bronze Challenge 4</h2>
+      <div class="bronzeLevel">
+        <p><strong>Add a sound effect (not music) to your 'on start' program</strong></p>
+        <button id="button1" style="display: block;"  class="revealButton" onclick="reveal('button1'); reveal('helpMe'); soundEffect('giggle', 'until done', 'code7')">Click here for help</button>
+        <div id="helpMe" style="display: none;">
+          <p>In the Music menu you will need to scroll down until you reach the micro:bit (V2) section to find this block:</p>
+          <div id="code7"></div>
+          <p>There are different sound effects available by clicking on the arrow for 'giggle'.</p>
+          <p>You will then need to decide where in your on-start program you want to add it.</p>
+          <p>Please keep do not change the 'until done' option.</p>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section6" style="display: none;">
+      <h2>Bronze Challenge 5</h2>
+      <div class="bronzeLevel">
+        <p><strong>Have the word 'Shhh!' appear on the screen <em>if</em> there is a loud sound.</strong></p>
+        <button id="button1" style="display: block;" class="revealButton" onclick="reveal('button1'); reveal('helpMe'); ifStatement('para1', 'notch1', 'white', 'noExt', 'code8'); logicPara('>', 'para1'); inputValue('sound level', 'para1a'); editValue('150', 'para1b'); showString('Shhh!', 'notch1')">Click here for help</button>
+        <div id="helpMe" style="display: none;">
+          <p>There is a clue in the challenge that we'd like you to do this using an if statement inside the forever block.</p>
+          <p>The if statement should look something like this:</p>
+          <div id="code8"></div>
+          <p>A 'string' is a programming term for a combination of letters, numbers, and/or symbols.</p>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section7" style="display: none;">
+      <h2>Silver Challenge 1</h2>
+      <div class="silverLevel">
+        <p><strong>Clear the screen and add a welcome message to the end of your 'on start' program.</strong></p>
+        <button id="button1" style="display: block;" class="revealButton" onclick="reveal('button1'); reveal('helpMe'); onstart('notch1', 'white', 'code9'); showIcon('heart', 'notch1'); soundEffect('giggle', 'until done', 'notch1'); clearScreen('notch1'); showString('Croeso', 'notch1')">Click here for help</button>
+        <div id="helpMe" style="display: none;">
+          <p>Using the 'Basic' clear screen block stops images/icons from moving with the text.</p>
+          <p>Here is an example of how your on-start program may look:</p>
+          <div id="code9"></div>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section8" style="display: none;">
+      <h2>Silver Challenge 2</h2>
+      <div class="silverLevel">
+        <p><strong>Have different pictures appear for pressing button B and when both buttons are pressed.</strong></p>
+        <button id="button1" style="display: block;" class="revealButton" onclick="reveal('button1'); reveal('helpMe'); ifStatement('para1', 'notch1', 'empty', 'if1', 'code10'); inputPara('A+B', 'para1'); elseif('para2', 'notch2', 'empty', 'if1'); inputPara('A', 'para2'); elseif('para3', 'notch3', 'empty', 'if1'); inputPara('B', 'para3'); elseStatement('notch4', 'empty', 'if1')">Click here for help</button>
+        <div id="helpMe" style="display: none;">
+          <p>You can do this the same way as you already have for Button A.</p>
+          <p>However, the best way to do this would be in the forever loop with this:</p>
+          <div id="code10"></div>
+          <p>Notice how the statement is ordered. Pressing both buttons at the same time needs to go first.</p>
+          <p>You can then put the chosen icons or design your own show led blocks to go inside each option.</p>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section9" style="display: none;">
+      <h2>Silver Challenge 3</h2>
+      <div class="silverLevel">
+        <p><strong>Add sound effects to the different buttons.</strong></p>
+        <button id="button1" style="display: block;" class="revealButton" onclick="reveal('button1');reveal('helpMe')">Click here for help</button>
+        <div id="helpMe" style="display: none;">
+          <p>Remember that the sound effects are in the Music menu under micro:bit(V2).</p>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section10" style="display: none;">
+      <h2>Silver Challenge 4</h2>
+      <div class="silverLevel">
+        <p><strong>Create a different message or picture for when the Micro:Bit detects it is quiet.</strong></p>
+        <button id="button1" style="display: block;" class="revealButton" onclick="reveal('button1');reveal('helpMe'); ifStatement('para1', 'notch1', 'white', 'if1', 'code11'); logicPara('>', 'para1'); inputValue('sound level', 'para1a'); editValue('150', 'para1b'); showString('Shhh!', 'notch1'); elseif('para2', 'notch2', 'empty', 'if1'); logicPara('<', 'para2'); inputValue('sound level', 'para2a'); editValue('75', 'para2b'); elseStatement('notch3', 'empty', 'if1')">Click here for help</button>
+        <div id="helpMe" style="display: none;">
+          <p>If you made an if statement for when it detects a loud noise we can add an else if section for a quiet noise.</p>
+          <p>It would look something like this:</p>
+          <div id="code11"></div>
+          <p>Add your message or image to the else if section.</p>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section11" style="display: none;">
+      <h2>Gold Challenge 1</h2>
+      <div class="goldLevel">
+        <p><strong>Using a 'repeat' block, can you replace your picture in the 'on-start' program with an animation?</strong></p>
+        <button id="button1" style="display: block;" class="revealButton" onclick="reveal('button1');reveal('helpMe'); repeat('4', 'notch1', 'white', 'code12'); showIcon('heart', 'notch1'); showIcon('littleHeart', 'notch1')">Click here for help</button>
+        <div id="helpMe" style="display: none;">
+          <p>The repeat block can be found inside the Loops menu.</p>
+          <p>It will run the program inside it as many times as you've told it. However 4 times is a good number for testing without taking too long.</p>
+          <p>Remember you can create an animation with two or more images.</p>
+          <p>Here's an example:</p>
+          <div id="code12"></div>
+          
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section12" style="display: none;">
+      <h2>Gold Challenge 2</h2>
+      <div class="goldLevel">
+        <p><strong>Choose a way for the Micro:Bit to <em>react</em> when tilted left and another for being tilted right.</strong></p>
+        <button id="button1" style="display: block;" class="revealButton" onclick="reveal('button1');reveal('helpMe'); onShake('tilt left', 'notch1', 'empty', 'code13'); updateDiv('<p></p>', 'code13'); onShake('tilt right', 'notch2', 'empty', 'code13'); ifStatement('para1', 'notch3', 'empty', 'if1', 'code14'); inputPara('tilt left', 'para1'); elseif('para2', 'notch4', 'empty', 'if1'); inputPara('tilt right', 'para2'); elseStatement('notch5', 'empty', 'if1')">Click here for help</button>
+        <div id="helpMe" style="display: none;">
+          <p>Again, there are two approaches to this:</p>
+          <div class="twoColumnGrid">
+            <div>
+              <p><strong>The Quick Way</strong></p>
+              <p>These are blocks that stay outside of the on start and forever blocks but can cause unwanted behaviours.</p>
+              <center><div id="code13"></div></center>
+            </div>
+            <div>
+              <p><strong>The Clever Way</strong></p>
+              <p>Using an if statement inside the forever block</p>
+              <center><div id="code14"></div></center>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section13" style="display: none;">
+      <h2>Gold Challenge 3</h2>
+      <div class="goldLevel">
+        <p><strong>At the end of your 'forever' program, have the Micro:Bit show you the value of the sound level detected.</strong></p>
+        <button id="button1" style="display: block;" class="revealButton" onclick="reveal('button1');reveal('helpMe'); clearScreen('code15'); showNo('variable', 'input1', 'code15'); inputValue('sound level', 'input1')">Click here for help</button>
+        <div id="helpMe" style="display: none;">
+          <p>The sound level value is a number (between 0 and 255) so will need the show number block.</p>
+          <p>You will probably want to also include a clear screen block before showing this number.</p>
+          <p>The new blocks to add to the end of your forever program look something like this:</p>
+          <div id="code15"></div>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section14" style="display: none;">
+      <h2>Extension</h2>
+      <p>Congratulations for completing all the exercises!</p>
+      <p>But wait! There's so much more you can do with this program...</p>
+      <p>You now have all the parts for starting to create your own virtual pet.</p>
+      <p>Change the images and actions (such as having button A feeding the pet, button B to play with the pet) in your program.</p>
+      <p>If you're feeling confident - try adding some <em>variables</em> for hunger and happiness levels.</p>
+      <p class="lineBreak"></p>
+    </div>
+  </div>
+
+  <div id="homePageButton"></div>
+</body>
+</html>
+

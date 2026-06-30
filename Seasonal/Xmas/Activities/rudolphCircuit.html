@@ -1,0 +1,348 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Electronic Rudolph</title>
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="nar25">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Electronic Rudolph">
+  <meta name="twitter:description" content="Fun activity as part of an advent calendar series">
+  <meta name="twitter:image" content="https://outreach-hub.aber.ac.uk/ImageLibrary/Seasonal/Xmas/AdventActivities/rudolph-circuit.jpg">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
+  <!--Other groups including Google+-->
+  <meta itemprop='url' content=''/>
+  <meta itemprop="name" content="">
+  <meta itemprop='description' content='' />
+  <meta itemprop='image' content='' />
+
+  <link rel="stylesheet" href="../../../Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../../Templates/Styles/banners.css">
+  <link rel="stylesheet" href="../../../Templates/Styles/grids.css">
+  <link rel="stylesheet" href="../../../Templates/Styles/tiles.css">
+  <link rel="stylesheet" href="../../../Templates/Styles/Snowfall/snowTest.css">
+
+  <script src="../../../Templates/Scripts/generic.js"></script>
+
+</heading>
+<body>
+  <div>
+    <img class="aberLogo" src="../../../Images/AberLogo.png" width="35%">
+    <img class="xmasPic" src="../Images/FlyingSanta.png" alt="Silouhette of santa's sleigh" width="45%">
+  </div>
+  <div id="snowOff">
+    <center><p><button class="snowButton" onclick="snowOff()">Turn snow off</button></p></center>
+  </div>
+  <div id="snowOn">
+    <center><p><button class="snowButton" onclick="snowOn()">Turn snow on</button></p></center>
+  </div>
+  <div class="lang">
+    <p><a class="langTab" href="./rudolphCircuitCy.html">Cymraeg</a></p>
+  </div>
+  <!--<div class="constructionBanner">
+    <p>THIS PAGE IS UNDERGOING CHANGES - PLEASE RETURN SHORTLY</p>
+  </div>-->
+  <div class="heading">
+    <h1 class="xmasH1">Electronic Rudolph</h1>
+    <p>This activity uses TinkerCad circuit design software available in browser at Tinkercad.com. It is free to use however, you will require to set up an account.</p>
+    <p>To complete this challenge, you will need some programming experience. TinkerCad allows you to program using C++ or blocks very similar to those used with BBC Micro:Bits and Scratch.</p>
+  </div>
+  <div class="">
+    <h2 class="xmasH2">Using TinkerCad for circuit design</h2>
+    <p>Once you've logged onto your TinkerCad account, you will find a menu down the left where you need to click on circuits.</p>
+    <img width="25%" src="./Images/finding-circuits.jpg" alt="a screen snippet of the menu referred to above">
+    <p>Now click on the green 'Create new circuit' button.</p>
+    <img width="25%" src="./Images/new-circuit.jpg" alt="the green button mentioned">
+    <p>You now have a large white area in which to build your circuit. Down the right is a menu of different components which can be dragged and dropped onto the workspace.</p>
+    <p>Clicking on connections will start to draw wires. The wire colours and types are across the top of the workspace, along with rotate, undo and redo controls.</p>
+    <p><b>Argh! I've started to draw a wire before I'm ready. How do I get rid of it?</b></p>
+    <p><em>If this happens, just press esc on your keyboard to cancel the wire drawing action.</em></p>
+    <p>To remove components or wires, select them and press delete on your keyboard.</p>
+    <p>Once you've completed a circuit, you can test it using the start simulator button near the top right of the screen.</p>
+    <p>If your circuit includes a microprocessor (like an Arduino or Micro:Bit), you will need to program it to work.</p>
+    <p>Next to the start simulator button is the code option which can be set in the top left to blocks, blocks and text, or text (text is written in C++).</p>
+  </div>
+  <div class="heading">
+    <h2 class="xmasH2">The challenge details</h2>
+    <p>Whenever it gets too dark or foggy at the North Pole, the elves keep borrowing Rudolph (with his glowing red nose) to take them home.</p>
+    <p>The problem is, Rudolph is at risk of being worn out before Christmas Eve.</p>
+    <p>Santa has tried to give his workers torches, but they are not as festive as Rudolf's red nose.</p>
+    <p>Instead, Santa decides to design an electronic red nose for his elves.</p>
+    <p>He has the circuit design all set up:</p>
+    <center><img width="50%" src="../../../ImageLibrary/Seasonal/Xmas/AdventActivities/rudolph-circuit.jpg" alt="An Arduino Uno R3 with pin 3 connected to an LED and resistor, while pin A5 is connected to a resistor and photoresistor"></center>
+    <p>The problem is that Santa has no idea how to program this to work. He wants it so the darker it is, the brighter the red LED shines. Just like Rudolph's nose.</p>
+  </div>
+  <div>
+    <h2 class="xmasH2">Can you help?</h2>
+    <p>You will need to recreate the above circuit and then produce the code to match with Santa's wishes.</p>
+    <p><em>It may help to know that the brightness range of an LED is 0 (off) to 255 (brightest) and that the photoresistor can produce light readings in the range of 0 (total darkness) to 1023 (blindingly bright).</em></p>
+  </div>
+  <br>
+  <div class="xmasBanner">
+    Merry Christmas!
+  </div>
+  <div>
+    <br>
+    <p><center><button class="homeButton" onclick="goBackAdvent()">Advent Calendar</button></center></p>
+  </div>
+  <div id="snowfall" class="snowfall">
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+  </div>
+</body>
+</html>

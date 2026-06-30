@@ -1,0 +1,147 @@
+.pageTitle {
+    background-color:#ecf9f4 ;
+    color: Black;
+}
+
+.introduction {
+  background-color:#9ee0c7;
+  color:#264040;
+  margin: 0%;
+  margin-right: 50%;
+  padding-left: 3%;
+  padding-right: 3%;
+  padding-top: 0.25%;
+  padding-bottom: 3%;
+  border-radius: 20px;
+}
+
+.compList {
+  background-color:#D9F2EA;
+  color:#264040;
+  margin-left: 0%;
+}
+
+.goals {
+  background-color:#E9967A;
+  margin-right: 65%;
+  padding-left: 3%;
+  padding-top: 0.5%;
+  padding-bottom: 0.5%;
+  border-radius: 20px;
+}
+
+.carType1 {
+  background-color:#FFA07A;
+  margin-top: 5%;
+  margin-left: 3%;
+  margin-right: 3%;
+  padding-left: 3%;
+  padding-right: 3%;
+  padding-top: 0.25%;
+  padding-bottom: 3%;
+  border-radius: 20px;
+}
+
+.img1 {
+  margin-left: 9%;
+  border-width: 3;
+  border-style: solid;
+  border-color: #000000;
+}
+
+.goals1 {
+  background-color:#F68D6A;
+  margin-right: 65%;
+  padding-left: 3%;
+  padding-top: 0.5%;
+  padding-bottom: 0.5%;
+  border-radius: 20px;
+}
+
+.carType2 {
+  background-color:#FFB395;
+  margin-top: 5%;
+  margin-left: 3%;
+  margin-right: 3%;
+  padding-left: 3%;
+  padding-right: 3%;
+  padding-top: 0.25%;
+  padding-bottom: 3%;
+  border-radius: 20px;
+}
+
+.img2 {
+  margin-left: 9%;
+  border-width: 3;
+  border-style: solid;
+  border-color: #000000;
+}
+
+.goals2 {
+  background-color:#F9A285;
+  margin-right: 65%;
+  padding-left: 3%;
+  padding-top: 0.5%;
+  padding-bottom: 0.5%;
+  border-radius: 20px;
+}
+
+.carType3 {
+  background-color:#FFC6B0;
+  margin-top: 5%;
+  margin-left: 3%;
+  margin-right: 3%;
+  padding-left: 3%;
+  padding-right: 3%;
+  padding-top: 0.25%;
+  padding-bottom: 3%;
+  border-radius: 20px;
+}
+
+.img3 {
+  margin-left: 9%;
+  border-width: 3;
+  border-style: solid;
+  border-color: #000000;
+}
+
+.goals3 {
+  background-color:#FFBAA3;
+  margin-right: 65%;
+  padding-left: 3%;
+  padding-top: 0.5%;
+  padding-bottom: 0.5%;
+  border-radius: 20px;
+}
+
+#collapsibleText1 { 
+  display: none;
+}
+
+#collapsibleText2 { 
+  display: none;
+}
+
+#collapsibleText3 { 
+  display: none;
+}
+
+#collapsibleText4 { 
+  display: none;
+}
+
+#collapsibleText5 { 
+  display: none;
+}
+
+#collapsibleText6 { 
+  display: none;
+}
+
+#collapsibleText7 { 
+  display: none;
+}
+
+#collapsibleText8 { 
+  display: none;
+}

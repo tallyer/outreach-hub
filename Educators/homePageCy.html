@@ -1,0 +1,210 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Adnoddau ar gyfer Addysgwyr</title>
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
+  <!--Other groups including Google+-->
+  <meta itemprop='url' content=''/>
+  <meta itemprop="name" content="">
+  <meta itemprop='description' content='' />
+  <meta itemprop='image' content='' />
+
+  <link rel="stylesheet" href="../Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../Templates/Styles/banners.css">
+  <link rel="stylesheet" href="../Templates/Styles/grids.css">
+  <link rel="stylesheet" href="../Templates/Styles/tiles.css">
+  <script src="../Templates/Scripts/generic.js"></script>
+  <script src="../Templates/Scripts/contentSelection.js"></script>
+</heading>
+<body>
+  <div>
+    <img class="aberLogo" src="../Images/AberLogo.png" width="35%">
+  </div>
+  <div class="lang">
+    <p><a class="langTab" href="./homePage.html">English</a></p>
+  </div>
+  <!--<div class="constructionBanner">
+    <p>YN AROS AM GYFIEITHIAD - DYCHWELWCH YN FUAN</p>
+  </div>-->
+  <div class="heading">
+    <h1>Adnoddau ar gyfer Addysgwyr</h1>
+    <p>Rydym yn datblygu adnoddau addysgol yn barhaus, ac mae llawer ohonynt wedi'u haddasu er mwyn i addysgwyr eu defnyddio. Mae'r ddewislen isod wedi'i chynllunio i'ch helpu i ddod o hyd i becynnau/canllawiau dysgu perthnasol yn rhwydd.</p>
+    <p>Bydd y teils TES yn mynd &acirc; chi i'r dudalen berthnasol ar https://tes.com lle gallwch lawrlwytho'r pecyn yn rhad ac am ddim - bydd angen i chi fewngofnodi gyda chyfrif Google, Facebook neu TES.</p>
+  </div>
+  <div class="indexBar">
+    <h2>Mynegai Adnoddau Addysgol</h2>
+    <p>Dewiswch adran i ddechrau:</p>
+    <div class="departmentBar">
+      <div class="sixColumnGridWelshMenuBar">
+        
+        <div>
+          <button class="ageSelect" onclick="showOption('Business', deptArray)">Busnes</button>
+        </div>
+        <div>
+          <button class="ageSelect" onclick="showOption('CompSci', deptArray)">Cyfrifiadureg</button>
+        </div>
+        <div>
+          <button class="ageSelect" onclick="showOption('Engineering', deptArray)">Peirianneg</button>
+        </div>
+        <div>
+          <button class="ageSelect" onclick="showOption('InfoStudies', deptArray)">Astudiaethau Gwybodaeth</button>
+        </div>
+        <div>
+          <button class="ageSelect" onclick="showOption('Maths', deptArray)">Mathemateg</button>
+        </div>
+        <div>
+          <button class="ageSelect" onclick="showOption('Physics', deptArray)">Ffiseg</button>
+        </div>
+
+      </div>
+      <br>
+      <div id="Business" style="display: none;"><!--Business-->
+        <div class="fourColumnGrid">
+          <div class="tile">
+            <a href="https://www.tes.com/teaching-resource/resource-12617945" target="_blank" rel="noopener noreferrer" class="tileAgeGCSE">TGAU</a>
+            <a href="https://www.tes.com/teaching-resource/resource-12617945" target="_blank" rel="noopener noreferrer" class="tileLangGCSE">TES Lawrlwytho</a>
+            <a href="https://www.tes.com/teaching-resource/resource-12617945" target="_blank" rel="noopener noreferrer"><img class="tileImage" src="../Business/Icons/Intro-2-Economics-Icon.jpg" alt=""></a>
+            <a href="https://www.tes.com/teaching-resource/resource-12617945" target="_blank" rel="noopener noreferrer" class="tileTextGCSE">Cyflwyniad i Economeg</a>
+          </div>
+          <div class="tile">
+            <a href="https://www.tes.com/teaching-resource/resource-12483187" target="_blank" rel="noopener noreferrer" class="tileAgeGCSE">TGAU</a>
+            <a href="https://www.tes.com/teaching-resource/resource-12483187" target="_blank" rel="noopener noreferrer" class="tileLangGCSE">TES Lawrlwytho</a>
+            <a href="https://www.tes.com/teaching-resource/resource-12483187" target="_blank" rel="noopener noreferrer"><img class="tileImage" src="../Business/Icons/Santa-Supply-Chain-Icon.jpg" alt=""></a>
+            <a href="https://www.tes.com/teaching-resource/resource-12483187" target="_blank" rel="noopener noreferrer" class="tileTextGCSE">Gadwyn Gyflenwi Si&ocirc;n Corn</a>
+          </div>
+          <div class="tile">
+            <a href="https://www.tes.com/teaching-resource/resource-12478340" target="_blank" rel="noopener noreferrer" class="tileAgeGCSE">TGAU</a>
+            <a href="https://www.tes.com/teaching-resource/resource-12478340" target="_blank" rel="noopener noreferrer" class="tileLangGCSE">TES Lawrlwytho</a>
+            <a href="https://www.tes.com/teaching-resource/resource-12478340" target="_blank" rel="noopener noreferrer"><img class="tileImage" src="../Business/Icons/Valentine-Market-Research-Icon.jpg" alt=""></a>
+            <a href="https://www.tes.com/teaching-resource/resource-12478340" target="_blank" rel="noopener noreferrer" class="tileTextGCSE">Ymchwil Marchnata Diwrnod San Ffolant</a>
+          </div>
+        </div>
+      </div>
+      <div id="CompSci" style="display: none;"><!--Comp Sci-->
+        <div class="fourColumnGrid">
+          <div class="tile">
+            <a href="./CompSci/microBitsCy.html" class="tileAgeAllAges">CA2, CA3, TGAU</a>
+            <a href="./CompSci/microBitsCy.html"><img class="tileImage" src="../CompSci/Icons/Microbit-Icon.jpg" alt=""></a>
+            <a href="./CompSci/microBitsCy.html" class="tileTextAllAges">Rhaglennu BBC Micro:Bit i Addysgwyr</a>
+          </div>
+          <div class="tile">
+            <a href="https://www.tes.com/teaching-resource/siapiau-crwban-polygonau-rheolaidd-12501330" target="_blank" rel="noopener noreferrer" class="tileAgeKS3">CA3</a>
+            <a href="https://www.tes.com/teaching-resource/siapiau-crwban-polygonau-rheolaidd-12501330" target="_blank" rel="noopener noreferrer" class="tileLangKS3">TES Lawrlwytho</a>
+            <a href="https://www.tes.com/teaching-resource/siapiau-crwban-polygonau-rheolaidd-12501330" target="_blank" rel="noopener noreferrer"><img class="tileImage" src="../CompSci/Icons/TurtleBlocks-Icon.jpg" alt=""></a>
+            <a href="https://www.tes.com/teaching-resource/siapiau-crwban-polygonau-rheolaidd-12501330" target="_blank" rel="noopener noreferrer" class="tileTextKS3">Siapiau Crwban - Polygonau Rheolaidd</a>
+          </div>
+        </div>
+      </div>
+      <div id="Engineering" style="display: none;">
+        <div class="fourColumnGrid">
+          <div class="tile">
+            <a href="./Physics/tinkercadCircuitsCy.html" target="_blank" rel="noopener noreferrer" class="tileAgeAllAges">CA2, CA3, TGAU</a>
+            <a href="./Physics/tinkercadCircuitsCy.html" target="_blank" rel="noopener noreferrer"><img class="tileImage" src="../ImageLibrary/Tiles/Engineering/WorkshopIcons/Tinkercad-Circuits-Icon.jpg" alt=""></a>
+            <a href="./Physics/tinkercadCircuitsCy.html" target="_blank" rel="noopener noreferrer" class="tileTextAllAges">Tinkercad Circuits i Addysgwyr</a>
+          </div>
+        </div>
+      </div>
+      <div id="InfoStudies" style="display: none;"><!--DIS-->
+        <div class="fourColumnGrid">
+          <div class="tile">
+            <a href="https://www.tes.com/teaching-resource/rhannu-gwybodaeth-ar-lein-rhan-i-12526596" target="_blank" rel="noopener noreferrer" class="tileAgeGCSE">TGAU</a>
+            <a href="https://www.tes.com/teaching-resource/rhannu-gwybodaeth-ar-lein-rhan-i-12526596" target="_blank" rel="noopener noreferrer" class="tileLangGCSE">TES Lawrlwytho</a>
+            <a href="https://www.tes.com/teaching-resource/rhannu-gwybodaeth-ar-lein-rhan-i-12526596" target="_blank" rel="noopener noreferrer"><img class="tileImage" src="../DIS/Icons/TES-Sharing-Info-Icon.jpg" alt=""></a>
+            <a href="https://www.tes.com/teaching-resource/rhannu-gwybodaeth-ar-lein-rhan-i-12526596" target="_blank" rel="noopener noreferrer" class="tileTextGCSE">Rhannu Gwybodaeth Ar-lein</a>
+          </div>
+        </div>
+      </div>
+      <div id="Maths" style="display: none;"><!--Maths-->
+        <div class="fourColumnGrid">
+          <div class="tile">
+            <a href="https://www.tes.com/teaching-resource/resource-12478188" target="_blank" rel="noopener noreferrer" class="tileAgePrimary">Cynradd</a>
+            <a href="https://www.tes.com/teaching-resource/resource-12478188" target="_blank" rel="noopener noreferrer" class="tileLangPrimary">TES Lawrlwytho</a>
+            <a href="https://www.tes.com/teaching-resource/resource-12478188" target="_blank" rel="noopener noreferrer"><img class="tileImage" src="../Maths/Icons/Woven-Hearts-Icon.jpg" alt=""></a>
+            <a href="https://www.tes.com/teaching-resource/resource-12478188" target="_blank" rel="noopener noreferrer" class="tileTextPrimary">Calonnau</a>
+          </div>
+          <div class="tile">
+            <a href="https://www.tes.com/teaching-resource/astudiaeth-stribedi-m-bius-12478281" target="_blank" rel="noopener noreferrer" class="tileAgeKS3">CA3</a>
+            <a href="https://www.tes.com/teaching-resource/astudiaeth-stribedi-m-bius-12478281" target="_blank" rel="noopener noreferrer" class="tileLangKS3">TES Lawrlwytho</a>
+            <a href="https://www.tes.com/teaching-resource/astudiaeth-stribedi-m-bius-12478281" target="_blank" rel="noopener noreferrer"><img class="tileImage" src="../Maths/Icons/Mobius-Strips-Icon.jpg" alt=""></a>
+            <a href="https://www.tes.com/teaching-resource/astudiaeth-stribedi-m-bius-12478281" target="_blank" rel="noopener noreferrer" class="tileTextKS3">Astudiaeth Stribedi M&ouml;bius</a>
+          </div>
+          <div class="tile">
+            <a href="https://www.tes.com/teaching-resource/siapiau-crwban-polygonau-rheolaidd-12501330" target="_blank" rel="noopener noreferrer" class="tileAgeKS3">CA3</a>
+            <a href="https://www.tes.com/teaching-resource/siapiau-crwban-polygonau-rheolaidd-12501330" target="_blank" rel="noopener noreferrer" class="tileLangKS3">TES Lawrlwytho</a>
+            <a href="https://www.tes.com/teaching-resource/siapiau-crwban-polygonau-rheolaidd-12501330" target="_blank" rel="noopener noreferrer"><img class="tileImage" src="../CompSci/Icons/TurtleBlocks-Icon.jpg" alt=""></a>
+            <a href="https://www.tes.com/teaching-resource/siapiau-crwban-polygonau-rheolaidd-12501330" target="_blank" rel="noopener noreferrer" class="tileTextKS3">Siapiau Crwban - Polygonau Rheolaidd</a>
+          </div>
+            <div class="tile">
+              <a href="https://www.tes.com/teaching-resource/resource-12478267" target="_blank" rel="noopener noreferrer" class="tileAgeKS3">CA3</a>
+              <a href="https://www.tes.com/teaching-resource/resource-12478267" target="_blank" rel="noopener noreferrer" class="tileLangKS3">TES Lawrlwytho</a>
+              <a href="https://www.tes.com/teaching-resource/resource-12478267" target="_blank" rel="noopener noreferrer"><img class="tileImage" src="../Maths/Icons/Drawing-Hearts-Icon.jpg" alt=""></a>
+              <a href="https://www.tes.com/teaching-resource/resource-12478267" target="_blank" rel="noopener noreferrer" class="tileTextKS3">Tynnu Calonnau (Dydd Santes Dwynwen)</a>
+            </div>
+          <div class="tile">
+            <a href="https://www.tes.com/teaching-resource/cynlluniau-teithio-si-n-corn-12483194" target="_blank" rel="noopener noreferrer" class="tileAgeA-Level">Safon Uwch</a>
+            <a href="https://www.tes.com/teaching-resource/cynlluniau-teithio-si-n-corn-12483194" target="_blank" rel="noopener noreferrer" class="tileLang">TES Lawrlwytho</a>
+            <a href="https://www.tes.com/teaching-resource/cynlluniau-teithio-si-n-corn-12483194" target="_blank" rel="noopener noreferrer"><img class="tileImage" src="../Maths/Icons/traveling-santa-icon.jpg" alt=""></a>
+            <a href="https://www.tes.com/teaching-resource/cynlluniau-teithio-si-n-corn-12483194" target="_blank" rel="noopener noreferrer" class="tileTextA-Level">Cynlluniau Teithio Si&ocirc;n Corn</a>
+          </div>
+          <div class="tile">
+            <a href="https://www.tes.com/teaching-resource/resource-12478316" target="_blank" rel="noopener noreferrer" class="tileAgeA-Level">Safon Uwch</a>
+            <a href="https://www.tes.com/teaching-resource/resource-12478316" target="_blank" rel="noopener noreferrer" class="tileLang">TES Lawrlwytho</a>
+            <a href="https://www.tes.com/teaching-resource/resource-12478316" target="_blank" rel="noopener noreferrer"><img class="tileImage" src="../Maths/Icons/Drawing-Hearts-Icon.jpg" alt=""></a>
+            <a href="https://www.tes.com/teaching-resource/resource-12478316" target="_blank" rel="noopener noreferrer" class="tileTextA-Level">Tynnu Calonnau (Dydd Santes Dwynwen)</a>
+          </div>
+        </div>
+      </div>
+      <div id="Physics" style="display: none;"><!--Physics-->
+        <div class="fourColumnGrid">
+          <div class="tile">
+            <a href="./Physics/tinkercadCircuitsCy.html" target="_blank" rel="noopener noreferrer" class="tileAgeAllAges">CA2, CA3, TGAU</a>
+            <a href="./Physics/tinkercadCircuitsCy.html" target="_blank" rel="noopener noreferrer"><img class="tileImage" src="../ImageLibrary/Tiles/Engineering/WorkshopIcons/Tinkercad-Circuits-Icon.jpg" alt=""></a>
+            <a href="./Physics/tinkercadCircuitsCy.html" target="_blank" rel="noopener noreferrer" class="tileTextAllAges">Tinkercad Circuits i Addysgwyr</a>
+          </div>
+          <div class="tile">
+            <a href="https://www.tes.com/teaching-resource/resource-12433483" target="_blank" rel="noopener noreferrer" class="tileAgeKS3">CA3</a>
+            <a href="https://www.tes.com/teaching-resource/resource-12433483" target="_blank" rel="noopener noreferrer" class="tileLangKS3">TES Lawrlwytho</a>
+            <a href="https://www.tes.com/teaching-resource/resource-12433483" target="_blank" rel="noopener noreferrer"><img class="tileImage" src="../Physics/Icons/Planetary-Fact-Files-Icon.jpg" alt=""></a>
+            <a href="https://www.tes.com/teaching-resource/resource-12433483" target="_blank" rel="noopener noreferrer" class="tileTextKS3">Ffeil-O-Ffaith y Planedau</a>
+          </div>
+          <div class="tile">
+            <a href="https://www.tes.com/teaching-resource/resource-12395482" target="_blank" rel="noopener noreferrer" class="tileAgeKS3">CA3</a>
+            <a href="https://www.tes.com/teaching-resource/resource-12395482" target="_blank" rel="noopener noreferrer" class="tileLangKS3">TES Lawrlwytho</a>
+            <a href="https://www.tes.com/teaching-resource/resource-12395482" target="_blank" rel="noopener noreferrer"><img class="tileImage" src="../Physics/Icons/TES-Colour-Workshop-Icon.jpg" alt=""></a>
+            <a href="https://www.tes.com/teaching-resource/resource-12395482" target="_blank" rel="noopener noreferrer" class="tileTextKS3">Gwyddoniaeth Lliwiau</a>
+          </div>
+          <div class="tile">
+            <a href="https://www.tes.com/teaching-resource/p-er-mins-peis-12483209" target="_blank" rel="noopener noreferrer" class="tileAgeKS3">CA3</a>
+            <a href="https://www.tes.com/teaching-resource/p-er-mins-peis-12483209" target="_blank" rel="noopener noreferrer" class="tileLangKS3">TES Lawrlwytho</a>
+            <a href="https://www.tes.com/teaching-resource/p-er-mins-peis-12483209" target="_blank" rel="noopener noreferrer"><img class="tileImage" src="../Physics/Icons/mince-pies-icon.jpg" alt=""></a>
+            <a href="https://www.tes.com/teaching-resource/p-er-mins-peis-12483209" target="_blank" rel="noopener noreferrer" class="tileTextKS3">P&wcirc;er Mins Peis</a>
+          </div>
+          <div class="tile">
+            <a href="https://www.tes.com/teaching-resource/resource-12414745" target="_blank" rel="noopener noreferrer" class="tileAgeGCSE">TGAU</a>
+            <a href="https://www.tes.com/teaching-resource/resource-12414745" target="_blank" rel="noopener noreferrer" class="tileLangGCSE">TES Lawrlwytho</a>
+            <a href="https://www.tes.com/teaching-resource/resource-12414745" target="_blank" rel="noopener noreferrer"><img class="tileImage" src="../Physics/Icons/Carbon-Constructs-Icon.jpg" alt=""></a>
+            <a href="https://www.tes.com/teaching-resource/resource-12414745" target="_blank" rel="noopener noreferrer" class="tileTextGCSE">Lluniadau Carbon: Graffit a Diemwnt</a>
+          </div>
+        </div>
+      </div>
+  </div>
+  <div>
+    <br>
+    <p><center><button class="homeButton" onclick="goBack1Cy()">Cartref</button></center></p>
+  </div>
+</body>
+</html>

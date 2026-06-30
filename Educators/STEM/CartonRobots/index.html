@@ -1,0 +1,172 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Carton Robots</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
+
+  <link rel="stylesheet" href="../../../Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../../Templates/Styles/grids.css">
+  <script src="../../../Templates/Scripts/genericV2.js"></script>
+  
+</heading>
+<body onload="activateJS('educators', 'underDev', 'guide')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div id="mainBody"></div>
+
+  <div id="cymraeg" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" href="./index.html?cy=0">English</a></p>
+    </div>
+    <!--Welsh content here-->
+  </div>
+  <div id="english" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" href="./index.html?cy=1">Cymraeg</a></p>
+    </div>
+    <div class="heading">
+      <h1>STEM Project: Building Carton Robots</h1>
+    </div>
+    <div class="twoColumnGrid1to3">
+      <div>
+        <br>
+        <button class="sideMenuHeader" onclick="contentSelection('intro', 'selectedContent')">About</button>
+        <br>
+        <br>
+        <button class="sideMenuHeader" onclick="contentSelection('equipment', 'selectedContent')">Equipment</button>
+        <br>
+        <br>
+        <button class="sideMenuHeader" onclick="">Sessions</button>
+        <br>
+        <br>
+        <button class="sideMenuHeader" onclick="">Resources</button>
+      </div>
+      <div id="selectedContent">
+        
+      </div>      
+    </div>
+    <div id="intro" style="display: none;">
+      <h2>About the Project</h2>
+      <p>Teachers at Ysgol Gymraeg Aberystwyth approached us with a year 6 project for creating milk-carton robots using Micro:Bits in the summer of 2020. We assisted with obtaining the equipment and developing the lesson resources necessary. Since then, it has become an annual STEM project for the end of the school year.</p>
+      <p>Due to its success and positive feedback, we have decided to develop this guide for other educators.</p>
+      <p>This is a project designed to take a number of lessons, with pupils learning about programming, electronics, design, and engineering.</p>
+      <div class="fourColumnGrid">
+        <div><!--Intentionally empty--></div>
+        <div><!--Intentionally empty--></div>
+        <div><!--Intentionally empty--></div>
+        <div><button class="largeRevealButton" onclick="contentSelection('equipment', 'selectedContent')">Next: Equipment</button></div>
+      </div>      
+    </div>
+    <div id="equipment" style="display: none;">
+      <h2>Equipment Requirements</h2>
+      <p>To save on materials, cost, and equipment needs, have pupils work in pairs or small groups. This will then incorporate team-work to the skills being developed during the course of this project.</p>
+      <p>For <strong>each</strong> robot being created, you will need the following items. Click on one to find out more about the item and its usage in the project.</p>
+      <button  class="collapsibleH3" onclick="reveal('comp')">Computer/laptop with an internet connection</button>
+      <div id="comp" style="display: none;">
+        <p>The Micro:Bit is programmed using a Microsoft program called <a class="brandedLink" href="https://makecode.microbit.org" target="_blank">Makecode</a>. This is available in browser and pupils can use their school accounts to log in to save their work.</p>
+        <p>For more information about how to use Makecode in the classroom, please visit our <a class="brandedLink" href="../../CompSci/microBits.html" target="_blank">Micro:Bit Programming for Educators page</a>.</p>
+      </div>
+      <button class="collapsibleH3" onclick="reveal('microBit')">BBC Micro:Bit</button>
+      <div id="microBit" style="display: none;">
+        <p>The BBC and Microsoft teamed up to create an educational and programmable small computer called a Micro:Bit.</p>
+        <p>Schools were offered the opportunity to claim free class sets of the current version in 2023.</p>
+        <p>If you missed out on this opportunity or did not qualify it is possible to buy them from the official UK supplier - <a href="https://kitronik.co.uk/" target="_blank">Kitronik</a>.</p>
+      </div>
+      <button class="collapsibleH3" onclick="reveal('servo')">Micro Servo</button>
+      <div id="servo" style="display: none;">
+        <p>This project involves the use of a micro servo to move a part of the robot back and forth.</p>
+        <p>A servo is like a motor in that it rotates but, unlike a motor, they only rotate 180&deg; and can be programmed to go to set angles.</p>
+        <p>We've used a SG90 9g micro servo for this project successfully.</p>
+        <!--Add an image of this servo for identification-->
+        <p>Some re-wiring will be required as explained in the relevant session information.</p>
+      </div>
+      <button class="collapsibleH3" onclick="reveal('leds')">LED(s)</button>
+      <div id="leds" style="display: none;">
+        <p>As our core project does not use a breakout or bread board, we will need to attach each component's grounding wire to the same pin on the Micro:Bit.</p>
+        <p>This means that we recommend using just the one LED in each robot design, although we can confirm that it can be adapted to support two.</p>
+        <p>When purchasing LEDs for this project, we recommend getting pre-wired ones which include resistors.</p>
+        <p>We purchased a bulk pack from Amazon.co.uk that included <a class="brandedLink" href="https://amzn.eu/d/7x1Ip6F" target="_blank">100 pre-wired LEDs in 5 different colours</a>.</p>
+        <p></p>
+      </div>
+      <button class="collapsibleH3" onclick="reveal('cables')">2 x Cable with Crocodile Clips</button>
+      <div id="cables" style="display: none;">
+        <p>We took two cables with crocodile clips on each end for each robot and cut them in half to provide the necessary attachments for all our components. The advantage of this was the extension this provided to provide enough length to reach from each component to the Micro:Bit.</p>
+        <p>Alternatively, it is possible to attach the crocodile clips directly to the necessary wire endings.</p>
+        <p>Both approaches are explained in more detail in the relevant session sections.</p>
+      </div>
+      <button class="collapsibleH3" onclick="reveal('dataCable')">USB data cable for the Micro:Bit</button>
+      <div id="dataCable" style="display: none;">
+        <p>If you have obtained a class set of Micro:Bits, this will include the data cables needed to connect the Micro:Bit to the computer.</p>
+        <p>Otherwise, you can use any USB to micro-USB data cable.</p>
+        <p><a class="parentalSupervision">Warning:</a> It has to be a <strong>data</strong> cable, or it will only provide power and not allow the user to download their program to the Micro:Bit.</p>
+      </div>
+      <button class="collapsibleH3" onclick="reveal('crafts')">Craft Materials</button>
+      <div id="crafts" style="display: none;">
+        <p>The most important craft material is a cardboard 1-litre juice/milk carton - preferably cleaned before use.</p>
+        <p>Other materials can include paper, card, tissue paper, ice-lolly sticks, googly eyes, etc.</p>
+        <p>You can use glue and/or tape for your model.</p>
+        <p><a class="parentalSupervision">Warning:</a> Ensure that any glue is applied whilst the Micro:Bit is <strong>not</strong> in the model, and has fully dried before putting it in.</p>
+      </div>
+      <br>
+      <br>
+      <a class="lineBreak"></a>
+      <br>
+      <p>The preperation for these sessions will also require:</p>
+      <button class="collapsibleH3" onclick="reveal('tools')">Tools</button>
+      <div id="tools" style="display: none;">
+        <p>A wire stripping tool is required for all the modifications required.</p>
+        <p>Wire cutters are also useful to have available if the wire stripping tool above does not include this function.</p>
+        <p>A roll of insulating tape provides a safe method of covering wire joins.</p>
+      </div>
+      <br>
+      <br>
+      <a class="lineBreak"></a>
+      <br>
+      <p>Optional extras could be incorporated, a few suggestions are listed here:</p>
+      <button class="collapsibleH3" onclick="reveal('breakout')">Breakout Boards</button>
+      <div id="breakout" style="display: none;">
+        <p>By using a Micro:Bit breakout board in each robot, you remove the need to modify the servo wiring, but not that of the LEDs.</p>
+        <p>Other advantages include easier inclusion of more components (like additional LED lights) and the ability to provide a larger power supply without damaging the Micro:Bit.</p>
+        <p>The disadvantage is that it will require extra time in lessons to learn how to adapt the code and wiring for this.</p>
+      </div>
+      <button class="collapsibleH3" onclick="reveal('extraTools')">Additional Tools</button>
+      <div id="extraTools" style="display: none;">
+        <p>To make any modifications stronger and more permanent, we would recommend the use of a soldering iron and solder for any wire modification joints.</p>
+        <p>A heat-gun and shrinkwrap would provide a better form of insulated covering to these joints than using insulating tape.</p>
+      </div>
+      <button class="collapsibleH3" onclick="reveal('power')">Battery packs</button>
+      <div id="power" style="display: none;">
+        <p>USB re-chargeable power banks are beneficial to provide enough power to the Micro:Bit without having to have it permanently connected to a computer.</p>
+        <p>If you are using a breakout board, you can use power banks or larger battery boxes.</p>
+      </div>
+      <br>
+      <br>
+      <a class="lineBreak"></a>
+      <br>
+      <div class="fourColumnGrid">
+        <div><button class="largeRevealButton" onclick="contentSelection('about', 'selectedContent')">Prev: Introduction</button></div>
+        <div></div>
+        <div></div>
+        <div><button class="largeRevealButton" onclick="contentSelection('session1', 'selectedContent')">Next: Session One</button></div>
+      </div>
+    </div>
+  </div>
+  
+  <div id="homePageButton"></div>
+</body>
+</html>

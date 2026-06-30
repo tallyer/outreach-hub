@@ -1,0 +1,204 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Maths Challenge 7</title>
+  <link rel="stylesheet" href="../packTemplateStyle.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>
+  <script src="../packTemplateJava.js"></script>
+</heading>
+<body>
+  <div>
+    <img class="aberLogo" src="../../../Images/AberLogo.png" width="35%">
+  </div>
+  <div class="lang">
+    <p><a class="langTab" href="./pack7Cy.html">Cymraeg</a></p>
+  </div>
+  <div class="header">
+    <h1>Maths Challenge 7</h1>
+  </div>
+  <br>
+      <div class="card">
+        <div class="card-header">
+          <a class="card-link" data-toggle="collapse" href="#collapseOne">
+            <h2>1: Simple Sum...<a class="descript">Logic</a><h2>
+
+        </div>
+        <div id="collapseOne" class="collapse">
+          <div class="card-body">
+            <!--Puzzle-->
+            <center>
+            <p>What is the answer to the below sum?</p>
+            <img src="./Nonogram1.png" alt="A Nonogram puzzle grid">
+            <br>
+            <a href="./Nonogram1.pdf">Pdf version for printing</a>
+            <br>
+            <a class="accessLink" href="../Accessibility/hanjie1.xlsx">Excel version of puzzle grid</a>
+            <p>This is a Nonogram (also known as a Hanjie, Picross, Griddler or Pic-a-pix). For information on how to solve this type of logic puzzle you can visit this <a href="https://en.wikipedia.org/wiki/Nonogram">Wikipedia entry on Nonograms</a></p>
+            </center>
+            <p> <button onclick="showHint1()">Hints:</button> </p>
+            <div id="hint1">
+              <!--enter hint here-->
+              There are 21 rows to the grid and 4 of them have on blocks coloured in leaving a height of 17 possible squares in any column. This means you can instantly fill in all the columns labelled as containing 17 black squares.
+            </div>
+            <p> <button onclick="showAnswer1()">Answer:</button> </p>
+            <div id="answer1">
+              <!--enter answer here-->
+              <img src="./Nonogram1Answer.png" alt="">
+              <br>
+              <a class="accessLink" href="../../../ResourceLibrary/Accessibility/Maths/PuzzlePacks/hanjie1Answer.xlsx">Excel verion of the completed nonogram</a>
+              <br>
+              <strong>The answer is 6</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <a class="collapsed card-link" data-toggle="collapse" href="#collapseTwo">
+          <h2>2: Angular Ratio<a class="descript"><!--maths skill required-->Ratios and Basic Trigonometry</a></h2>
+        </a>
+        </div>
+        <div id="collapseTwo" class="collapse">
+          <div class="card-body">
+            <!--Puzzle-->
+            <p> <img src="./triangle.png" alt="A triangle with the three internal angles labelled as a, b and c" width="30%"> </p>
+            <p>The angles of the above triangle are in the ratio 5:4:3 (a:b:c)</p>
+            <p>What is the size of each angle?</p>
+            <p> <button onclick="showHint2()">Hints:</button> </p>
+            <div id="hint2">
+              <!--enter hint here-->
+              Remember the basic angle rule of triangles: All internal angles add up to a total of 180&deg;
+            </div>
+            <p> <button onclick="showAnswer2()">Answer:</button> </p>
+            <div id="answer2">
+              <!--enter answer here-->
+              180 &divide; (5 + 4 + 3) = 180 &divide; 12 = 15
+              <br>
+              So, <em>a</em> = 5 &times; 15 = 75&deg;
+              <br>
+              <em>b</em> = 4 &times; 15 = 60&deg;
+              <br>
+              and <em>c</em> = 3 &times; 15 = 45&deg;
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <a class="collapsed card-link" data-toggle="collapse" href="#collapseThree">
+            <h2>3: Science Lesson<a class="descript">Numeracy</a></h2>
+          </a>
+        </div>
+        <div id="collapseThree" class="collapse">
+          <div class="card-body">
+            <!--Puzzle-->
+            <p>The Lab Technician needs to prepare enough materials for a class experiment.
+              <br>
+              Each pupil will need 95cm<sup>3</sup> of vinegar
+              <br>
+              There are 20 pupils in the class
+              <br>
+              Vinegar comes in 1 litre bottles
+              <br>
+              How many whole bottles of vinegar will be needed?
+            </p>
+            <p class="imgRef">Adapted from the Department for Education Numeracy Professional Skills Test: Practice Test 2</p>
+            <p> <button onclick="showHint3()">Hints:</button> </p>
+            <div id="hint3">
+              <!--enter hint here-->
+              The answer will be a whole number
+            </div>
+            <p> <button onclick="showAnswer3()">Answer:</button> </p>
+            <div id="answer3">
+              <!--enter answer here-->
+              2, because 95 x 20 = 1900cm<sup>3</sup> and the bottles are 1 litre bottles so 1 bottle will not be enough but 2 will cater for the whole class
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <a class="card-link" data-toggle="collapse" href="#collapseFour">
+            <h2>4: Training Plan<a class="descript"><!--maths skill required-->A-Level: Exponential Growth</a> </h2>
+          </a>
+        </div>
+        <div id="collapseFour" class="collapse">
+          <div class="card-body">
+            <!--Puzzle-->
+            <p>An athlete plans a training schedule which involves running 20km in the first week of training; in each subsequent week the distance is to be increased by 10% over the previous week.
+              <br>
+              Write down an expression for the distance to be covered in the <em>n</em>th week according to this schedule, and find in which week the athlete would first cover more than 100km.</p>
+            <p> <button onclick="showHint4()">Hints:</button> </p>
+            <div id="hint4">
+              <!--enter hint here-->
+              Use the basic exponential growth model of:
+              <br>
+              <br>
+              <em>P</em> = <em>P</em><sub>0</sub> [1 + <sup><em>x</em></sup>/<sub>100</sub>]<sup><em>t</em></sup>
+            </div>
+            <p> <button onclick="showAnswer4()">Answer:</button> </p>
+            <div id="answer4">
+              <!--enter answer here-->
+              <strong>Distance = 20(1.1)<sup><em>n</em>-1</sup></strong>
+              <br>
+              20(1.1)<sup><em>n</em>-1</sup> > 100
+              <br>
+              (1.1)<sup><em>n</em>-1</sup> >5
+              <br>
+              Using trial and error
+              <br>
+              (1.1)<sup>16</sup> = 4.6
+              <br>
+              (1.1)<sup>17</sup> = 5.05
+              <br>
+              so <strong>week 18</strong> is the first time the athlete will exceed 100km.
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <a class="card-link" data-toggle="collapse" href="#collapseFive">
+            <h2>5: Deciphering the Answer<a class="descript"><!--maths skill required-->Basic Operations</a></h2>
+          </a>
+        </div>
+        <div id="collapseFive" class="collapse">
+          <div class="card-body">
+            <!--Puzzle-->
+            <p><strong>odmin nsoid veaiw neioh dxtuv dwuet sslet nriet edydm wb</strong> (7)</p>
+            <p>This links into the <a href="../../../CompSci/EncryptionAndDecryption/Classic/Transposition/transposition.html">Transposition Ciphers Workshop</a></p>
+            <p> <button onclick="showHint5()">Hints:</button> </p>
+            <div id="hint5">
+              <!--enter hint here-->
+              This is encrypted using the Rail Fence Cipher over 7 lines
+            </div>
+            <p> <button onclick="showAnswer5()">Answer:</button> </p>
+            <div id="answer5">
+              <!--enter answer here-->
+              The message reads:
+              <br>
+              <p><strong>one hundred and six times two minus twelve divided by two</strong></p>
+                <br>
+                So, what is the answer?
+                <br>
+                <em>Note: Remember the order of Operations (Division, Multiplication, Addition, Subtraction)</em>
+                <br>
+                106 &times; 2 - 12 &divide; 2
+                <br>
+                = 106 &times; 2 - 6
+                <br>
+                = 212 - 6
+                <br>
+                = 206
+            </div>
+          </div>
+        </div>
+      </div>
+  <div>
+    <br>
+    <p><center><button onclick="goBack()">Home</button></center></p>
+  </div>
+</body>
+</html>

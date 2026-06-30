@@ -1,0 +1,205 @@
+<html>
+  <head>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Audiowide">
+    <title></title>
+  </head>
+  <body>
+    <div class="header">
+      <h1>Tiger Shark Monster Truck</h1>
+    </div>
+    <div class="introduction grid-container section">
+      <div><img src="./Minnie.png" width="30%"><img src="./Minnie2.png"  width="30%"></div>
+      <div>
+        <p> Hello! Here is my hot wheels tiger shark monster truck design!</p>
+        <p>My name is Minnie and I am 11 years old and in Aber Robotics Club advanced group.  </p>
+        <a href="https://aberrobotics.club/"><button>ARC website</button></a>
+      </div>
+    
+    </div>
+    <div class="components grid-container section">
+      <div>
+        <h2>Components</h2>
+      <ul>
+          <li>motors (x4)</li>
+          <li>ultrasonic sensor (x1)</li>
+          <li>batteries (x2)</li>
+          <li>arduino uno (x1)</li>
+          <li>motor driver (x1)</li>
+          
+      </ul>
+      </div>
+      <div>
+        <img src="./stuff.png">
+      </div>
+   </div>
+   <div class="wiring section">
+     <div>
+       <h2>Wiring Diagram</h2>
+       <p>Here is the wiring diagram for my robot.</p>
+     </div>
+     <div>
+             <img src="./wiring2.png" width="100%">
+
+     </div>
+  </div>
+  <div class="coding section">
+<h2>Coding the Robot</h2>
+<div>First you will need to inport librarys and set up variables! </div>
+    <pre>#include <IRremote.hpp> 
+#include <Servo.h>  //servo library
+Servo myservo;      // create servo object to control servo
+
+
+int Echo = A4;  
+int Trig = A5;
+int counter = 0;
+bool line = false;
+
+#define servoPin 3
+#define leftDrivePin 5
+#define rightDrivePin 6
+#define leftForwardPin 7
+#define leftReversePin 8
+#define rightReversePin 9
+#define rightForwardPin 11
+#define leftLinePin 2
+#define midLinePin 4
+#define rightLinePin 10
+#define IR_RECEIVE_PIN 12
+
+int carSpeed = 100;
+int rightDistance = 0, leftDistance = 0, middleDistance = 0;
+</pre>
+<div>Next, create funtions for the robot to go forward, backwards, left, right and stop. Remember to put () after functions.</div>
+  <pre>
+    void forward(){ 
+  analogWrite(leftDrivePin, carSpeed);
+  analogWrite(rightDrivePin, carSpeed);
+  digitalWrite(leftForwardPin, HIGH);
+  digitalWrite(leftReversePin, LOW);
+  digitalWrite(rightReversePin, LOW);
+  digitalWrite(rightForwardPin, HIGH);
+  Serial.println("Forward");
+}
+
+void back() {
+  analogWrite(leftDrivePin, carSpeed);
+  analogWrite(rightDrivePin, carSpeed);
+  digitalWrite(leftForwardPin, LOW);
+  digitalWrite(leftReversePin, HIGH);
+  digitalWrite(rightReversePin, HIGH);
+  digitalWrite(rightForwardPin, LOW);
+  Serial.println("Back");
+}
+
+void left() {
+  analogWrite(leftDrivePin, carSpeed);
+  analogWrite(rightDrivePin, carSpeed);
+  digitalWrite(leftForwardPin, LOW);
+  digitalWrite(leftReversePin, HIGH);
+  digitalWrite(rightReversePin, LOW);
+  digitalWrite(rightForwardPin, HIGH);
+  Serial.println("Left");
+}
+
+void right() {
+  analogWrite(leftDrivePin, carSpeed);
+  analogWrite(rightDrivePin, carSpeed);
+  digitalWrite(leftForwardPin, HIGH);
+  digitalWrite(leftReversePin, LOW);
+  digitalWrite(rightReversePin, HIGH);
+  digitalWrite(rightForwardPin, LOW);
+  Serial.println("Right");
+}
+
+void stop() {
+  analogWrite(leftDrivePin, carSpeed);
+  analogWrite(rightDrivePin, carSpeed);
+  digitalWrite(leftForwardPin, LOW);
+  digitalWrite(leftReversePin, LOW);
+  digitalWrite(rightReversePin, LOW);
+  digitalWrite(rightForwardPin, LOW);
+  Serial.println("Stop");
+} 
+
+  </pre>
+  
+  <div>After that, you can make a function to make the robot look around.</div>
+  
+  <pre>
+    void lookAround(){
+  
+  Serial.print(Distance_test());
+  Serial.println("cm");
+  
+  myservo.write(0);
+  delay(500);
+  int leftDistance = Distance_test();
+  myservo.write(90);
+  delay(500);
+  //TODO: Remember to allow time for the servo to move each time
+  int centreDistance = Distance_test();
+  myservo.write(180);
+  delay(500);
+  int rightDistance = Distance_test();
+</pre>
+<div>To make the robot follow a line, you can use a function like this!</div>
+
+<pre>
+  void lineFollow() {
+	bool leftLineSensor;
+  	leftLineSensor = digitalRead(leftLinePin);
+  	bool midLineSensor;
+  	midLineSensor = digitalRead(midLinePin);
+  	bool rightLineSensor;
+  	rightLineSensor = digitalRead(rightLinePin);
+  	Serial.print("left:");
+  	Serial.println(leftLineSensor);
+  	Serial.print("mid:");
+  	Serial.println(midLineSensor);
+  	Serial.print("right:");
+  	Serial.println(rightLineSensor);
+  
+ if (leftLineSensor && midLineSensor && rightLineSensor){
+    forward();
+   //delay(20);
+  counter = counter + 1;
+    line = true;
+  } else {
+    line = false;
+  }
+  
+  
+  if (!leftLineSensor && midLineSensor && rightLineSensor) {
+    	left();
+   		delay(40);
+    
+  } else if (leftLineSensor && !midLineSensor && rightLineSensor){
+   		forward();
+    	delay(5);
+  } else if (leftLineSensor && midLineSensor && !rightLineSensor){
+   		right();
+    	delay(40);
+  } else if (!leftLineSensor && !midLineSensor && rightLineSensor){
+    left();
+    delay(20);
+    
+  } else if (leftLineSensor && !midLineSensor && !rightLineSensor){
+    right();
+   delay(20);
+    
+    
+  } else {
+   forward();
+    delay(5);
+  }
+  forward();
+delay(5);
+
+}
+</pre>
+  </div>  
+  </body>
+</html>
+

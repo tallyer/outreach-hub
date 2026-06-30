@@ -1,0 +1,602 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Ultimaker</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
+
+  <link rel="stylesheet" href="../../../../../Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../../../../Templates/Styles/grids.css">
+  <script src="../../../../../Templates/Scripts/guidePages.js"></script>
+  
+</heading>
+<body onload="activateJS('compSci', 'underDev', '8')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div id="mainBody"></div>
+
+  <div id="cymraeg" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" href="./index.html?cy=0">English</a></p>
+    </div>
+    <!--Welsh content here-->
+  </div>
+  <div id="english" style="display: none;">
+    <!--<div class="lang">
+      <p><a class="langTab" href="./index.html?cy=1">Cymraeg</a></p>
+    </div>-->
+    <h1>Ultimaker S2 Extended +</h1>
+    <div id="selectedContent"></div>
+    <div id="section0" style="display: none;">
+      <p>The Ultimaker is the more reliable of the printers available.</p>
+      <p>We've put together the below index of topics related to successful printing.</p>
+      <ul>
+        <li><a class="brandedLink" style="cursor: pointer;" onclick="navTo('jumpTo', '1')">Introduction to the machine</a></li>
+        <br>
+        <li><a class="brandedLink" style="cursor: pointer;" onclick="navTo('jumpTo', '2')">Preparing your model to print</a></li>
+        <br>
+        <li><a class="brandedLink" style="cursor: pointer;" onclick="navTo('jumpTo', '3')">Loading and unloading filament</a></li>
+        <br>
+        <li><a class="brandedLink" style="cursor: pointer;" onclick="navTo('jumpTo', '4')">Extrusion issues - 'Why it no print'</a></li>
+        <br>
+        <li><a class="brandedLink" style="cursor: pointer;" onclick="navTo('jumpTo', '5')">Bed Adhesion issues - 'Why it no stick'</a></li>
+        <br>
+        <li><a class="brandedLink" style="cursor: pointer;" onclick="navTo('jumpTo', '6')">Other print failure reasons</a></li>
+        <br>
+        <li><a class="brandedLink" style="cursor: pointer;" onclick="navTo('jumpTo', '7')">Calibrating and Replacing Components</a></li>
+        <br>
+        <li><a class="brandedLink" style="cursor: pointer;" onclick="navTo('jumpTo', '8')">Still stuck?</a></li>
+      </ul>
+      <p>Alternatively, you can use the navigation buttons at the base of each section to move through the content.</p>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section1" style="display: none;">
+      <h2>Introduction to the Ultimaker</h2>
+      <p>This section will look at how to use the Ultimaker, identify the relevant parts, and the community rules of usage.</p>
+      <h3>What we ask of our users</h3>
+      <p>There are some rules in place for fair and safe usage of this printer - these are:</p>
+      <ol>
+        <li>DO NOT HACK! If you make any changes from the default set-up, reverse them immediately after use.</li>
+        <br>
+        <li>Only use 2.85mm PLA filament</li>
+        <br>
+        <li>Long prints should be scheduled for overnight with multi-day prints done over the weekends.</li>
+        <br>
+        <li>If there's a problem which you cannot fix (ie. lack of confidence or time), let us know asap.</li>
+      </ol>
+      <h3>Communal Supplies</h3>
+      <p>We wlecome donations of filaments to our Makerspace for communal usage.</p>
+      <p>We ask all users to be considerate with this supply - if you plan to use lots (more than 200g), please consider buying your own reel.</p>
+      <h3>Where is the power switch?</h3>
+      <p>It is always good to be energy conscientious and power off machines when not in use.</p>
+      <p>The Ultimaker power switch is on the back of the machine in the lower left (when reaching from the front).</p>
+      <h3>Identifying the parts of the printer</h3>
+      <p>To help understand how to use this printer and the terminology used when discussing issues, we've included the below diagram.</p>
+      <center><img src="./Images/Ultimaker-labelled.png" alt="" width="75%"></center>
+      <h3>Loading a print file</h3>
+      <p>Dr Hannah Dee has made a <a href="https://www.youtube.com/watch?v=PqoZ7nHm6Io&t=2s" target="_blank">Youtube video showing how to set a print running on the Ultimaker</a>.</p>
+      <center><button class="largeRevealButton" onclick="navTo('jumpTo', '0')">Return to Index</button></center>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section2" style="display: none;">
+      <h2>Preparing you model</h2>
+      <p>To print a 3d model on the Ultimaker you need to prepare it using <em>slicer</em> software (this converts it to a gcode file).</p>
+      <p>You then need to consider positioning and support requirements for your print.</p>
+      <p>Select a heading below to expand.</p>
+      <a onclick="reveal('cura')" style="cursor: pointer;"><h3>Setting up your slicer software</h3></a>
+      <div id="cura" style="display: none;">
+        <p>We recommend using <a href="https://ultimaker.com/software/ultimaker-cura/" target="_blank">Cura software</a> for slicing models as it is made by Ultimaker, is free, and has various levels of control for the user.</p>
+        <p>When setting up Cura, you will be asked to add a printer. Select the “Add a non-networked printer” option and then look for the Ultimaker 2 Extended+ on the list and add this.</p>
+        <p>If you already have Cura for another printer, you can add more from the drop-down menu, for example:</p>
+        <img src="./Images/Cura-drop-down.png" alt="" width="25%">
+        <p>Make sure you have the correct profile selected for the printer you are using, otherwise the print <strong>will</strong> fail, in weird and wonderful ways.</p>
+        <p>Why? Every printer has variations in bed size, movement limitations/directions, positioning of the nozzle, temperature capabilities, etc. These factors all need to be known for the slicing to produce the correct gcode instructions.</p>
+        <p>Also ensure you have the correct filament type (generic PLA) and nozzle size of 0.4mm in the material section: </p>
+        <center><img src="./Images/Cura-filament-selection.png" alt="" width="70%"></center>
+        <p class="lineBreak"></p>
+      </div>
+      <a onclick="reveal('size')" style="cursor: pointer;"><h3>Print size considerations</h3></a>
+      <div id="size" style="display: none;">
+        <p>The general rule when 3D Printing is that the larger the model, the more opportunity for print failure (and wastage).</p>
+        <p>Cura (or any other slicer) provides a simulation of the printer bed, which allows us to import our model to check fit and positioning.</p>
+        <p>Larger models may fit if rotated to an angle on the bed. To do this, select the model and then select the rotate option from the tool bar:</p>
+        <img src="./Images/Cura-rotate-menu.png" alt="" width="25%">
+        <p>This creates options to rotate the model along the x, y, and z axis (by click and dragging on the relevant loop).</p>
+        <center><img src="./Images/Cura-rotation-eg.png" alt="" width="60%"></center>
+        <p>If a model can be broken down to smaller parts, it is possible to print multiple models. However, this increases the risk of print failure and limits all parts to the same material/colour.</p>
+        <p class="lineBreak"></p>
+      </div>
+      <a onclick="reveal('position')" style="cursor: pointer;"><h3>Positioning of model</h3></a>
+      <div id="position" style="display: none;">
+        <p>Try to ensure your model has as much contact with the printing bed as possible. This minimises the need of supports (see relevant header below) and allows for better adhesion.</p>
+        <div class="twoColumnGrid">
+          <div>
+            <p><strong>Bad Positioning</strong></p>
+            <img src="./Images/bad-position.png" alt="" width="95%">
+          </div>
+          <div>
+            <p><strong>Good Positioning</strong></p>
+            <img src="./Images/good-position.png" alt="" width="95%">
+          </div>
+        </div>
+        <p>Best position will also award you with a faster print time and reduced filament usage.</p>
+        <p class="lineBreak"></p>
+      </div>
+      <a onclick="reveal('supports')" style="cursor: pointer;"><h3>Supports</h3></a>
+      <div id="supports" style="display: none;">
+        <p>You cannot print on air - all layers require support, whether that's from the layer below or scaffolding. Otherwise, the filament has nothing to adhere to, causing stringing or 'spaghetti'. The further the layer overhangs, the worse the result:</p>
+        <center><img src="./Images/overhangs.jpg" alt="" width="60%"></center>
+        <p>It is generally recommended to start applying additional support structures/scaffolding to your model where an overhang exceeds an angle of 45&deg; (the default in Cura is 50&deg; for this printer).</p>
+        <p>Access the print settings in Cura and tick the Generate Support box. This will automatically add support to any layer that has an overhang of over 50° anywhere on the model.</p>
+        <img src="./Images/support-menu.png" alt="" width="25%">
+        <p>Supports/scaffolding are weaker structures to make removal easier. This also increases the risk of failed adhesion or breakage during printing. You will also need to clean/smooth any surface that connects to it.</p>
+        <p class="lineBreak"></p>
+      </div>
+      <a onclick="reveal('res')"><h3>Resolution and Infill</h3></a>
+      <div id="res" style="display: none;">
+        <p><strong>Resolution/Layer Height</strong></p>
+        <p>The height of each layer, or the print's resolution has a number of different effects. There are three recommended profiles within Cura:</p>
+        <ul>
+          <li><p>Extra Fine - 0.06mm</p></li>
+          <li><p>Fine - 0.01mm</p></li>
+          <li><p>Normal - 0.15mm</p></li>
+        </ul>
+        <p>The finer the detail - the more layers required, therefore the longer the print time.</p>
+        <p>It is possible to create faster prints by manually altering the layer height to 0.2mm. Increasing it any further increases the risk of print failure in the form of gaps between layers.</p>
+        <p><strong>Infill</strong></p>
+        <p>When printing a 3d model the infill determines how much filament to use inside the solid shapes.</p>
+        <p>Slicers measure infill in percentages with the normal levels being between 15 and 25%.</p>
+        <img src="../../Introduction/Images/infills.jpg" alt="" width="50%">
+        <p>The higher the infill, the stronger the model, but also the longer the print and the more filament required.</p>
+        <p>Removing the infill or lowering it too far risks introducing internal overhangs with no supports and much weaker models.</p>
+        <p class="lineBreak"></p>
+      </div>
+      <a onclick="reveal('adhesion')" style="cursor: pointer;"><h3>Bed Adhesion</h3></a>
+      <div id="adhesion" style="display: none;">
+        <p>PLA generally does not require much in the way of assistance with bed ahesion on this printer.</p>
+        <p>Cura offers bed adhesion options incorporated within the print design. These add to the time and filament usage of your print. However, there are scenarios when these are beneficial:</p>
+        <ul>
+          <li><p>Unstable or top-heavy print. Even with the use of supports, some structures will benefit from extra bed contact area. </p></li>
+          <li><p>Prints requiring scaffolding.</p></li>
+          <li><p>Needing an even print surface on the base which matches the other surfaces, rather than having the shine and melt pattern of the base layer.</p></li>
+        </ul>
+        <p>Cura has three options for build plate adhesion:</p>
+        <p><strong>Skirt:</strong> This is a single line of filament around the outside edge of your model - not touching. It is designed to ensure the filament is flowing evenly before the print starts. Offers no physical adhesion to the model.</p>
+        <p><strong>Brim:</strong> This provides a single layer of filament to the default width of 8mm outwards from the edge of your print. This is connected to your print to give it extra adhesion and to help prevent the bottom edges of the model from curling/warping.</p>
+        <p><strong>Raft:</strong> This is the most filament wasting method of adhesion assistance, but at times is beneficial. If you need the base surface of a model to match the rest, a raft provides a platform to build on. This platform can then be snapped off afterwards. Like the brim, this increases the contact area and prevents warping and curling.</p>
+        <p>Please note that default scaffolding settings such as for air gaps may need to be increased to allow easier removal of supports/rafts. This can be done under the expert settings in Cura. Remember, raising this too high will cancel the whole purpose of the support/raft.</p>
+      </div>
+      <center><button class="largeRevealButton" onclick="navTo('jumpTo', '0')">Return to Index</button></center>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section3" style="display: none;">
+      <h2>Loading and unloading the filament</h2>
+      <p>Dr Hannah Dee has kindly created a <a href="https://www.youtube.com/watch?v=o6c3IpcK678&t=9s" target="_blank">YouTube video for how to change the filament in the Ultimaker.</a></p>
+      <p>Alternatively, here are the written instructions for removing, inserting and generally changing the filament.</p>
+      <h3>Changing filaments over</h3>
+      <ol>
+        <li><p>On the Ultimaker display, select <em>Material</em> and then <em>Change</em> using the rotational button to navigate and select. The display is <strong>not</strong> a touch screen.</p></li>
+        <li><p>This will then heat up the nozzle to allow retraction (unloading) of the filament. You will know this is complete when the feeder rewinds, allowing removal of the filament reel.</p></li>
+        <li><p>Replace the reel on the back with your selected colour - checking it's the right diameter (2.85mm) and PLA.</p></li>
+        <li><p>Trim the end of your new filament with cutters to have a clean point - this helps guide it into the nozzle.</p></li>
+        <li><p>On the screen, select ready. Now, insert the end of the filament into the hole at the bottom of the feeder unit, whilst holding up the switch on the side until you feel the mechanism bite and pull on its own. Release the filament and switch.</p></li>
+        <center><img src="./Images/feeder-unit.png" alt="" width="25%"></center>
+        <li><p>Once the filament is visible in the tubing, select ready on the screen and it will fast feed to the head. Then wait for the filament to extrude cleanly from the nozzle <strong>before</strong> selecting ready on the screen.</p></li>
+        <li><p>Select PLA from the list displayed on the screen. It is now ready to print.</p></li>
+      </ol>
+      <h3>Just loading a filament</h3>
+      <p>Sometimes you will go to use the printer and find no filament in it.</p>
+      <p>For this, you can use the exact same process listed above, letting the Ultimaker run through the first stages of heating and extraction whilst empty.</p>
+      <h3>Removing a filament reel</h3>
+      <p>If you wish to simply remove a filament reel from the machine (for example - it's from your own supply) you can use the same <em>change</em> process but ensure that after step 2, you cancel the process.</p>
+      <p>Do <strong>not</strong> leave the printer in a state of waiting for filament to be loaded - it will remain at temperature, using energy and risking nozzle blockage (from baked filament) until cancelled or someone else uses it (which could be minutes or days).</p>
+      <center><button class="largeRevealButton" onclick="navTo('jumpTo', '0')">Return to Index</button></center>
+      <p class="lineBreak"></p>   
+    </div>
+    <div id="section4" style="display: none;">
+      <h2>Extrusion issues - <em>'Why it no print'</em></h2>
+      <p>Sometimes the filament fails to extrude (does not come out of the nozzle).</p>
+      <p>This section looks at troubleshooting steps to take if this occurs at the start of a print - for information for failure to extrude mid-print jump to our <a class="brandedLink" style="cursor: pointer;" onclick="navTo('jumpTo', '6')">other print failures section</a>.</p>
+      <p>If any of the actions feel beyond your skills or confidence, feel free to contact us via Discord or email Tally (nar25@aber.ac.uk). If you share which point you reached in this debug checklist that will help us resolve the issue faster.</p>
+      <div id="currentStage">
+        <h3>Question:</h3>
+        <p>Is there filament in the machine?</p>
+        <button class="revealButton" onclick="contentSelection('checkFila', 'currentStage')" style="margin-left: 2rem; margin-right: 2rem;">YES</button><button class="revealButton" onclick="contentSelection('noFila', 'currentStage')" style="margin-right: 2rem;">NO</button>  
+        <p class="lineBreak"></p>
+      </div>
+      <div id="checkFila" style="display: none;">
+        <h3>Question:</h3>
+        <p>Is the filament the correct type (PLA) and the correct diameter (2.85mm)?</p>
+        <button class="revealButton" onclick="contentSelection('snapQ', 'currentStage')" style="margin-left: 2rem; margin-right: 2rem;">YES</button><button class="revealButton" onclick="contentSelection('wrongFila', 'currentStage')" style="margin-right: 2rem;">NO</button><button class="revealButton" onclick="navTo('jumpTo', '4')">Reset Questions</button>
+        <p class="lineBreak"></p>
+      </div>
+      <div id="noFila" style="display: none;">
+        <h3>Action:</h3>
+        <p>Follow the <a class="brandedLink" style="cursor: pointer;" onclick="navTo('prev')">filament loading process</a> and try again</p>
+        <button class="revealButton" onclick="navTo('jumpTo', '4')" style="margin-left: 2rem; margin-right: 2rem;">Reset Questions</button><button class="revealButton" onclick="navTo('jumpTo', '0')">Return to Index</button>
+        <p class="lineBreak"></p>
+      </div>
+      <div id="wrongFila" style="display: none;">
+        <h3>Action:</h3>
+        <p>If it's the wrong type of filament (not PLA) but the correct diameter, follow the <a class="brandedLink" style="cursor: pointer;" onclick="navTo('prev')">filament change process</a> to replace with a correct reel.</p>
+        <p>If the filament is the wrong diameter (yes, it can successfully load other diameters) you will need to manually help the retraction (unloading) during the rewind phase of step 2 from the <a class="brandedLink" style="cursor: pointer;" onclick="navTo('prev')">filament change process</a> by pressing up on the feeder unit switch and carefully pulling it.</p>
+        <button class="revealButton" onclick="navTo('jumpTo', '4')" style="margin-left: 2rem; margin-right: 2rem;">Reset Questions</button><button class="revealButton" onclick="navTo('jumpTo', '0')">Return to Index</button>
+        <p class="lineBreak"></p>
+      </div>
+      <div id="snapQ" style="display: none;">
+        <h3>Question:</h3>
+        <p>Has the filament snapped?</p>
+        <button class="revealButton" onclick="contentSelection('snapWhere', 'currentStage')" style="margin-left: 2rem; margin-right: 2rem;">YES</button><button class="revealButton" onclick="contentSelection('tangledQ', 'currentStage')" style="margin-right: 2rem;">NO</button><button class="revealButton" onclick="navTo('jumpTo', '4')">Reset Questions</button>
+        <p class="lineBreak"></p>
+      </div>
+      <div id="snapWhere" style="display: none;">
+        <h3>Question:</h3>
+        <p>Where has the filament snapped?</p>
+        <button class="revealButton" onclick="contentSelection('reelSanp', 'currentStage')" style="margin-left: 2rem; margin-right: 2rem;">At the Reel</button><button class="revealButton" onclick="contentSelection('feedSnap', 'currentStage')" style="margin-right: 2rem;">In the Feeder Unit</button><button class="revealButton" onclick="contentSelection('tubeSnap', 'currentStage')" style="margin-right: 2rem;">In the Tubing</button>
+        <button class="revealButton" onclick="contentSelection('headSnap', 'currentStage')" style="margin-right: 2rem;">In the Print Head</button><button class="revealButton" onclick="navTo('jumpTo', '4')">Reset Questions</button>
+        <p class="lineBreak"></p>
+      </div>
+      <div id="reelSnap" style="display: none;">
+        <h3>Action:</h3>        
+        <p>Following the <a class="brandedLink" style="cursor: pointer;" onclick="navTo('prev')">filament change process</a> should remove the filament and allow you to feed the next section in.</p>
+        <p>As the most likely cause of the filament snapping between the feeder unit and the reel is a tangle or knot - make sure you have checked the reel before re-loading the filament.</p>
+        <button class="revealButton" onclick="navTo('jumpTo', '4')" style="margin-left: 2rem; margin-right: 2rem;">Reset Questions</button><button class="revealButton" onclick="navTo('jumpTo', '0')">Return to Index</button>
+        <p class="lineBreak"></p>
+      </div>
+      <div id="feedSnap" style="display: none;">
+        <h3>Action:</h3>
+        <p>Try following the <a class="brandedLink" style="cursor: pointer;" onclick="navTo('prev')">filament removal process</a> first.</p>
+        <p>If this fails you will need to disconnect the tubing and manually remove the filament whilst the print head is at temperature.</p>
+        <p>For instructions on how to remove and reattach the filament tubing go to our <a class="brandedLink" style="cursor: pointer;" onclick="navTo('jumpTo', '7')">section on replacing parts</a></p>
+        <button class="revealButton" onclick="contentSelection('helpNeeded', 'currentStage')" style="margin-left: 2rem; margin-right: 2rem;">It's not working</button><button class="revealButton" onclick="navTo('jumpTo', '4')" style="margin-right: 2rem;">Reset Questions</button><button class="revealButton" onclick="navTo('jumpTo', '0')">Return to Index</button>
+        <p class="lineBreak"></p>
+      </div>
+      <div id="tubeSnap" style="display: none;">
+        <h3>Action:</h3>
+        <p>You will need to disconnect the tubing and manually remove the filament whilst the print head is at temperature.</p>
+        <p>For instructions on how to remove and reattach the filament tubing go to our <a class="brandedLink" style="cursor: pointer;" onclick="navTo('jumpTo', '7')">section on replacing parts</a></p>
+        <button class="revealButton" onclick="contentSelection('helpNeeded', 'currentStage')" style="margin-left: 2rem; margin-right: 2rem;">It's not working</button><button class="revealButton" onclick="navTo('jumpTo', '4')" style="margin-right: 2rem;">Reset Questions</button><button class="revealButton" onclick="navTo('jumpTo', '0')">Return to Index</button>
+        <p class="lineBreak"></p>
+      </div>
+      <div id="headSnap" style="display: none;">
+        <h3>Action:</h3>
+        <p>First, check if any of the filament is visible inside the tubing, if there is some then follow the instructons for <a class="brandedLink" style="cursor: pointer;" onclick="contentSelection('tubeSnap', 'currentStage')">what to do with a snap in the tubing</a> - this is by far the better scenario.</p>
+        <p>If the filament has snapped inside the print head with none visible in the tubing it will require a nozzle removal, replacement, and resultant bed-level.</p>
+        <p>For instructions on how to replace the nozzle, see our <a class="brandedLink" style="cursor: pointer;" onclick="navTo('junpTo', '7')">replacing parts section</a></p>
+        <button class="revealButton" onclick="navTo('jumpTo', '4')" style="margin-left: 2rem; margin-right: 2rem;">Reset Questions</button><button class="revealButton" onclick="navTo('jumpTo', '0')">Return to Index</button>
+        <p class="lineBreak"></p>
+      </div>
+      <div id="tangledQ" style="display: none;">
+        <h3>Question:</h3>
+        <p>Is the filament on the reel tangled/knotted?</p>
+        <button class="revealButton" onclick="contentSelection('untangle', 'currentStage')" style="margin-left: 2rem; margin-right: 2rem;">YES</button><button class="revealButton" onclick="contentSelection('refeed', 'currentStage')" style="margin-right: 2rem;">NO</button><button class="revealButton" onclick="navTo('jumpTo', '4')">Reset Questions</button>
+        <p class="lineBreak"></p>
+      </div>
+      <div id="untangle" style="display: none;">
+        <h3>Action:</h3>
+        <p>Follow the <a class="brandedLink" style="cursor: pointer;" onclick="navTo('prev')">filament changing process</a> steps 1 and 2.</p>
+        <p>Untangle the reel - this may require unwinding some length before carefully re-winding.</p>
+        <p>Check to see if the issue has led to damage on the PLA where it sat in the feeder. If there is damage, cut the filament below this point before completing the filament changing process.</p>
+        <p>Alternatively, you could simply change to a different filament reel. If you choose this option please leave a message attached to the reel for future users. Please do not simply return it to the communal supply drawer.</p>
+        <button class="revealButton" onclick="navTo('jumpTo', '4')" style="margin-left: 2rem; margin-right: 2rem;">Reset Questions</button><button class="revealButton" onclick="navTo('jumpTo', '0')">Return to Index</button>
+        <p class="lineBreak"></p>
+      </div>
+      <div id="refeed" style="display: none;">
+        <h3>Action:</h3>
+        <p>Follow or repeat the <a class="brandedLink" onclick="navTo('prev')">process to change filament</a> whilst unloading and then reloading the same filament.</p>
+        <p>This is the equivalent of turning it off and on again for filament extrusion issues and works more often than not.</p>
+        <button class="revealButton" onclick="contentSelection('checkBed', 'currentStage')" style="margin-left: 2rem; margin-right: 2rem;">It Didn't Work</button><button class="revealButton" onclick="navTo('jumpTo', '4')" style="margin-right: 2rem;">Reset Questions</button><button class="revealButton" onclick="navTo('jumpTo', '0')">Return to Index</button>
+        <p class="lineBreak"></p>
+      </div>
+      <div id="checkBed" style="display: none;">
+        <h3>Question</h3>
+        <p>Is it extruding after the filament change and before it starts printing but failing to print?</p>
+        <button class="revealButton" onclick="contentSelection('bedLevel', 'currentStage')" style="margin-left: 2rem; margin-right: 2rem;">YES</button><button class="revealButton" onclick="contentSelection('nozblockQ', 'currentStage')" style="margin-right: 2rem;">NO</button><button class="revealButton" onclick="navTo('jumpTo', '4')">Reset Questions</button>
+        <p class="lineBreak"></p>
+      </div>
+      <div id="bedLevel" style="display: none;">
+        <h3>Action</h3>
+        <p>This indicates that the build plate may be too high and so is not providing space for the filament to extrude.</p>
+        <p>The solution is to go through the <a class="brandedLink" style="cursor: pointer;" onclick="navTo('jumpTo', '7')">build plate levelling process</a></p>
+        <button class="revealButton" onclick="contentSelection('helpNeeded', 'currentStage')" style="margin-left: 2rem; margin-right: 2rem;">It Didn't Work</button><button class="revealButton" onclick="navTo('jumpTo', '4')" style="margin-right: 2rem;">Reset Questions</button><button class="revealButton" onclick="navTo('jumpTo', '0')">Return to Index</button>
+        <p class="lineBreak"></p>
+      </div>
+      <div id="nozblockQ" style="display: none;">
+        <h3>Question</h3>
+        <p>Is the nozzle blocked?</p>
+        <button class="revealButton" onclick="contentSelection('nozClean', 'currentStage')" style="margin-left: 2rem; margin-right: 2rem;">YES</button><button class="revealButton" onclick="contentSelection('feederQ', 'currentStage')" style="margin-right: 2rem;">NO</button><button class="revealButton" onclick="navTo('jumpTo', '4')">Reset Questions</button>
+        <p>To check this, you will need to first remove the feeding tube (instructions can be found in our <a class="brandedLink" style="cursor: pointer;" onclick="navTo('jumpTo', '7')">replacing parts section</a>).</p>
+        <p>Then you can look down through the top of the print head - if you cannot see any light coming through the nozzle at the bottom, it must be blocked by something.</p>
+        <p class="lineBreak"></p>
+      </div>
+      <div id="nozClean" style="display: none;">
+        <h3>Action:</h3>
+        <p>Before proceeding, use a torch to see if you can identify if the filament has snapped inside the print head. If this is the case, refer to our section on <a class="brandedLink" style="cursor: pointer;" onclick="contentSelection('headSnap', 'currentStage')">what to do when filament snaps in the print head</a>.</p>
+        <p>Otherwise, follow these few steps:</p>
+        <ol>
+          <li><p>Follow the <a class="brandedLink" style="cursor: pointer;" onclick="navTo('prev')">filament removal process</a> steps 1 and 2.</p></li>
+          <li><p>Do not cancel or continue the change process - this will mean the print head stays hot.</p></li>
+          <li><p>Use a cleaning filament strand (in the tray on the shelves) to try and push the blockage through the nozzle.</p></li>
+          <li><p>Do not feed the cleaning filament all the way in, keep enough to grip and manually pull out (twisting on extraction reduces stringing). Dispose of any that are too short.</p></li>
+        </ol>
+        <button class="revealButton" onclick="contentSelection('nozChange', 'currentStage')" style="margin-left: 2rem; margin-right: 2rem;">It Didn't Work</button><button class="revealButton" onclick="navTo('jumpTo', '4')" style="margin-right: 2rem;">Reset Questions</button><button class="revealButton" onclick="navTo('jumpTo', '0')">Return to Index</button>
+        <p class="lineBreak"></p>
+      </div>
+      <div id="feederQ" style="display: none;">
+        <h3>Question:</h3>
+        <p>Is the feeder working correctly?</p>
+        <button class="revealButton" onclick="contentSelection('helpNeeded', 'currentStage')" style="margin-left: 2rem; margin-right: 2rem;">YES</button><button class="revealButton" onclick="contentSelection('feedChew', 'currentStage')" style="margin-right: 2rem;">NO</button><button class="revealButton" onclick="navTo('jumpTo', '4')">Reset Questions</button>
+        <p>You can check for feeder issues by removing the filament and checking for damage caused to it by the gear mechanism inside the feeder unit.</p>
+        <p class="lineBreak"></p>
+      </div>
+      <div id="feedChew" style="display: none;">
+        <h3>Action:</h3>
+        <p>Cut the filament below the 'chewed' position and feed it in fresh, using the <a class="brandedLink" style="cursor: pointer;" onclick="navTo('prev')">filament change process</a></p>
+        <button class="revealButton" onclick="contentSelection('helpNeeded', 'currentStage')" style="margin-left: 2rem; margin-right: 2rem;">It Didn't Work</button><button class="revealButton" onclick="navTo('jumpTo', '4')" style="margin-right: 2rem;">Reset Questions</button><button class="revealButton" onclick="navTo('jumpTo', '0')">Return to Index</button>
+        <p class="lineBreak"></p>
+      </div>
+      <div id="nozChange" style="display: none;">
+        <h3>Action</h3>
+        <p>Replace the nozzle using the instructions provided in our <a class="brandedLink" style="cursor: pointer;" onclick="navTo('jumpTo', '7')">replacing parts section</a> - be warned that you will then also need to do a bed level.</p>
+        <button class="revealButton" onclick="contentSelection('helpNeeded', 'currentStage')" style="margin-left: 2rem; margin-right: 2rem;">It Didn't Work</button><button class="revealButton" onclick="navTo('jumpTo', '4')" style="margin-right: 2rem;">Reset Questions</button><button class="revealButton" onclick="navTo('jumpTo', '0')">Return to Index</button>
+        <p class="lineBreak"></p>
+      </div>
+      <div id="helpNeeded" style="display: none;">
+        <h3>Action</h3>
+        <p>I'm sorry but there is no next stage to your issue at this time.</p>
+        <p>Please contact Tally (nar25@aber.ac.uk) with details of the problem along with a copy of your model and gcode files.</p>
+        <p>We'll then include the solution in future iterations of this checklist.</p>
+        <center><button class="largeRevealButton" onclick="navTo('jumpTo', '0')">Return to Index</button></center>
+        <p class="lineBreak"></p>
+      </div>
+       
+
+    </div>
+    <div id="section5" style="display: none;">
+      <h2>Bed Adhesion Issues - <em>'Why it no stick'</em></h2>
+      <p>This section looks at troubleshooting steps to take if this occurs at the start of a print - for information on loss of adhesion mid-print jump to our <a class="brandedLink" style="cursor: pointer;" onclick="navTo('jumpTo', '6')">other print failures section</a>.</p>
+      <p>If any of the actions feel beyond your skills or confidence, feel free to contact us via Discord or email Tally (nar25@aber.ac.uk). If you share which point you reached in this debug checklist that will help us resolve the issue faster.</p>
+      <div id="currentStage">
+        <h3>Question:</h3>
+        <p>Is the nozzle several centimetres above the build-plate when it trys to print?</p>
+        <button class="revealButton" onclick="contentSelection('incompleteBedLevel', 'currentStage')" style="margin-left: 2rem; margin-right: 2rem;">YES</button><button class="revealButton" onclick="contentSelection('plaQ', 'currentStage')" style="margin-right: 2rem;">NO</button>  
+        <p class="lineBreak"></p>
+      </div>
+      <div id="incompleteBedLevel" style="display: none;">
+        <h3>Action:</h3>
+        <p>This happens if someone has started, but not completed the bed-levelling process. To fix this, you will need to follow the <a class="brandedLink" style="cursor: pointer;" onclick="navTo('jumpTo', '7')">instructions for bed-levelling</a> before you can continue.</p>
+        <center><button class="largeRevealButton" onclick="navTo('jumpTo', '0')">Return to Index</button></center>
+        <p class="lineBreak"></p>
+      </div>
+      <div id="plaQ" style="display: none;">
+        <h3>Question:</h3>
+        <p>Is the loaded filament PLA?</p>
+        <button class="revealButton" onclick="contentSelection('checkTemp', 'currentStage')" style="margin-left: 2rem; margin-right: 2rem;">YES</button><button class="revealButton" onclick="contentSelection('changeFila', 'currentStage')" style="margin-right: 2rem;">NO</button>  <button class="revealButton" onclick="navTo('jumpTo', '5')" style="margin-right: 2rem;">Reset Questions</button> 
+        <p class="lineBreak"></p>
+      </div>
+      <div id="changeFila" style="display: none;">
+        <h3>Action:</h3>
+        <p>We advise people to only print in PLA with the Ultimaker due to ventilation issues and limited available profiles.</p>
+        <p>Follow the <a class="brandedLink" style="cursor: pointer;" onclick="navTo('jumpTo', '3')">how to change the filament instructions</a> and replace with PLA before trying again.</p>
+        <button class="revealButton" onclick="navTo('jumpTo', '5')" style="margin-left: 2rem; margin-right: 2rem;">Reset Questions</button><button class="revealButton" onclick="navTo('jumpTo', '0')" style="margin-right: 2rem;">Return to Index</button>
+        <p class="lineBreak"></p>
+      </div>
+      <div id="checkTemp" style="display: none;">
+        <h3>Question:</h3>
+        <p>Is the bed heating up?</p>
+        <p>Be careful as the bed can reach high temperatures - You should be able to tell without touching.</p>
+        <button class="revealButton" onclick="contentSelection('checkProfile', 'currentStage')" style="margin-left: 2rem; margin-right: 2rem;">YES</button><button class="revealButton" onclick="contentSelection('needHardwareHelp', 'currentStage')" style="margin-right: 2rem;">NO</button><button class="revealButton" onclick="navTo('jumpTo', '5')" style="margin-right: 2rem;">Reset Questions</button>
+        <p class="lineBreak"></p>
+      </div>
+      <div id="needHardwareHelp" style="display: none;">
+        <h3>Action:</h3>
+        <p>This appears to be a hardware issue which we have not yet encountered.</p>
+        <p>Please contact Tally (nar25@aber.ac.uk) with details of the problem along with a copy of your model and gcode files.</p>
+        <p>We'll then include the solution in future iterations of this checklist.</p>
+        <center><button class="largeRevealButton" onclick="navTo('jumpTo', '0')">Return to Index</button></center>
+        <p class="lineBreak"></p>
+      </div>
+      <div id="checkProfile" style="display: none;">
+        <h3>Action:</h3>
+        <p>It is easy to accidentally set the wrong material profile during filament changing - the dial button navigation can be quite sensitive. As we cannot view the current profile to check, you will need to reset it - Go to 'Materials' on the main menu and then 'Settings' where you can select PLA.</p>
+        <p>Try printing again.</p>
+        <button class="revealButton" onclick="contentSelection('bedCheck1', 'currentStage')" style="margin-left: 2rem; margin-right: 2rem;">It Didn't Work</button><button class="revealButton" onclick="navTo('jumpTo', '5')" style="margin-right: 2rem;">Reset Questions</button><button class="revealButton" onclick="navTo('jumpTo', '0')" style="margin-right: 2rem;">Return to Index</button>
+        <p class="lineBreak"></p>
+      </div>
+      <div id="bedCheck1" style="display: none;">
+        <h3>Action:</h3>
+        <p>Clean the build-plate/bed following these instructions:</p>
+        <ol>
+          <li>Allow the bed to cool</li>
+          <br>
+          <li>Dry wipe with a cloth/paper-towel</li>
+          <br>
+          <li>Use the provided glass cleaner and the soft side of the sponge to remove any grease</li>
+          <br>
+          <li>Dry fully before re-heating</li>
+        </ol>
+        <button class="revealButton" onclick="contentSelection('bedCheck2', 'currentStage')" style="margin-left: 2rem; margin-right: 2rem;">It Didn't Work</button><button class="revealButton" onclick="contentSelection('deepClean', 'currentStage')" style="margin-right: 2rem;">Needs Deeper Clean</button><button class="revealButton" onclick="navTo('jumpTo', '5')" style="margin-right: 2rem;">Reset Questions</button>
+        <p class="lineBreak"></p>
+      </div>
+      <div id="deepClean" style="display: none;">
+        <h3>Action:</h3>
+        <p>Due to health and safety restrictions, cleaners containing any harmful chemicals/alcohol are to only be used by authorised staff.</p>
+        <p>So, please contact Tally (nar25@aber.ac.uk) to request a 'deep-clean' of the printer bed.</p>
+        <center><button class="largeRevealButton" onclick="navTo('jumpTo', '0')">Return to Index</button></center>
+        <p class="lineBreak"></p>
+      </div>
+      <div id="bedCheck2" style="display: none;">
+        <h3>Question:</h3>
+        <p>Is the filament stringing on the surface of the build-plate with no 'flattening' or adhesion?</p>
+        <p>Or, does any part of your first layer look like either of the below images (provided by Prusa for better contrast between bed and filament)?</p>
+        <div class="fourColumnGrid">
+          <div>
+            <img src="./Images/BedTooLow.png" alt="A first layer print showing gaps between strands of filaments where they haven't flattened/stuck to the bed">
+          </div>
+          <div>
+            <img src="./Images/BedTooHigh.png" alt="A first layer print showing large print gaps and thin patches of filament.">
+          </div>
+        </div>
+        <br>
+        <button class="revealButton" onclick="contentSelection('bedLevel', 'currentStage')" style="margin-left: 2rem; margin-right: 2rem;">YES</button><button class="revealButton" onclick="contentSelection('supports', 'currentStage')" style="margin-right: 2rem;">NO</button><button class="revealButton" onclick="navTo('jumpTo', '5')" style="margin-right: 2rem;">Reset Questions</button>
+        <p class="lineBreak"></p>
+      </div>
+      <div id="bedLevel" style="display: none;">
+        <h3>Action:</h3>
+        <p>This indicates that the build-plate/bed is not level. Follow the <a class="brandedLink" style="cursor: pointer;" onclick="navTo('jumpTo', '7')">build-plate levelling instructions</a> to re-calibrate.</p>
+        <button class="revealButton" onclick="contentSelection('bedWarpCheck', 'currentStage')" style="margin-left: 2rem; margin-right: 2rem;">It Didn't Work</button><button class="revealButton" onclick="navTo('jumpTo', '5')" style="margin-right: 2rem;">Reset Questions</button><button class="revealButton" onclick="navTo('jumpTo', '0')" style="margin-right: 2rem;">Return to Index</button>
+        <p class="lineBreak"></p>
+      </div>
+      <div id="supports" style="display: none;">
+        <h3>Action:</h3>
+        <p>Try to print your design with a brim - this increases the anchoring and surface area.</p>
+        <button class="revealButton" onclick="contentSelection('endOfLine', 'currentStage')" style="margin-left: 2rem; margin-right: 2rem;">It Didn't Work</button><button class="revealButton" onclick="navTo('jumpTo', '5')" style="margin-right: 2rem;">Reset Questions</button><button class="revealButton" onclick="navTo('jumpTo', '0')" style="margin-right: 2rem;">Return to Index</button>
+        <p class="lineBreak"></p>
+      </div>
+      <div id="endOfLine" style="display: none;">
+        <h3>Action:</h3>
+        <p>I'm sorry but there is no next stage to your issue at this time.</p>
+        <p>Please contact Tally (nar25@aber.ac.uk) with details of the problem along with a copy of your model and gcode files.</p>
+        <p>We'll then include the solution in future iterations of this checklist.</p>
+        <center><button class="largeRevealButton" onclick="navTo('jumpTo', '0')">Return to Index</button></center>
+        <p class="lineBreak"></p>
+      </div>
+      <div id="bedWarpCheck" style="display: none;">
+        <h3>Question:</h3>
+        <p>Is there just one area of the build-plate that will not level?</p>
+        <button class="revealButton" onclick="contentSelection('warpedBed', 'currentStage')" style="margin-left: 2rem; margin-right: 2rem;">YES</button><button class="revealButton" onclick="contentSelection('endOfLine', 'currentStage')" style="margin-right: 2rem;">NO</button><button class="revealButton" onclick="navTo('jumpTo', '5')" style="margin-right: 2rem;">Reset Questions</button>
+        <p class="lineBreak"></p>
+      </div>
+      <div id="warpedBed" style="display: none;">
+        <h3>Action:</h3>
+        <p>Remove the glass build-plate (follow the <a class="brandedLink" style="cursor: pointer;" onclick="navTo('jumpTo', '7')" >instructions for build-plate removal</a>) and place it print-side down on a flat surface.</p>
+        <h3>Question:</h3>
+        <p>Does it lie flat?</p>
+        <button class="revealButton" onclick="contentSelection('flatBed', 'currentStage')" style="margin-left: 2rem; margin-right: 2rem;">YES</button><button class="revealButton" onclick="contentSelection('warpConfirmed', 'currentStage')" style="margin-right: 2rem;">NO</button><button class="revealButton" onclick="navTo('jumpTo', '5')" style="margin-right: 2rem;">Reset Questions</button>
+        <p class="lineBreak"></p>
+      </div>
+      <div id="flatBed" style="display: none;">
+        <p>Follow the <a class="brandedLink" style="cursor: pointer;" onclick="navTo('jumpTo', '7')">instructions to replace the build plate</a> to put the plate back into the printer. Then, <a class="brandedLink" style="cursor: pointer;" onclick="navTo('jumpTo', '7')">level the build-plate</a> again - anything that involves adjusting the bed and/or nozzles can (and will) affect the calibration.</p>
+        <button class="revealButton" onclick="contentSelection('endOfLine', 'currentStage')" style="margin-left: 2rem; margin-right: 2rem;">It Still Not Stick</button><button class="revealButton" onclick="navTo('jumpTo', '5')" style="margin-right: 2rem;">Reset Questions</button><button class="revealButton" onclick="navTo('jumpTo', '0')" style="margin-right: 2rem;">Return to Index</button>
+        <p class="lineBreak"></p>
+      </div>
+      <div id="warpConfirmed" style="display: none;">
+        <h3>Action</h3>
+        <p>The glass build-plate becoming warped is very rare but does happen.</p>
+        <p>The temporary solution is to flip the plate over (if the other side is not warped) and/or relocate the affected area over one of the level adjusting screws. Here are the <a class="brandedLink" style="cursor: pointer" onclick="navTo('jumpTo', '7')">instructions for reinstalling the build-plate and levelling</a>.</p>
+        <p>Please notify staff via Discord or email to make arrangements for a replacement to be ordered.</p>
+        <center><button class="largeRevealButton" onclick="navTo('jumpTo', '0')">Return to Index</button></center>
+        <p class="lineBreak"></p>        
+      </div>
+    </div>
+    <div id="section6" style="display: none;">
+      <h2>Other Print Failures</h2>
+      <p>There are a number of different ways that a print can go wrong or fail completely.</p>
+      <p>This section is designed to help you determine the cause of an issue and improve your future chances of success.</p>
+      <p>Even the most experienced user of these printers are thrown by odd behaviours at times.</p>
+      <div id="selectedFailure">
+        <p>Select an issue to get started:</p>
+      </div>
+      <div id="failIndex">
+        <div class="fourColumnGrid">
+          <div>
+            <button class="revealButton" onclick="contentSelection('midAirPrint', 'selectedFailure')">Stopped Extruding</button>
+          </div>
+          <div>
+            <button class="revealButton" onclick="contentSelection('warping', 'selectedFailure')">Warped Print</button>
+          </div>
+          <div>
+            <button class="revealButton" onclick="contentSelection('supportIssues', 'selectedFailure')">Support Issues</button>
+          </div>
+          <div>
+            <button class="revealButton" onclick="contentSelection('printFails', 'selectedFailure')">Print Fails</button>
+          </div>
+        </div>          
+      </div>
+      <p class="lineBreak"></p>
+      <div id="midAirPrint" style="display: none;">
+        <h3>Extrusion stopping during the print</h3>
+        <p>Unfortunately, when this happens, the print cannot be recovered.</p>
+        <p>Pause and then abort the print before investigating - the longer it runs with no extrusion, the more likely additional problems will occur.</p>
+        <p>Here are the reasons we've witnessed for this on the Ultimaker.</p>
+        <ul>
+          <li><p>Ran out of Filament: Start again with a new filament, making sure you have enough (your slicer software should provide an estimate of length/weight needed).</p></li>
+          <li><p>Tangled Filament: Unload the filament, untangle the reel and reload.</p></li>
+          <li><p>Snapped Filament: Unload the filament and remove all sections before before reloading, or changing to a new one. Check to see if the reel is brittle - if so, remove it from circulation and place it in a filament bag with silica gel to help dry it out. </p></li>
+          <li><p>Blocked Nozzle: It is rare for a print to stop midway due to a nozzle blockage (unless you're using glitter PLA - which can cause blockages at any point in a print), but in almost all scenarios a nozzle blockage develops. This is because filament ends up stuck in the hot-end for a period of time, baking/burning it.</p></li>
+        </ul>
+      </div>
+      <div id="warping" style="display: none;">
+        <h3>Warped Prints</h3>
+        <p>This is a common issue with printing - edges curling and/or layers failing to stick together.</p>
+        <p>It is also one of the harder issues to isolate the cause of.</p>
+        <!--Room temp/drafts-->
+        <!--Supports-->
+        <!--Bed Level-->
+      </div>
+      <div id="supportIssues" style="display: none;">
+        <!--Break easily-->
+        <!--Air-gaps-->
+      </div>
+      <div id="printFails" style="display: none;">
+        <!--Layer Shifting-->
+        <!--lack of supports-->
+        <!--Bad positioning-->
+        <!--Wrong .gcode-->
+      </div>
+    </div>
+    <div id="section7" style="display: none;">
+      <h2>Calibrating and Replacing Components</h2>
+      <p>Content coming soon</p>
+      <div id="bedLevelling">
+        <h3>Levelling the build-plate</h3>
+        <p>Instructions coming soon</p>
+        <!--Once you start....-->
+      </div>
+      <div id="buildPlate">
+        <h3>Removing/Replacing the build-plate</h3>
+        <p>Instructions coming soon</p>
+      </div>
+      <div id="nozzleChange">
+        <h3>Changing/Replacing the nozzle</h3>
+        <p>Instructions coming soon</p>
+      </div>
+      <div id="feederCleans">
+
+      </div>
+      <div id="screenIssues">
+        
+      </div>
+      <div id="replacements">
+        <!--Nozzles link to bed level-->
+        <!--Heat-blocks link to bed level-->
+        <!--Filaments-->
+        <!--Build-Plate link to bed level-->
+      </div>
+    </div>
+    <div id="section8" style="display: none;">
+      <h2>Still Stuck?</h2>
+      <p>Content coming soon</p>
+    </div>
+    
+  </div>
+  
+ 
+  <div id="homePageButton" style="display: none;"></div>
+</body>
+</html>
+

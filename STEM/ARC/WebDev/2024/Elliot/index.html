@@ -1,0 +1,96 @@
+<html>
+  <head>
+    <title>Basic Web Page</title>
+    <link rel="stylesheet" href="./style.css"> 
+    <script src="./script.js"></script>
+  </head>
+  <body>
+    <div class="pageTitle">
+      <h1> Autonomous Vehicles: an overview </h1>
+      Created by ELLIOT FLETCHER and reviewed by the ARC
+      
+    </div>
+    &nbsp;
+    <div class="introduction">
+      <h2> What is the aim of this project?</h2>
+      This project aims to provide people with better knowledge of self-driving vehicles and how they work. This will include a basic list of common components as well as examples of existing autonomous vehicles.
+    </div>
+    <div class="explanation">
+      <h2> What is an autonomous vehicle?</h2>
+      <p>An autonomous vehicle is a vehicle which is completely self driving. This is possible due to certain sensors such as line following, infra-red or ultrasonic.</p>
+      <p>Self driving vehicles are aiming to make travelling more convenient and accessible for customers (especially those who do not drive), as well as potentially improving safety on roads.</p>
+      Here are some examples:
+        <div class = "carType1">
+          <h3>LUTZ Pathfinder Pod, from Oxford Robotics Institute and Oxbotica</h3>
+          <div><img src="https://www.stablevehiclecontracts.co.uk/uploads/2016/10/1.jpg" alt="LUTZ Pathfinder Pod" width="80%" class = "img1"/></div>
+          <h3 class = "goals1">GOALS:</h3>
+          <ul>
+            <li>To demonstrate the uses of automobiles</li>
+            <li>Assessing how useful such vehicles would be for urban transport, as well as how realistic</li>
+            <li>To explore how well the use of automobiles could fit into infrastructure in cities</li>
+            <li>To help the public accept that automobiles could be used instead of transports with drivers</li>
+            <li>Helping to engage stakeholders and the pulic in discussions about autonomous driving</li>
+          </ul>
+        </div>
+        <div class = "carType2">
+          <h3>XC90, from Uber Technologies and assembled by Volvo</h3>
+          <div><img src="https://s3-prod-europe.autonews.com/s3fs-public/styles/width_792/public/Volvo%20Uber%20self-driving%20car%20900x540.jpg" alt="XC90" width="80%" class = "img2"/></div>
+          <h3 class = "goals2">GOALS:</h3>
+          <ul>
+            <li>Volvo aims to develop their autonomous driving technology by collaborating with Uber Technologies</li>
+            <li>Uber's primary goal was to develop its autonomous driving technology by collaborating with Volvo, an automotive manufacturer known for its safety-oriented approach.</li>
+            <li>For both companies this helped enhance the safety of autonomous vehicles</li>
+          </ul>
+        </div>
+        <div class = "carType3">
+          <h3>Jaguar I-PACE, from Google's Waymo and assembled by Jaguar</h3>
+          <div><img src="https://cdn.vox-cdn.com/thumbor/Dh2yUGJ252YQYjSoYDKUdpWStBY=/0x0:6000x3192/920x613/filters:focal(2520x1116:3480x2076):format(webp)/cdn.vox-cdn.com/uploads/chorus_image/image/59175417/WaymoIPACE_Front.0.jpg" alt="Jaguar I-PACE" width="80%" class = "img3"/></div>
+          <h3 class = "goals3">GOALS:</h3>
+          <ul>
+            <li>Waymo wish to test their products in a real-world environment</li>
+            <li>Both Jaguar and Waymo gain publicity</li>
+            <li>Jaguar show their willingness to embrace new technologies</li>
+            <li>Jaguar gains access to the market for autonomous vehicles</li>
+            <li>Helping to develop autonomous vehicles at scale and advance self-driving technology for safe widespread use</li>
+          </ul>
+        </div>
+    </div>
+    <div>
+      <h2 class="compList">What compontents are common for automobile development and production?</h2>
+      <ol>
+        <li>
+        <div><button1 onclick="hideShow1()"><h3>Line following:</h3></button1>
+        <p id="collapsibleText1">A type of sensor which allows a robot to follow a line which has been pre-layed. This is often used in scenarios such as factories or other work stations where the robot may be required to perform the same task multiple times.</p>
+        </div></li>
+        <li>
+        <div><button2 onclick="hideShow2()"><h3>Ultrasonic:</h3></button2>
+        <p id="collapsibleText2">This is a sensor which allows you to detect how far you are from an object or obstacle. Potentially this could help with avoiding crashes if you are moving slow enough.</p>
+        </div></li>
+        <li>
+        <div><button3 onclick="hideShow3()"><h3>Infra-red:</h3></button3>
+        <p id="collapsibleText3">Infra-red sensors have multiple uses in self-driving vehicles. They can be used for simlpe obstacle avoidance, detecting pedestrians in low-visibility and improving the vehicles ability to "see" at night using heat signatures.</p>
+        </div></li>
+        <li>
+        <div><button4 onclick="hideShow4()"><h3>Cameras:</h3></button4>
+        <p id="collapsibleText4">Cameras are useful for lane detection and traffic sign recognition, as well as object and pedestrian avoidance.</p>
+        </div></li>
+        <li>
+        <div><button5 onclick="hideShow5()"><h3>GPS (global positioning system):</h3></button5>
+        <p id="collapsibleText5">This is not so useful in an urban environment like a city, but can be used for tasks such as route planning.</p>
+        </div></li>
+        <li>
+        <div><button6 onclick="hideShow6()"><h3>LiDAR:</h3></button6>
+        <p id="collapsibleText6">LiDAR could be used in the future of autonomous driving to detect obstacles, as well as high-resolution 3D mapping of areas surrounding your home such as your street or hometown/city</p>
+        </div></li>
+        <li>
+        <div><button7 onclick="hideShow7()"><h3>Accelerometers:</h3></button7>
+        <p id="collapsibleText7">An accelerometer would be used to measure the changes in speed that a vehicle is traveling at. This can be used to determine a vehicles position and velocity without access to GPS</p>
+        </div></li>
+        <li>
+        <div><button8 onclick="hideShow8()"><h3>Gyroscopes:</h3></button8>
+        <p id="collapsibleText8">This is used to determine a vehicles rotational motion (around x, y, or z) which can then be implemented to determine which way a vehicle is facing by taking measurements over time.</p>
+        </div></li>
+      </ol>
+    </div>
+  </body>
+</html>

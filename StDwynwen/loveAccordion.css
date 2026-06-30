@@ -1,0 +1,69 @@
+.card {
+    position:relative;
+    display:-ms-flexbox;
+    display:flex;
+    -ms-flex-direction:column;
+    flex-direction:column;
+    min-width:0;
+    word-wrap:break-word;
+    background-color: hsl(300, 76%, 72%, 0);
+    background-clip:border-box;
+    /*border:1px solid rgba(0,0,0,.125);
+    border-radius:.25rem*/
+  }
+  .card-header {
+    padding:10px 15px;
+    margin-bottom:0;
+    background-color: hsl(300, 76%, 72%, 0.3);
+    border-bottom:1px solid rgba(0,0,0,.125);
+    font-weight: bold;
+    text-align: left;
+    width: 25%;
+  }
+  .card-header-alt {
+    /*padding:10px 15px;*/
+    margin-bottom:0;
+    /*background-color: hsl(300, 76%, 72%, 0.3);*/
+    border: 2px solid hsl(300, 76%, 72%, 0.1);
+    font-weight: bold;
+    text-align: left;
+    width: 100%;
+  }
+  .card-header-alt:hover {
+    /*padding:10px 15px;*/
+    margin-bottom:0;
+    background-color: hsl(300, 76%, 72%, 0.3);
+    border: 2px solid red;
+    border-radius: 2rem;
+    font-weight: bold;
+    text-align: left;
+    width: 100%;
+  }
+  .card-link:link {
+    color: Black;
+    text-decoration: none;
+  }
+  .card-link:visited {
+    color: Black;
+  }
+  .card-link:hover {
+    border-bottom: solid 5px Black;
+  }
+  .card-body {
+    -ms-flex:1 1 auto;
+    flex:1 1 auto;
+    min-height:1px;
+    text-align: left;
+    padding-left: 2rem;
+    padding-bottom: 20px;
+    padding-top: 20px;
+  }
+  .collapse:not(.show) {
+    display:none
+  }
+  #snowOn {
+    display: none;
+  }
+  #snowOff {
+    display: block;
+  }

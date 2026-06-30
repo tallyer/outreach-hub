@@ -1,0 +1,4346 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Arduino C</title>
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
+  <!--Other groups including Google+-->
+  <meta itemprop='url' content=''/>
+  <meta itemprop="name" content="">
+  <meta itemprop='description' content='' />
+  <meta itemprop='image' content='' />
+
+  <link rel="stylesheet" href="../../../Templates/Styles/banners.css">
+  <link rel="stylesheet" href="../../../Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../../Templates/Styles/grids.css">
+  <script src="../../../Templates/Scripts/generic.js"></script>
+  <!--Collapsibles.js is activated at the bottom of the body of this html-->
+
+</heading>
+<body>
+  <div>
+    <a href="https://aber.ac.uk" target="_blank"><img class="aberLogo" src="https://outreach-hub.aber.ac.uk/Images/AberLogo.png" width="35%"></a>
+  </div>
+  <div class="lang">
+    <p><a class="langTab" href="./Intro2ArduinoCCy.html">Cymraeg</a></p>
+  </div>
+  <!--<div class="constructionBanner">
+    <p>THIS PAGE IS UNDERGOING CHANGES - PLEASE RETURN SHORTLY</p>
+  </div>-->
+  <div class="heading">
+    <h1>Introduction to Programming in Arduino C</h1>
+    <p>We have adapted the material created for our Robotics Club for anyone to work through at home or in school.</p>
+    <p>Each of the below sessions include a video lesson from one of our staff and a set of exercises to assess your understanding. As this page is for independent learners, answers are included.</p>
+    <p>We recommend that learners first visit our <a href="../../BBCMicroBit/microBitSeries.html" target="_blank" rel="noopener nofollower">Online Micro:Bit Series</a> for an introduction to programming, and our <a href="../../../Engineering/Tinkercad/electronicsSeries.html" target="_blank" rel="nofollower noopener">Online Electronics Series</a> to better understand both hardware and software used.</p>
+    <p>Please select a session heading to get started.</p>
+  </div>
+  <button type="button" class="collapsible">Session One: Introducing Arduino C</button>
+  <div class="collapsibleContent">
+    <h3>Video Lesson</h3>
+    <center><iframe width="560" height="315" src="https://www.youtube.com/embed/K-Y_922bMfY?si=0xPM34S_-sSqLOCK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>    
+    <h3>Exercises</h3>
+    <p>You will need to copy our <a href="https://www.tinkercad.com/things/fXWQzMDntsn-simulated-valiant-robot-circuit?sharecode=2BpuVKhSY6yTjOF7_MV1WQ508QMcEZc0rm2J1cde0eY" target="_blank" rel="nofollower noopener">'Valiant' Robot Tinkercad circuit</a> into your Tinkercad account for these exercises.</p> 
+    <p>As a reminder for how to log-in and use Tinkercad, please see Session One of our <a href="../../../Engineering/Tinkercad/electronicsSeries.html" target="_blank" rel="nofollower noopener">Online Electronics Series</a></p>
+    <p>These challenges involve getting started with our 'Valiant' robot programming.</p>
+    <p>All learners should start with the bronze level and work their way up as far as they can.</p>
+    <p>Click on each challenge heading to expand.</p>
+    <button type="button" class="collapsibleH4">Bronze Level</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="bronzeLevel">
+        <br>
+        <div class="warningBack">
+          <p><a class="yellowFont">Important:</a> Make sure you have the code panel on Tinkercad set to Text, as shown here:</p>
+          <img src="../../../ImageLibrary/Programming/Tinkercad/Arduino/Tinkercad-Text-Code-Panel.png" alt="A screenshot of the Tinkercad code panel with the top left drop down box selected to 'Text'." width="30%">
+          <p>The program provided is Tinkercad's default Arduino program which turns the built-in LED on the Arduino on and off.</p>
+          <p>Delete the contents of the <code>void setup()</code> and <code>void loop()</code> so your start code looks like this:</p>
+          <div class="codingBox">
+            <pre>
+              <code>
+    <a class="brownFont">//C++ code
+    //</a>
+    <a class="purpleFont">void</a> setup ()
+    {
+      
+    }
+
+    <a class="purpleFont">void</a> loop ()
+    {
+
+    }
+              </code>
+            </pre>
+          </div>
+        </div>
+        <ol>
+          <li>
+            Define pin 13 (where the LED is connected) as an output pin in the <code>void setup()</code> (on start).
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>When using block-based programming, a lot of the setup was automatically included for us. Now, we need to write this ourselves.</li>
+                <br>
+                <li>We use <code>pinMode()</code> to identify a pin in use and whether it is an INPUT or OUTPUT.</li>
+                <br>
+                <li>
+                  Inside the <code>pinMode()</code> brackets we need to add the pin's number and that it's an OUTPUT.
+                </li>
+                <br>
+                <li>
+                  Do not forget the semi-colon (;) at the end of the instruction.
+                </li>
+              </ul>
+              <p>If you are still stuck, please use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+    <a class="brownFont">//C++ code
+    //</a>
+    <a class="purpleFont">void</a> setup ()
+    {
+      pinMode(13, OUTPUT);
+    }
+
+    <a class="purpleFont">void</a> loop ()
+    {
+
+    }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Inside the <code>void loop()</code> (forever loop) write the code to turn this LED on and off.
+            <p><em>Tip: You will need to add a 100ms delay (wait) between light changes to observe them in the simulator.</em></p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>We are using the LED as a digital output (on or off) for this exercise.</li>
+                <br>
+                <li>Use <code>digitalWrite()</code> instructions to tell a digital component to turn on or off.</li>
+                <br>
+                <li>Inside the brackets of the <code>digitalWrite()</code> command we need to include the pin we're changing followed by HIGH or LOW.</li>
+                <br>
+                <li>Remember, in coding, we use HIGH for on and LOW for off.</li>
+                <br>
+                <li>The <code>delay()</code> instruction makes the program wait for the length of time stated inside the brackets - measured in milliseconds.</li>
+                <br>
+                <li>Remember, the <code>void loop()</code> acts the same as a forever loop.</li>
+                <br>
+                <li>Every instruction/command line needs to end with a semi-colon (;) or the program will not work.</li>
+                <br>
+                <li>You can use the simulator to check your code works - the blue LED in the circuit should flash on and off rapidly.</li>
+              </ul>
+              <p>If you are still stuck, please use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+    <a class="brownFont">//C++ code
+    //</a>
+    <a class="purpleFont">void</a> setup ()
+    {
+      pinMode(13, OUTPUT);
+    }
+
+    <a class="purpleFont">void</a> loop ()
+    {
+      digitalWrite(13, HIGH);
+      delay(100);
+      digitalWrite(13, LOW);
+      delay(100);
+    }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Silver Level</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="silverLevel">
+        <br>
+        <ol>
+          <li>
+            Write the setup instruction needed to tell our program we have an LDR/Photoresistor connected to pin A0.
+            <p><em>Tip: The LDR/Photoresistor is an analog input device.</em></p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>This needs to go inside the <code>void setup()</code>.</li>
+                <br>
+                <li>It uses the <code>pinMode()</code> command as explained in the Bronze Level exercises.</li>
+                <br>
+                <li>In this case the key information needed is that the component uses pin A0 and is an INPUT.</li>
+                <br>
+                <li>The setup does not need to know if a component is digital or analog - this information will be useful once we start programming the LDR/Photoresistor.</li>
+              </ul>
+              <p>If you are still stuck, please use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+    <a class="brownFont">//C++ code
+    //</a>
+    <a class="purpleFont">void</a> setup ()
+    {
+      pinMode(13, OUTPUT);
+      pinMode(A0, INPUT);
+    }
+
+    <a class="purpleFont">void</a> loop ()
+    {
+      digitalWrite(13, HIGH);
+      delay(100);
+      digitalWrite(13, LOW);
+      delay(100);
+    }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Like our pins, to use the serial monitor in our program, we need to include it in the setup.
+            <p><em>Tip: Setting up the serial monitor was demonstrated in the video lesson.</em></p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>You will need to use the <code>Serial.begin()</code> instruction inside the <code>void setup()</code>.</li>
+                <br>
+                <li>The value inside the brackets for the serial command is the communication speed - we recommend that you use 9600 as a default value.</li>
+                <br>
+                <li>Be aware, this instruction is slightly different as it starts with a capital letter.</li>
+                <br>
+                <li>This does not automatically open the serial monitor for you, but tells the program we will be using it.</li>
+              </ul>
+              <p>If you are still stuck, please use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+    <a class="brownFont">//C++ code
+    //</a>
+    <a class="purpleFont">void</a> setup ()
+    {
+      pinMode(13, OUTPUT);
+      pinMode(A0, INPUT);
+      Serial.begin(9600);
+    }
+
+    <a class="purpleFont">void</a> loop ()
+    {
+      digitalWrite(13, HIGH);
+      delay(100);
+      digitalWrite(13, LOW);
+      delay(100);
+    }                  
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Create a variable called 'ldrValue' to store the value of the LDR reading and set it to 0 on start.
+            <p><em>Tip: These values are integers (whole numbers). This means we need to tell the program this is a variable with type <code>int</code>.</em></p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <div class="warningBack">
+                <p><a class="yellowFont">Important:</a> Where we create a variable in the program decides where we can use it.</p>
+                <p>For this topic, we shall be using mainly <em>Global Variables</em>. These are variables we define at the very start of a program, even <strong>before</strong> the <code>void setup()</code>. This means we can then use them in any and all sections of the program.</p>
+                <p>If you were to create a variable inside a loop/function it would only be accessible inside that same loop/function and no-where else in the program. This would be called a <em>Local Variable</em>. Remember, this means the variable will be re-created every time the loop/function it is in runs.</p>
+              </div>
+              <br>
+              <ul>
+                <li>Some programming languages, like Arduino C, need us to tell it what type a variable is. You only need to include the variable type when creating the variable, not when using it.</li>
+                <br>
+                <li>This is a global variable and therefore needs to be created at the very start of the program.</li>
+                <br>
+                <li>We introduced the good practice of setting variables to 0 throughout our Micro:Bit and Electronics topics to help you remember to do it in text-based languages.</li>
+              </ul>
+              <p>If you are still stuck, please use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+    <a class="brownFont">//C++ code
+    //</a>
+    <a class="purpleFont">int</a> ldrValue = 0;
+
+    <a class="purpleFont">void</a> setup ()
+    {
+      pinMode(13, OUTPUT);
+      pinMode(A0, INPUT);
+      Serial.begin(9600);
+    }
+
+    <a class="purpleFont">void</a> loop ()
+    {
+      digitalWrite(13, HIGH);
+      delay(100);
+      digitalWrite(13, LOW);
+      delay(100);
+    }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Inside the <code>void loop()</code>, have your new LDR variable equal to the LDR sensor reading. Then have the program print the value of this variable to the serial monitor.
+            <p><em>Tip: The LDR is an analog input and is connected to pin A0.</em></p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Arduino programs 'read' inputs and 'write' outputs.</li>
+                <br>
+                <li>Use the <code>analogRead()</code> instruction with the pin identified inside its brackets.</li>
+                <br>
+                <li>The <code>Serial.println()</code> command tells the program to print whatever is in its brackets on a new line of the serial monitor.</li>
+              </ul>
+              <p>If you are still stuck, please use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+    <a class="brownFont">//C++ code
+    //</a>
+    <a class="purpleFont">int</a> ldrValue = 0;
+
+    <a class="purpleFont">void</a> setup ()
+    {
+      pinMode(13, OUTPUT);
+      pinMode(A0, INPUT);
+      Serial.begin(9600);
+    }
+
+    <a class="purpleFont">void</a> loop ()
+    {
+      digitalWrite(13, HIGH);
+      delay(100);
+      digitalWrite(13, LOW);
+      delay(100);
+      ldrValue = analogRead(A0);
+      Serial.println(ldrValue);
+    }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Gold Level</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="goldLevel">
+        <p>The Tinkercad code editor has a built-in debugger. This lets us know when there is an error in the code and the type. It runs every time we start the simulation. In this exercise we will be introducing errors into our program to help us match them to the error messages.</p>
+        <p>Change your <code>void setup()</code> to match each of the below examples to see the error message produced.</p>
+        <p><em>Tip: the numbers at the beginning of the error messages may differ as they are referring to line numbers in the code which are dependent on your spacing.</em></p>
+        <div class="threeColumnGridNotCentered">
+          <div>
+            <p>1. Missing '}':</p>
+            <div class="codingBox">
+              <pre>
+                <code>
+    <a class="purpleFont">void</a> setup ()
+    {
+      pinMode(13, OUTPUT);
+      pinMode(A0, INPUT);
+      Serial.begin(9600);
+    
+    
+    <a class="purpleFont">void</a> loop ()</code></pre>
+            </div>
+          </div>
+          <div>
+            <p>2. Missing '{':</p>
+            <div class="codingBox">
+              <pre>
+                <code>
+    <a class="purpleFont">void</a> setup ()
+    
+      pinMode(13, OUTPUT);
+      pinMode(A0, INPUT);
+      Serial.begin(9600);
+    }
+               </code>
+              </pre>
+            </div>
+          </div>
+          <div>
+            <p>3. Missing ';':</p>
+            <div class="codingBox">
+              <pre>
+                <code>
+    <a class="purpleFont">void</a> setup ()
+    {
+      pinMode(13, OUTPUT);
+      pinMode(A0, INPUT)
+      Serial.begin(9600);
+    }
+               </code>
+              </pre>
+            </div>
+          </div>
+          <div>
+            <p>4. Missing '()':</p>
+            <div class="codingBox">
+              <pre>
+                <code>
+    <a class="purpleFont">void</a> setup 
+    {
+      pinMode(13, OUTPUT);
+      pinMode(A0, INPUT);
+      Serial.begin(9600);
+    }
+               </code>
+              </pre>
+            </div>
+          </div>
+          <div>
+            <p>5. Spelling Mistake:</p>
+            <div class="codingBox">
+              <pre>
+                <code>
+    <a class="purpleFont">void</a> setup ()
+    {
+      pinMoed(13, OUTPUT);
+      pinMode(A0, INPUT);
+      Serial.begin(9600);
+    }
+               </code>
+              </pre>
+            </div>
+          </div>
+          <div>
+            <p>6. Missing ',':</p>
+            <div class="codingBox">
+              <pre>
+                <code>
+    <a class="purpleFont">void</a> setup ()
+    {
+      pinMode(13 OUTPUT);
+      pinMode(A0, INPUT);
+      Serial.begin(9600);
+    }
+               </code>
+              </pre>
+            </div>
+          </div>
+        </div>
+        <br>
+            <button type="button" class="collapsibleAnswer">Answers</button>
+            <div class="collapsibleContent">
+              <br>
+              <ol>
+                <li>
+                  <div class="errorBox">
+                    <pre><code>
+    In function 'void setup()':
+    13:1: error: a function-definition is not allowed here before '{' token   
+    20:1: error: expected '}' at end of input
+                    </code></pre>
+                  </div>
+                </li>
+                <br>
+                <li>
+                  <div class="errorBox">
+                    <pre><code>
+    7:3: error: expected initializer before 'pinMode'
+    8:10: error: expected constructor, destructor, or type conversion before '(' token    
+    9:3: error: 'Serial' does not name a type
+    10:1: error: expected declaration before '}' token
+                    </code></pre>
+                  </div>
+                </li>
+                <br>
+                <li>
+                  <div class="errorBox">
+                    <pre><code>
+      In function 'void setup()':
+    9:3: error: expected ';' before 'Serial'    
+                    </code></pre>
+                  </div>
+                </li>
+                <br>
+                <li>
+                  <div class="errorBox">
+                    <pre><code>
+    5:6: error: variable or field 'setup' declared void
+    7:22: error: expected '}' before ';' token
+    8:10: error: expected constructor, destructor, or type conversion before '(' token    
+    9:3: error: 'Serial' does not name a type
+    10:1: error: expected declaration before '}' token
+                    </code></pre>
+                  </div>
+                </li>
+                <br>
+                <li>
+                  <div class="errorBox">
+                    <pre><code>
+      In function 'void setup()':
+    7:3: error: 'pinMoed' was not declared in this scope    
+    7:3: note: suggested alternative: 'pinMode'
+                    </code></pre>
+                  </div>
+                </li>
+                <br>
+                <li>
+                  <div class="errorBox">
+                    <pre><code>
+    1:0:
+      In function 'void setup()':
+    44:16: error: expected ')' before numeric constant
+
+
+    7:14: note: in expansion of macro 'OUTPUT'
+    7:20: error: too few arguments to function 'void pinMode(uint8_t, uint8_t)'    
+    1:0:
+    134:6: note: declared here
+                    </code></pre>
+                  </div>
+                </li>
+              </ol> 
+            </div>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Extensions</button>
+    <div class="collapsibleContent">
+      <br>
+      <ul>
+        <li>
+          <!--changes made since sending to translation-->
+          It is always good practice to create variables to store any numbers that will be repeated. Revisit your program from above and replace pin 13 with a variables called 'blueLED'. This means that if the circuit is altered for any reason and the pin connection becomes something else, you only have to change the value once, when creating the variable.
+        </li>
+        <br>
+        <li>
+          Have a look at the Arduino programs you created in the previous topic (<a href="../../../Engineering/Tinkercad/electronicsSeries.html" target="_blank" rel="nofollower noopener">Electronics</a>) with the code editor set to blocks + text. Now, see if you can work out how to change your program so the LED only turns on when the light level is below 350.
+        </li>
+      </ul>
+    </div>
+  </div>
+  <br>
+  <button type="button" class="collapsible">Session Two: If Statements and Servos</button>
+  <div class="collapsibleContent">
+    <h3>Video Lesson</h3>
+    <center><iframe width="560" height="315" src="https://www.youtube.com/embed/yLuoZdH7i70?si=8ITPD7dEUv2oMJSq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
+    <h3>Exercises</h3>
+    <p>These exercises continue using the program developed in Session One.</p> 
+    <p>All learners should start with the bronze level and work their way up as far as they can.</p>
+    <p>Click on each challenge heading to expand.</p>
+    <button type="button" class="collapsibleH4">Bronze Level</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="bronzeLevel">
+        <br>
+        <ol>
+          <li>
+            For this exercise, we are going to change what the LED does, so we need to remove the instructions that make the LED flash on and off.
+            <p><em>Tip: As we are still using the LED, so do not remove the <code>pinMode</code> setup.</em></p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Only delete the lines created in step 2 of Bronze Level in Session One.</li>
+              </ul>
+              <p>If you are still stuck, please use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="brownFont">//C++ code
+  //</a>
+  <a class="purpleFont">int</a> ldrValue = 0;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(13, OUTPUT);
+    pinMode(A0, INPUT);
+    Serial.begin(9600);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrValue = analogRead(A0);
+    Serial.println(ldrValue);
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Create a new integer type variable called blueLED and set it to 13 (the number of the pin it is connected to).
+            <p><em>Tip: If you successfully completed the first extension exercise in Session One, skip this step.</em></p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>This is a global variable so needs to be set at the very beginning of the program <strong>before</strong> the <code>void setup()</code>.</li>
+                <br>
+                <li>Have this new variable equal to 13.</li>
+              </ul>
+              <p>If you are still stuck, please use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="brownFont">//C++ code
+  //</a>
+  <a class="purpleFont">int</a> blueLED = 13;
+  <a class="purpleFont">int</a> ldrValue = 0;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(13, OUTPUT);
+    pinMode(A0, INPUT);
+    Serial.begin(9600);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrValue = analogRead(A0);
+    Serial.println(ldrValue);
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Create a new integer type variable called ldr and set this to A0. 
+            <p><em>Tip: Although A0 appears to be a mix of characters and letters, it is a pin's number and therefore recognised as an integer.</em></p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>This is a global variable so needs to be set at the very beginning of the program <strong>before</strong> the <code>void setup()</code>.</li>
+                <br>
+                <li>Have this new variable equal to A0.</li>
+              </ul>
+              <p>If you are still stuck, please use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+  <a class="purpleFont">int</a> ldr = A0;
+  <a class="purpleFont">int</a> blueLED = 13;
+  <a class="purpleFont">int</a> ldrValue = 0;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(13, OUTPUT);
+    pinMode(A0, INPUT);
+    Serial.begin(9600);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrValue = analogRead(A0);
+    Serial.println(ldrValue);
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Now, replace every time we call the pins by their numbers (13 and A0) in the program with the correct variable instead. This means that if we change which pin a component is connected to, we only need to adapt the code in one place - where the variable is created.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>You will need to call the blueLED variable once in the <code>void setup()</code>.</li>
+                <br>
+                <li>The ldr variable needs to be called once in <code>void setup()</code> and once in <code>void loop()</code>.</li>
+              </ul>
+              <p>If you are still stuck, please use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+  <a class="purpleFont">int</a> ldr = A0;
+  <a class="purpleFont">int</a> blueLED = 13;
+  <a class="purpleFont">int</a> ldrValue = 0;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(blueLED, OUTPUT);
+    pinMode(ldr, INPUT);
+    Serial.begin(9600);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrValue = analogRead(ldr);
+    Serial.println(ldrValue);
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Add an if-statement to your <code>void loop()</code> that turns the LED on when the LDR reading is less than 160.
+            <p><em>Tip: If you completed the extension exercises in Session One, you only need to change the condition for the if-statement.</em></p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Remember to use our new variables when calling the pins.</li>
+                <br>
+                <li>You will need an else-statement to turn the LED off when the condition is false.</li>
+                <br>
+                <li>Make sure your instructions are inside the curly brackets {} of the statement.</li>
+                <br>
+                <li>We are using the LED as a digital output. This means we will need to use <code>digitalWrite</code> commands with HIGH and LOW values.</li>
+                <br>
+                <li>Don't forget to run the simulation to test your program.</li>
+              </ul>
+              <p>If you are still stuck, please use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+  <a class="purpleFont">int</a> ldr = A0;
+  <a class="purpleFont">int</a> blueLED = 13;
+  <a class="purpleFont">int</a> ldrValue = 0;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(blueLED, OUTPUT);
+    pinMode(ldr, INPUT);
+    Serial.begin(9600);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrValue = analogRead(ldr);
+    Serial.println(ldrValue);
+    <a class="purpleFont">if</a> (ldrValue < 160)
+    {
+      digitalWrite(blueLED, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(blueLED, LOW);
+    }
+  } 
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Silver Level</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="silverLevel">
+        <br>
+        <ol>
+          <li>We are now going to start programming our servo. To do this, we need to tell the program to access the servo library - this is like when we added the servo extension to the Micro:Bit block menu.
+          <p><em>Tip: The library/extension is called <code>Servo.h</code></em></p>
+          <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>We use the <code>#include</code> command to add a library/extension.</li>
+                <br>
+                <li>The name of the library/extension goes inside angled brackets < >.</li>
+                <br>
+                <li>To access the library/extension throughout our program (globally), we need to do this <strong>before</strong> our <code>void setup()</code>.</li>
+                <br>
+                <li>An <code>#include</code> instruction does <strong>not</strong> have a semi-colon (;) at the end.</li>
+              </ul>
+              <p>If you are still stuck, please use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+
+  <a class="grayFont">#include &lt;Servo.h&gt;</a>
+
+  <a class="purpleFont">int</a> ldr = A0;
+  <a class="purpleFont">int</a> blueLED = 13;
+  <a class="purpleFont">int</a> ldrValue = 0;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(blueLED, OUTPUT);
+    pinMode(ldr, INPUT);
+    Serial.begin(9600);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrValue = analogRead(ldr);
+    Serial.println(ldrValue);
+    <a class="purpleFont">if</a> (ldrValue < 160)
+    {
+      digitalWrite(blueLED, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(blueLED, LOW);
+    }
+  } 
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Add a servo to your program called myServo using the new library commands.
+            <p><em>Tip: Additional libraries can have different ways to produce variables. In this case, we use the command <code>Servo variableName;</code></em> to add a servo.</p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>This is a global variable that needs setting at the start of the program.</li>
+              </ul>
+              <p>If you are still stuck, please use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+
+  <a class="grayFont">#include &lt;Servo.h&gt;</a>
+  Servo myServo;
+
+  <a class="purpleFont">int</a> ldr = A0;
+  <a class="purpleFont">int</a> blueLED = 13;
+  <a class="purpleFont">int</a> ldrValue = 0;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(blueLED, OUTPUT);
+    pinMode(ldr, INPUT);
+    Serial.begin(9600);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrValue = analogRead(ldr);
+    Serial.println(ldrValue);
+    <a class="purpleFont">if</a> (ldrValue < 160)
+    {
+      digitalWrite(blueLED, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(blueLED, LOW);
+    }
+  } 
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Create a new global integer type variable called servoPin and set it to 12. Use this new variable in the <code>void setup()</code> to tell the program which pin <code>myServo</code> is connected to.
+            <p><em>Tip: The Servo library command for identifying pins is different again. You will need to use the command structure of <code>servoName.attach(pin);</code></em></p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Set up the new servoPin variable the same way as we did for the ldr and blueLED variables.</li>
+                <br>
+                <li>Using the command structure of <code>servoName.attach(pin);</code> replace the servoName with myServo and the pin with servoPin.</li>
+              </ul>
+              <p>If you are still stuck, please use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+
+  <a class="grayFont">#include &lt;Servo.h&gt;</a>
+  Servo myServo;
+
+  <a class="purpleFont">int</a> servoPin = 12;
+  <a class="purpleFont">int</a> ldr = A0;
+  <a class="purpleFont">int</a> blueLED = 13;
+  <a class="purpleFont">int</a> ldrValue = 0;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(blueLED, OUTPUT);
+    pinMode(ldr, INPUT);
+    Serial.begin(9600);
+    myServo.attach(servoPin);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrValue = analogRead(ldr);
+    Serial.println(ldrValue);
+    <a class="purpleFont">if</a> (ldrValue < 160)
+    {
+      digitalWrite(blueLED, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(blueLED, LOW);
+    }
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Inside the <code>void loop()</code>, write a program using <code>myServo.write(angle);</code> instructions to make the servo move between the angles of 0&deg;, 90&deg;, 180&deg;, and  back to 90&deg;. Include one second delays after each movement.
+            <p><em>Tip: the <code>delay();</code> instruction uses milliseconds for the value inside the brackets. 1000 milliseconds = 1 second.</em></p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>The 1000ms delays are necessary to allow the servo time to complete a movement before starting the next.</li>
+                <br>
+                <li>The angle value in the command does not need a &deg; symbol.</li>
+              </ul>
+              <p>If you are still stuck, please use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+
+  <a class="grayFont">#include &lt;Servo.h&gt;</a>
+  Servo myServo;
+
+  <a class="purpleFont">int</a> servoPin = 12;
+  <a class="purpleFont">int</a> ldr = A0;
+  <a class="purpleFont">int</a> blueLED = 13;
+  <a class="purpleFont">int</a> ldrValue = 0;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(blueLED, OUTPUT);
+    pinMode(ldr, INPUT);
+    Serial.begin(9600);
+    myServo.attach(servoPin);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrValue = analogRead(ldr);
+    Serial.println(ldrValue);
+    <a class="purpleFont">if</a> (ldrValue < 160)
+    {
+      digitalWrite(blueLED, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(blueLED, LOW);
+    }
+    myServo.write(0);
+    delay(1000);
+    myServo.write(90);
+    delay(1000);
+    myServo.write(180);
+    delay(1000);
+    myServo.write(90);
+    delay(1000);
+  }
+                      
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Gold Level</button>
+    <div class="collapsibleContent">
+    <br>
+    <div class="goldLevel">
+      <br>
+      <ol>
+        <li>
+          Create a new global variable called piezo or piezoPin to store the pin value for the piezo buzzer.
+          <p><em>Tip: You will need to look at the circuit to identify which pin this is.</em></p>
+          <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Remember, all programmable pins, including those with the letter A in their names, are considered to be numbers/integers.</li>
+                <br>
+                <li>The programmable pin for the piezo buzzer is the one connected to its positive terminal.</li>
+              </ul>
+              <p>If you are still stuck, please use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+
+  <a class="grayFont">#include &lt;Servo.h&gt;</a>
+  Servo myServo;
+
+  <a class="purpleFont">int</a> piezo = A3;
+  <a class="purpleFont">int</a> servoPin = 12;
+  <a class="purpleFont">int</a> ldr = A0;
+  <a class="purpleFont">int</a> blueLED = 13;
+  <a class="purpleFont">int</a> ldrValue = 0;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(blueLED, OUTPUT);
+    pinMode(ldr, INPUT);
+    Serial.begin(9600);
+    myServo.attach(servoPin);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrValue = analogRead(ldr);
+    Serial.println(ldrValue);
+    <a class="purpleFont">if</a> (ldrValue < 160)
+    {
+      digitalWrite(blueLED, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(blueLED, LOW);
+    }
+    myServo.write(0);
+    delay(1000);
+    myServo.write(90);
+    delay(1000);
+    myServo.write(180);
+    delay(1000);
+    myServo.write(90);
+    delay(1000);
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+        </li>
+        <br>
+        <li>
+          Using our new piezo variable, set up the <code>pinMode()</code> for the buzzer inside the <code>void setup()</code>.
+          <p><em>Tip: You will need to consider if the buzzer is an input or output.</em></p>
+          <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>The piezo buzzer is an analog output device.</li>
+                <br>
+                <li>Pay attention to which descriptions need to be written in capital letters.</li>
+              </ul>
+              <p>If you are still stuck, please use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+
+  <a class="grayFont">#include &lt;Servo.h&gt;</a>
+  Servo myServo;
+
+  <a class="purpleFont">int</a> piezo = A3;
+  <a class="purpleFont">int</a> servoPin = 12;
+  <a class="purpleFont">int</a> ldr = A0;
+  <a class="purpleFont">int</a> blueLED = 13;
+  <a class="purpleFont">int</a> ldrValue = 0;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(blueLED, OUTPUT);
+    pinMode(ldr, INPUT);
+    Serial.begin(9600);
+    myServo.attach(servoPin);
+    pinMode(piezo, OUTPUT);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrValue = analogRead(ldr);
+    Serial.println(ldrValue);
+    <a class="purpleFont">if</a> (ldrValue < 160)
+    {
+      digitalWrite(blueLED, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(blueLED, LOW);
+    }
+    myServo.write(0);
+    delay(1000);
+    myServo.write(90);
+    delay(1000);
+    myServo.write(180);
+    delay(1000);
+    myServo.write(90);
+    delay(1000);
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li> 
+          <br>
+          <li>
+            Program your buzzer to play a tone for 0.5 seconds according to the LDR reading. The conditions are:
+            <p>
+              <ul>
+                <li>If the light level is less than 60, play the tone frequency of 65.</li>
+                <li>Else, if the light level is less than 100, play the tone frequency of 82.</li>
+                <li>Else, if the light level is less than 160, play the tone frequency of 98.</li>
+                <li>Else, if the light level is less than 220, play the tone frequency of 131.</li>
+                <li>Else, if the light level is less than 280, play the tone frequency of 165.</li>
+                <li>Else, if the light level is less than 340, play the tone frequency of 196.</li>
+                <li>Else, if the light level is less than 400, play the tone frequency of 262.</li>
+                <li>Else, if the light level is less than 460, play the tone frequency of 330.</li>
+                <li>Else, if the light level is less than 520, play the tone frequency of 392.</li>
+                <li>Else, play the tone frequency of 523.</li>
+              </ul>
+              <br>
+              <em>Tip: Pay attention to the start of each condition for a clue as to the statements needed for each.</em>
+            </p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>You will need to create an if-statement, 8 else-if statements and an else statement. These should be in the <code>void loop()</code> section of your program.</li>
+                <br>
+                <li>Programs will go down all the options until one is true. It will then perform the coded actions and stop going down the list. This means we only need to write the maximum light level in each statement.</li>
+                <br>
+                <li>The instruction is written <code>tone(pin, frequency, duration);</code></li>
+                <br>
+                <li>We have a variable to use for the pin, the frequencies are provided, and the duration is measured in milliseconds (so 0.5 seconds = 500 milliseconds).</li>
+                <br>
+                <li>When you test the program, there will be a pause between each tone played as the other instructions are completed in the <code>void loop()</code>.</li>
+              </ul>
+              <p>If you are still stuck, please use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+
+  <a class="grayFont">#include &lt;Servo.h&gt;</a>
+  Servo myServo;
+
+  <a class="purpleFont">int</a> piezo = A3;
+  <a class="purpleFont">int</a> servoPin = 12;
+  <a class="purpleFont">int</a> ldr = A0;
+  <a class="purpleFont">int</a> blueLED = 13;
+  <a class="purpleFont">int</a> ldrValue = 0;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(blueLED, OUTPUT);
+    pinMode(ldr, INPUT);
+    Serial.begin(9600);
+    myServo.attach(servoPin);
+    pinMode(piezo, OUTPUT);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrValue = analogRead(ldr);
+    Serial.println(ldrValue);
+    <a class="purpleFont">if</a> (ldrValue < 160)
+    {
+      digitalWrite(blueLED, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(blueLED, LOW);
+    }
+    myServo.write(0);
+    delay(1000);
+    myServo.write(90);
+    delay(1000);
+    myServo.write(180);
+    delay(1000);
+    myServo.write(90);
+    delay(1000);
+    <a class="purpleFont">if</a> (ldrValue < 60)
+    {
+      tone(piezo, 65, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 100)
+    {
+      tone(piezo, 82, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 160)
+    {
+      tone(piezo, 98, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 220)
+    {
+      tone(piezo, 131, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 280)
+    {
+      tone(piezo, 165, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 340)
+    {
+      tone(piezo, 196, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 400)
+    {
+      tone(piezo, 262, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 460)
+    {
+      tone(piezo, 330, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 520)
+    {
+      tone(piezo, 392, 500);
+    }
+    <a class="purpleFont">else</a> 
+    {
+      tone(piezo, 523, 500);
+    }
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Extensions</button>
+    <div class="collapsibleContent">
+      <p>For these exercises we would advise that use a copy of your program in case things go wrong.</p>
+      <div class="warningBack">
+        <p><a class="yellowFont">Mapping:</a> As with the previous block coding in Makecode and Tinkercad, it is possible to map ranges of values from inputs to outputs instead of having such long if-statements.</p>
+        <p>For this we need to create a value to hold the mapping:</p>
+        <code>int mappedVariable = map(inputValue, inputMin, inputMax, outputMin, outputMax);</code>
+        <p>For example, if we wanted to map the range of a potentiometer (analog input) to an LED (analog output), making the LED brighter as the potentiometer value increases, we need the following information:</p>
+        <p>
+          <ul>
+            <li>inputValue: This is the current value of the potentiometer.</li>
+            <li>inputMin: The minimum possible value of the potentiometer (0).</li>
+            <li>inputMax: The maximum possible value of the potentiometer (1023).</li>
+            <li>outputMin: The minimum possible value of the LED (0).</li>
+            <li>outputMax: The maximum possible value of the LED (255).</li>
+          </ul>
+        </p>
+        <p>The program would look something like this:</p>
+        <div class="codingBox">
+          <pre>
+            <code>
+  <a class="purpleFont">int</a> potPin = A4;
+  <a class="purpleFont">int</a> ledPin = 9;
+  <a class="purpleFont">int</a> potValue = 0;
+  <a class="purpleFont">int</a> potMapLED = 0;
+
+  <a class="purpleFont">void</a> setup()
+  {
+    pinMode(potPin, INPUT);
+    pinMode(ledPin, OUTPUT);
+  }
+
+  <a class="purpleFont">void</a> loop()
+  {
+    potValue = analogRead(potPin);
+    potMapLED = map(potValue, 0, 1023, 0, 255);
+    analogWrite(ledPin, potMapLED);
+  }
+            </code>
+          </pre>
+        </div>
+
+      </div>
+      <ol>
+        <li>
+          In your program, map the LDR input range to the Servo angle.
+          <p><em>Tip: The LDR range in the Tinkercad simulator is 6 to 679. The servo angle can be anything between 0 and 180.</em></p>
+        </li>
+        <br>
+        <li>
+          Now try mapping the LDR to the piezo buzzer instead.
+          <p><em>The frequency range of the buzzer is 31 to 4978.</em></p>
+        </li>
+      </ol>
+    </div>
+  </div>
+  <br>
+  <button type="button" class="collapsible">Session Three: Functions and Motors</button>
+  <div class="collapsibleContent">
+    <h3>Video Lesson</h3>
+    <center><iframe width="560" height="315" src="https://www.youtube.com/embed/V_5M3FJ69r4?si=VnIRnp30QLoIkUYI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
+    <h3>Exercises</h3>
+    <p>We shall be continuing on from the program produced in Session Two.</p>
+    <p>All learners should start with the bronze level and work their way up as far as they can.</p>
+    <p>Click on each challenge heading to expand.</p>
+    <button type="button" class="collapsibleH4">Bronze Level</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="bronzeLevel">
+        <p>These exercises will take you through how to set up motor functions for this robot.</p>
+        <ol>
+          <li>
+            Add four new integer type variables to the start of your program for the following:
+            <p>
+              A variable called leftForwardPin which is set to 10,
+              <br>
+              A variable called leftReversePin which is set to 11,
+              <br>
+              A variable called rightForwardPin which is set to 9,
+              <br>
+              A variable called rightReversePin which is set to 6.
+              <br>
+            </p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>These need to go before the <code>void setup()</code> so we can use them globally.</li>
+                <br>
+                <li>If unsure, look at the previous integer type variables already written in your program.</li>
+              </ul>
+              <p>If you are still stuck, please use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <p>The section of the program altered is shown below. The full program will be added at the end of each level.</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+
+  <a class="grayFont">#include &lt;Servo.h&gt;</a>
+  Servo myServo;
+
+  <a class="purpleFont">int</a> leftForwardPin = 10;
+  <a class="purpleFont">int</a> leftReversePin = 11;
+  <a class="purpleFont">int</a> rightForwardPin = 9;
+  <a class="purpleFont">int</a> rightReversePin = 6;
+  <a class="purpleFont">int</a> piezo = A3;
+  <a class="purpleFont">int</a> servoPin = 12;
+  <a class="purpleFont">int</a> ldr = A0;
+  <a class="purpleFont">int</a> blueLED = 13;
+  <a class="purpleFont">int</a> ldrValue = 0;
+
+  <a class="purpleFont">void</a> setup ()
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            We now need to set-up the pin mode for each of these, using our new variables.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Motors are output devices.</li>
+                <br>
+                <li>For example: <code>pinMode(leftForwardPin, OUTPUT);</code></li>
+              </ul>
+              <p>If you are still stuck, please use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <p>The section of the program altered is shown below. The full program will be added at the end of each level.</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(leftForwardPin, OUTPUT);
+    pinMode(leftReversePin, OUTPUT);
+    pinMode(rightForwardPin, OUTPUT);
+    pinMode(rightReversePin, OUTPUT);
+    pinMode(blueLED, OUTPUT);
+    pinMode(ldr, INPUT);
+    Serial.begin(9600);
+    myServo.attach(servoPin);
+    pinMode(piezo, OUTPUT);
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            We now need to create our own functions for the different robot directions (forward, backward, left, right, and stop).
+            <p><em>Tip: The motors used in this circuit are digital devices.</em></p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>
+                  We would suggest putting these new functions after your global variables but before the <code>void setup()</code>. This will reduce the risk of accidentally mixing these new functions inside the existing program.
+                </li>
+                <br>
+                <li>
+                  A new function starts with <code>void functionName() { }</code> with the instructions inside the curly brackets. 
+                </li>
+                <br>
+                <li>
+                  Function names are written in camel text (start with a lowercase letter, no spaces, and with each new word starting with a capital letter).
+                </li>
+                <br>
+                <li>
+                  Inside each function you will need to include the <code>digitalWrite();</code> commands for each motor variable.
+                </li>
+                <br>
+                <li>
+                  As these are digital devices, we will need to set them to HIGH or LOW.
+                </li>
+                <br>
+                <li>
+                  Inside the <code>digitalWrite();</code> brackets, you will need to include the variable and whether it is HIGH or LOW.
+                </li>
+                <br>
+                <li>
+                  For the robot to turn left, it needs the right wheel to go forward and the left wheel backwards. It is the opposite for the robot to turn right.
+                </li>
+                <br>
+                <li>
+                  For example, your forward function will look like this:
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  <a class="purpleFont">void</a> forward()
+  {
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+  }
+                      </code>
+                    </pre>
+                  </div>
+                </li>
+              </ul>
+              <p>If you are still stuck, please use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <p>The section of the program altered is shown below. The full program will be added at the end of each level.</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="purpleFont">int</a> ldrValue = 0;
+
+  <a class="purpleFont">void</a> robotForward()
+  {
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+  }
+
+  <a class="purpleFont">void</a> robotReverse()
+  {
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, HIGH);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, HIGH);
+  }
+
+  <a class="purpleFont">void</a> robotLeft()
+  {
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, HIGH);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+  }
+
+  <a class="purpleFont">void</a> robotRight()
+  {
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, HIGH);
+  }
+
+  <a class="purpleFont">void</a> robotStop()
+  {
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, LOW);
+  }
+
+  <a class="purpleFont">void</a> setup ()
+                      </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Start the simulation to check for any errors in your code. The motors will not do anything yet, as we have not called any of our new functions.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Full Program Answer</button>
+            <div class="collapsibleContent">
+              <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+
+  <a class="grayFont">#include &lt;Servo.h&gt;</a>
+  Servo myServo;
+
+  <a class="purpleFont">int</a> leftForwardPin = 10;
+  <a class="purpleFont">int</a> leftReversePin = 11;
+  <a class="purpleFont">int</a> rightForwardPin = 9;
+  <a class="purpleFont">int</a> rightReversePin = 6;
+  <a class="purpleFont">int</a> piezo = A3;
+  <a class="purpleFont">int</a> servoPin = 12;
+  <a class="purpleFont">int</a> ldr = A0;
+  <a class="purpleFont">int</a> blueLED = 13;
+  <a class="purpleFont">int</a> ldrValue = 0;
+
+  <a class="purpleFont">void</a> robotForward()
+  {
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+  }
+
+  <a class="purpleFont">void</a> robotReverse()
+  {
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, HIGH);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, HIGH);
+  }
+
+  <a class="purpleFont">void</a> robotLeft()
+  {
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, HIGH);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+  }
+
+  <a class="purpleFont">void</a> robotRight()
+  {
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, HIGH);
+  }
+
+  <a class="purpleFont">void</a> robotStop()
+  {
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, LOW);
+  }
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(leftForwardPin, OUTPUT);
+    pinMode(leftReversePin, OUTPUT);
+    pinMode(rightForwardPin, OUTPUT);
+    pinMode(rightReversePin, OUTPUT);
+    pinMode(blueLED, OUTPUT);
+    pinMode(ldr, INPUT);
+    Serial.begin(9600);
+    myServo.attach(servoPin);
+    pinMode(piezo, OUTPUT);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrValue = analogRead(ldr);
+    Serial.println(ldrValue);
+    <a class="purpleFont">if</a> (ldrValue < 160)
+    {
+      digitalWrite(blueLED, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(blueLED, LOW);
+    }
+    myServo.write(0);
+    delay(1000);
+    myServo.write(90);
+    delay(1000);
+    myServo.write(180);
+    delay(1000);
+    myServo.write(90);
+    delay(1000);
+    <a class="purpleFont">if</a> (ldrValue < 60)
+    {
+      tone(piezo, 65, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 100)
+    {
+      tone(piezo, 82, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 160)
+    {
+      tone(piezo, 98, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 220)
+    {
+      tone(piezo, 131, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 280)
+    {
+      tone(piezo, 165, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 340)
+    {
+      tone(piezo, 196, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 400)
+    {
+      tone(piezo, 262, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 460)
+    {
+      tone(piezo, 330, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 520)
+    {
+      tone(piezo, 392, 500);
+    }
+    <a class="purpleFont">else</a> 
+    {
+      tone(piezo, 523, 500);
+    }
+  }
+
+                    </code>
+                  </pre>
+                </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Silver Level</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="silverLevel">
+        <br>
+        <ol>
+          <li>
+            Now we are going to add a program to the <code>void loop()</code> that calls our new functions when needed. We want our robot to do the following before moving its servo:
+            <br>
+            <ol>
+              <li>
+                Drive forward for one second.
+              </li>
+              <li>
+                Stop for half a second.
+              </li>
+              <li>
+                Turn left for half a second.
+              </li>
+              <li>
+                Turn right for a second.
+              </li>
+              <li>
+                Turn left for half a second.
+              </li>
+              <li>
+                Stop for half a second.
+              </li>
+              <li>
+                Drive backwards for one second.
+              </li>
+              <li>
+                Stop for one second.
+              </li>
+            </ol>
+            <p><em>Tip: Use the <code>delay();</code> instruction for the timings.</em></p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>
+                  To call a function use <code>functionName();</code> instruction, replacing the function name to match the one you're calling.
+                </li>
+                <br>
+                <li>
+                  Delays are measured in milliseconds - there are 1000 of these in a second.
+                </li>
+                <br>
+                <li>
+                 In our answer program, we used the function names <code>robotForward()</code>, <code>robotReverse()</code>, <code>robotLeft()</code>, <code>robotRight()</code>, and <code>robotStop()</code>. So, using these function names, if we wanted the robot to move forward for 5 seconds and then stop for 2 seconds before moving backwards for 5 seconds, we'd write:
+                 <br>
+                 <div class="codingBox">
+                  <pre>
+                    <code>
+  robotForward();
+  delay(5000);
+  robotStop();
+  delay(2000);
+  robotReverse();
+  delay(5000);
+  robotStop();
+                    </code>
+                  </pre>
+                </div>
+                </li>
+              </ul>
+              <p>If you are still stuck, please use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <p>The section of the program altered is shown below. The full program will be added at the end of each level.</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrValue = analogRead(ldr);
+    Serial.println(ldrValue);
+    <a class="purpleFont">if</a> (ldrValue < 160)
+    {
+      digitalWrite(blueLED, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(blueLED, LOW);
+    }
+
+    robotForward();
+    delay(1000);
+    robotStop();
+    delay(500);
+    robotLeft();
+    delay(500);
+    robotRight();
+    delay(1000);
+    robotLeft();
+    delay(500);
+    robotStop();
+    delay(500);
+    robotReverse();
+    delay(1000);
+    robotStop();
+    delay(1000);
+
+    myServo.write(0);
+    delay(1000);
+    myServo.write(90);
+    delay(1000);
+    myServo.write(180);
+    delay(1000);
+    myServo.write(90);
+    delay(1000);
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Start the simulation to check for bugs and to make sure the motors are working.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Full Program Answer</button>
+            <div class="collapsibleContent">
+              <br>
+              <div class="codingBox">
+                <pre>
+                  <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+
+  <a class="grayFont">#include &lt;Servo.h&gt;</a>
+  Servo myServo;
+
+  <a class="purpleFont">int</a> leftForwardPin = 10;
+  <a class="purpleFont">int</a> leftReversePin = 11;
+  <a class="purpleFont">int</a> rightForwardPin = 9;
+  <a class="purpleFont">int</a> rightReversePin = 6;
+  <a class="purpleFont">int</a> piezo = A3;
+  <a class="purpleFont">int</a> servoPin = 12;
+  <a class="purpleFont">int</a> ldr = A0;
+  <a class="purpleFont">int</a> blueLED = 13;
+  <a class="purpleFont">int</a> ldrValue = 0;
+
+  <a class="purpleFont">void</a> robotForward()
+  {
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+  }
+
+  <a class="purpleFont">void</a> robotReverse()
+  {
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, HIGH);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, HIGH);
+  }
+
+  <a class="purpleFont">void</a> robotLeft()
+  {
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, HIGH);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+  }
+
+  <a class="purpleFont">void</a> robotRight()
+  {
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, HIGH);
+  }
+
+  <a class="purpleFont">void</a> robotStop()
+  {
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, LOW);
+  }
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(leftForwardPin, OUTPUT);
+    pinMode(leftReversePin, OUTPUT);
+    pinMode(rightForwardPin, OUTPUT);
+    pinMode(rightReversePin, OUTPUT);
+    pinMode(blueLED, OUTPUT);
+    pinMode(ldr, INPUT);
+    Serial.begin(9600);
+    myServo.attach(servoPin);
+    pinMode(piezo, OUTPUT);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrValue = analogRead(ldr);
+    Serial.println(ldrValue);
+    <a class="purpleFont">if</a> (ldrValue < 160)
+    {
+      digitalWrite(blueLED, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(blueLED, LOW);
+    }
+
+    robotForward();
+    delay(1000);
+    robotStop();
+    delay(500);
+    robotLeft();
+    delay(500);
+    robotRight();
+    delay(1000);
+    robotLeft();
+    delay(500);
+    robotStop();
+    delay(500);
+    robotReverse();
+    delay(1000);
+    robotStop();
+    delay(1000);
+
+    myServo.write(0);
+    delay(1000);
+    myServo.write(90);
+    delay(1000);
+    myServo.write(180);
+    delay(1000);
+    myServo.write(90);
+    delay(1000);
+    <a class="purpleFont">if</a> (ldrValue < 60)
+    {
+      tone(piezo, 65, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 100)
+    {
+      tone(piezo, 82, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 160)
+    {
+      tone(piezo, 98, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 220)
+    {
+      tone(piezo, 131, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 280)
+    {
+      tone(piezo, 165, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 340)
+    {
+      tone(piezo, 196, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 400)
+    {
+      tone(piezo, 262, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 460)
+    {
+      tone(piezo, 330, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 520)
+    {
+      tone(piezo, 392, 500);
+    }
+    <a class="purpleFont">else</a> 
+    {
+      tone(piezo, 523, 500);
+    }
+  }
+                  </code>
+                </pre>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Gold Level</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="goldLevel">
+        <p>We are now going to setup and program the ultrasonic sensor.</p>
+        <ol>
+          <li>
+            Create integer type variables and set the pin modes for the below:
+            <br>
+            <ul>
+              <br>
+              <li>A variable called ultrasonicTrigger - connected to pin 7 - an output.</li>
+              <br>
+              <li>A variable called ultrasonicEcho - connected to pin 8 - an input.</li>
+            </ul>
+            <br>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Set the new integer variables to the value of the pin.</li>
+                <br>
+                <li>Use the variable in the pin modes, instead of the pin's number.</li>
+              </ul>
+              <p>If you are still stuck, please use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <p>The sections of the program altered are shown below. The full program will be added at the end of each level.</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="purpleFont">int</a> ultrasonicTrigger = 7;
+  <a class="purpleFont">int</a> ultrasonicEcho = 8;
+  <a class="purpleFont">int</a> leftForwardPin = 10;
+  <a class="purpleFont">int</a> leftReversePin = 11;
+  <a class="purpleFont">int</a> rightForwardPin = 9;
+  <a class="purpleFont">int</a> rightReversePin = 6;
+  <a class="purpleFont">int</a> piezo = A3;
+  <a class="purpleFont">int</a> servoPin = 12;
+  <a class="purpleFont">int</a> ldr = A0;
+  <a class="purpleFont">int</a> blueLED = 13;
+  <a class="purpleFont">int</a> ldrValue = 0;
+                    </code>
+                  </pre>
+                </div>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(ultrasonicTrigger, OUTPUT);
+    pinMode(ultrasonicEcho, INPUT);
+    pinMode(leftForwardPin, OUTPUT);
+    pinMode(leftReversePin, OUTPUT);
+    pinMode(rightForwardPin, OUTPUT);
+    pinMode(rightReversePin, OUTPUT);
+    pinMode(blueLED, OUTPUT);
+    pinMode(ldr, INPUT);
+    Serial.begin(9600);
+    myServo.attach(servoPin);
+    pinMode(piezo, OUTPUT);
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <div class="warningBack">
+            <p><a class="yellowFont">Important:</a> The ultrasonic sensor has a complicated setup which you do not need to worry about learning at this stage. Instead, we ask that you carefully copy the below calculation function into your program just after your motor functions but before the <code>void setup();</code>.</p>
+            <div class="codingBox">
+              <pre>
+                <code>
+  <a class="purpleFont">int</a> readUltrasonic() 
+  {
+    digitalWrite(ultrasonicTrigger,LOW); <a class="brownFont">// Clear the signal</a>
+    delayMicroseconds(2);
+    digitalWrite(ultrasonicTrigger, HIGH); <a class="brownFont">// Send out new signal</a>
+    delayMicroseconds(10);
+    digitalWrite(ultrasonicTrigger,LOW); <a class="brownFont">// Stop sending signal</a>
+
+    <a class="purpleFont">unsigned long</a> duration = pulseIn(ultrasonicEcho, HIGH);
+    <a class="purpleFont">int</a> distance = duration /2 /29;
+    Serial.print(distance);
+    Serial.print("cm");
+    <a class="purpleFont">return</a> distance;
+  }
+                </code>
+              </pre>
+            </div>
+            <p>This function gives us the distance to a detected object in centimetres. We can now call it in our program to help with the rest of this exercise.</p>
+            <p>Please note: If you used different variable names to those provided in step 1, this will not work.</p>
+          </div>
+          <br>
+          <li>
+            Create new global integer variables called 'left', 'front', and 'right'. Set them all to 0.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Answer</button>
+            <div class="collapsibleContent">
+              <p>The section of the program altered is shown below. The full program will be added at the end of each level.</p>
+              <div class="codingBox">
+                <pre>
+                  <code>
+  <a class="purpleFont">int</a> left = 0;
+  <a class="purpleFont">int</a> front = 0;
+  <a class="purpleFont">int</a> right = 0;
+  <a class="purpleFont">int</a> ultrasonicTrigger = 7;
+  <a class="purpleFont">int</a> ultrasonicEcho = 8;
+  <a class="purpleFont">int</a> leftForwardPin = 10;
+  <a class="purpleFont">int</a> leftReversePin = 11;
+  <a class="purpleFont">int</a> rightForwardPin = 9;
+  <a class="purpleFont">int</a> rightReversePin = 6;
+  <a class="purpleFont">int</a> piezo = A3;
+  <a class="purpleFont">int</a> servoPin = 12;
+  <a class="purpleFont">int</a> ldr = A0;
+  <a class="purpleFont">int</a> blueLED = 13;
+  <a class="purpleFont">int</a> ldrValue = 0;
+                  </code>
+                </pre>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Our program already includes servo movements as shown below.
+            <div class="codingBox">
+              <pre>
+                <code>
+  myServo.write(0);
+  delay(1000);
+  myServo.write(90);
+  delay(1000);
+  myServo.write(180);
+  delay(1000);
+  myServo.write(90);
+  delay(1000);
+                </code>
+              </pre>
+            </div>
+            We now want to take ultrasonic readings from each direction. So, after moving to 0&deg;, insert a line that sets our new 'left' variable to call our <code>readUltrasonic()</code> function. Then, after it's moved to 90&deg;, set the 'front' variable to call the same function. Repeat again for 180&deg; with the 'right' variable. The fourth movement does not need a reading as we've already taken that one.
+            <p><em>Tip: Remember, the delays are to allow the servos to finish their movements so the readings should be taken after the delay but before the next move.</em></p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Here is how to add the left reading as an example:
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  myServo.write(0);
+  delay(1000);
+  left = readUltrasonic();
+  myServo.write(90);
+  delay(1000);
+  myServo.write(180);
+  delay(1000);
+  myServo.write(90);
+  delay(1000);
+                      </code>
+                    </pre>
+                  </div> 
+                </li>
+              </ul>
+              <p>If you are still stuck, please use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <p>The section of the program altered is shown below. The full program will be added at the end of each level.</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  myServo.write(0);
+  delay(1000);
+  left = readUltrasonic();
+  myServo.write(90);
+  delay(1000);
+  front = readUltrasonic();
+  myServo.write(180);
+  delay(1000);
+  right = readUltrasonic();
+  myServo.write(90);
+  delay(1000);
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            We have already programmed a movement path for the robot. Now, we want to make sure this is safe for the robot to do without crashing. As the current path is just backwards and forwards with some spins, we only need to check there is nothing in front. Change your program to stop if the front sensor reading is less than a metre. 
+            <p><em>Tip: The </em><code>readUltrasonic()</code><em> function gives a distance in centimetres.</em></p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>This requires an if-statement for when <code>front < 100</code>.</li>
+                <br>
+                <li>We will need to put our previous motor instructions into an else statement.</li>
+                <br>
+                <li>Remember, to stop moving we have a stop function we made earlier.</li>
+              </ul>
+              <p>If you are still stuck, please use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <p>The section of the program altered is shown below. The full program will be added at the end of each level.</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="purpleFont">if</a> (front < 100)
+  {
+    robotStop();
+  }
+  <a class="purpleFont">else</a>
+  {
+    robotForward();
+    delay(1000);
+    robotStop();
+    delay(500);
+    robotLeft();
+    delay(500);
+    robotRight();
+    delay(1000);
+    robotLeft();
+    delay(500);
+    robotStop();
+    delay(500);
+    robotReverse();
+    delay(1000);
+    robotStop();
+    delay(1000);
+  }                  
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            In your <code>void loop()</code>, create a set of instructions that will print into the serial monitor whether right or left is safer to travel in.
+            <p><em>Tip: This will require an if-statement, an else if statement, and an else-statement. The else statement is used to capture when both measurements are the same.</em></p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>If right > left, we want the serial monitor to show the word right, as this is the safer direction.</li>
+                <br>
+                <li>Else if left > right, we want the serial monitor to show the word left.</li>
+                <br>
+                <li>Else, we want the serial monitor to show the phrase 'no problem'.</li>
+                <br>
+                <li>Remember, when printing words to the serial monitor, we use double quotation marks: <code>Serial.println("word");</code></li>
+              </ul>
+              <p>If you are still stuck, please use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <p>The section of the program altered is shown below. The full program will be added at the end of each level.</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  myServo.write(0);
+  delay(1000);
+  left = readUltrasonic();
+  myServo.write(90);
+  delay(1000);
+  front = readUltrasonic();
+  myServo.write(180);
+  delay(1000);
+  right = readUltrasonic();
+  myServo.write(90);
+  delay(1000);
+
+  <a class="purpleFont">if</a> (right > left)
+  {
+    Serial.println("right");
+  }
+  <a class="purpleFont">else if</a> (left > right)
+  {
+    Serial.println("left");
+  }
+  <a class="purpleFont">else</a>
+  {
+    Serial.println("no problem");
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div> 
+          </li>
+          <br>
+          <li>
+            Hopefully, you've been running checks of your code after each step. If not, start the simulation to check for bugs and to test your program.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Complete Program</button>
+            <div class="collapsibleContent">
+              <br>
+              <div class="codingBox">
+                <pre>
+                  <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+
+  <a class="grayFont">#include &lt;Servo.h&gt;</a>
+  Servo myServo;
+
+  <a class="purpleFont">int</a> left = 0;
+  <a class="purpleFont">int</a> front = 0;
+  <a class="purpleFont">int</a> right = 0;
+  <a class="purpleFont">int</a> ultrasonicTrigger = 7;
+  <a class="purpleFont">int</a> ultrasonicEcho = 8;
+  <a class="purpleFont">int</a> leftForwardPin = 10;
+  <a class="purpleFont">int</a> leftReversePin = 11;
+  <a class="purpleFont">int</a> rightForwardPin = 9;
+  <a class="purpleFont">int</a> rightReversePin = 6;
+  <a class="purpleFont">int</a> piezo = A3;
+  <a class="purpleFont">int</a> servoPin = 12;
+  <a class="purpleFont">int</a> ldr = A0;
+  <a class="purpleFont">int</a> blueLED = 13;
+  <a class="purpleFont">int</a> ldrValue = 0;
+
+  <a class="purpleFont">void</a> robotForward()
+  {
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+  }
+
+  <a class="purpleFont">void</a> robotReverse()
+  {
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, HIGH);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, HIGH);
+  }
+
+  <a class="purpleFont">void</a> robotLeft()
+  {
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, HIGH);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+  }
+
+  <a class="purpleFont">void</a> robotRight()
+  {
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, HIGH);
+  }
+
+  <a class="purpleFont">void</a> robotStop()
+  {
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, LOW);
+  }
+
+  <a class="purpleFont">int</a> readUltrasonic() 
+  {
+    digitalWrite(ultrasonicTrigger,LOW); <a class="brownFont">// Clear the signal</a>
+    delayMicroseconds(2);
+    digitalWrite(ultrasonicTrigger, HIGH); <a class="brownFont">// Send out new signal</a>
+    delayMicroseconds(10);
+    digitalWrite(ultrasonicTrigger,LOW); <a class="brownFont">// Stop sending signal</a>
+
+    <a class="purpleFont">unsigned long</a> duration = pulseIn(ultrasonicEcho, HIGH);
+    <a class="purpleFont">int</a> distance = duration /2 /29;
+    Serial.print(distance);
+    Serial.print("cm");
+    <a class="purpleFont">return</a> distance;
+  }
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(ultrasonicTrigger, OUTPUT);
+    pinMode(ultrasonicEcho, INPUT);
+    pinMode(leftForwardPin, OUTPUT);
+    pinMode(leftReversePin, OUTPUT);
+    pinMode(rightForwardPin, OUTPUT);
+    pinMode(rightReversePin, OUTPUT);
+    pinMode(blueLED, OUTPUT);
+    pinMode(ldr, INPUT);
+    Serial.begin(9600);
+    myServo.attach(servoPin);
+    pinMode(piezo, OUTPUT);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrValue = analogRead(ldr);
+    Serial.println(ldrValue);
+    <a class="purpleFont">if</a> (ldrValue < 160)
+    {
+      digitalWrite(blueLED, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(blueLED, LOW);
+    }
+
+    <a class="purpleFont">if</a> (front < 100)
+    {
+      robotStop();
+    }
+    <a class="purpleFont">else</a>
+    {
+      robotForward();
+      delay(1000);
+      robotStop();
+      delay(500);
+      robotLeft();
+      delay(500);
+      robotRight();
+      delay(1000);
+      robotLeft();
+      delay(500);
+      robotStop();
+      delay(500);
+      robotReverse();
+      delay(1000);
+      robotStop();
+      delay(1000);
+    }   
+
+    myServo.write(0);
+    delay(1000);
+    left = readUltrasonic();
+    myServo.write(90);
+    delay(1000);
+    front = readUltrasonic();
+    myServo.write(180);
+    delay(1000);
+    right = readUltrasonic();
+    myServo.write(90);
+    delay(1000);
+
+    <a class="purpleFont">if</a> (right > left)
+    {
+      Serial.println("right");
+    }
+    <a class="purpleFont">else if</a> (left > right)
+    {
+      Serial.println("left");
+    }
+    <a class="purpleFont">else</a>
+    {
+      Serial.println("no problem");
+    }
+
+    <a class="purpleFont">if</a> (ldrValue < 60)
+    {
+      tone(piezo, 65, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 100)
+    {
+      tone(piezo, 82, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 160)
+    {
+      tone(piezo, 98, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 220)
+    {
+      tone(piezo, 131, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 280)
+    {
+      tone(piezo, 165, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 340)
+    {
+      tone(piezo, 196, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 400)
+    {
+      tone(piezo, 262, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 460)
+    {
+      tone(piezo, 330, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 520)
+    {
+      tone(piezo, 392, 500);
+    }
+    <a class="purpleFont">else</a> 
+    {
+      tone(piezo, 523, 500);
+    }
+  }                  
+                  </code>
+                </pre>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Extensions</button>
+    <div class="collapsibleContent">
+      <p>For an extra challenge attempt the below in a copy of your program.</p>
+      <p>Delete the current movements from you <code>void loop()</code> and write a new program which instead has the robot use its servos and ultrasonic readings before deciding which way to move. Remember, our left and right movements involve spinning on the spot, you then have to drive forward to go that way.</p>
+      
+    </div>
+  </div>
+  <br>
+  <button type="button" class="collapsible">Session Four: Revision</button>
+  <div class="collapsibleContent">
+    <h3>Video Lesson</h3>
+    <center><iframe width="560" height="315" src="https://www.youtube.com/embed/-ukmqEoHEdU?si=byVYIadFCLd8I1zD" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
+    <h3>Exercises</h3>
+    <p>This session, we shall be using a different Tinkercad circuit to revise everything covered in this topic.</p>
+    <p>You will need to copy our <a href="https://www.tinkercad.com/things/g6LOpFIMNes-sensor-board-my-name?sharecode=Fd2KD51D1p6ZqM79NoxGKysKzf8lEivgwAIQvW3tovo" target="_blank" rel="noopener nofollower">Sensor Board circuit</a> to use for these exercises.</p>
+    <p>This sensor board has several sensors and LEDS fitted and will allow us to replicate a series of different home devices.</p>
+    <p>All learners should start with the bronze level and work their way up as far as they can.</p>
+    <p>Click on each challenge heading to expand.</p>
+    <button type="button" class="collapsibleH4">Bronze Level</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="bronzeLevel">
+        <p>In this section, we shall be creating a program using the LDR/Photoresistor to control the brightness of the red LED.</p>
+        <ol>
+          <li>
+            Create integer type variables for the LDR and red LED pins.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>You can use the circuit to determine which programmable pins the components are connected to.</li>
+                <br>
+                <li>Remember, all pin names are classed as whole numbers (integers), even those that include the letter A.</li>
+              </ul>
+              <p>If you are still stuck, please use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="brownFont">//C++ code
+  //</a>
+
+  <a class="purpleFont">int</a> ldrPin = A5;
+  <a class="purpleFont">int</a> redLEDPin = 3;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Set the <code>pinMode();</code> for these two components.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+             <div class="collapsibleContent">
+               <br>
+               <ul>
+                 <li>The <code>pinMode();</code> instruction requires you to tell it (inside the brackets) the pin's value and whether it is an input or output.</li>
+                 <br>
+                 <li>Remember, input and output are written in block capitals for this.</li>
+                 <br>
+                 <li>Instead of writing the pin's number, use the variable created in the previous step.</li>
+                 <br>
+                 <li>Sensors that collect information are input devices.</li>
+                 <br>
+                 <li>Components that we control, using the program, are outputs.</li>
+               </ul>
+               <p>If you are still stuck, please use the answer button below.</p>
+               <button type="button" class="collapsibleAnswer">Answer</button>
+               <div class="collapsibleContent">
+                 <br>
+                 <div class="codingBox">
+                   <pre>
+                     <code>
+  <a class="brownFont">//C++ code
+  //</a>
+
+  <a class="purpleFont">int</a> ldrPin = A5;
+  <a class="purpleFont">int</a> redLEDPin = 3;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(ldrPin, INPUT);
+    pinMode(redLEDPin, OUTPUT);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+
+  }
+                     </code>
+                   </pre>
+                 </div>
+               </div>
+             </div>
+          </li>
+          <br>
+          <li>
+            In the <code>void loop()</code> write a program to store the LDR's value in a variable.
+            <p><em>Tip: You will need to create a new integer type variable for this.</em></p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+             <div class="collapsibleContent">
+               <br>
+               <ul>
+                 <li>This is where choosing names for variables is important. You need to be able to tell which variable is the pin value and which is the reading. Especially, as your program for this requires both.</li>
+                 <br>
+                 <li>Make this new variable globally available and initially set to zero.</li>
+                 <br>
+                 <li>Remember, the LDR is an analog input device.</li>
+                 <br>
+                 <li>We 'read' inputs and 'write' outputs.</li>
+               </ul>
+               <p>If you are still stuck, please use the answer button below.</p>
+               <button type="button" class="collapsibleAnswer">Answer</button>
+               <div class="collapsibleContent">
+                 <br>
+                 <div class="codingBox">
+                   <pre>
+                     <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+
+  <a class="purpleFont">int</a> ldrPin = A5;
+  <a class="purpleFont">int</a> redLEDPin = 3;
+  <a class="purpleFont">int</a> ldrReading = 0;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(ldrPin, INPUT);
+    pinMode(redLEDPin, OUTPUT);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrReading = analogRead(ldrPin);
+  }                       
+                     </code>
+                   </pre>
+                 </div>
+               </div>
+             </div>
+          </li>
+          <br>
+          <li>
+            Print this value in the serial monitor.
+            <p><em>Tip: Don't forget to include the necessary set-up instruction to use the serial monitor.</em></p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+             <div class="collapsibleContent">
+               <br>
+               <ul>
+                 <li>In the <code>void setup()</code> function you will need to add the <code>Serial.begin(9600);</code> instruction so the program knows to use the serial monitor.</li>
+                 <br>
+                 <li>Inside the <code>void loop()</code> you will need to write the variable value to the serial monitor.</li>
+               </ul>
+               <p>If you are still stuck, please use the answer button below.</p>
+               <button type="button" class="collapsibleAnswer">Answer</button>
+               <div class="collapsibleContent">
+                 <br>
+                 <div class="codingBox">
+                   <pre>
+                     <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+
+  <a class="purpleFont">int</a> ldrPin = A5;
+  <a class="purpleFont">int</a> redLEDPin = 3;
+  <a class="purpleFont">int</a> ldrReading = 0;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(ldrPin, INPUT);
+    pinMode(redLEDPin, OUTPUT);
+    Serial.begin(9600);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrReading = analogRead(ldrPin);
+    Serial.println(ldrReading);
+  }                       
+                     </code>
+                    </pre>
+                 </div>
+               </div>
+             </div>
+          </li>
+          <br>
+          <li>
+            Use the simulator to find the minimum and maximum values of the LDR.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+              <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>If the code doesn't work, check it against the answer for the above section. The most common error involves too many or too few semi-colons.</li>
+                <br>
+                <li>Remember, you can change the values of the LDR in the simulator by selecting it and then adjuster the slider that appears.</li>
+                <br>
+                <li>You will need the serial monitor open at the bottom of your code window to see the values.</li>
+              </ul>              
+              <p>If you are still stuck, please use the answer button below.</p>
+               <button type="button" class="collapsibleAnswer">Answer</button>
+               <div class="collapsibleContent">
+                 <p>The range of the LDR in the Tinkercad simulator is 6 - 679.</p>                 
+               </div>
+             </div>
+          </li>
+          <br>
+          <li>
+            Map the LDR reading to the range of the red LED (0 - 255) and store the value in a new integer type variable.
+            <br>
+            <br>
+            <div class="warningBack">
+              <p><a class="yellowFont">Mapping:</a> As with the previous block coding in Makecode and Tinkercad, it is possible to map ranges of values from inputs to outputs instead of having such long if-statements.</p>
+              <p>For this we need to create a value to hold the mapping:</p>
+              <code>int mappedVariable = map(inputValue, inputMin, inputMax, outputMin, outputMax);</code>
+              <p>For example, if we wanted to map the range of a potentiometer (analog input) to an LED (analog output), making the LED brighter as the potentiometer value increases, we need the following information:</p>
+              <p>
+                <ul>
+                  <li>inputValue: This is the current value of the potentiometer.</li>
+                  <li>inputMin: The minimum possible value of the potentiometer (0).</li>
+                  <li>inputMax: The maximum possible value of the potentiometer (1023).</li>
+                  <li>outputMin: The minimum possible value of the LED (0).</li>
+                  <li>outputMax: The maximum possible value of the LED (255).</li>
+                </ul>
+              </p>
+              <p>The program would look something like this:</p>
+              <div class="codingBox">
+                <pre>
+                  <code>
+  <a class="purpleFont">int</a> potPin = A4;
+  <a class="purpleFont">int</a> ledPin = 9;
+  <a class="purpleFont">int</a> potValue = 0;
+  <a class="purpleFont">int</a> potMapLED = 0;
+
+  <a class="purpleFont">void</a> setup()
+  {
+    pinMode(potPin, INPUT);
+    pinMode(ledPin, OUTPUT);
+  }
+
+  <a class="purpleFont">void</a> loop()
+  {
+    potValue = analogRead(potPin);
+    potMapLED = map(potValue, 0, 1023, 0, 255);
+    analogWrite(ledPin, potMapLED);
+  }
+                  </code>
+                </pre>
+              </div>      
+            </div>
+            <br>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+             <div class="collapsibleContent">
+               <br>
+               <ul>
+                <li>Create an integer type global variable and set it to zero. This is where we will then store the mapped LDR value inside our program.</li>
+                <br>
+                <li>Looking at the structure of <code>map(inputValue, inputMin, inputMax, outputMin, outputMax)</code>; we know the inputValue is our reading from step 4, the inputMin is 6 as we discovered in step 5, and from the same step we also know that inputMax is 679. The output is an LED, which always has a range of 0 - 255.</li>
+                <br>
+                <li>Set your new variable for the mapped value to equal the mapping function inside the <code>void loop()</code>.</li>
+               </ul>
+               <p>If you are still stuck, please use the answer button below.</p>
+               <button type="button" class="collapsibleAnswer">Answer</button>
+               <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+ <a class="brownFont">//C++ code</a>
+ <a class="brownFont">//</a>
+
+ <a class="purpleFont">int</a> ldrPin = A5;
+ <a class="purpleFont">int</a> redLEDPin = 3;
+ <a class="purpleFont">int</a> ldrReading = 0;
+ <a class="purpleFont">int</a> ldrMapValue = 0;
+
+ <a class="purpleFont">void</a> setup ()
+ {
+   pinMode(ldrPin, INPUT);
+   pinMode(redLEDPin, OUTPUT);
+   Serial.begin(9600);
+ }
+
+ <a class="purpleFont">void</a> loop ()
+ {
+   ldrReading = analogRead(ldrPin);
+   Serial.println(ldrReading);
+   ldrMapValue = map(ldrReading, 6, 679, 0, 255);
+ }                       
+                    </code>
+                   </pre>
+                </div>
+               </div>
+             </div>
+          </li>
+          
+          <br>
+          <li>
+            Use this mapped value to set the brightness of the red LED.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+             <div class="collapsibleContent">
+               <br>
+               <ul>
+                 <li>As we are adjusting the brightness of the LED, we are using it as an analog output device.</li>
+                 <br>
+                 <li>Remember, we 'read' inputs and 'write' outputs.</li>
+               </ul>
+               <p>If you are still stuck, please use the answer button below.</p>
+               <button type="button" class="collapsibleAnswer">Answer</button>
+               <div class="collapsibleContent">
+                 <br>
+                 <div class="codingBox">
+                   <pre>
+                    <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+
+  <a class="purpleFont">int</a> ldrPin = A5;
+  <a class="purpleFont">int</a> redLEDPin = 3;
+  <a class="purpleFont">int</a> ldrReading = 0;
+  <a class="purpleFont">int</a> ldrMapValue = 0;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(ldrPin, INPUT);
+    pinMode(redLEDPin, OUTPUT);
+    Serial.begin(9600);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrReading = analogRead(ldrPin);
+    Serial.println(ldrReading);
+    ldrMapValue = map(ldrReading, 6, 679, 0, 255);
+    analogWrite(redLEDPin, ldrMapValue);
+  }                       
+                    </code>
+                   </pre>
+                 </div>
+               </div>
+             </div>
+          </li>
+          <br>
+          <li>
+            If this was part of a home circuit to turn the lights on and off, we have a problem. Currently the LED is at its brightest when the light level is at its highest. We would want it to be the other way round. Can you work out how to set it so the LED gets brighter as the light level drops?
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+             <div class="collapsibleContent">
+               <br>
+               <ul>
+                 <li>We do not need to add any new lines of code, just to alter what we currently have.</li>
+                 <br>
+                 <li>By changing the range of the redLED in the mapping function from 0 - 255 to 255 - 0, we can reverse the program.</li>
+               </ul>
+               <p>If you are still stuck, please use the answer button below.</p>
+               <button type="button" class="collapsibleAnswer">Answer</button>
+               <div class="collapsibleContent">
+                 <br>
+                 <div class="codingBox">
+                   <pre>
+                     <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+
+  <a class="purpleFont">int</a> ldrPin = A5;
+  <a class="purpleFont">int</a> redLEDPin = 3;
+  <a class="purpleFont">int</a> ldrReading = 0;
+  <a class="purpleFont">int</a> ldrMapValue = 0;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(ldrPin, INPUT);
+    pinMode(redLEDPin, OUTPUT);
+    Serial.begin(9600);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrReading = analogRead(ldrPin);
+    Serial.println(ldrReading);
+    ldrMapValue = map(ldrReading, 6, 679, 255, 0);
+    analogWrite(redLEDPin, ldrMapValue);
+  }   
+                     </code>
+                   </pre>
+                 </div>
+               </div>
+             </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Silver Level</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="silverLevel">
+        <p>Continue using the program developed in the Bronze Level.</p>
+        <p>In this set of exercises, we shall be creating a simulation of a home heating system. For this, we will need to use the temperature sensor to collect readings, the potentiometer to set our preferred heating level, and the blue and green LEDs to indicate when it is too cold, at the correct temperature, and too hot.</p>
+        <ol>
+          <li>
+            As we are adding new components to our program, we need to create variables to store their pin values.
+            <p><em>Tip: There are four new components being added; the temperature sensor, the potentiometer, the blue LED, and the green LED.</em></p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+             <div class="collapsibleContent">
+               <br>
+               <ul>
+                 <li>Choose suitable variable names.</li>
+                 <br>
+                 <li>These are all integer type variables.</li>
+                 <br>
+                 <li>Look at the wiring of the components in the provided circuit to determine which programmable pin they each use.</li>
+               </ul>
+               <p>If you are still stuck, please use the answer button below.</p>
+               <button type="button" class="collapsibleAnswer">Answer</button>
+               <div class="collapsibleContent">
+                <p>The section of the program altered is shown below. The full program will be added at the end of the level.</p>
+                 <div class="codingBox">
+                   <pre>
+                     <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+
+  <a class="purpleFont">int</a> ldrPin = A5;
+  <a class="purpleFont">int</a> redLEDPin = 3;
+  <a class="purpleFont">int</a> ldrReading = 0;
+  <a class="purpleFont">int</a> ldrMapValue = 0;
+  <a class="purpleFont">int</a> tempPin = A4;
+  <a class="purpleFont">int</a> potPin = A3;
+  <a class="purpleFont">int</a> greenLEDPin = 5;
+  <a class="purpleFont">int</a> blueLEDPin = 6;
+
+                     </code>
+                   </pre>
+                 </div>
+               </div>
+             </div>
+          </li>
+          <br>
+          <li>
+            Now complete the necessary <code>void setup()</code> instructions for these components.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+             <div class="collapsibleContent">
+               <br>
+               <ul>
+                 <li>This means creating the <code>pinMode()</code> for each component.</li>
+                 <br>
+                 <li>Two of these components are inputs.</li>
+                 <br>
+                 <li>Use your pin value variables in place of the pin numbers.</li>
+               </ul>
+               <p>If you are still stuck, please use the answer button below.</p>
+               <button type="button" class="collapsibleAnswer">Answer</button>
+               <div class="collapsibleContent">
+                <p>The section of the program altered is shown below. The full program will be added at the end of the level.</p>                
+                 <div class="codingBox">
+                   <pre>
+                     <code>
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(ldrPin, INPUT);
+    pinMode(redLEDPin, OUTPUT);
+    Serial.begin(9600);
+    pinMode(tempPin, INPUT);
+    pinMode(potPin, INPUT);
+    pinMode(greenLEDPin, OUTPUT);
+    pinMode(blueLEDPin, OUTPUT);
+  }
+                     </code>
+                   </pre>
+                 </div>
+               </div>
+             </div>
+          </li>
+          <br>
+          <li>
+            Print the temperature sensor reading to the serial monitor and find its range of values.
+            <p><em>Tip: You will need a new variable to store this value.</em></p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+             <div class="collapsibleContent">
+               <br>
+               <ul>
+                 <li>We have already set-up the serial monitor for usage in the Bronze Level exercises.</li>
+                 <br>
+                 <li>The new variable is a global integer type variable which will store the temperature sensor's reading.</li>
+                 <br>
+                 <li>The temperature sensor is an analog input device.</li>
+                 <br>
+                 <li>Use the <code>Serial.println()</code> command in your <code>void loop()</code> to print the value of your new variable.</li>
+                 <br>
+                 <li>Remember, you are already printing the LDR value, so will get 2 values in the serial monitor each time the <code>void loop()</code> runs.</li>
+               </ul>
+               <p>If you are still stuck, please use the answer button below.</p>
+               <button type="button" class="collapsibleAnswer">Answer</button>
+               <div class="collapsibleContent">
+                <p>The sections of the program altered is shown below. The full program will be added at the end of the level.</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+ <a class="brownFont">//C++ code</a>
+ <a class="brownFont">//</a>
+
+ <a class="purpleFont">int</a> ldrPin = A5;
+ <a class="purpleFont">int</a> redLEDPin = 3;
+ <a class="purpleFont">int</a> ldrReading = 0;
+ <a class="purpleFont">int</a> ldrMapValue = 0;
+ <a class="purpleFont">int</a> tempPin = A4;
+ <a class="purpleFont">int</a> potPin = A3;
+ <a class="purpleFont">int</a> greenLEDPin = 5;
+ <a class="purpleFont">int</a> blueLEDPin = 6;
+ <a class="purpleFont">int</a> tempReading = 0;
+
+                    </code>
+                  </pre>
+                </div>
+                <br>
+                 <div class="codingBox">
+                   <pre>
+                     <code>
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrReading = analogRead(ldrPin);
+    Serial.println(ldrReading);
+    ldrMapValue = map(ldrReading, 6, 679, 255, 0);
+    analogWrite(redLEDPin, ldrMapValue);
+    tempReading = analogRead(tempPin);
+    Serial.println(tempReading);
+  } 
+                     </code>
+                   </pre>
+                 </div>
+                 <p>The range of the temperature sensor in this simulator is 20 - 358.</p>
+               </div>
+             </div>
+          </li>
+          <br>
+          <li>
+            The values we are currently collecting from the temperature sensor do not have much meaning in their current form. Map the temperature value onto a range of -40&deg;C to 125&deg;C, the program will the do the mathematical conversion to a known measurement for us.
+            <p><em>Tip: You will need a new variable to hold your converted temperature value.</em></p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+             <div class="collapsibleContent">
+               <br>
+               <ul>
+                  <li>Create a global integer type variable to store this value in and initially set it to zero.</li>
+                  <br>
+                  <li>When mapping values, we can map them to a new set of values rather than to an output's range.</li>
+                  <br>
+                  <li>Replace the outputMin value in the mapping function with -40, and the outputMax value to 125.</li>
+                  <br>
+                  <li>Use the range values from step 3 for the inputMin and inputMax values.</li>
+               </ul>
+               <p>If you are still stuck, please use the answer button below.</p>
+               <button type="button" class="collapsibleAnswer">Answer</button>
+               <div class="collapsibleContent">
+                <p>The sections of the program altered is shown below. The full program will be added at the end of the level.</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+ <a class="brownFont">//C++ code</a>
+ <a class="brownFont">//</a>
+
+ <a class="purpleFont">int</a> ldrPin = A5;
+ <a class="purpleFont">int</a> redLEDPin = 3;
+ <a class="purpleFont">int</a> ldrReading = 0;
+ <a class="purpleFont">int</a> ldrMapValue = 0;
+ <a class="purpleFont">int</a> tempPin = A4;
+ <a class="purpleFont">int</a> potPin = A3;
+ <a class="purpleFont">int</a> greenLEDPin = 5;
+ <a class="purpleFont">int</a> blueLEDPin = 6;
+ <a class="purpleFont">int</a> tempReading = 0;
+ <a class="purpleFont">int</a> tempDegreesC = 0;
+
+                    </code>
+                  </pre>
+                </div>
+                <br>
+                 <div class="codingBox">
+                   <pre>
+                     <code>
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrReading = analogRead(ldrPin);
+    Serial.println(ldrReading);
+    ldrMapValue = map(ldrReading, 6, 679, 255, 0);
+    analogWrite(redLEDPin, ldrMapValue);
+    tempReading = analogRead(tempPin);
+    Serial.println(tempReading);
+    tempDegreesC = map(tempReading, 20, 358, -40, 125);
+  } 
+                     </code>
+                   </pre>
+                 </div>
+               </div>
+             </div>
+          </li>
+          <br>
+          <li>
+            If the temperature is more than 20&deg;C, we want the green LED to turn on. However, if the temperature gets too high (over 50&deg;C), we want the green LED to flash on and off every 250ms as a warning.
+            <p><em>Tip: Don't forget to turn the LED off when the temperature drops back down.</em></p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+             <div class="collapsibleContent">
+               <br>
+               <ul>
+                 <li>As we are simply turning the green LED on and off, we can use the <code>digitalWrite()</code> command, with the HIGH and LOW instructions.</li>
+                 <br>
+                 <li>You will need to think about the order of your if and else-if statements. The program will run the first one that is true. So, if you first check to see if the temperature is over 20&deg;C, this will be true when it's over 50&deg;C too and the warning light program will not work.</li>
+                 <br>
+                 <li>Remember, the instructions included in these statements need to be inside the curly brackets, { }. The statements themselves do not require semi-colons, but the instructions inside do.</li>
+                 <br>
+                 <li>We are using the newly mapped values of temperature in &deg;C for these statement conditions.</li>
+                 <br>
+                 <li>For the flashing light, you will need to include <code>delay()</code> instructions.</li>
+               </ul>
+               <p>If you are still stuck, please use the answer button below.</p>
+               <button type="button" class="collapsibleAnswer">Answer</button>
+               <div class="collapsibleContent">
+                <p>The section of the program altered is shown below. The full program will be added at the end of the level.</p>
+                 <div class="codingBox">
+                   <pre>
+                     <code>
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrReading = analogRead(ldrPin);
+    Serial.println(ldrReading);
+    ldrMapValue = map(ldrReading, 6, 679, 255, 0);
+    analogWrite(redLEDPin, ldrMapValue);
+    tempReading = analogRead(tempPin);
+    Serial.println(tempReading);
+    tempDegreesC = map(tempReading, 20, 358, -40, 125);
+    <a class="purpleFont">if</a> (tempDegreesC > 50)
+    {
+      digitalWrite(greenLEDPin, HIGH);
+      delay(250);
+      digitalWrite(greenLEDPin, LOW);
+      delay(250);
+    }
+    <a class="purpleFont">else if</a> (tempDegreesC > 20)
+    {
+      digitalWrite(greenLEDPin, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(greenLEDPin, LOW);
+    }
+  } 
+                     </code>
+                   </pre>
+                 </div>
+               </div>
+             </div>
+          </li>
+          <br>
+          <li>
+            We need to add the potentiometer to our program as a temperature control dial. This means it needs to be mapped onto a more suitable range of values, in this case 5&deg;C to 35&deg;C.
+            <p><em>Tip: This is using the same method as converting the temperature readings.</em></p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+             <div class="collapsibleContent">
+               <br>
+               <ul>
+                 <li>Create global integer type variables for your potentiometer reading and the mapped potentiometer value and set them to zero.</li>
+                 <br>
+                 <li>If you do not know the range of the potentiometer, you will need to use the serial monitor to help you find it.</li>
+                 <br>
+                 <li>To test your mapping use the serial monitor. You may need to start printing additional information to separate the different values currently being produced. For this you can use <code>Serial.print("")</code> which will print whatever is typed between the quotation marks inside the brackets.</li>
+                 <br>
+                 <li>Add a one second delay at the end of your <code>void loop()</code> to give you chance to read the serial monitor before the program repeats.</li>
+               </ul>
+               <p>If you are still stuck, please use the answer button below.</p>
+               <button type="button" class="collapsibleAnswer">Answer</button>
+               <div class="collapsibleContent">
+                <p>The sections of the program altered is shown below. The full program will be added at the end of the level.</p>
+                 <div class="codingBox">
+                   <pre>
+                     <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+  
+  <a class="purpleFont">int</a> ldrPin = A5;
+  <a class="purpleFont">int</a> redLEDPin = 3;
+  <a class="purpleFont">int</a> ldrReading = 0;
+  <a class="purpleFont">int</a> ldrMapValue = 0;
+  <a class="purpleFont">int</a> tempPin = A4;
+  <a class="purpleFont">int</a> potPin = A3;
+  <a class="purpleFont">int</a> greenLEDPin = 5;
+  <a class="purpleFont">int</a> blueLEDPin = 6;
+  <a class="purpleFont">int</a> tempReading = 0;
+  <a class="purpleFont">int</a> tempDegreesC = 0;
+  <a class="purpleFont">int</a> potReading = 0;
+  <a class="purpleFont">int</a> potDegreesC = 0;
+                     </code>
+                   </pre>
+                 </div>
+                 <br>
+                 <div class="codingBox">
+                  <pre>
+                    <code>
+ <a class="purpleFont">void</a> loop ()
+ {
+   ldrReading = analogRead(ldrPin);
+   Serial.println(ldrReading);
+   ldrMapValue = map(ldrReading, 6, 679, 255, 0);
+   analogWrite(redLEDPin, ldrMapValue);
+   tempReading = analogRead(tempPin);
+   Serial.println(tempReading);
+   tempDegreesC = map(tempReading, 20, 358, -40, 125);
+   <a class="purpleFont">if</a> (tempDegreesC > 50)
+   {
+     digitalWrite(greenLEDPin, HIGH);
+     delay(250);
+     digitalWrite(greenLEDPin, LOW);
+     delay(250);
+   }
+   <a class="purpleFont">else if</a> (tempDegreesC > 20)
+   {
+     digitalWrite(greenLEDPin, HIGH);
+   }
+   <a class="purpleFont">else</a>
+   {
+     digitalWrite(greenLEDPin, LOW);
+   }
+   potReading = analogRead(potPin);
+   Serial.println("Potentiometer reading: ");
+   Serial.println(potReading);
+   potDegreesC = map(potReading, 0, 1023, 5, 35);
+   Serial.println("Potentiometer in degrees: ");
+   Serial.println(potDegreesC);
+   delay(1000);
+ } 
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Now turn on the blue LED when the temperature is lower than that set on the potentiometer.
+            <p><em>Tip: Imagine that this is turning on the heating at the same time.</em></p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+             <div class="collapsibleContent">
+               <br>
+               <ul>
+                 <li>You will need to compare the mapped values for both the temperature sensor and the potentiometer inside an if-statement for this.</li>
+                 <br>
+                 <li>Remember to include an else statement to turn the Led off again when the temperature is reached.</li>
+                 <br>
+                 <li>You can remove any delay you may have added to help read the serial monitor in the previous step.</li>
+               </ul>
+               <p>If you are still stuck, please use the answer button below.</p>
+               <button type="button" class="collapsibleAnswer">Answer</button>
+               <div class="collapsibleContent">
+                <p>The section of the program altered is shown below. The full program will be added at the end of the level.</p>
+                 <div class="codingBox">
+                   <pre>
+                     <code>
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrReading = analogRead(ldrPin);
+    Serial.println(ldrReading);
+    ldrMapValue = map(ldrReading, 6, 679, 255, 0);
+    analogWrite(redLEDPin, ldrMapValue);
+    tempReading = analogRead(tempPin);
+    Serial.println(tempReading);
+    tempDegreesC = map(tempReading, 20, 358, -40, 125);
+    <a class="purpleFont">if</a> (tempDegreesC > 50)
+    {
+      digitalWrite(greenLEDPin, HIGH);
+      delay(250);
+      digitalWrite(greenLEDPin, LOW);
+      delay(250);
+    }
+    <a class="purpleFont">else if</a> (tempDegreesC > 20)
+    {
+      digitalWrite(greenLEDPin, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(greenLEDPin, LOW);
+    }
+    potReading = analogRead(potPin);
+    Serial.println("Potentiometer reading: ");
+    Serial.println(potReading);
+    potDegreesC = map(potReading, 0, 1023, 5, 35);
+    Serial.println("Potentiometer in degrees: ");
+    Serial.println(potDegreesC);
+    <a class="purpleFont">if</a> (tempDegreesC < potDegreesC)
+    {
+      digitalWrite(blueLEDPin, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(blueLEDPin, LOW);
+    }
+  } 
+                     </code>
+                   </pre>
+                 </div>
+               </div>
+             </div>
+          </li>
+          <br>
+          <li>
+            Run the simulation to check for bugs and to test your heating system works as expected.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Full Program Answer</button>
+            <div class="collapsibleContent">
+              <br>
+              <div class="codingBox">
+                <pre>
+                  <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+  
+  <a class="purpleFont">int</a> ldrPin = A5;
+  <a class="purpleFont">int</a> redLEDPin = 3;
+  <a class="purpleFont">int</a> ldrReading = 0;
+  <a class="purpleFont">int</a> ldrMapValue = 0;
+  <a class="purpleFont">int</a> tempPin = A4;
+  <a class="purpleFont">int</a> potPin = A3;
+  <a class="purpleFont">int</a> greenLEDPin = 5;
+  <a class="purpleFont">int</a> blueLEDPin = 6;
+  <a class="purpleFont">int</a> tempReading = 0;
+  <a class="purpleFont">int</a> tempDegreesC = 0;
+  <a class="purpleFont">int</a> potReading = 0;
+  <a class="purpleFont">int</a> potDegreesC = 0;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(ldrPin, INPUT);
+    pinMode(redLEDPin, OUTPUT);
+    Serial.begin(9600);
+    pinMode(tempPin, INPUT);
+    pinMode(potPin, INPUT);
+    pinMode(greenLEDPin, OUTPUT);
+    pinMode(blueLEDPin, OUTPUT);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrReading = analogRead(ldrPin);
+    Serial.println(ldrReading);
+    ldrMapValue = map(ldrReading, 6, 679, 255, 0);
+    analogWrite(redLEDPin, ldrMapValue);
+    tempReading = analogRead(tempPin);
+    Serial.println(tempReading);
+    tempDegreesC = map(tempReading, 20, 358, -40, 125);
+    <a class="purpleFont">if</a> (tempDegreesC > 50)
+    {
+      digitalWrite(greenLEDPin, HIGH);
+      delay(250);
+      digitalWrite(greenLEDPin, LOW);
+      delay(250);
+    }
+    <a class="purpleFont">else if</a> (tempDegreesC > 20)
+    {
+      digitalWrite(greenLEDPin, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(greenLEDPin, LOW);
+    }
+    potReading = analogRead(potPin);
+    Serial.println("Potentiometer reading: ");
+    Serial.println(potReading);
+    potDegreesC = map(potReading, 0, 1023, 5, 35);
+    Serial.println("Potentiometer in degrees: ");
+    Serial.println(potDegreesC);
+    <a class="purpleFont">if</a> (tempDegreesC < potDegreesC)
+    {
+      digitalWrite(blueLEDPin, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(blueLEDPin, LOW);
+    }
+  } 
+                  </code>
+                </pre>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Gold Level</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="goldLevel">
+        <p>Continuing with our program we shall now program a home security system with some of the other components.</p>
+        <ol>          
+          <li>
+            Create global integer variables to store the PIR (motion sensor) and filament lightbulb pin values. Then use these to set-up the pin modes for both components.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+             <div class="collapsibleContent">
+               <br>
+               <ul>
+                 <li>The PIR is a digital input device that detects motion/movement.</li>
+                 <br>
+                 <li>For this exercise, the filament lightbulb is a digital output.</li>
+               </ul>
+               <p>If you are still stuck, please use the answer button below.</p>
+               <button type="button" class="collapsibleAnswer">Answer</button>
+               <div class="collapsibleContent">
+                 <p>The sections of the program altered is shown below. The full program will be added at the end of the level.</p>
+                 <div class="codingBox">
+                   <pre>
+                     <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+  
+  <a class="purpleFont">int</a> ldrPin = A5;
+  <a class="purpleFont">int</a> redLEDPin = 3;
+  <a class="purpleFont">int</a> ldrReading = 0;
+  <a class="purpleFont">int</a> ldrMapValue = 0;
+  <a class="purpleFont">int</a> tempPin = A4;
+  <a class="purpleFont">int</a> potPin = A3;
+  <a class="purpleFont">int</a> greenLEDPin = 5;
+  <a class="purpleFont">int</a> blueLEDPin = 6;
+  <a class="purpleFont">int</a> tempReading = 0;
+  <a class="purpleFont">int</a> tempDegreesC = 0;
+  <a class="purpleFont">int</a> potReading = 0;
+  <a class="purpleFont">int</a> potDegreesC = 0;
+  <a class="purpleFont">int</a> pirPin = 4;
+  <a class="purpleFont">int</a> bulbPin = 12;
+                     </code>
+                   </pre>
+                 </div>
+                 <br>
+                 <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(ldrPin, INPUT);
+    pinMode(redLEDPin, OUTPUT);
+    Serial.begin(9600);
+    pinMode(tempPin, INPUT);
+    pinMode(potPin, INPUT);
+    pinMode(greenLEDPin, OUTPUT);
+    pinMode(blueLEDPin, OUTPUT);
+    pinMode(pirPin, INPUT);
+    pinMode(bulbPin, OUTPUT);
+  }
+                    </code>
+                  </pre>
+                 </div>
+               </div>
+             </div>    
+          </li>
+          <br>          
+          <div class="warningBack">
+            <p><a class="yellowFont">New Variable Type:</a> The PIR sensor is a digital input device which reads TRUE when it detects motion, and FALSE when it does not. When a variable is true or false, it is called a <strong>Boolean</strong> type variable.</p>
+            <p>So, when creating a variable to store a digital input value, we use <code>bool</code> instead of <code>int</code>.</p>
+          </div>
+          <br>
+          <li>
+            Create a global Boolean type variable and set it to 0. Then, in the <code>void loop()</code> set this new variable to read the PIR's digital input.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+             <div class="collapsibleContent">
+               <br>
+               <ul>
+                 <li>Use this new type of variable in the same way you would any other.</li>
+                 <br>
+                 <li>You will need to use the <code>digitalRead()</code> instruction.</li>
+               </ul>
+               <p>If you are still stuck, please use the answer button below.</p>
+               <button type="button" class="collapsibleAnswer">Answer</button>
+               <div class="collapsibleContent">
+                <p>The sections of the program altered is shown below. The full program will be added at the end of the level.</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+ <a class="brownFont">//C++ code</a>
+ <a class="brownFont">//</a>
+ 
+ <a class="purpleFont">int</a> ldrPin = A5;
+ <a class="purpleFont">int</a> redLEDPin = 3;
+ <a class="purpleFont">int</a> ldrReading = 0;
+ <a class="purpleFont">int</a> ldrMapValue = 0;
+ <a class="purpleFont">int</a> tempPin = A4;
+ <a class="purpleFont">int</a> potPin = A3;
+ <a class="purpleFont">int</a> greenLEDPin = 5;
+ <a class="purpleFont">int</a> blueLEDPin = 6;
+ <a class="purpleFont">int</a> tempReading = 0;
+ <a class="purpleFont">int</a> tempDegreesC = 0;
+ <a class="purpleFont">int</a> potReading = 0;
+ <a class="purpleFont">int</a> potDegreesC = 0;
+ <a class="purpleFont">int</a> pirPin = 4;
+ <a class="purpleFont">int</a> bulbPin = 12;
+ <a class="purpleFont">bool</a> pirReading = 0;
+                    </code>
+                  </pre>
+                </div>
+                <br>
+                 <div class="codingBox">
+                   <pre>
+                     <code>
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrReading = analogRead(ldrPin);
+    Serial.println(ldrReading);
+    ldrMapValue = map(ldrReading, 6, 679, 255, 0);
+    analogWrite(redLEDPin, ldrMapValue);
+    tempReading = analogRead(tempPin);
+    Serial.println(tempReading);
+    tempDegreesC = map(tempReading, 20, 358, -40, 125);
+    <a class="purpleFont">if</a> (tempDegreesC > 50)
+    {
+      digitalWrite(greenLEDPin, HIGH);
+      delay(250);
+      digitalWrite(greenLEDPin, LOW);
+      delay(250);
+    }
+    <a class="purpleFont">else if</a> (tempDegreesC > 20)
+    {
+      digitalWrite(greenLEDPin, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(greenLEDPin, LOW);
+    }
+    potReading = analogRead(potPin);
+    Serial.println("Potentiometer reading: ");
+    Serial.println(potReading);
+    potDegreesC = map(potReading, 0, 1023, 5, 35);
+    Serial.println("Potentiometer in degrees: ");
+    Serial.println(potDegreesC);
+    <a class="purpleFont">if</a> (tempDegreesC < potDegreesC)
+    {
+      digitalWrite(blueLEDPin, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(blueLEDPin, LOW);
+    }
+    pirReading = digitalRead(pirPin);
+  } 
+                     </code>
+                   </pre>
+                 </div>
+               </div>
+             </div>
+          </li>
+          <br>
+          <li>
+            We now want the filament lightbulb to turn on for 5 seconds when the PIR detects movement.
+            <br>
+            <div class="warningBack">
+              <p><a class="yellowFont">Boolean conditions:</a> The conditions of an if statement (or else if statement), are Boolean - they are either true or false. If it is true, then the program runs its contents. If it is not true (false) then it skips to the next section.</p>
+              <p>This means that when we create an if statement checking to see if a Boolean variable is true we can simply use <code>if (booleanVariable)</code> because the condition is already checking to see if it is true.</p>
+              <p>For example: Let's say we have a Boolean variable called 'active' that tells the program to program to turn on an LED connected to pin 3 when 'active' is true. Here is the resulting program:</p>
+              <div class="codingBox">
+                <pre>
+                  <code>
+  <a class="purpleFont">bool</a> active = 0;
+
+  <a class="purpleFont">void</a> setup() 
+  {
+    pinMode(3, OUTPUT);
+  }
+
+  <a class="purpleFont">void</a> loop()
+  {
+    active = FALSE;
+    <a class="purpleFont">if</a> (active)
+    {
+      digitalWrite(3, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(3, LOW);
+    }
+  }
+                  </code>
+                </pre>
+              </div>
+              <p>This program is checking to see if the Boolean value of active is true, which it is not, so the light will not turn on.</p>
+              <p>If you wanted to change the program to do the opposite, turning the LED on when 'active' is false, you have two options. You could simply switch the instructions around in the previous program, like this:</p>
+              <div class="codingBox">
+                <pre>
+                  <code>
+  <a class="purpleFont">if</a> (active)
+  {
+    digitalWrite(3, LOW);
+  }
+  <a class="purpleFont">else</a>
+  {
+    digitalWrite(3, HIGH);
+  }  
+                  </code>
+                </pre>
+              </div>
+              <p>Alternatively, you could have changed the condition to false using an exclaimation mark (!) before the variable name, like this:</p>
+              <div class="codingBox">
+                <pre>
+                  <code>
+  <a class="purpleFont">if</a> (!active)
+  {
+    digitalWrite(3, HIGH);
+  }
+  <a class="purpleFont">else</a>
+  {
+    digitalWrite(3, LOW);
+  }
+                  </code>
+                </pre>
+              </div>
+              <p>If you do write <code>if(boolVariable = TRUE)</code> or <code>if(boolVariable = FALSE)</code>, it will still work. However, it demonstrates that the programmer does not fully understand how if-statements work.</p>
+            </div>
+            <br>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+             <div class="collapsibleContent">
+               <br>
+               <ul>
+                 <li>You will need to turn the light off again after the 5 seconds.</li>
+                 <br>
+                 <li>Using a delay and a turn off command in the if-statement means we do not need an else statement.</li>
+               </ul>
+               <p>If you are still stuck, please use the answer button below.</p>
+               <button type="button" class="collapsibleAnswer">Answer</button>
+               <div class="collapsibleContent">
+                <p>The section of the program altered is shown below. The full program will be added at the end of the level.</p>
+                 <div class="codingBox">
+                   <pre>
+                     <code>
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrReading = analogRead(ldrPin);
+    Serial.println(ldrReading);
+    ldrMapValue = map(ldrReading, 6, 679, 255, 0);
+    analogWrite(redLEDPin, ldrMapValue);
+    tempReading = analogRead(tempPin);
+    Serial.println(tempReading);
+    tempDegreesC = map(tempReading, 20, 358, -40, 125);
+    <a class="purpleFont">if</a> (tempDegreesC > 50)
+    {
+      digitalWrite(greenLEDPin, HIGH);
+      delay(250);
+      digitalWrite(greenLEDPin, LOW);
+      delay(250);
+    }
+    <a class="purpleFont">else if</a> (tempDegreesC > 20)
+    {
+      digitalWrite(greenLEDPin, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(greenLEDPin, LOW);
+    }
+    potReading = analogRead(potPin);
+    Serial.println("Potentiometer reading: ");
+    Serial.println(potReading);
+    potDegreesC = map(potReading, 0, 1023, 5, 35);
+    Serial.println("Potentiometer in degrees: ");
+    Serial.println(potDegreesC);
+    <a class="purpleFont">if</a> (tempDegreesC < potDegreesC)
+    {
+      digitalWrite(blueLEDPin, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(blueLEDPin, LOW);
+    }
+    pirReading = digitalRead(pirPin);
+    <a class="purpleFont">if</a> (pirReading)
+    {
+      digitalWrite(bulbPin, HIGH);
+      delay(5000);
+      digitalWrite(bulbPin, LOW);
+    }
+  } 
+                     </code>
+                   </pre>
+                 </div>
+               </div>
+             </div>
+          </li>
+          <p>You now have a working security light which activates whenever something moves nearby.</p>
+          <li>
+            Create more variables to store the pin values for the force sensor, RGB LED, ultrasonic sensor and tilt sensor.
+            <p><em>Tip: Some of these components need more than one variable.</em></p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+               <br>
+               <ul>
+                 <li>The RGB LED will require three different variables for the red, green and blue pins.</li>
+                 <br>
+                 <li>The ultrasonic sensor needs two variables. One for the trigger pin, the other for the echo pin.</li>
+               </ul>
+               <p>If you are still stuck, please use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <p>Here is an example of the new code that needs adding. Remember, your variable names may vary. The complete program is available at the end of this level.</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="purpleFont">int</a> forcePin = A1;
+  <a class="purpleFont">int</a> rgbRedLEDPin = 9;
+  <a class="purpleFont">int</a> rgbGreenLEDPin = 10;
+  <a class="purpleFont">int</a> rgbBlueLEDPin = 11;
+  <a class="purpleFont">int</a> tiltPin = 2;
+  <a class="purpleFont">int</a> ultraTrigPin = 7;
+  <a class="purpleFont">int</a> ultraEchoPin = 8;
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Now create the pin modes in the <code>void setup()</code> for these new components.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>The force sensor is an analog input device.</li>
+                <br>
+                <li>The RGB LED is an output.</li>
+                <br>
+                <li>The tilt sensor is a digital input.</li>
+                <br>
+                <li>The trigger pin on the ultrasonic is an output, whilst the echo pin is an input.</li>
+              </ul>
+              <p>If you are still stuck, please use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <p>Here is an example of the new code that needs adding. Remember, your variable names may vary. The complete program is available at the end of this level.</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  pinMode(forcePin, INPUT);
+  pinMode(rgbRedLEDPin, OUTPUT);
+  pinMode(rgbGreenLEDPin, OUTPUT);
+  pinMode(rgbBlueLEDPin, OUTPUT);
+  pinMode(tiltPin, INPUT);
+  pinMode(ultraTrigPin, OUTPUT);
+  pinMode(ultraEchoPin, INPUT);
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            As we are using the ultrasonic, we need to add the below function to the program, like we did for Session Three's Gold Level exercises. This function produces an integer value of the distance (in cm) an object is from the ultrasonic sensor.
+            <br>
+            <br>
+            <div class="codingBox">
+              <pre>
+                <code>
+  <a class="purpleFont">int</a> readUltrasonic() 
+  {
+    digitalWrite(ultrasonicTrigger,LOW); <a class="brownFont">// Clear the signal</a>
+    delayMicroseconds(2);
+    digitalWrite(ultrasonicTrigger, HIGH); <a class="brownFont">// Send out new signal</a>
+    delayMicroseconds(10);
+    digitalWrite(ultrasonicTrigger,LOW); <a class="brownFont">// Stop sending signal</a>
+
+    <a class="purpleFont">unsigned long</a> duration = pulseIn(ultrasonicEcho, HIGH);
+    <a class="purpleFont">int</a> distance = duration /2 /29;
+    Serial.print(distance);
+    Serial.print("cm");
+    <a class="purpleFont">return</a> distance;
+  }
+                </code>
+              </pre>
+            </div>
+            <p>You will need to change the variables of <code>ultrasonicTrigger</code> and <code>ultrasonicEcho</code> in this code to match the variable names you created for the ultrasonic sensor's trigger and echo pins.</p>  
+            <p><em>Tip: As this is a function, have it in your code after the variables, but before the <code>void setup()</code> section</em></p>.
+            <button type="button" class="collapsibleAnswer">Answer</button>
+            <div class="collapsibleContent">
+              <p>We've re-written the code provided to match the variable names in our answer program.</p>
+              <div class="codingBox">
+                <pre>
+                  <code>
+  <a class="purpleFont">int</a> readUltrasonic() 
+  {
+    digitalWrite(ultraTrigPin,LOW); <a class="brownFont">// Clear the signal</a>
+    delayMicroseconds(2);
+    digitalWrite(ultraTrigPin, HIGH); <a class="brownFont">// Send out new signal</a>
+    delayMicroseconds(10);
+    digitalWrite(ultraTrigPin,LOW); <a class="brownFont">// Stop sending signal</a>
+
+    <a class="purpleFont">unsigned long</a> duration = pulseIn(ultraEchoPin, HIGH);
+    <a class="purpleFont">int</a> distance = duration /2 /29;
+    Serial.print(distance);
+    Serial.print("cm");
+    <a class="purpleFont">return</a> distance;
+  }
+                  </code>
+                </pre>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Create a new function which we will be using to contain an alarm system program.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Answer</button>
+            <div class="collapsibleContent">
+              <p>Here is an example of the new code that needs adding. Remember, your function name may be different. The complete program is available at the end of this level.</p>
+              <div class="codingBox">
+                <pre>
+                  <code>
+  <a class="purpleFont">void</a> alarmSystem()
+  {
+
+  }
+                  </code>
+                </pre>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Inside our alarm system function we want to write a program that increases the brightness of the red pin on the RGB LED as the force sensor reading increases.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>You will need to create a variable to store your force sensor reading and another for the mapped value.</li>
+                <br>
+                <li>In you <code>void loop()</code>, use the serial monitor to work out the range for the force sensor. Remember, you already have lots of values being printed, so include some text. You may also need to add a delay to slow the serial monitor printouts.</li>
+                <br>
+                <li>Once you have the range of the force sensor, you can map them onto the red pin of the RGB LED.</li>
+                <br>
+                <li>To test your program, you will need to call the alarm system function inside the <code>void loop()</code>.</li>
+              </ul>
+              <p>If you are still stuck, please use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <p>Here is an example of setting the necessary variables for this:</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="purpleFont">int</a> forceReading = 0;
+  <a class="purpleFont">int</a> forceMapRed = 0;
+                    </code>
+                  </pre>
+                </div>
+                <p>Here is the code needed to find the range of the force sensor. This needs to be removed after use.</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  forceReading = analogRead(forcePin);
+  Serial.println("Force Reading: ");
+  Serial.println(forceReading);
+  delay(1000);
+  alarmSystem(); <a class="brownFont">//to test our new function's program.</a>
+                    </code>
+                  </pre>
+                </div>
+                <p>Here is the code for our alarm system function:</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  forceReading = analogRead(forcePin);
+  forceMapRed = map (forceReading, 0, 466, 0, 255);
+  analogWrite(rgbRedLEDPin, forceMapRed);
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Continuing with the program inside the alarm system function, add instructions for the blue light in the RGB LED to increase as an object moves closer to the ultrasonic sensor.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>You do not need to create a variable for the ultrasonic reading as we already have a function for that.</li>
+                <br>
+                <li>Follow the same steps as we did for the force sensor mapping.</li>
+                <br>
+                <li>Remember, by setting the range of an LED the other way around (255 - 0) in a mapping, we get a brighter light for lower values.</li>
+              </ul>
+              <p>If you are still stuck, please use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                  <p>Here is an example of setting the necessary variables for this:</p>
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  <a class="purpleFont">int</a> ultraMapBlue = 0;
+                      </code>
+                    </pre>
+                  </div>
+                  <p>Here is the code needed to find the range of the force sensor. This needs to be removed after use.</p>
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  Serial.println("Ultrasonic Distance:");
+  Serial.println(readUltrasonic());
+  delay(1000);
+  alarmSystem(); <a class="brownFont">//to test our new function's program.</a>
+                      </code>
+                    </pre>
+                  </div>
+                  <p>Here is the code for our alarm system function:</p>
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  ultraMapBlue = map (readUltrasonic(), 2, 331, 255, 0);
+  analogWrite(rgbBlueLEDPin, ultraMapBlue);
+                      </code>
+                    </pre>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <br>
+            <li>
+              In our alarm system function we now need to add instructions that if the tilt sensor gets a positive reading (is tilted), the green light in the RGB LED turns on.
+              <br>
+              <br>
+              <button type="button" class="collapsibleAnswer">Hints</button>
+              <div class="collapsibleContent">
+                <br>
+                <ul>
+                  <li>We are using the tilt sensor as a digital input like the PIR. This means you will need a Boolean variable to store the reading.</li>
+                  <br>
+                  <li>This does not require mapping as we are using digital read and write for this.</li>
+                  <br>
+                  <li>Make sure the light turns off when the condition is not being met.</li>
+                </ul>
+                <p>If you are still stuck, please use the answer button below.</p>
+                <button type="button" class="collapsibleAnswer">Answer</button>
+                <div class="collapsibleContent">
+                  <p>You will need to add a new variable for the tilt sensor reading.</p>
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  <a class="purpleFont">bool</a> tiltReading = 0;
+                      </code>
+                    </pre>
+                  </div>
+                  <p>The program you'll need to add to you alarm system function. Variable names may differ to your own.</p>
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  tiltReading = digitalRead(tiltPin);
+  <a class="purpleFont">if</a> (tiltReading)
+  {
+    digitalWrite(rgbGreenLEDPin, HIGH);
+  }
+  <a class="purpleFont">else</a>
+  {
+    digitalWrite(rgbGreenLEDPin, LOW);
+  }
+                      </code>
+                    </pre>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <br>
+            <li>
+              Currently, if more than one sensor of our alarm system triggers, we get a mixed colour from the RGB LED. Instead, we want the program to flash each colour one after the other. That way, the user can clearly see which sensors are triggered.
+              <br>
+              <br>
+              <button type="button" class="collapsibleAnswer">Hints</button>
+              <div class="collapsibleContent">
+                <br>
+                <ul>
+                  <li>We need to add delays between each different sensor - 250ms should be enough.</li>
+                  <br>
+                  <li>Also, we need to set the pins back to zero before the next sensor.</li>
+                </ul>
+                <p>If you are still stuck, please use the answer button below.</p>
+                <button type="button" class="collapsibleAnswer">Answer</button>
+                <div class="collapsibleContent">
+                  <p>The alarm system function should now look like this:</p>
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  <a class="purpleFont">void</a> alarmSystem()
+  {
+    forceReading = analogRead(forcePin);
+    forceMapRed = map (forceReading, 0, 466, 0, 255);
+    analogWrite(rgbRedLEDPin, forceMapRed);
+    delay(250);
+    analogWrite(rgbRedLEDPin, 0);
+    ultraMapBlue = map (readUltrasonic(), 2, 331, 255, 0);
+    analogWrite(rgbBlueLEDPin, ultraMapBlue);
+    delay(250);
+    analogWrite(rgbBlueLEDPin, 0);
+    tiltReading = digitalRead(tiltPin);
+    <a class="purpleFont">if</a> (tiltReading)
+    {
+      digitalWrite(rgbGreenLEDPin, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(rgbGreenLEDPin, LOW);
+    }
+    delay(250);
+    digitalWrite(rgbGreenLEDPin, LOW);
+  }
+                      </code>
+                    </pre>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <br>
+            <li>
+              Although we have included been calling the alarm system function inside our <code>void loop()</code> during testing, we have yet to decide when it should be called. Create a new Boolean type variable called 'activate'. We shall use this to tell the program that the alarm system needs to run if activate is set to TRUE.
+              <br>
+              <br>
+              <button type="button" class="collapsibleAnswer">Hints</button>
+              <div class="collapsibleContent">
+                <br>
+                <ul>
+                  <li>We don't have a physical input device to read for this variable. Instead, we will need to set the variable to 1 (TRUE) or 0 (FALSE) inside the <code>void loop()</code> to test.</li>
+                  <br>
+                  <li>Remember, this is a Boolean condition for the if-statement.</li>
+                </ul>
+                <p>If you are still stuck, please use the answer button below.</p>
+                <button type="button" class="collapsibleAnswer">Answer</button>
+                <div class="collapsibleContent">
+                  <p>Here are the sections of code that need adding to your program. Remember, the variable and function names might be different to your own.</p>
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  <a class="purpleFont">bool</a> activate = 0;
+                      </code>
+                    </pre>
+                  </div>
+                  <br>
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  activate = 1;                      
+  <a class="purpleFont">if</a> (activate)
+  {
+    alarmSystem();
+  }
+                      </code>
+                    </pre>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <br>
+            <li>
+              Hopefully, you've been constantly testing your program throughout these exercises. If not, it could be difficult to debug at such a late stage.
+              <br>
+              <br>
+              <button type="button" class="collapsibleAnswer">Full Program Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+  
+  <a class="purpleFont">int</a> ldrPin = A5;
+  <a class="purpleFont">int</a> redLEDPin = 3;
+  <a class="purpleFont">int</a> ldrReading = 0;
+  <a class="purpleFont">int</a> ldrMapValue = 0;
+  <a class="purpleFont">int</a> tempPin = A4;
+  <a class="purpleFont">int</a> potPin = A3;
+  <a class="purpleFont">int</a> greenLEDPin = 5;
+  <a class="purpleFont">int</a> blueLEDPin = 6;
+  <a class="purpleFont">int</a> tempReading = 0;
+  <a class="purpleFont">int</a> tempDegreesC = 0;
+  <a class="purpleFont">int</a> potReading = 0;
+  <a class="purpleFont">int</a> potDegreesC = 0;
+  <a class="purpleFont">int</a> pirPin = 4;
+  <a class="purpleFont">int</a> bulbPin = 12;  
+  <a class="purpleFont">bool</a> pirReading = 0;
+  <a class="purpleFont">int</a> forcePin = A1;
+  <a class="purpleFont">int</a> rgbRedLEDPin = 9;
+  <a class="purpleFont">int</a> rgbGreenLEDPin = 10;
+  <a class="purpleFont">int</a> rgbBlueLEDPin = 11;
+  <a class="purpleFont">int</a> tiltPin = 2;
+  <a class="purpleFont">int</a> ultraTrigPin = 7;
+  <a class="purpleFont">int</a> ultraEchoPin = 8;
+  <a class="purpleFont">int</a> forceReading = 0;
+  <a class="purpleFont">int</a> forceMapRed = 0;
+  <a class="purpleFont">int</a> ultraMapBlue = 0;
+  <a class="purpleFont">bool</a> tiltReading = 0;
+  <a class="purpleFont">bool</a> activate = 0;
+
+  <a class="purpleFont">int</a> readUltrasonic() 
+  {
+    digitalWrite(ultraTrigPin,LOW); <a class="brownFont">// Clear the signal</a>
+    delayMicroseconds(2);
+    digitalWrite(ultraTrigPin, HIGH); <a class="brownFont">// Send out new signal</a>
+    delayMicroseconds(10);
+    digitalWrite(ultraTrigPin,LOW); <a class="brownFont">// Stop sending signal</a>
+
+    <a class="purpleFont">unsigned long</a> duration = pulseIn(ultraEchoPin, HIGH);
+    <a class="purpleFont">int</a> distance = duration /2 /29;
+    Serial.print(distance);
+    Serial.print("cm");
+    <a class="purpleFont">return</a> distance;
+  }
+
+  <a class="purpleFont">void</a> alarmSystem()
+  {
+    forceReading = analogRead(forcePin);
+    forceMapRed = map (forceReading, 0, 466, 0, 255);
+    analogWrite(rgbRedLEDPin, forceMapRed);
+    delay(250);
+    analogWrite(rgbRedLEDPin, 0);
+    ultraMapBlue = map (readUltrasonic(), 2, 331, 255, 0);
+    analogWrite(rgbBlueLEDPin, ultraMapBlue);
+    delay(250);
+    analogWrite(rgbBlueLEDPin, 0);
+    tiltReading = digitalRead(tiltPin);
+    <a class="purpleFont">if</a> (tiltReading)
+    {
+      digitalWrite(rgbGreenLEDPin, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(rgbGreenLEDPin, LOW);
+    }
+    delay(250);
+    digitalWrite(rgbGreenLEDPin, LOW);
+  }
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(ldrPin, INPUT);
+    pinMode(redLEDPin, OUTPUT);
+    Serial.begin(9600);
+    pinMode(tempPin, INPUT);
+    pinMode(potPin, INPUT);
+    pinMode(greenLEDPin, OUTPUT);
+    pinMode(blueLEDPin, OUTPUT);
+    pinMode(pirPin, INPUT);
+    pinMode(bulbPin, OUTPUT);
+    pinMode(forcePin, INPUT);
+    pinMode(rgbRedLEDPin, OUTPUT);
+    pinMode(rgbGreenLEDPin, OUTPUT);
+    pinMode(rgbBlueLEDPin, OUTPUT);
+    pinMode(tiltPin, INPUT);
+    pinMode(ultraTrigPin, OUTPUT);
+    pinMode(ultraEchoPin, INPUT);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrReading = analogRead(ldrPin);
+    Serial.println(ldrReading);
+    ldrMapValue = map(ldrReading, 6, 679, 255, 0);
+    analogWrite(redLEDPin, ldrMapValue);
+    tempReading = analogRead(tempPin);
+    Serial.println(tempReading);
+    tempDegreesC = map(tempReading, 20, 358, -40, 125);
+    <a class="purpleFont">if</a> (tempDegreesC > 50)
+    {
+      digitalWrite(greenLEDPin, HIGH);
+      delay(250);
+      digitalWrite(greenLEDPin, LOW);
+      delay(250);
+    }
+    <a class="purpleFont">else if</a> (tempDegreesC > 20)
+    {
+      digitalWrite(greenLEDPin, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(greenLEDPin, LOW);
+    }
+    potReading = analogRead(potPin);
+    Serial.println("Potentiometer reading: ");
+    Serial.println(potReading);
+    potDegreesC = map(potReading, 0, 1023, 5, 35);
+    Serial.println("Potentiometer in degrees: ");
+    Serial.println(potDegreesC);
+    <a class="purpleFont">if</a> (tempDegreesC < potDegreesC)
+    {
+      digitalWrite(blueLEDPin, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(blueLEDPin, LOW);
+    }
+    pirReading = digitalRead(pirPin);
+    <a class="purpleFont">if</a> (pirReading)
+    {
+      digitalWrite(bulbPin, HIGH);
+      delay(5000);
+      digitalWrite(bulbPin, LOW);
+    }
+    activate = 1;                      
+    <a class="purpleFont">if</a> (activate)
+    {
+      alarmSystem();
+    }
+  } 
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </li>
+          </ol>
+        </div>
+        
+      </div>
+      <br>
+        <br>
+        <button type="button" class="collapsibleH4">Extensions</button>
+        <div class="collapsibleContent">
+          <p>Should you wish to continue working with this circuit and program, here are some additional ideas for you.</p>
+          <ul>
+            <li>
+              Add a button to your circuit which turns the alarm system on and off, instead of setting the status in the code.
+            </li>
+            <br>
+            <li>
+              Add a buzzer to the circuit and program it to act as an audible alarm alongside the RGB LED flashing.
+            </li>
+            <br>
+            <li>
+              The circuit provided includes a soil moisture sensor not used in the exercises. This is used to measure whether plants need watering. Have the system either alert the user that the soil is dry in the serial monitor or connect it to a new servo/light/buzzer which is activated.
+            </li>
+          </ul>
+          
+        </div>
+    </div>
+  <div>
+    <!--<button type="button" class="collapsibleAnswer">Hints</button>
+             <div class="collapsibleContent">
+               <br>
+               <ul>
+                 <li></li>
+                 <br>
+                 <li></li>
+               </ul>
+               <p>If you are still stuck, please use the answer button below.</p>
+               <button type="button" class="collapsibleAnswer">Answer</button>
+               <div class="collapsibleContent">
+                 <br>
+                 <div class="codingBox">
+                   <pre>
+                     <code>
+                       
+                     </code>
+                   </pre>
+                 </div>
+               </div>
+             </div>--> 
+   </div>
+  <div>
+    <br>
+    <p><center><button class="homeButton" onclick="location.href='https://outreach-hub.aber.ac.uk/CompSci/homePage.html'">Computer Science Outreach</button></center></p>
+  </div>
+  <script src="../../../Templates/Scripts/collapsibles.js"></script>
+</body>
+</html>

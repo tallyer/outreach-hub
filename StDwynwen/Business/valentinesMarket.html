@@ -1,0 +1,421 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Valentine's Day Market Research</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+  <meta name="description" content="Free online educational activities and resources from Aberystwyth University">
+  <meta name="keywords" content="Aberystwyth University, Maths, Business, Statistics, Market research, home-schooling, classroom resources, educational material, workshops, outreach, Santes Dwynwen, St. Dwynwen, Valentines, graphs, charts, percentages">
+  <meta name="author" content="Ms Natalie Roberts (nar25@aber.ac.uk) and Dr Martine Garland">
+  <meta name="references" content="https://www.finder.com/uk/valentines-day-statistics">
+  <link rel="stylesheet" href="../snowTest.css">
+  <script src="../LoveWorkshops.js"></script>
+  <link rel="stylesheet" href="../loveWorkshops.css">
+</heading>
+<body>
+  <div>
+    <img class="aberLogo" src="../../Images/AberLogo.png" width="35%">
+  </div>
+  <div id="snowOff">
+    <center><p><button class="snowButton" onclick="snowOff()">Turn hearts off</button></p></center>
+  </div>
+  <div id="snowOn">
+    <center><p><button class="snowButton" onclick="snowOn()">Turn hearts on</button></p></center>
+  </div>
+  <div class="lang">
+    <p><a class="langTab" href="./valentinesMarketCy.html">Cymraeg</a></p>
+  </div>
+  <!--<div class="constructionBanner">
+    <p>THIS PAGE IS UNDERGOING CHANGES - PLEASE RETURN SHORTLY</p>
+  </div>-->
+  <div class="heading">
+    <h1>Valentine's Day Market Research</h1>
+    <p>The aim of this activity is to practice analysing statistical data from market research (in this case, provided by <a href="https://www.finder.com/uk/valentines-day-statistics" target="_blank" rel="noopener noreferrer">finder.com</a>).</p>
+  </div>
+  <div class="stats">
+    <h2>Survey Results</h2>
+    <p>This activity will present statistics to you in a number of different formats.</p>
+    <p>You need to look at this information and try to establish reasoning for any and all differences illustrated between genders, regions and generations.</p>
+    <p>We have included exercises in each section for consideration in your analysis.</p>
+    <div class="whoStats">
+      <h3>Valentine's Day Plans</h3>
+      <p>Below are charts demonstrating how many people planned to celebrate Valentine's Day and, if so, how much they would spend.</p>
+      <center>
+        <img class="pieCharts" src="./Images/pieChartMen.jpg" alt="A pie chart representing the following information about the Valentine's plans of the men surveyed: 21% have no plans to celebrate, 16% plan to celebrate without spending on gifts, 54% plan to spend up to &pound;100 on gift(s), and 9% plan to spend over &pound;100 on gift(s)" width=30%>
+        <img class="pieCharts" src="./Images/pieChartWomen.jpg" alt="A pie chart representing the following information about the Valentine's plans of the women surveyed: 21% have no plans to celebrate, 20% plan to celebrate without spending on gifts, 55% plan to spend up to &pound;100 on gift(s), and 4% plan to spend over &pound;100 on gift(s)" width=30%>
+      </center>
+      <h4>Exercise 1</h4>
+      <p class="thinkingPrompt">How does this information help us better understand the commercial aspect of this holiday?</p>
+      <p class="thinkingPrompt">Why do you think that more than double the number of men are likely to spend over &pound;100 on gifts?</p>
+      <p class="thinkingPrompt">This collected data has a binary focus on men or women, how might the research have been more inclusive and a truer reflection of society and the market?</p>
+    </div>
+    <div class="spendingStats">
+      <h3>Average Spending</h3>
+      <p>In the previous section, we saw how many people plan to celebrate Valentine's Day and spend money on gifts.</p>
+      <p>If these plans go ahead, &pound;1.45 billion will be spent in the UK on Valentine's gifts. That is an average of &pound;35.06 per person.</p>
+      <p>As indicated with the patterns seen in the above pie charts, men will spend more on average (&pound;44.24) than women (&pound;26.24).</p>
+      <p>To analyse the spending patterns in the UK more thoroughly, let us look at the regional break-down for average spending on a gift for Valentine's Day.</p>
+      <center><table class="spendingTable">
+        <tr>
+          <th>Region of the United Kingdom</th>
+          <th>Average Spend on a Valentine's Gift</th>
+        </tr>
+        <tr>
+          <td class="regionName">London</td>
+          <td class="regionSpend">&pound;52</td>
+        </tr>
+        <tr>
+          <td class="regionName">North-East</td>
+          <td class="regionSpend">&pound;37</td>
+        </tr>
+        <tr>
+          <td class="regionName">East</td>
+          <td class="regionSpend">&pound;36</td>
+        </tr>
+        <tr>
+          <td class="regionName">Northern Ireland</td>
+          <td class="regionSpend">&pound;35</td>
+        </tr>
+        <tr>
+          <td class="regionName">North-West</td>
+          <td class="regionSpend">&pound;35</td>
+        </tr>
+        <tr>
+          <td class="regionName">Yorkshire</td>
+          <td class="regionSpend">&pound;35</td>
+        </tr>
+        <tr>
+          <td class="regionName">West Midlands</td>
+          <td class="regionSpend">&pound;33</td>
+        </tr>
+        <tr>
+          <td class="regionName">Scotland</td>
+          <td class="regionSpend">&pound;32</td>
+        </tr>
+        <tr>
+          <td class="regionName">South-East</td>
+          <td class="regionSpend">&pound;31</td>
+        </tr>
+        <tr>
+          <td class="regionName">East Midlands</td>
+          <td class="regionSpend">&pound;30</td>
+        </tr>
+        <tr>
+          <td class="regionName">Wales</td>
+          <td class="regionSpend">&pound;29</td>
+        </tr>
+        <tr>
+          <td class="regionName">South-West</td>
+          <td class="regionSpend">&pound;28</td>
+        </tr>
+      </table>
+      <br>
+      <br>
+      <img class="mapFrame" width="40%" src="./Images/spendingMap.jpg" alt="A map of the regional areas in the UK shaded according to the information provided in the above table"></center>
+      <h4>Exercise 2:</h4>
+      <p class="thinkingPrompt">What does this mean for shops in each region?</p>
+      <p class="thinkingPrompt">Wales is the only region in the UK to have a national alternative to St Valentine's Day - this is St. Dwynwen's Day and it falls on the 25th January each year. Consider then, why is the lowest average spend in the South-West instead?</p>
+      <p class="thinkingPrompt">London considers itself as the "Romantic Capital" of the UK as a result of higher average spend every year. Consider other reasons for this higher expenditure and how these may undermine such a claim</p>
+    </div>
+    <div class="generationStats">
+      <h3>Generational Differences</h3>
+      <p>Finally, let us look at the differences in average spend on Valentine's Day gifts between the generations.</p>
+      <img width="30%" src="./Images/genSpend.jpg" alt="A bar chart displaying the following results for the average spend of each generation: Generation Z - &pound;26.88, Millennials - &pound;41.84, Generation X - &pound;37.61, Baby Boomers - &pound;29.84, and Silent Generation - &pound;12.02">
+      <p>Definitions:</p>
+      <ul>
+        <li>Gen Z: Born after 1996</li>
+        <li>Millennials: Born 1981 - 1996</li>
+        <li>Gen X: Born 1965 - 1980</li>
+        <li>Baby Boomers: Born 1946 - 1964</li>
+        <li>Silent Generation: Born 1928 - 1945</li>
+      </ul>
+      <p>Here is a table of the top three age groups celebrating whilst not spending any money:</p>
+      <table class="ageVsSpendTable">
+        <tr>
+          <th>Generation</th>
+          <th>Percentage of celebrants</th>
+        </tr>
+        <tr>
+          <td>Silent Generation</td>
+          <td>30%</td>
+        </tr>
+        <tr>
+          <td>Baby Boomers</td>
+          <td>21%</td>
+        </tr>
+        <tr>
+          <td>Millennials</td>
+          <td>17%</td>
+        </tr>
+      </table>
+      <h4>Exercise 3:</h4>
+      <p class="thinkingPrompt">Consider the reasons behind the Silent Generation being the lowest spenders.</p>
+      <p class="thinkingPrompt">Why do you think Millennials are the biggest spenders?</p>
+      <p class="thinkingPrompt">Generation Z are the second lowest spenders. What reasons might there be for this?</p>
+    </div>
+  </div>
+  <!--<div class="swot">
+    <h2>SWOT Analyses</h2>
+    <h3>Card Factory</h3>
+    <h3>Moonpig</h3>
+  </div>
+  <div class="extension">
+    <h2>Extension Activity</h2>
+  </div>-->
+  <div>
+    <br>
+    <p><center><button onclick="goBackBusiness()">Home</button></center></p>
+  </div>
+  <div id="snowfall" class="snowfall">
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+  </div>
+</body>
+</html>

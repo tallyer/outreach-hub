@@ -1,0 +1,186 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Cyfrifiadura gyda Marblis: Cyfrif</title>
+  <link rel="stylesheet" href="../../../Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../../Templates/Styles/grids.css">
+  <script src="../../../Templates/Scripts/generic.js"></script>
+</heading>
+<body onload="activateJS('compSciCy', 'done')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div class="lang">
+    <p><a class="langTab" href="./binary.html">English</a></p>
+  </div>
+  <div class="heading">
+    <h1>Cyfrifiadura gyda Marblis: Cyfrif</h1>
+    <p>Bydd y gweithdy ar-lein hwn yn edrych ar sut i 'raglennu' cyfrifiadur marblis i gyfrif rhif penodol rhwng 0 a 15.</p>
+  </div>
+  <div class="intro">
+    <h2>Beth yw 'Cyfrifiadur Marblis'?</h2>
+    <p>Mae cyfrifiadur marblis yn cynrychioli'n fecanyddol yr hyn sy'n digwydd y tu mewn i gyfrifiadur. Yn hytrach nag electronau yn llifo trwy'r cylchedau, mae marblis yn llifo trwy lwybrau penodol.</p>
+    <p>Mae'r cyfrifiadur marblis a ddefnyddir yn y lluniau a'r fideos yma yn cael ei adeiladu trwy ddefnyddio pecyn o'r enw 'Turing Tumble'</p>
+    <img src="../Images/TuringTumbleBox.jpg" alt="Lid Blwch Turing Tumble" width="40%">
+    <p class="referral">I gael rhagor o wybodaeth am y pecyn hwn, ewch i <a class="referral" href="https://www.turingtumble.com/">wefan Turing Tumble</a></p>
+    <p>Os dymunwch arbrofi gyda'r gosodiad hwn ar gyfer cyfrifiadur marblis, ond nid ydych yn gallu cael gafael ar y pecyn uchod, dyma <a href="https://www.lodev.org/jstumble/">efelychydd ar-lein</a> sylfaenol</p>
+    <h3>Rhaglennu Cyfrifiadur Marblis</h3>
+    <p>Yn y gweithdy hwn, byddwn yn defnyddio'r cydrannau isod:</p>
+    <div class="fourColumnGrid">
+      <div class="comp1">
+        <strong>Ramp</strong>
+        <br>
+        <br>
+        <img src="../../../ImageLibrary/CompSci/Computing/TuringTumble/Ramp.jpg" alt="" width="70%">
+        <p>Dyma sy'n rheoli cyfeiriad llif y marblis trwy'r rhaglen.</p>
+      </div>
+      <div class="comp4">
+        <strong>Stop</strong>
+        <br>
+        <br>
+        <img src="../Images/Stop.jpg" alt="" width="70%">
+        <p>Ei r&ocirc;l yw dal marblen a stopio'r rhaglen</p>
+      </div>
+      <div class="comp2">
+        <strong>Switsh</strong>
+        <br>
+        <br>
+        <img src="../Images/Switch0.jpg" alt="" width="70%">
+        <p>Switsh cydrannol wedi'i ddiffodd</p>
+      </div>
+      <div class="comp3">
+        <strong>Switsh</strong>
+        <br>
+        <br>
+        <img src="../Images/Switch1.jpg" alt="" width="70%">
+        <p>Switsh cydrannol wedi'i droi ymlaen</p>
+      </div>
+      
+    </div>
+    <h3>Y Gosodiad Gorffenedig</h3>
+    <center><p>Mae'r llun isod yn dangos y gosodiad gorffenedig ar gyfer y rhaglen gyfrifiadurol hon sy'n defnyddio marblis, gyda'r holl switshys wedi'u diffodd.</p>
+      <img src="./Images/ProgramCy.png" alt="Disgynfa farblis fertigol a chanddi gydrannau amrywiol. Mae'r llwythwr peli yn arwain marblen at ramp tuag at y switsh cyntaf o bedwar mewn colofn fertigol. Os yw'r switsh wedi'i ddiffodd ('off'), bydd yn rholio'r farblen i'r dde lle bydd ramp yn ei hailgyfeirio at y switsh nesaf yn y golofn. Os bydd y pedwerydd switsh wedi'i ddiffodd, llwythir y farblen i rwystrydd a fydd yn dod &acirc;'r 'rhaglen' i ben. Os yw'r switsh ymlaen ('on'), bydd yn llwytho'r b&ecirc;l i gyfres o rampiau ar y chwith, i ffwrdd o'r switshys eraill a thuag at waelod  y ddisgynfa beli, lle bydd yn peri i'r b&ecirc;l nesaf gael ei rhyddhau cyn aros yn y blwch allbynnau." width="75%"></center>
+    </div>
+    <div class="activity1">
+      <h2>Gweithgaredd Un: Gwerthoedd y Switshys</h2>
+      <p>Ar gyfer y rhediad cyntaf, bydd pob switsh wedi'i ddiffodd fel y dangosir yn y llun o'r gosodiad uchod.</p>
+      <p class="workshopQuestion">A fydd unrhyw farblis yn cyrraedd y bar allbynnau?</p>
+      <p>Gwyliwch y fideo isod i weld a oeddech yn gywir.</p>
+      <iframe alt="Daw'r b&ecirc;l allan o'r llwythwr, ac i lawr ramp i'r switsh cyntaf, gan ddod allan i ramp ar y dde (gan droi'r switsh ymlaen wrth fynd trwyddo), sy'n arwain at yr ail switsh. Yna, mae'r b&ecirc;l yn mynd i'r dde (gan droi'r switsh ymlaen wrth fynd trwyddo) at ramp sy'n arwain at switsh tri (gan droi'r switsh ymlaen wrth fynd trwyddo), ac mae'r un peth yn digwydd eto i switsh pedwar wrth i'r b&ecirc;l ymadael i'r dde unwaith eto (gan droi'r switsh ymlaen wrth fynd trwyddo) cyn cael ei dal yn y blwch stopio. Nid oes yr un b&ecirc;l wedi cyrraedd y blwch allbynnau islaw'r glicied sy'n symud y llwythwr peli." width="30%" height="500rem" src="https://www.youtube.com/embed/gH3PGbEvSnA" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      <h3>Beth Mae Pob Switsh yn ei Wneud?</h3>
+      <p>Dechreuwn trwy roi label ar bob switsh:</p>
+      <img src="./Images/RegisterLabels.png" alt="Mae pob un o'r switshys wedi'u labelu. Labelir y switsh uchaf yn y golofn yn 'D', mae'r ail switsh yn y golofn yn 'C', y trydydd yn 'B' a'r olaf yn y golofn yw switsh 'A'." width="30%">
+      <h4>Switsh D</h4>
+      <p>Nawr, byddwn yn edrych ar effaith Switsh D ar y rhaglen trwy ei droi 'ymlaen'.</p>
+      <p class="workshopQuestion">Faint o farblis fydd yn cyrraedd y bar allbynnau nawr?</p>
+      <p>Gwyliwch y fideo isod i weld a oeddech yn gywir.</p>
+      <iframe alt="Y tro hwn, mae switsh 'D', y switsh uchaf ar y bwrdd, ymlaen a'r lleill wedi'u diffodd o hyd. Caiff y b&ecirc;l gyntaf ei rhyddhau. Mae'n rholio i lawr y ramp at switsh D, gan ei ddiffodd wrth ymadael i'r chwith a theithio i lawr cyfres o rampiau i'r gwaelod, gan symud ail b&ecirc;l cyn stopio yn y blwch allbynnau. Mae'r ail farblen yn teithio i lawr drwy'r holl switshys – sydd bellach wedi'u diffodd, gan ddilyn taith y farblen yn y fideo blaenorol, a gorffen yn y blwch sy'n eu dal. Dim ond un farblen, felly sydd wedi llwyddo i gyrraedd y blwch allbynnau." width="30%" height="500rem" src="https://www.youtube.com/embed/twVQBwzm8es" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      <p>Rydym bellach yn gwybod beth sy'n digwydd wrth droi Switsh D 'ymlaen'.</p>
+      <h4>Switsh C</h4>
+      <p>Nesaf, byddwn yn ailosod y rhaglen a'i newid er mwyn troi Switsh C yn unig 'ymlaen'.</p>
+      <p class="workshopQuestion">Faint o farblis fydd yn cyrraedd y bar allbynnau nawr?</p>
+      <p>Gwyliwch y fideo isod i weld a oeddech yn gywir.</p>
+      <iframe alt="Erbyn hyn, mae switshys A, B a D y ddisgynfa farblis wedi'u diffodd, ac C ymlaen.  Mae'r farblen gyntaf yn teithio trwy switsh D, gan ei droi ymlaen wrth ymadael i'r dde a chael ei llwytho i switsh C. Yn y fan yma, mae'n diffodd y switsh wrth ymadael i'r chwith ac yn teithio i lawr y rampiau at glicied y llwythwr ac yna'r blwch allbynnau. Mae'r switshys bellach yn dilyn yr un cynllun ag ymarfer switsh D ac felly mae'r un peth yn digwydd ag a ddigwyddodd yn y fan honno. Daw'r rhaglen i ben, felly &acirc; dwy farblen yn y blwch allbynnau." width="30%" height="500rem" src="https://www.youtube.com/embed/1lU-mhAxCEY" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      <h4>Switsh B</h4>
+      <p>Beth am inni redeg y rhaglen eto, ond y tro hwn, dim ond Switsh B fydd wedi'i droi 'ymlaen'.</p>
+      <p class="workshopQuestion">Faint o farblis fydd yn cyrraedd y bar allbynnau nawr?</p>
+      <p>Gwyliwch y fideo isod i weld a oeddech yn gywir.</p>
+      <iframe alt="Mae'r farblen gyntaf yn teithio trwy D, gan ei droi ymlaen, a chan ymadael i'r chwith lle caiff ei llwytho i C. Caiff y switsh hwn ei droi ymlaen hefyd wrth i'r b&ecirc;l ymadael i'r dde er mwyn cael ei llwytho i switsh B. Yma, mae'n diffodd y switsh ac yn ymadael i'r chwith tuag at glicied y llwythwr cyn aros yn y blwch allbynnau. Mae'r ail b&ecirc;l yn teithio at D, yn ei ddiffodd, yn ymadael i'r chwith ac yn teithio i lawr at glicied y llwythwr a'r blwch allbynnau. Yr unig switsh sydd ymlaen erbyn hyn yw C ac felly mae gweddill y rhaglen yn dilyn yr un patrwm yn union ag ymarfer Switsh C. Yn y diwedd, mae 4 marblen yn y blwch allbynnau." width="30%" height="500rem" src="https://www.youtube.com/embed/0liZD07oULk" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      <h4>Switsh A</h4>
+      <p>Ie, roeddech chi'n iawn, byddwn yn rhedeg y rhaglen eto gan droi Switsh A yn unig 'ymlaen'.</p>
+      <p class="workshopQuestion">Faint o farblis fydd yn cyrraedd y bar allbynnau nawr?</p>
+      <p>Gwyliwch y fideo isod i weld a oeddech yn gywir.</p>
+      <iframe width="30%" height="500rem" src="https://www.youtube.com/embed/DoioNTUbw8o" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen  alt="Mae'r farblen gyntaf yn teithio trwy D, gan ei droi ymlaen, ac ymadael i'r chwith lle caiff ei llwytho i C. Mae'r switsh hwn hefyd yn cael ei droi ymlaen wrth i'r b&ecirc;l ymadael i'r dde i gael ei llwytho i switsh B. Caiff B ei droi ymlaen hefyd wrth i'r b&ecirc;l ymadael i'r dde a chael ei llwytho i A. Caiff Switsh A ei ddiffodd wrth i'r b&ecirc;l ymadael i'r chwith a theithio i lawr at glicied y llwythwr a'r blwch allbynnau. Yna, mae'r ail b&ecirc;l yn cyrraedd D lle mae'n diffodd y switsh ac yn ymadael i'r chwith i deithio i lawr at glicied y llwythwr a'r blwch allbynnau. Mae'r drydedd farblen yn teithio trwy D, gan ei droi ymlaen ac ymadael i'r dde i'w llwytho i C lle mae'n diffodd y switsh wrth iddi ymadael i'r chwith a theithio at glicied y llwythwr a'r blwch allbynnau. Mae'r bedwaredd b&ecirc;l yn cyrraedd switsh D, gan ei ddiffodd unwaith eto wrth ymadael i'r chwith a theithio at glicied y llwythwr a'r blwch allbynnau. Switsh B yw'r unig switsh sydd ymlaen erbyn hyn ac felly mae gweddill y rhaglen yn ailadrodd yr hyn a ddigwyddodd yn ymarfer Switsh B. Daw'r rhaglen i ben ag wyth marblen yn y blwch allbynnau."></iframe>
+    </div>
+    <div class="activity2">
+      <h2>Gweithgaredd Dau: Cyfuno Gwerthoedd</h2>
+      <p>Rydym yn gwybod bellach faint o farblis mae pob switsh yn ei ganiatáu trwy'r rhediad.</p>
+      <p class="workshopQuestion">Felly, sawl marblen fydd yn cyrraedd y diwedd os gwnawn ni ddechrau'r rhaglen gan droi pob switsh 'ymlaen'?</p>
+      <p>Gwyliwch y fideo isod i weld a oeddech yn gywir.</p>
+      <iframe alt="Mae'r holl switshys ymlaen wrth i'r farblen gyntaf ddechrau, ond erbyn iddi gyrraedd y blwch allbynnau mae D wedi'i ddiffodd, mae C ymlaen, mae B ymlaen ac mae A ymlaen. Mae'r ail farblen yn teithio at y blwch allbynnau. Erbyn hyn, mae D ymlaen, mae C wedi'i ddiffodd, mae B ymlaen ac mae A ymlaen. Mae'r drydedd farblen yn cyrraedd y blwch allbynnau ac erbyn hyn mae D wedi'i ddiffodd, mae C wedi'i ddiffodd, mae B ymlaen ac mae A ymlaen. Mae'r bedwaredd farblen yn cyrraedd y blwch allbynnau ac erbyn hyn mae D ymlaen, mae C ymlaen, mae B wedi'i ddiffodd ac mae A ymlaen. Mae'r bumed farblen yn cyrraedd y blwch allbynnau ac erbyn hyn mae D wedi'i ddiffodd, mae C ymlaen, mae B wedi'i ddiffodd ac mae A ymlaen. Mae'r chweched farblen yn teithio i'r blwch allbynnau ac erbyn hyn mae D ymlaen, mae C wedi'i ddiffodd, mae B wedi'i ddiffodd ac mae A ymlaen. Mae'r seithfed farblen yn teithio i'r blwch allbynnau ac erbyn hyn mae D wedi'i ddiffodd, mae C wedi'i ddiffodd, mae B wedi'i ddiffodd ac mae A ymlaen. Mae'r switshys bellach yn yr un safleoedd &acirc;'r rhai yn ymarfer Switsh A ac mae'r rhaglen yn ailadrodd yr ymarfer hwnnw. Daw'r rhaglen i ben &acirc; chyfanswm o bymtheg marblen yn y blwch allbynnau." width="30%" height="500rem" src="https://www.youtube.com/embed/s9WuNxCnZzQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      <p>Mae'n dangos nifer uchaf y marblis y gall y system hon eu hallbynnu.</p>
+      <p class="workshopQuestion">Trwy ddefnyddio'r hyn a welwyd hyd yn hyn, allwch chi ragfynegi nifer allbwn y marblis os byddwn yn troi switshys B a C 'ymlaen', a diffodd A a D?</p>
+      <p>Gwyliwch y fideo isod i weld a oeddech yn gywir.</p>
+      <iframe alt="Wrth i'r farblen gyntaf ddechrau, mae D wedi'i ddiffodd, C ymlaen, B ymlaen ac A wedi'i ddiffodd; erbyn iddi gyrraedd y blwch allbynnau mae D ymlaen, C wedi'i ddiffodd, B ymlaen ac A wedi'i ddiffodd. Mae'r ail farblen yn teithio i'r blwch allbynnau, ac erbyn hyn mae D wedi'i ddiffodd, mae C wedi'i ddiffodd, mae B ymlaen ac mae A wedi'i ddiffodd. Mae'r switshys bellach yn yr un safleoedd &acirc;'r rhai yn ymarfer Switsh B ac mae'r rhaglen yn mynd rhagddi gan ddilyn yr ymarfer hwnnw. Pan ddaw i ben, mae 6 marblen yn y blwch allbynnau." width="30%" height="500rem" src="https://www.youtube.com/embed/ecwOy4CC628" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      <p class="workshopQuestion">Sut gallwn ni raglennu'r switshys i allbynnu 7 marblen? Pa switshys fyddai'n rhaid ichi eu troi 'ymlaen'?</p>
+      <p class="workshopQuestion">Pa switshys fyddai'n rhoi allbwn o 13?</p>
+      <p class="workshopQuestion">A yw'n bosib rhaglennu'r system hon ar gyfer unrhyw allbwn rhwng 0 a 15?</p>
+    </div>
+    <div class="activity3">
+      <h2>Deuaidd</h2>
+      <p>Mae cyfrifiaduron yn storio gwybodaeth yn eu cof. Erbyn heddiw, mae hynny'n cael ei fesur mewn gigabeitiau, fel rheol. Felly, os byddwch yn clywed am ff&ocirc;n 32GB, mae hynny'n dweud wrthych fod y ff&ocirc;n yn gallu storio 32 gigabeit o wybodaeth.</p>
+      <p>Beth yw gigabeit? Mae gigabeit yn 1024 megabeit. Mae megabeit yn 1024 cilobeit. Mae cilobeit yn 1024 beit. Felly, mae gigabeit = 1,073,741,824 beit.</p>
+      <p>Iawn, ond beth yw beit? Mae beit yn cynnwys 8 did. Un digid yw did sydd yn werth 0 neu 1.</p>
+      <p>Mae hyn yn golygu bod yr holl wybodaeth yng nghof cyfrifiadur yn cael ei storio fesul 1 a 0, Mae'r drefn hon o gyfrif fesul un a sero yn cael ei galw yn ddeuaidd.</p>
+      <p><em>Nid yw hynny'n egluro beth yw perthynas hyn &acirc;'r cyfrifiadur marblis uchod...</em></p>
+      <p>Yn gyntaf, beth am inni edrych ar ddeuaidd y rhifau rhwng 0 a 15</p>
+      <table>
+        <tr>
+          <th class="number">Rhif</th>
+          <th class="binary">Deuaidd</th>
+          <th class="number">Rhif</th>
+          <th class="binary">Deuaidd</th>
+        </tr>
+        <tr>
+          <td class="number">0</td>
+          <td class="binary">0000</td>
+          <td class="number">8</td>
+          <td class="binary">1000</td>
+        </tr>
+        <tr>
+          <td class="number">1</td>
+          <td class="binary">0001</td>
+          <td class="number">9</td>
+          <td class="binary">1001</td>
+        </tr>
+        <tr>
+          <td class="number">2</td>
+          <td class="binary">0010</td>
+          <td class="number">10</td>
+          <td class="binary">1010</td>
+        </tr>
+        <tr>
+          <td class="number">3</td>
+          <td class="binary">0011</td>
+          <td class="number">11</td>
+          <td class="binary">1011</td>
+        </tr>
+        <tr>
+          <td class="number">4</td>
+          <td class="binary">0100</td>
+          <td class="number">12</td>
+          <td class="binary">1100</td>
+        </tr>
+        <tr>
+          <td class="number">5</td>
+          <td class="binary">0101</td>
+          <td class="number">13</td>
+          <td class="binary">1101</td>
+        </tr>
+        <tr>
+          <td class="number">6</td>
+          <td class="binary">0110</td>
+          <td class="number">14</td>
+          <td class="binary">1110</td>
+        </tr>
+        <tr>
+          <td class="number">7</td>
+          <td class="binary">0111</td>
+          <td class="number">15</td>
+          <td class="binary">1111</td>
+        </tr>
+      </table>
+      <p>Nawr, beth am inni edrych ar ein cyfrifiadur marblis. Roedd gennym bedwar switsh y gallem ni un ai eu diffodd neu eu troi 'ymlaen'.</p>
+      <p><strong>Er enghraifft;</strong> er mwyn cael allbwn o 11, byddai'n rhaid troi switshys A, C a D 'ymlaen', a diffodd B.</p>
+      <p>Gallwn ysgrifennu hynny gan ddilyn trefn ABCD. Byddai hynny yn rhoi 'ymlaen' 'diffodd' 'ymlaen' 'ymlaen'.</p>
+      <p>Yn hytrach nag ysgrifennu 'diffodd' gallwn ddefnyddio 0, ac yn hytrach na defnyddio 'ymlaen' gallwn ddefnyddio 1</p>
+      <p>Felly, trwy ddilyn trefn ABCD, mae 'ymlaen' 'diffodd' 'ymlaen' 'ymlaen' yn rhoi 1011</p>
+      <p>Edrychwch ar y tabl uchod ac fe welwch fod hyn yn cyfateb i'r gwerth deuaidd ar gyfer 11.</p>
+      <p class="workshopQuestion">Ailadroddwch y drefn hon gan ddilyn gosodiad y switshys ar y cyfrifiadur marblis ar gyfer pob gwerth allbwn rhwng 0 a 15. A yw eich canlyniadau yn cyfateb i'r tabl uchod?</p>
+      <p></p>
+      <h3>Beth yw ystyr hyn?</h3>
+      <p>Mae'n golygu bod ein peiriant marblis yn gyfrifiadur &acirc; chof 4 did (neu <sup>1</sup>/<sub>2</sub> beit)</p>
+      <p>Mae'n golygu hefyd eich bod chi bellach wedi dysgu cyfrif yn ddeuaidd rhwng 0 a 15</p>
+    </div>
+    <div id="homePageButton"></div>
+  </body>
+  </html>

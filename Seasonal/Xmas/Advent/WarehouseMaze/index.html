@@ -1,0 +1,109 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Warehouse Maze</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
+
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/generic.css">
+  <link rel="stylesheet" href="./extraCSS.css">
+  <link rel="stylesheet" href="../../../../Templates/Styles/grids.css">
+  <script src="https://outreach-hub.aber.ac.uk/Templates/Scripts/genericV2.js"></script>
+  
+</heading>
+<body onload="activateJS('advent', 'done')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div id="mainBody"></div>
+
+  <div id="cymraeg" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" href="./index.html?cy=0">English</a></p>
+    </div>
+    <h1>Problem Fawr y Grid Anrhegion</h1>
+    <p>Mae storfa Si&ocirc;n Corn yn llawn hwyl yr &wcirc;yl, ac mae'r robot cynorthwyol yn barod i ddanfon yr anrheg olaf i sach Si&ocirc;n Corn. Ond o na! Yn ystod diweddariad meddalwedd arferol, cafodd gorchmynion symud y robot eu cymysgu. Nawr mae'n sownd yng nghanol y grid anrhegion, wedi'i amgylchynu gan gewyll o deganau, ac mae'n ansicr pa ffordd i fynd.</p>
+    <p>Eich tasg: helpu i ailraglennu'r robot trwy roi ei orchmynion yn &ocirc;l yn y drefn gywir. Ond byddwch yn ofalus - un tro anghywir a gallai daro i mewn i silff neu daro i mewn i wal!</p>
+    <h2>Y Grid:</h2>
+    <br>
+    <br>
+    <center><img width="50%" src="./Images/Maze.png" alt="Grid 5x5 gyda rhesi wedi'u labelu A-E o'r gwaelod i'r brig, a cholofnau wedi'u labelu 1-5 o'r chwith i'r dde. Mae'r robot yn dechrau yn A3, mae'r man sach/dosbarthu yn E1. Mae'r llwybr clir yn dilyn llwybr A3, B3, B2, C2, C3, C4, C5, D5, E5, E4, E3, E2, ac E1."></center>
+    <br>
+    <br>
+    <h2>Y Gorchmynion:</h2>
+    <p>Mae rhaglen ein robot bach wedi'i chymysgu'n llwyr, gan adael y ddau orchymyn cyntaf yn unig:</p>
+    <div class="command-box forward">Ymlaen 1 Sgw&acirc;r</div>
+    <br>
+    <div class="command-box turn-left">Troi i'r chwith 90&deg;</div>
+    <p>Mae gweddill y gorchmynion isod. A allwch chi eu rhoi nhw i gyd yn &ocirc;l yn y drefn gywir i symud y robot yn ddiogel at sach Si&ocirc;n Corn gyda'r anrheg olaf?</p>
+    <div class="command-box forward">Ymlaen 2 Sgw&acirc;r</div>
+    <div class="command-box turn-left">Troi i'r chwith 90&deg;</div>
+    <div class="command-box forward">Ymlaen 2 Sgw&acirc;r</div>
+    <div class="command-box turn-left">Troi i'r chwith 90&deg;</div>
+    <div class="command-box turn-right">Troi i'r dde 90&deg; </div>
+    <div class="command-box forward">Ymlaen 1 Sgw&acirc;r</div>
+    <div class="command-box forward">Ymlaen 1 Sgw&acirc;r</div>
+    <div class="command-box back">Yn &ocirc;l 1 Sgw&acirc;r </div>
+    <div class="command-box turn-left">Troi i'r chwith 90&deg;</div>
+    <div class="command-box forward">Ymlaen 2 Sgw&acirc;r</div>
+    <div class="command-box turn-left">Troi i'r chwith 90&deg;</div>
+    <div class="command-box forward">Ymlaen 2 Sgw&acirc;r</div>
+    <div class="command-box forward">Ymlaen 2 Sgw&acirc;r</div>
+    <div class="command-box turn-left">Troi i'r chwith 90&deg;</div>
+  </div>
+  <div id="english" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" href="./index.html?cy=1">Cymraeg</a></p>
+    </div>
+    <h1>The Great Gift Grid Glitch</h1>
+    <p>Santa's warehouse is buzzing with holiday cheer, and the robot helper is ready to deliver the last present to Santa's sack. But oh no! During a routine software update, the robot's movement commands got scrambled. Now it's stuck in the middle of the gift grid, surrounded by crates of toys, unsure which way to go.</p>
+    <p>Your mission: help reprogram the robot by putting its commands back in the correct order. But be careful - one wrong turn and it might bump into a shelf or crash into a wall!</p>
+    <h2>The Grid:</h2>
+    <br>
+    <br>
+    <center><img width="50%" src="./Images/Maze.png" alt="A 5x5 grid with rows labelled A-E from bottom to top, and columns labelled 1-5 from left to right. The robot starts in A3, the sack/delivery point is in E1. The clear path follows the route of A3, B3, B2, C2, C3, C4, C5, D5, E5, E4, E3, E2, and E1."></center>
+    <br>
+    <br>
+    <h2>The Commands:</h2>
+    <p>Our little robot's program is all scrambled, leaving us with only the first two commands:</p>
+    <div class="command-box forward">Forward 1 Square</div>
+    <br>
+    <div class="command-box turn-left">Turn Left 90&deg;</div>
+    <p>The rest of the commands are below. Can you put them all back in the correct order to get the robot safely to Santa's sack with the last present?</p>
+    <div class="command-box forward">Forward 2 Squares</div>
+    <div class="command-box turn-left">Turn Left 90&deg;</div>
+    <div class="command-box forward">Forward 2 Squares</div>
+    <div class="command-box turn-left">Turn Left 90&deg;</div>
+    <div class="command-box turn-right">Turn Right 90&deg;</div>
+    <div class="command-box forward">Forward 1 Square</div>
+    <div class="command-box forward">Forward 1 Square</div>
+    <div class="command-box back">Back 1 Square</div>
+    <div class="command-box turn-left">Turn Left 90&deg;</div>
+    <div class="command-box forward">Forward 2 Squares</div>
+    <div class="command-box turn-left">Turn Left 90&deg;</div>
+    <div class="command-box forward">Forward 2 Squares</div>
+    <div class="command-box forward">Forward 2 Squares</div>
+    <div class="command-box turn-left">Turn Left 90&deg;</div>
+  </div>
+  <!--<div class="command-box forward">Forward 1 Square</div>
+<div class="command-box forward">Forward 2 Squares</div>
+<div class="command-box turn-left">Turn Left 90&deg;</div>
+<div class="command-box turn-right">Turn Right 90&deg;</div>
+<div class="command-box back">Back 1 Square</div>-->
+  <div id="homePageButton"></div>
+</body>
+</html>
+

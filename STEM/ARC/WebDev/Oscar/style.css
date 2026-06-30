@@ -1,0 +1,32 @@
+h1 {
+    color: BlanchedAlmond;
+    background-color: Brown;
+}
+
+body {
+    color:blanchedalmond;
+    background-color: maroon ;
+}
+h2{
+    background-color: brown;
+}
+.outro{
+    color: moccasin;
+    background-color:darkred;
+}
+.twoColumnGrid{
+    display: grid;
+    width: 100%;
+    grid-gap: 1%;
+    grid-template-columns: 49% 49%;
+}
+
+
+button{
+    color:#E9967A;
+    background-color: firebrick;
+    border-radius: 30%;
+    cursor:pointer;
+    font-weight: bold;
+    width: fit-content;
+}

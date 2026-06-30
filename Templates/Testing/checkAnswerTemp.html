@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Test Page</title>
+  <link rel="stylesheet" href="../Styles/generic.css">
+</heading>
+<body>
+  <script type="text/javascript">
+    function checkAnswer1() {
+      var answer1 = document.getElementById("answerBox1");
+      var answer1Text = answer1.value;
+      if(answer1Text == "4") {
+        alert("Correct!");
+      }
+      else if (answer1Text == "four" || answer1Text == "Four" || answer1Text == "FOUR") {
+        alert("Correct!");
+      }
+      else {
+        alert("Sorry, that's not quite right. Please try again");
+      }
+    }
+  </script>
+  <img class="aberLogo" src="../../Images/AberLogo.png" width="35%">
+  <div class="lang">
+    <p><a class="langTab" href="./.html">Cymraeg</a></p>
+  </div>
+  <div class="tallyFont">
+    <h1>
+      This is a Testing Page.
+      <br>
+      Please return to the <a href="../../index.html">main website</a>.
+    </h1>
+  </div>
+  <div class="tallyFont">
+    <p>What is 2 + 2?</p>
+    <p>Answer: <input type="text" input id="answerBox1"></p>
+    <p><button onclick="return checkAnswer1()">Check Answer</button></p>
+  </div>
+  <div>
+    <br>
+    <p><center><a href="">Go back a page</a></center></p>
+  </div>
+</body>
+</html>

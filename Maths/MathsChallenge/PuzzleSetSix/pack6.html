@@ -1,0 +1,397 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Maths Challenge 6</title>
+  <link rel="stylesheet" href="../packTemplateStyle.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>
+  <script src="../packTemplateJava.js"></script>
+</heading>
+<body>
+  <div>
+    <img class="aberLogo" src="../../../Images/AberLogo.png" width="35%">
+  </div>
+  <div class="lang">
+    <p><a class="langTab" href="./pack6Cy.html">Cymraeg</a></p>
+  </div>
+  <div class="header">
+    <h1>Maths Challenge 6</h1>
+  </div>
+  <br>
+      <div class="card">
+        <div class="card-header">
+          <a class="card-link" data-toggle="collapse" href="#collapseOne">
+            <h2>1: Upgrade Cost<a class="descript">Percentages</a><h2>
+          </a>
+        </div>
+        <div id="collapseOne" class="collapse">
+          <div class="card-body">
+            <!--Puzzle-->
+            You are playing a game which involves building a city.
+            <br>
+            You need to upgrade your Headquarters building immediately.
+            <br>
+            However, the timer says it will take 3 days, 16 hours and 48 minutes.
+            <br>
+            The last 15 minutes of the upgrade are completely free to rush, however you can speed it up with payments of 1 gold per additional minute of rush.
+            <br>
+            Thankfully, you have some free speed-ups available to use, these are:
+            <br>
+            12 x 1 hour construction rush
+            <br>
+            25% reduction in construction time
+            <br>
+            15 x 5 minute construction rush
+            <br>
+            50% reduction in construction time
+            <br>
+            <strong>What is the <em>least</em> amount of gold you will need to spend to complete the upgrade immediately?</strong>
+            <p> <button onclick="showHint1()">Hints:</button> </p>
+            <div id="hint1">
+              <!--enter hint here-->
+              You will need to apply the percentage discounts first to maximise their effect
+            </div>
+            <p> <button onclick="showAnswer1()">Answer:</button> </p>
+            <div id="answer1">
+              <!--enter answer here-->
+              <p>One approach:</p>
+              <p>Convert time to hours = (3x24) + 16 + (48/60) = 88.8hours</p>
+              <p>50% of 88.8 = 44.4
+                <br>
+                25% of 44.4 = 11.1
+                <br>
+                So, after percentage removal, we have 88.8 - 44.4 - 11.1 = 33.3 hours remaining
+                <br>
+                <br>
+                Now to deduct time boosts:
+                <br>
+                33.3hours - (12 x 1 hour boosts) - (15 x 5 minute boosts) - 15 minutes free boosts
+                <br>
+                = 33.3 - 12 - 1.25 - 0.25 = 19.8 hours = 19 hours 48 minutes
+                <br>
+                <br>
+                Amount of gold for boost = (19 x 60) + 48 = 1188
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <a class="collapsed card-link" data-toggle="collapse" href="#collapseTwo">
+          <h2>2: Space Launch<a class="descript"><!--maths skill required-->Forces (Higher GCSE)</a></h2>
+        </a>
+        </div>
+        <div id="collapseTwo" class="collapse">
+          <div class="card-body">
+            <!--Puzzle-->
+            A rocket is powered by three engines, each of which produces a thrust of 2000 Newtons.
+            <br>
+            The mass of the rocket and its fuel is 500kg.
+            <br>
+            <ol>
+              <li>When the engines are fired:</li>
+              <ol type="i">
+                <li>Calculate the total thrust on the rocket</li>
+                <li>Explain why the rocket moves upwards</li>
+                <li>Calculate the resultant force on the rocket</li>
+                <li>Calculate the take-off acceleration of the rocket</li>
+              </ol>
+              <br>
+              <li>After 2 seconds, the rocket engines have used up 20kg of fuel. Assuming that the thrust of the engines is constant, calculate:</li>
+                <ol type="i">
+                  <li>the mass of the rocket and fuel after 2 seconds,</li>
+                  <li>the resultant force on the rocket after 2 seconds,</li>
+                  <li>the acceleration of the rocket after 2 seconds.</li>
+                </ol>
+                <br>
+                <li>Assuming that the thrust of the engines is constant, explain why the acceleration of the rocket will continue to increase for as long as the engines are fired.</li>
+            </ol>
+            <br>
+            <a class="greenText">From WJEC GCSE Higher Tier Physics Exam (Paper 2, Jan 2010)</a>
+            <p> <button onclick="showHint2()">Hints:</button> </p>
+            <div id="hint2">
+              <!--enter hint here-->
+              <p>Acceleration = Resultant Force &divide; Mass</p>
+            </div>
+            <p> <button onclick="showAnswer2()">Answer:</button> </p>
+            <div id="answer2">
+              <!--enter answer here-->
+              <ol>
+                <li>
+                <ol type="i">
+                  <li>3 x 2000 = 6000N</li>
+                  <li>Resultant Force is Upwards,
+                    <br>
+                    or,
+                    <br>
+                    Upwards force is greater than the downwards force.
+                  </li>
+                  <li>Using gravity = 10m/s<sup>2</sup>
+                    <br>
+                    Resultant Force = 6000N - 5000N
+                    <br>
+                  </li>
+                  <li>Using Acceleration = Resultant Force &divide; Mass:
+                    <br>
+                    Acceleration = 1000/500 = 2m/s<sup>2</sup>
+                  </li>
+                </ol>
+              </li>
+              <br>
+              <li>
+                <ol type="i">
+                  <li>500kg - 20kg = 480kg</li>
+                  <li>6000N - 4800N = 1200N</li>
+                  <li>Acceleration = 1200N/480kg = 2.5m/s<sup>2</sup></li>
+                </ol>
+              </li>
+              <br>
+              <li>Resultant Force increases because...
+                <ul>
+                  <li>mass decreases</li>
+                  <li>weight decreases</li>
+                  <li>air resistance decreases with height</li>
+                  <li>gravity decreases with height</li>
+                </ul>
+              </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <a class="collapsed card-link" data-toggle="collapse" href="#collapseThree">
+            <h2>3: Snack Shop<a class="descript"><!--maths skill required-->Basic Operations and Tables</a></h2>
+          </a>
+        </div>
+        <div id="collapseThree" class="collapse">
+          <div class="card-body">
+            <!--Puzzle-->
+            This chart shows the number of packets of different flavours of crisps sold by a shop.
+            <br>
+            <br>
+            <table>
+              <tr>
+                <th></th>
+                <th>Monday</th>
+                <th>Tuesday</th>
+                <th>Wednesday</th>
+                <th>Thursday</th>
+                <th>Friday</th>
+              </tr>
+              <tr>
+                <td>Ready Salted</td>
+                <td>3</td>
+                <td>1</td>
+                <td>2</td>
+                <td>4</td>
+                <td>0</td>
+              </tr>
+              <tr>
+                <td>Salt 'n' Vinegar</td>
+                <td>4</td>
+                <td>2</td>
+                <td>5</td>
+                <td>3</td>
+                <td>1</td>
+              </tr>
+              <tr>
+                <td>Cheese 'n' Onion</td>
+                <td>5</td>
+                <td>1</td>
+                <td>3</td>
+                <td>1</td>
+                <td>4</td>
+              </tr>
+              <tr>
+                <td>Roast Beef</td>
+                <td>3</td>
+                <td>2</td>
+                <td>6</td>
+                <td>4</td>
+                <td>1</td>
+              </tr>
+              <tr>
+                <td>Prawn</td>
+                <td>1</td>
+                <td>1</td>
+                <td>2</td>
+                <td>4</td>
+                <td>4</td>
+              </tr>
+            </table>
+            <br>
+            <ol>
+              <li>Which flavour(s) was the best seller on each of the days?</li>
+              <br>
+              <li>The shop makes the below profit on each flavour:
+                <br>
+                <table>
+                  <tr>
+                    <th>Flavour</th>
+                    <th>Profit per Packet</th>
+                  </tr>
+                  <tr>
+                    <td>Ready Salted</td>
+                    <td>2p</td>
+                  </tr>
+                  <tr>
+                    <td>Salt 'n' Vinegar</td>
+                    <td>4p</td>
+                  </tr>
+                  <tr>
+                    <td>Cheese 'n' Onion</td>
+                    <td>1p</td>
+                  </tr>
+                  <tr>
+                    <td>Roast Beef</td>
+                    <td>3p</td>
+                  </tr>
+                  <tr>
+                    <td>Prawn</td>
+                    <td>5p</td>
+                  </tr>
+                </table>
+                <br>
+                During the week which flavour(s) gave the shopkeeper the most profit?
+              </li>
+            </ol>
+            <p> <button onclick="showHint3()">Hints:</button> </p>
+            <div id="hint3">
+              <!--enter hint here-->
+              It may help for part 2 to add a totals column to the original table
+            </div>
+            <p> <button onclick="showAnswer3()">Answer:</button> </p>
+            <div id="answer3">
+              <!--enter answer here-->
+              <ol>
+                <li>
+                  Monday: Cheese 'n' Onion
+                  <br>
+                  Tuesday: Salt 'n' Vinegar and Roast Beef
+                  <br>
+                  Wednesday: Roast Beef
+                  <br>
+                  Thursday: Ready Salted, Roast Beef and Prawn
+                  <br>
+                  Friday: Cheese 'n' Onion and Prawn
+                </li>
+                <br>
+                <li>
+                  Ready Salted Total Profit = 2p x (3 + 1 + 2 + 4 + 0) = 2p x 10 = 20p
+                  <br>
+                  <strong>Salt 'n' Vinegar Total Profit = 4p x (4 + 2 + 5 + 3 + 1) = 4p x 15 = 60p</strong>
+                  <br>
+                  Cheese 'n' Onion Total Profit = 1p x (5 + 1 + 3 + 1 + 4) = 1p x 14 = 14p
+                  <br>
+                  Roast Beef Total Profit = 3p x (3 + 2 + 6 + 4 + 1) = 3p x 16 = 48p
+                  <br>
+                  <strong>Prawn Total Profit = 5p x (1 + 1 + 2 + 4 + 4) = 5p x 12 = 60p</strong>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <a class="card-link" data-toggle="collapse" href="#collapseFour">
+            <h2>4: Tarsia Puzzle<a class="descript"><!--maths skill required-->Basic Algebra</a> </h2>
+          </a>
+        </div>
+        <div id="collapseFour" class="collapse">
+          <div class="card-body">
+            <!--Puzzle-->
+            This puzzle involves joining triangles together to form a hexagon where the value of <strong><em>x</em></strong> matches on touching sides.
+            <br>
+            You will need to print/copy and cut out the triangles from the <a href="./tarsia1.pdf">tarsia puzzle pdf</a> (there are 3 pages).
+            <br>
+            <a class="accessLink" href="../Accessibility/6_4TarsiaPuzzle.html">Text version of puzzle for screen readers (with solution)</a>
+            <br>
+            <br>
+            <a class="greenText">Created using software from <a class="greenLink" href="http://www.mmlsoft.com/index.php/products/tarsia">Hermitech Laboratory</a></a>
+            <p> <button onclick="showHint4()">Hints:</button> </p>
+            <div id="hint4">
+              <!--enter hint here-->
+              The blank sides go around the outer edge of the final hexagon
+            </div>
+            <p> <button onclick="showAnswer4()">Answer:</button> </p>
+            <div id="answer4">
+              <!--enter answer here-->
+              <a href="./tarsia1Answer.pdf">Click here for solution (pdf)</a>
+
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <a class="card-link" data-toggle="collapse" href="#collapseFive">
+            <h2>5: Playing Cricket<a class="descript"><!--maths skill required-->Mechanics (A-Level)</a></h2>
+          </a>
+        </div>
+        <div id="collapseFive" class="collapse">
+          <div class="card-body">
+            <!--Puzzle-->
+            A batsman strikes a ball at a height of 1.5m above the ground, giving it an initial speed of 29 ms<sup>-1</sup> at an angle of 30&deg; to the horizontal.
+            <br>
+            <br>
+            1. What is the maximum distance of the boundary from the batsman if he scores a 'six' (i.e. the ball passes over the boundary line without first bouncing)?
+            <br>
+            <br>
+            A fielder, who is capable of catching a ball at a height of 2.75m or below, goes to the boundary line.
+            <br>
+            <br>
+            2. What speed must the batsman give the ball if he is to hit it at the same height and elevation as before and ensure that he  will score a six and not be caught by the fielder?
+            <p> <button onclick="showHint5()">Hints:</button> </p>
+            <div id="hint5">
+              <!--enter hint here-->
+              <p>Use the 'suvat' equations. As a reminder, see the below table:</p>
+              <table>
+                <tr>
+                  <th>Value</th>
+                  <th>Horizontal Motion</th>
+                  <th>Vertical Motion</th>
+                </tr>
+                <tr>
+                  <td><em>s</em></td>
+                  <td><em>x</em> = (<em>u</em> cos &prop;)<em>t</em></td>
+                  <td><em>y</em> = (<em>u</em> sin &prop;)<em>t</em> - &frac12;<em>gt</em><sup>2</sup></td>
+                </tr>
+                <tr>
+                  <td><em>u</em></td>
+                  <td><em>u</em><sub><em>x</em></sub> = <em>u</em> cos &prop;</td>
+                  <td><em>u</em><sub><em>y</em></sub> = <em>u</em> sin &prop;</td>
+                </tr>
+                <tr>
+                  <td><em>v</em></td>
+                  <td><em>v</em><sub>x</sub> = <em>u</em> cos &prop;</td>
+                  <td><em>v</em><sub>y</sub> = <em>u</em> sin &prop; - <em>gt</em></td>
+                </tr>
+                <tr>
+                  <td><em>a</em></td>
+                  <td>&#7821; = 0</td>
+                  <td><em>&yuml;</em> = -<em>g</em></td>
+                </tr>
+              </table>
+            </div>
+            <p> <button onclick="showAnswer5()">Answer:</button> </p>
+            <div id="answer5">
+              <!--enter answer here-->
+              <ol>
+                <li>75.3m</li>
+                <li>29.9ms<sup>-1</sup></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+  <div>
+    <br>
+    <p><center><button onclick="goBack()">Home</button></center></p>
+  </div>
+</body>
+</html>

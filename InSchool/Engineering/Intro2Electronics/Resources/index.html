@@ -1,0 +1,832 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Introduction to Electronics</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
+
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../../../Templates/Styles/grids.css">
+  <script src="https://outreach-hub.aber.ac.uk/Templates/Scripts/genericV2.js"></script>
+  
+</heading>
+<body onload="activateJS('homePage', 'done'); contentSelection('intro', 'shownText')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div id="mainBody"></div>
+
+  <!--<div id="cymraeg" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" href="./index.html?cy=0">English</a></p>
+    </div>
+    Welsh content here - Not available yet...
+  </div>-->
+  <div id="english" style="display: none;">
+    <!--<div class="lang">
+      <p><a class="langTab" href="./index.html?cy=1">Cymraeg</a></p>
+    </div>-->
+    <h1>Workshop Resources: Introduction to Electronics</h1>
+    
+    <div id="shownText"></div>
+    <div id="genText"></div>
+
+    <div id="intro" style="display: none;">
+      <center><p><em>This webpage has been designed to support our in-person Introduction to Electronics Workshop.</em></p></center>
+      <p>Each group should have:</p>
+      <ul>
+        <li>BBC Micro:Bit</li>
+        <li>Breakout board</li>
+        <li>Battery bank</li>
+        <li>USB to micro USB data cable</li>
+        <li>A randomly selected numbered component</li>
+      </ul>
+      <p>You will then need to open a new project on <a href="https://makecode.microbit.org" target="_blank">Makecode</a> for programming your Micro:Bit.</p>
+      <p><strong>Task 1:</strong> To identify and successfully program your numbered component.</p>
+      <p><strong>Task 2:</strong> Create a programmed circuit using both an input and output device.</p>
+      <br>
+      <br>
+      <div class="lineBreak"></div>
+      <br>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div></div>
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('compMenu','shownText')">Get started &rarr;</button></div>
+        <div></div>
+      </div>
+    </div>
+    <div id="compMenu" style="display: none;">
+      <p>For information to help wire, program and identify your component, select the relevant button (same number as your random component) below.</p>
+      <div class="sixColumnGrid">
+        <div>
+          <p><button type="button" class="largeRevealButton" onclick="contentSelection('comp1', 'shownText'); contentSelection('genInput', 'compIntro'); contentSelection('analogInputProgram', 'testProgram'); contentSelection('lowPowerInput', 'testing'); contentSelection('compEndMenu', 'sectionEnd'); contentSelection('neoPixelLink', 'nextAct')">1&nbsp;</button></p>
+        </div>
+        <div>
+          <p><button type="button" class="largeRevealButton" onclick="contentSelection('comp2', 'shownText'); contentSelection('genInput', 'compIntro'); contentSelection('analogInputProgram', 'testProgram'); contentSelection('lowPowerInput', 'testing'); contentSelection('compEndMenu', 'sectionEnd'); contentSelection('neoPixelLink', 'nextAct')">2&nbsp;</button></p>
+        </div>
+        <div>
+          <p><button type="button" class="largeRevealButton" onclick="contentSelection('comp3', 'shownText');; contentSelection('genInput', 'compIntro'); contentSelection('analogInputProgram', 'testProgram'); contentSelection('lowPowerInput', 'testing'); contentSelection('compEndMenu', 'sectionEnd'); contentSelection('neoPixelLink', 'nextAct')">3&nbsp;</button></p>
+        </div>
+        <div>
+          <p><button type="button" class="largeRevealButton" onclick="contentSelection('comp4', 'shownText'); contentSelection('genInput', 'compIntro'); contentSelection('analogInputProgram', 'testProgram'); contentSelection('lowPowerInput', 'testing'); contentSelection('compEndMenu', 'sectionEnd'); contentSelection('neoPixelLink', 'nextAct')">4&nbsp;</button></p>
+        </div>
+        <div>
+          <p><button type="button" class="largeRevealButton" onclick="contentSelection('comp5', 'shownText'); contentSelection('genInput', 'compIntro'); contentSelection('analogInputProgram', 'testProgram'); contentSelection('notWorking', 'testing'); contentSelection('compEndMenu', 'sectionEnd'); contentSelection('neoPixelLink', 'nextAct')"><s>5&nbsp;</s></button></p>
+        </div>
+        <div>
+          <p><button type="button" class="largeRevealButton" onclick="contentSelection('comp6', 'shownText'); contentSelection('genInput', 'compIntro'); contentSelection('analogInputProgram', 'testProgram'); contentSelection('lowPowerInput', 'testing'); contentSelection('compEndMenu', 'sectionEnd'); contentSelection('neoPixelLink', 'nextAct')">6&nbsp;</button></p>
+        </div>
+        <div>
+          <p><button type="button" class="largeRevealButton" onclick="contentSelection('comp7', 'shownText'); contentSelection('genOutput', 'compIntro'); contentSelection('outputPrograms', 'testProgram'); contentSelection('lowPowerOutput', 'testing'); contentSelection('noHighPower', 'outputWarning'); contentSelection('compEndMenu', 'sectionEnd'); contentSelection('ultraSonicLink', 'nextAct')">7&nbsp;</button></p>
+        </div>
+        <div>
+          <p><button type="button" class="largeRevealButton" onclick="contentSelection('comp8', 'shownText'); contentSelection('genOutput', 'compIntro'); contentSelection('outputPrograms', 'testProgram'); contentSelection('highPowerOutput', 'testing'); contentSelection('compEndMenu', 'sectionEnd'); contentSelection('ultraSonicLink', 'nextAct')">8&nbsp;</button></p>
+        </div>
+        <div>
+          <p><button type="button" class="largeRevealButton" onclick="contentSelection('comp9', 'shownText'); contentSelection('genInput', 'compIntro'); contentSelection('analogInputProgram', 'testProgram'); contentSelection('lowPowerInput', 'testing'); contentSelection('compEndMenu', 'sectionEnd'); contentSelection('neoPixelLink', 'nextAct')">9&nbsp;</button></p>
+        </div>
+        <div>
+          <p><button type="button" class="largeRevealButton" onclick="contentSelection('comp10', 'shownText'); contentSelection('genInput', 'compIntro'); contentSelection('analogInputProgram', 'testProgram'); contentSelection('lowPowerInput', 'testing'); contentSelection('compEndMenu', 'sectionEnd'); contentSelection('neoPixelLink', 'nextAct')">10</button></p>
+        </div>
+        <div>
+          <p><button type="button" class="largeRevealButton" onclick="contentSelection('comp11', 'shownText'); contentSelection('genOutput', 'compIntro'); contentSelection('outputPrograms', 'testProgram'); contentSelection('lowPowerOutput', 'testing'); contentSelection('compEndMenu', 'sectionEnd'); contentSelection('ultraSonicLink', 'nextAct')">11</button></p>
+        </div>
+        <div>
+          <p><button type="button" class="largeRevealButton" onclick="contentSelection('comp12', 'shownText'); contentSelection('genInput', 'compIntro'); contentSelection('ultraSonicTestProgram', 'testProgram'); contentSelection('ultraSonicTesting', 'testing'); contentSelection('compEndMenu', 'sectionEnd'); contentSelection('neoPixelLink', 'nextAct')">12</button></p>
+        </div>
+        <div>
+          <p><button type="button" class="largeRevealButton" onclick="contentSelection('comp13', 'shownText'); contentSelection('genInput', 'compIntro'); contentSelection('analogInputProgram', 'testProgram'); contentSelection('lowPowerInput', 'testing'); contentSelection('compEndMenu', 'sectionEnd'); contentSelection('neoPixelLink', 'nextAct')">13</button></p>
+        </div>
+        <div>
+          <p><button type="button" class="largeRevealButton" onclick="contentSelection('comp14', 'shownText'); contentSelection('genInput', 'compIntro'); contentSelection('analogInputProgram', 'testProgram'); contentSelection('lowPowerInput', 'testing'); contentSelection('compEndMenu', 'sectionEnd'); contentSelection('neoPixelLink', 'nextAct')">14</button></p>
+        </div>
+        <div>
+          <p><button type="button" class="largeRevealButton" onclick="contentSelection('comp15', 'shownText'); contentSelection('genInput', 'compIntro'); contentSelection('analogInputProgram', 'testProgram'); contentSelection('lowPowerInput', 'testing'); contentSelection('compEndMenu', 'sectionEnd'); contentSelection('neoPixelLink', 'nextAct')">15</button></p>
+        </div>
+        <div>
+          <p><button type="button" class="largeRevealButton" onclick="contentSelection('comp16', 'shownText'); contentSelection('genOutput', 'compIntro'); contentSelection('rgbLED', 'extraInfo'); contentSelection('rgbTestPrograms', 'testProgram'); contentSelection('lowPowerOutput', 'testing'); contentSelection('compEndMenu', 'sectionEnd'); contentSelection('ultraSonicLink', 'nextAct')">16</button></p>
+        </div>
+        <div>
+          <p><button type="button" class="largeRevealButton" onclick="contentSelection('comp17', 'shownText'); contentSelection('genInput', 'compIntro'); contentSelection('analogInputProgram', 'testProgram'); contentSelection('lowPowerInput', 'testing'); contentSelection('compEndMenu', 'sectionEnd'); contentSelection('neoPixelLink', 'nextAct')">17</button></p>
+        </div>
+        <div>
+          <p><button type="button" class="largeRevealButton" onclick="contentSelection('comp18', 'shownText'); contentSelection('genInput', 'compIntro'); contentSelection('analogInputProgram', 'testProgram'); contentSelection('lowPowerInput', 'testing'); contentSelection('compEndMenu', 'sectionEnd'); contentSelection('neoPixelLink', 'nextAct')">18</button></p>
+        </div>
+        <div>
+          <p><button type="button" class="largeRevealButton" onclick="contentSelection('comp19', 'shownText'); contentSelection('genInput', 'compIntro'); contentSelection('analogInputProgram', 'testProgram'); contentSelection('lowPowerInput', 'testing'); contentSelection('compEndMenu', 'sectionEnd'); contentSelection('neoPixelLink', 'nextAct')">19</button></p>
+        </div>
+        <div>
+          <p><button type="button" class="largeRevealButton" onclick="contentSelection('comp20', 'shownText'); contentSelection('genInput', 'compIntro'); contentSelection ('joystickInput', 'extraInfo'); contentSelection('joystickTestProgram', 'testProgram'); contentSelection('lowPowerInput', 'testing'); contentSelection('compEndMenu', 'sectionEnd'); contentSelection('neoPixelLink', 'nextAct')">20</button></p>
+        </div>
+        <div>
+          <p><button type="button" class="largeRevealButton" onclick="contentSelection('comp21', 'shownText'); contentSelection('genInput', 'compIntro'); contentSelection('analogInputProgram', 'testProgram'); contentSelection('lowPowerInput', 'testing'); contentSelection('compEndMenu', 'sectionEnd'); contentSelection('neoPixelLink', 'nextAct')">21</button></p>
+        </div>
+        <div>
+          <p><button type="button" class="largeRevealButton" onclick="contentSelection('comp22', 'shownText'); contentSelection('genInput', 'compIntro'); contentSelection('analogInputProgram', 'testProgram'); contentSelection('lowPowerInput', 'testing'); contentSelection('compEndMenu', 'sectionEnd'); contentSelection('neoPixelLink', 'nextAct')">22</button></p>
+        </div>
+        <div>
+          <p><button type="button" class="largeRevealButton" onclick="contentSelection('comp23', 'shownText'); contentSelection('genOutput', 'compIntro'); contentSelection('outputPrograms', 'testProgram'); contentSelection('lowPowerOutput', 'testing'); contentSelection('compEndMenu', 'sectionEnd'); contentSelection('ultraSonicLink', 'nextAct')">23</button></p>
+        </div>
+        <div>
+          <p><button type="button" class="largeRevealButton" onclick="contentSelection('comp24', 'shownText'); contentSelection('compEndMenu', 'sectionEnd')"><s>24</s></button></p>
+        </div>
+      </div>
+      <br>
+      <br>
+      <div class="lineBreak"></div>
+      <br>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('intro','shownText')">&larr; Introduction</button></div>
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+    </div>
+    <div id="comp1" style="display: none;">
+      <h2>Component 1</h2>
+      <h3>Wiring</h3>
+      <center>
+        <img width="50%" src="./Images/Comp1.png" alt="A wiring diagram showing where the wires connect between the component and the breakout board.">
+      </center>
+      <div id="compIntro"></div>
+      <div id="sectionEnd"></div>
+    </div>
+    <div id="comp2" style="display: none;">
+      <h2>Component 2</h2>
+      <h3>Wiring</h3>
+      <center>
+        <img width="50%" src="./Images/Comp2.png" alt="A wiring diagram showing where the wires connect between the component and the breakout board.">
+      </center>
+      <div id="compIntro"></div>
+      <div id="sectionEnd"></div>
+    </div>
+    <div id="comp3" style="display: none;">
+      <h2>Component 3</h2>
+      <h3>Wiring</h3>
+      <center>
+        <img width="50%" src="./Images/Comp3.png" alt="A wiring diagram showing where the wires connect between the component and the breakout board.">
+      </center>
+      <div id="compIntro"></div>
+      <div id="sectionEnd"></div>
+    </div>
+    <div id="comp4" style="display: none;">
+      <h2>Component 4</h2>
+      <h3>Wiring</h3>
+      <center>
+        <img width="50%" src="./Images/Comp4.png" alt="A wiring diagram showing where the wires connect between the component and the breakout board.">
+      </center>
+      <div id="compIntro"></div>
+      <div id="sectionEnd"></div>
+    </div>
+    <div id="comp5" style="display: none;">
+      <!--Did not work in testing!-->
+      <h2>Component 5</h2>
+      <h3>Wiring</h3>
+      <center>
+        <img width="50%" src="./Images/Comp5.png" alt="A wiring diagram showing where the wires connect between the component and the breakout board.">
+      </center>
+      <div id="compIntro"></div>
+      <div id="sectionEnd"></div>
+    </div>
+    <div id="comp6" style="display: none;">
+      <h2>Component 6</h2>
+      <h3>Wiring</h3>
+      <center>
+        <img width="50%" src="./Images/Comp6.png" alt="A wiring diagram showing where the wires connect between the component and the breakout board.">
+      </center>
+      <div id="compIntro"></div>
+      <div id="sectionEnd"></div>
+    </div>
+    <div id="comp7" style="display: none;">
+      <h2>Component 7</h2>
+      <h3>Wiring</h3>
+      <center>
+        <img width="50%" src="./Images/Comp7.png" alt="A wiring diagram showing where the wires connect between the component and the breakout board.">
+      </center>
+      <div id="compIntro"></div>
+      <div id="sectionEnd"></div>
+    </div>
+    <div id="comp8" style="display: none;">
+      <h2>Component 8</h2>
+      <h3>Wiring</h3>
+      <center>
+        <img width="50%" src="./Images/Comp8.png" alt="A wiring diagram showing where the wires connect between the component and the breakout board.">
+      </center>
+      <div id="compIntro"></div>
+      <div id="sectionEnd"></div>
+    </div>
+    <div id="comp9" style="display: none;">
+      <h2>Component 9</h2>
+      <h3>Wiring</h3>
+      <center>
+        <img width="50%" src="./Images/Comp9.png" alt="A wiring diagram showing where the wires connect between the component and the breakout board.">
+      </center>
+      <div id="compIntro"></div>
+      <div id="sectionEnd"></div>
+    </div>
+    <div id="comp10" style="display: none;">
+      <h2>Component 10</h2>
+      <h3>Wiring</h3>
+      <center>
+        <img width="50%" src="./Images/Comp10.png" alt="A wiring diagram showing where the wires connect between the component and the breakout board.">
+      </center>
+      <div id="compIntro"></div>
+      <div id="testProgram"></div>
+      <div id="sectionEnd"></div>
+    </div>
+    <div id="comp11" style="display: none;">
+      <h2>Component 11</h2>
+      <h3>Wiring</h3>
+      <center>
+        <img width="50%" src="./Images/Comp11.png" alt="A wiring diagram showing where the wires connect between the component and the breakout board.">
+      </center>
+      <div id="compIntro"></div>
+      <div id="testProgram"></div>
+      <div id="sectionEnd"></div>
+    </div>
+    <div id="comp12" style="display: none;">
+      <h2>Component 12</h2>
+      <h3>Wiring</h3>
+      <center>
+        <img width="50%" src="./Images/Comp12.png" alt="A wiring diagram showing where the wires connect between the component and the breakout board.">
+      </center>
+      <div id="compIntro"></div>
+      <div id="testProgram"></div>
+      <div id="sectionEnd"></div>
+    </div>
+    <div id="comp13" style="display: none;">
+      <h2>Component 13</h2>
+      <h3>Wiring</h3>
+      <center>
+        <img width="50%" src="./Images/Comp13.png" alt="A wiring diagram showing where the wires connect between the component and the breakout board.">
+      </center>
+      <div id="compIntro"></div>
+      <div id="sectionEnd"></div>
+    </div>
+    <div id="comp14" style="display: none;">
+      <h2>Component 14</h2>
+      <h3>Wiring</h3>
+      <center>
+        <img width="50%" src="./Images/Comp14.png" alt="A wiring diagram showing where the wires connect between the component and the breakout board.">
+      </center>
+      <div id="compIntro"></div>
+      <div id="sectionEnd"></div>
+    </div>
+    <div id="comp15" style="display: none;">
+      <h2>Component 15</h2>
+      <h3>Wiring</h3>
+      <center>
+        <img width="50%" src="./Images/Comp15.png" alt="A wiring diagram showing where the wires connect between the component and the breakout board.">
+      </center>
+      <div id="compIntro"></div>
+      <div id="sectionEnd"></div>
+    </div>
+    <div id="comp16" style="display: none;">
+      <h2>Component 16</h2>
+      <h3>Wiring</h3>
+      <center>
+        <img width="50%" src="./Images/Comp16.png" alt="A wiring diagram showing where the wires connect between the component and the breakout board.">
+      </center>
+      <div id="compIntro"></div>
+      <div id="sectionEnd"></div>
+    </div>
+    <div id="comp17" style="display: none;">
+      <h2>Component 17</h2>
+      <h3>Wiring</h3>
+      <center>
+        <img width="50%" src="./Images/Comp17.png" alt="A wiring diagram showing where the wires connect between the component and the breakout board.">
+      </center>
+      <div id="compIntro"></div>
+      <div id="sectionEnd"></div>
+    </div>
+    <div id="comp18" style="display: none;">
+      <h2>Component 18</h2>
+      <h3>Wiring</h3>
+      <center>
+        <img width="50%" src="./Images/Comp18.png" alt="A wiring diagram showing where the wires connect between the component and the breakout board.">
+      </center>
+      <div id="compIntro"></div>
+      <div id="sectionEnd"></div>
+    </div>
+    <div id="comp19" style="display: none;">
+      <h2>Component 19</h2>
+      <h3>Wiring</h3>
+      <center>
+        <img width="50%" src="./Images/Comp19.png" alt="A wiring diagram showing where the wires connect between the component and the breakout board.">
+      </center>
+      <div id="compIntro"></div>
+      <div id="sectionEnd"></div>
+    </div>
+    <div id="comp20" style="display: none;">
+      <h2>Component 20</h2>
+      <h3>Wiring</h3>
+      <center>
+        <img width="50%" src="./Images/Comp20.png" alt="A wiring diagram showing where the wires connect between the component and the breakout board.">
+      </center>
+      <div id="compIntro"></div>
+      <div id="sectionEnd"></div>
+    </div>
+    <div id="comp21" style="display: none;">
+      <h2>Component 21</h2>
+      <h3>Wiring</h3>
+      <center>
+        <img width="50%" src="./Images/Comp21.png" alt="A wiring diagram showing where the wires connect between the component and the breakout board.">
+      </center>
+      <div id="compIntro"></div>
+      <div id="sectionEnd"></div>
+    </div>
+    <div id="comp22" style="display: none;">
+      <h2>Component 22</h2>
+      <h3>Wiring</h3>
+      <center>
+        <img width="50%" src="./Images/Comp22.png" alt="A wiring diagram showing where the wires connect between the component and the breakout board.">
+      </center>
+      <div id="compIntro"></div>
+      <div id="sectionEnd"></div>
+    </div>
+    <div id="comp23" style="display: none;">
+      <h2>Component 23</h2>
+      <h3>Wiring</h3>
+      <center>
+        <img width="50%" src="./Images/Comp23.png" alt="A wiring diagram showing where the wires connect between the component and the breakout board.">
+      </center>
+      <div id="compIntro"></div>
+      <div id="sectionEnd"></div>
+    </div>
+    <div id="comp24" style="display: none;">
+      <h2>Component 24</h2>
+      <h3>Wiring</h3>
+      <center>
+        <img width="50%" src="./Images/Comp24.png" alt="A wiring diagram showing where the wires connect between the component and the breakout board.">
+      </center>
+      <!--No further details yet as not in use for this workshop! Also - the wiring diagram is incorrect-->
+      <div id="compIntro"></div>
+      <div id="sectionEnd"></div>
+    </div>
+    <div id="genInput" style="display: none;">
+      <h3>Programming</h3>
+      <p>This component is an <strong>INPUT</strong> device.</p>
+      <div id="extraInfo"></div>
+      <p>To use this in a program, you will need to determine if it is analog(ue) or digital.</p>
+      <p><em>How do we do that?</em></p>
+      <p>We shall initially treat all inputs as analog(ue) - we will then see all values received. If there are only two values we know the device is digital.</p>
+      <div id="testProgram"></div>
+      <div id="testing"></div>     
+    </div>
+    <div id="genOutput" style="display: none;">
+      <h3>Programming</h3>
+      <p>This component is an <strong>OUTPUT</strong> device.</p>
+      <div id="extraInfo"></div>
+      <p>To use this in a program, you will need to determine if it is analog(ue) or digital.</p>      
+      <p><em>How do we do that?</em></p>
+      <p>We shall need to try both of the below programs to determine the output type of this component,</p>
+      <p><strong>Please note: </strong>It is possible for an output to be both analog(ue) and digital - allowing us to choose how to program it.</p>
+      <div id="testProgram"></div>
+      <div id="testing"></div>
+    </div>
+    <div id="joystickInput" style="display: none;">
+      <p><strong>Please note:</strong> This device has three different inputs to investigate.</p>
+    </div>
+    <div id="rgbLED" style="display: none;">
+      <p><strong>Please note:</strong> This device has three different outputs to investigate</p>   
+    </div>
+    <div id="analogInputProgram" style="display: none;">
+      <p><strong>The test program:</strong></p>
+      <p>In <a class="brandedLink" href="https://makecode.microbit.org" target="_blank">Makecode</a>, reproduce the below program.</p>
+      <center>
+        <img width="50%" src="./Images/AnalogInputBlocks.png" alt="A basic forever block contianing: set reading to analog read pin P0, and serial write value x = reading">
+        <p><button type="button" class="revealButton" onclick="reveal('help1')">Block finding help</button></p>
+      </center>
+      <div id="help1" style="display: none;">
+        <ol>
+          <li>The forever block should be there on loading a new project, otherwise it can be found in the Basic menu.</li>
+          <li>The set "" to "" block can be found in the Variables menu.</li>
+          <li>In the Variables menu you will also need to create a new variable called reading.</li>
+          <li>The analog read pin block is found in the Pins menu - you will need to look in the Advanced drop-down for this.</li>
+          <li>The serial blocks can be found in the Serial menu - also found in the Advanced menu.</li>
+        </ol>
+      </div>
+    </div>
+    <div id="ultraSonicTestProgram" style="display: none;">
+      <p><strong>The test program:</strong></p>
+      <p>In <a class="brandedLink" href="https://makecode.microbit.org" target="_blank">Makecode</a>, reproduce the below program.</p>
+      <p>You will also need to add a new menu of blocks. To do this, select Extensions from the menu and select the one called <strong>Sonar</strong>.</p>
+      <center>
+        <img width="50%" src="./Images/UltraSonicBlocks.png" alt="An on button A pressed block containing: a set reading to ping trig P2 echo P1 unit cm, and show number reading.">
+        <p><button type="button" class="revealButton" onclick="reveal('help2')">Block finding help</button></p>
+      </center>
+      <div id="help2" style="display: none;">
+        <ol>
+          <li>The on button A pressed block can be found in the Input menu.</li>
+          <li>The set "" to "" block can be found in the Variables menu.</li>
+          <li>In the Variables menu you will also need to create a new variable called reading.</li>
+          <li>The ping/echo/unit block is in our newly added Sonar menu.</li>
+          <li>Use the drop down options to select the correct values for ping, echo, and unit.</li>
+          <li>The show number block can be found in the Basic menu.</li>
+        </ol>
+      </div>
+    </div>
+    <div id="joystickTestProgram" style="display: none;">
+      <p><strong>The Test Program</strong></p>
+      <p>In <a class="brandedLink" href="https://makecode.microbit.org" target="_blank">Makecode</a>, reproduce the below program.</p>
+      <center>
+        <!--Missing alt text in the below program screenshot!-->
+        <img width="50%" src="./Images/JoystickBlocks.png" alt="">
+        <p><button type="button" class="revealButton" onclick="reveal('help3')">Block finding help</button></p>
+      </center>
+      <div id="help3" style="display: none;">
+        <ol>
+          <li>The forever block should be there on loading a new project, otherwise it can be found in the Basic menu.</li>
+          <li>The set "" to "" block can be found in the Variables menu.</li>
+          <li>In the Variables menu you will also need to create new variables called reading1, reading2, and reading3.</li>
+          <li>The analog read pin block is found in the Pins menu - you will need to look in the Advanced drop-down for this.</li>
+          <li>The serial blocks can be found in the Serial menu - also found in the Advanced menu.</li>
+        </ol>
+      </div>
+    </div>
+    <div id="outputPrograms" style="display: none;">
+      <div class="twoColumnGrid">
+        <div>
+          <!--Missing alt text in the below program screenshot!-->
+          <img width="90%" src="./Images/AnalogOutputBlocks.png" alt="">
+          <p><button type="button" class="revealButton" onclick="reveal('help4')">Block finding help</button></p>
+          <div id="help4" style="display: none;">
+            <ol style="text-align: left !important;">
+              <li>The forever and pause blocks are both available in the Basic menu.</li>
+              <li>The analog write pin block can be found in the Pins menu - found in the Advanced drop-down list</li>
+              <li>The pick random block is in the Maths menu.</li>
+            </ol>
+          </div>
+        </div>
+        <div>
+          <!--Missing alt text in the below program screenshot!-->
+          <img width="60%" src="./Images/DigitalOutputBlocks.png" alt="">
+          <p><button type="button" class="revealButton" onclick="reveal('help5')">Block finding help</button></p>
+          <div id="help5" style="display: none;">
+            <ol style="text-align: left !important;">
+              <li>The forever and pause blocks are both available in the Basic menu.</li>
+              <li>The digital write pin blocks can be found in the Pins menu - found in the Advanced drop-down list</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="rgbTestPrograms" style="display: none;">
+      <div class="twoColumnGrid">
+        <div>
+          <img width="60%" src="./Images/RGBLEDDigitalTest.png" alt="">
+          <p><button type="button" class="revealButton" onclick="reveal('help6')">Block finding help</button></p>
+          <div id="help6" style="display: none;">
+            <ol style="text-align: left !important;">
+              <li>The on button and on logo blocks can be found in the Input menu.</li>
+              <li>The digital write pin blocks are available in the Pins menu which can be found in the Advanced drop-down.</li>
+            </ol>
+          </div>
+        </div>
+        <div>
+          <img width="90%" src="./Images/RGBLEDAnalogTest.png" alt="">
+          <p><button type="button" class="revealButton" onclick="reveal('help7')">Block finding help</button></p>
+          <div id="help7" style="display: none;">
+            <ol style="text-align: left !important;">
+              <li>The on button and on logo blocks can be found in the Input menu.</li>
+              <li>The analog write pin blocks are available in the Pins menu which can be found in the Advanced drop-down.</li>
+              <li>The pick random inserts can be found in the Maths menu.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="lowPowerInput" style="display: none;">
+      <h3>Running the tests</h3>
+        <p>You can now download the program to your Micro:Bit.</p>
+        <p>This component does not require additional power so you do not need to connect the battery bank.</p>
+        <p>Leave the Micro:Bit connected to the computer and select the Show data Device button beneath the simulator.</p>
+        <p>This will show a graph of the input values received. Is it analog(ue) or digital?</p>
+        <!--Insert images of both for comparison-->
+        <!--Need to advise against noise interference-->
+        <p>Can you work out what the component is measuring? There is a component list button at the bottom of this page that may help.</p>
+    </div>
+    <div id="lowPowerOutput" style="display: none;">
+      <h3>Running the tests</h3>
+      <p>You can now download the program to your Micro:Bit.</p>
+      <p>This component does not require additional power so you do not need to connect the battery bank.</p>
+      <p>To stop the program (some outputs can be annoying), unplug from the computer.</p>
+      <div id="outputWarning"></div>
+    </div>
+    <div id="highPowerOutput" style="display: none;">
+      <h3>Running the tests</h3>
+      <p>You can now download the program to your Micro:Bit.</p>
+      <p>Unplug the Micro:Bit from your computer.</p>
+      <p>Connect the provided power bank to the <strong>breakout board</strong>, connecting it to the Micro:Bit will limit the power available.</p>
+      <p>To stop the program (some outputs can be annoying), unplug the power bank.</p>
+    </div>
+    <div id="ultraSonicTesting" style="display: none;">
+      <h3>Running the tests</h3>
+      <p>You can now download the program to your Micro:Bit.</p>
+      <p>Unplug the Micro:Bit from your computer.</p>
+      <p>Connect the provided power bank to the <strong>breakout board</strong>, connecting it to the Micro:Bit will limit the power available.</p>
+      <p>This test program will print the reading on the Micro:Bit's screen everytime you press button A on it. Are the numbers showing this to be an analog(ue) or a digital device?</p>
+      <p>Can you work out what the component is measuring? There is a component list button at the bottom of this page that may help.</p>
+    </div>
+    <div id="compEndMenu" style="display: none;">
+      <br>
+      <br>
+      <div class="lineBreak"></div>
+      <br>
+      <div class="fiveColumnGrid">
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('compMenu','shownText')">&larr; Selection</button></div>
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('compList','shownText')">Component List</button></div>
+        <div></div>
+        <div id="nextAct"></div>
+      </div>
+    </div>
+    <div id="neoPixelLink" style="display: none;">
+      <button type="button" class="largeRevealButton" onclick="contentSelection('neoPixelExt','shownText')">Next Task &rarr;</button>
+    </div>
+    <div id="ultraSonicLink" style="display: none;">
+      <button type="button" class="largeRevealButton" onclick="contentSelection('ultraSonicExt','shownText')">Next Task &rarr;</button>
+    </div>
+    <div id="noHighPower" style="display: none;">
+      <p><strong>WARNING: </strong>Do not operate using additional power as it can make the output damaging/unsafe!</p>
+    </div>
+    <div id="compList" style="display: none;">
+      <h2>All Input Components</h2>
+      <ul>
+        <li><strong>Magnetic Sensor:</strong> Detects the north pole of a magnet (the red end). Easily mistaken for a Reed sensor</li>
+        <br>
+        <li><strong>Touch Sensor:</strong> Detects being touched - works well with skin contact due to its conductive properties. Not to be confused with the pressure sensor and/or the steam/humidity sensor.</li>
+        <br>
+        <li><strong>Pressure Sensor:</strong> Measures how hard the sensor is being pressed. Please be careful not to over-do this test as components have a low stress limit. Not to be confused with the touch sensor and/or the steam/humidity sensor.</li>
+        <br>
+        <li><strong>Bumper Sensor:</strong> Used to detect if the sensor has 'bumped' into an object. Often mistaken as a generic push-switch.</li>
+        <br>
+        <li><strong>Tilt Sensor:</strong> Detects tilt in any direction.</li>
+        <br>
+        <li><strong>UV Light Sensor:</strong> Measures the level of UV light present. Can be hard to distinguish from the generic light sensor, depending on light source used. There are low-powered UV torches provided for testing. <br><strong class="redFont">WARNING:</strong> Never shine UV light sources into anyone's eyes or on their skin.</li>
+        <br>
+        <li><strong>Shake Sensor:</strong> Detects if it is being shaken. Easily confused with the tilt sensor.</li>
+        <br>
+        <li><strong>IR (Infra-Red) Sensor:</strong> This sensor detects a nearby object/obstacle.</li>
+        <br>
+        <li><strong>Reed Sensor: </strong>This is the official name of a magnetic switch which detects a magnetic field. Often confused with the magnetic sensor.</li>
+        <br>
+        <li><strong>Rotational Switch:</strong> Measures the position of the dial and its rotation.</li>
+        <br>
+        <li><strong>Button:</strong> Can detect when pressed.</li>
+        <br>
+        <li><strong>Temperature Sensor:</strong> Measures the temperature. The best test is to slowly warm it a soft grip of your hands.</li>
+        <br>
+        <li><strong>Sound Sensor:</strong> Measures sound levels. Hard to test for in noisy environments.</li>
+        <br>
+        <li><strong>Light Sensor:</strong> Measures light level. Easily confused with the UV light sensor as some light sources contain both.</li>
+        <br>
+        <li><strong>Steam/Humidity Sensor:</strong> Measures water content of the air. We can trick the sensor to give a reading by putting a finger on it as the water content of our skin is higher than that of the air. However, makes it easy to confuse with the touch sensor and/or pressure sensor.</li>
+        <br>
+        <li><strong>Joystick:</strong> Measures direction of the joystick's movement and pressure when used as a button.</li>
+        <br>
+        <li><strong>PIR (Passive Infra-Red) Sensor:</strong> Detects movement. Be aware, this component is slow to respond to being moved.</li>
+        <br>
+        <li><strong>Ultrasonic Sensor:</strong> Uses sound to measure distance to obstacles - similar to echolocation used by bats.</li>
+      </ul>
+      <h2>All Output Components</h2>
+      <ul>
+        <li><strong>RGB LED:</strong> A light which can produce a range of different colours using 3 inputs.</li>
+        <br>
+        <li><strong>Red LED:</strong> Produces only red light.</li>
+        <br>
+        <li><strong>Buzzer:</strong> Can produce a range of different tones. Please be considerate as this device can be very annoying, especially to those with audible sensitivities.</li>
+        <br>
+        <li><strong>Servo:</strong> Can rotate to a set point within a range of 180&deg;</li>
+        <br>
+        <li><strong>White LED:</strong> Produces only white light.</li>
+        <br>
+        <li><strong>Super Bright LED:</strong> Produces a brighter warm white light. <br><strong class="redFont">WARNING:</strong> Do not shine bright lights towards anyones' eyes, and be extra careful if using additional power source.</li>
+      </ul>
+    </div>
+    <div id="neoPixelExt" style="display: none;">
+      <h2>Connecting a Neopixel</h2>
+      <p>Now that you've identified your input device and what it is measuring we shall connect an output called a Neopixel Strip to your circuit and program the lights to react to the input value.</p>
+      <p>For this program you will need to add the neopixel extension to Makecode.</p>
+      <h3>Wiring</h3>
+      <p>Look at the labels on the back of the neopixel strip where the wires connect. They should be labelled as GND, DI, and VCC.</p>
+      <p>Connect the wire from the GND to any of the black pins on the breakout board.</p>
+      <p>Connect the VCC wire to any of the red pins on the breakout board.</p>
+      <p>The wire for DI needs to connect to yellow pin number 8.</p>
+      <h3>Programming</h3>
+      <p><strong>Analog(ue) Inputs</strong></p>
+      <p>Below is an example program for using the neopixel strip with an analog(ue) input device.</p>
+      <p>If you are using a device with more than one input pin you will need to adapt the program to read each one and give a different response.</p>
+      <img src="./Images/NeopixelProgram.png" alt="">
+      <br>
+      <button class="revealButton" onclick="reveal('help8')">Block finding help</button>
+      <div id="help8" style="display: none;">
+        <ol>
+          <li>The on start and forever blocks are found in the Basic menu.</li>
+          <li>All blocks referring to 'strip' are found in the Neopixel menu (as long as you added the neopixel extension).</li>
+          <li>The set reading block is found in the variable menu (if not already available create a new variable called 'reading').</li>
+          <li>The analog read block is in the Pins menu found in the Advanced drop-down section.</li>
+          <li>The if/else block is found in the Logic menu along with the &gt; insert block.</li>
+        </ol>
+      </div>
+      <p>This program may need adjustments to match the values to the range detectable and controllable within the environment. For example, if the class is noisy, the sound sensor will need a higher value to activate the output or else we cannot test if it turns off.</p>
+      <p><strong>Digital Inputs</strong></p>
+      <p>Below is an example program for using the neopixel strip with an digital input device.</p>
+      <img src="./Images/NeopixelDigitalProgram.png" alt="">
+      <br>
+      <button class="revealButton" onclick="reveal('help9')">Block finding help</button>
+      <div id="help9" style="display: none;">
+        <ol>
+          <li>The on start and forever blocks are found in the Basic menu.</li>
+          <li>All blocks referring to 'strip' are found in the Neopixel menu (as long as you added the neopixel extension).</li>
+          <li>The set reading block is found in the variable menu (if not already available create a new variable called 'reading').</li>
+          <li>The digital read block is in the Pins menu found in the Advanced drop-down section.</li>
+          <li>The if/else if/else block is found in the Logic menu along with the = insert block.</li>
+        </ol>
+      </div>
+      <p>This program includes an error capture - this means if the input is not 0 or 1, the word 'ERROR' will scroll across the Micro:Bit screen. This means that either there is an error in your program and/or the input you're using is analog(ue) not digital.</p>
+      <h3>Testing</h3>
+      <p>Download the program to your Micro:Bit.</p>
+      <p>Unplug from the computer.</p>
+      <p>Connect a battery pack/power bank to the breakout board (not the Micro:Bit). We need to provide extra voltage to support the use of two components.</p>
+      <p>Check that the program behaves as expected. If not, check your code and/or make modifications to values and start the testing process again.</p>
+      <p><strong class="redFont">WARNING:</strong> The neopixel strips can be very bright and cause dazzling. If it is too bright to work with, there is a 'strip set brightness' block in the Neopixel more menu which you can use to reduce it (255 is the maximum value with 0 as off). </p>
+      <h3>Extensions</h3>
+      <p><strong>For Analog(ue) Inputs</strong></p>
+      <p>You can add else if statements to your program (just click on the plus symbol within the 'else' section of the if/else block) to have different lighting affects to represent different levels of readings.</p>
+      <p>If you're feeling particularly confident/brave you could have a look at <em>mapping</em> the value of the input onto the output. This means that the lighting on the neopixel would be indicative of the strength of the input. The higher the input value, the more lights show.</p>
+      <button class="revealButton" onclick="reveal('help10')">How do I map?</button>
+      <div id="help10" style="display: none;">
+        <p>We've put together an example of using mapping with the input of sound using a sensor with a range of 0 (silent) to 255 (very loud) onto a servo which can rotate between 0&deg; and 180&deg;. This recreates a dial effect where a needle connected to the servo would indicate the noise level.</p>
+        <div class="warningBack">
+          <p><a class="yellowFont">Important:</a> We have a range of 0&deg; to 180&deg; on the servo but the sound level has a range of 0 to 255. There are two ways to approach this:</p>
+          <div class="twoColumnGrid">
+              <div>
+                  <p><strong>Do the maths ourselves</strong></p>
+                  <ol>
+                      <li>
+                          Work out how far the meter needs to move for one unit of sound:
+                          <p>(180 &divide; 255) = 0.7058823529411&deg;</p>
+                          
+                      </li>
+                      <br>
+                      <li>
+                          Use the above value with a Maths block inside a 'set servo' block.
+                          <br>
+                          <br>
+                          <img width="70%" src="../../../../ImageLibrary/Programming/Makecode/MicroBit/ARC/Misc/Angle-Maths-Block.png" alt="The makecode block for this - 'set servo P1 angle to sound level x 0.7058823529411&deg;'.">
+                          
+                      </li>
+                  </ol>
+              </div>
+              <div>
+                  <p><strong>Use the 'map' block</strong></p>
+                  <ol>
+                      <li>
+                          The map block allows us to enter the range we're measuring (sound level) which is 0 to 255 and convert it to the servo's range of 0 to 180. The block then does all the calculations for us.
+                          <br>
+                          <br>
+                          <img width="90%" src="../../../../ImageLibrary/Programming/Makecode/MicroBit/Map-Sound-To-Servo-Demo.png" alt="The makecode block for this - 'set servo P1 angle to map sound level from low 0 high 255 to low 0 high 180&deg;'.">
+                      </li>
+                  </ol>
+              </div>
+          </div>
+        </div>
+        <p>For more background and information feel free to review the exercises in Session Five of our <a class="brandedLink" href="../../../../CompSci/BBCMicroBit/microBitSeries.html" target="_blank">Micro:Bit Programming Series.</a></p>
+      </div>
+      
+      <p><strong>For Digital Inputs</strong></p>
+      <p>If your input was a digital device, you have more limitations on options for an output, it's either on or off.</p>
+      <p>However, that does not mean you cannot have fun exploring ways to create a unique colour effect and/or a randomised output when activated.</p>
+      <p>One way to do this would be to program each LED of the strip individually and set the colour value of each independently. To do this you will need to use the 'range' blocks available in the Neopixel menu.</p>
+      <p>Check out the exercises for Session Four of our <a class="brandedLink" href="../../../../CompSci/BBCMicroBit/microBitSeries.html" target="_blank">online Micro:Bit series</a> for more information about programming different parts of a neopixel strip.</p>
+
+      <h3>Done?</h3>
+      <p>If you've finished your circuit and are happy that it works how you want, feel free to start again with a different numbered component.</p>
+      <p><button class="largeRevealButton" onclick="contentSelection('compMenu','shownText')">Return to Component Selection</button></p>
+    </div>
+    <div id="ultraSonicExt" style="display: none;">
+      <h2>Connecting an Ultrasonic Sensor</h2>
+      <p>Now that you've identified your output device and whether it's digital or analog(ue) we shall connect an input called an ultrasonic sensor to your circuit and program your output to react to it.</p>
+      <p>For this program you will need to add the sonar extension to Makecode.</p>
+      <h3>Wiring</h3>
+      <p>This new component has four connection points</p>
+      <ol>
+        <li>Connect the VCC pin to any of the red pins on the left of the breakout board.</li>
+        <li>Connect the GND pin to any of the black pins on the left of the breakout board.</li>
+        <li>Connect the trig pin to yellow pin number 7.</li>
+        <li>Connect the echo pin to yellow pin number 8.</li>
+      </ol>
+      <h3>Programming</h3>
+      <p>The input we're receiving from the ultrasonic can be set to centimetres (however, the accuracy is not very good). We can then design a program that either outputs when an object gets too close or have an output that indicates difference.</p>
+      <p><strong>For Analog(ue) Outputs</strong></p>
+      <p>Below is an example/starter program for use with an analog(ue) output device.</p>
+      <p>If you are using a device with more than one output pin you will need to adapt the program to write to each one.</p>
+      <img src="./Images/UltrasonicAnalogOutput.png" alt="">
+      <br>
+      <button class="revealButton" onclick="reveal('help11')">Block finding help</button>
+      <div id="help11" style="display: none;">
+        <ul>
+          <li>If you have removed or lost the forever block, you can find it in the Basic menu.</li>
+          <li>The set reading block is from the Variables menu where you will need to create a new variable called 'reading'.</li>
+          <li>The ping, echo, and unit block is found in the Sonar menu (made available after adding the Sonar extension).</li>
+          <li>The if block is from the Logic menu along with the &lt; insert.</li>
+          <li>The analog write blocks are from the Pins menu within the Advanced drop-down.</li>
+          <li>The pick random block can be found in the Maths Menu.</li>
+        </ul>
+      </div>
+      <p><strong>For Digital Outputs</strong></p>
+      <p>Below is an example/starter program for use with a digital output device.</p>
+      <img src="./Images/UltrasonicDigitalOutput.png" alt="">
+      <br>
+      <button class="revealButton" onclick="reveal('help12')">Block finding help</button>
+      <div id="help12" style="display: none;">
+        <ul>
+          <li>If you have removed or lost the forever block, you can find it in the Basic menu.</li>
+          <li>The set reading block is from the Variables menu where you will need to create a new variable called 'reading'.</li>
+          <li>The ping, echo, and unit block is found in the Sonar menu (made available after adding the Sonar extension).</li>
+          <li>The if block is from the Logic menu along with the &lt; insert.</li>
+          <li>The digital write blocks are from the Pins menu within the Advanced drop-down.</li>
+        </ul>
+      </div>
+      <h3>Testing</h3>
+      <ul>
+        <li>Download your program to the Micro:Bit.</li>
+        <br>
+        <li>Unplug from the computer.</li>
+        <br>
+        <li>Connect a battery pack/power bank to the breakout board (not the Micro:Bit).</li>
+      </ul>
+      <p><strong class="redFont">WARNING!</strong> If using the Super Bright LED, this increased power will make it even more blinding. Make sure you have it safely shielded so as not to cause eye damage to anyone in the room.</p>
+      <h3>Extensions</h3>
+      <p><strong>For Analog(ue) Outputs</strong></p>
+      <p>You can add else if statements to your program (just click on the plus symbol within the 'else' section of the if/else block) to have different outputs to represent different distances.</p>
+      <p>If you're feeling particularly confident/brave you could have a look at <em>mapping</em> the value of the input onto the output. This means that the output would be indicative of the closeness of an object.</p>
+      <button class="revealButton" onclick="reveal('help13')">How do I map?</button>
+      <div id="help13" style="display: none;">
+        <p>We've put together an example of using mapping with the input of sound using a sensor with a range of 0 (silent) to 255 (very loud) onto a servo which can rotate between 0&deg; and 180&deg;. This recreates a dial effect where a needle connected to the servo would indicate the noise level.</p>
+        <div class="warningBack">
+          <p><a class="yellowFont">Important:</a> We have a range of 0&deg; to 180&deg; on the servo but the sound level has a range of 0 to 255. There are two ways to approach this:</p>
+          <div class="twoColumnGrid">
+              <div>
+                  <p><strong>Do the maths ourselves</strong></p>
+                  <ol>
+                      <li>
+                          Work out how far the meter needs to move for one unit of sound:
+                          <p>(180 &divide; 255) = 0.7058823529411&deg;</p>
+                          
+                      </li>
+                      <br>
+                      <li>
+                          Use the above value with a Maths block inside a 'set servo' block.
+                          <br>
+                          <br>
+                          <img width="70%" src="../../../../ImageLibrary/Programming/Makecode/MicroBit/ARC/Misc/Angle-Maths-Block.png" alt="The makecode block for this - 'set servo P1 angle to sound level x 0.7058823529411&deg;'.">
+                          
+                      </li>
+                  </ol>
+              </div>
+              <div>
+                  <p><strong>Use the 'map' block</strong></p>
+                  <ol>
+                      <li>
+                          The map block allows us to enter the range we're measuring (sound level) which is 0 to 255 and convert it to the servo's range of 0 to 180. The block then does all the calculations for us.
+                          <br>
+                          <br>
+                          <img width="90%" src="../../../../ImageLibrary/Programming/Makecode/MicroBit/Map-Sound-To-Servo-Demo.png" alt="The makecode block for this - 'set servo P1 angle to map sound level from low 0 high 255 to low 0 high 180&deg;'.">
+                      </li>
+                  </ol>
+              </div>
+          </div>
+        </div>
+        <p>For more background and information feel free to review the exercises in Session Five of our <a class="brandedLink" href="../../../../CompSci/BBCMicroBit/microBitSeries.html" target="_blank">Micro:Bit Programming Series.</a></p>
+      </div>
+      <p><strong>For Digital Outputs</strong></p>
+      <p>There are less options for varying the result of your circuit when using a digital output.</p>
+      <p>One suggestion would be to test the accuracy of the ultrasonic sensor by changing the value that triggers your output and comparing it to the actual measurement that triggers it in testing.</p>
+      <h3>Done?</h3>
+      <p>If you've finished your circuit and are happy that it works how you want, feel free to start again with a different numbered component.</p>
+      <p><button class="largeRevealButton" onclick="contentSelection('compMenu','shownText')">Return to Component Selection</button></p>
+    </div>
+    
+  </div>
+  
+  <div id="homePageButton"></div>
+</body>
+</html>
+

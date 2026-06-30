@@ -1,0 +1,230 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Maths Challenge 3</title>
+  <link rel="stylesheet" href="./pack3Style.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>
+  <script src="./pack3Java.js"></script>
+</heading>
+<body>
+  <div>
+    <img class="aberLogo" src="../../../Images/AberLogo.png" width="35%">
+  </div>
+  <div class="lang">
+    <p><a class="langTab" href="./pack3Cy.html">Cymraeg</a></p>
+  </div>
+  <div class="header">
+    <h1>Maths Challenge 3</h1>
+  </div>
+  <br>
+  <div class="card">
+    <div class="card-header">
+      <a class="card-link" data-toggle="collapse" href="#collapseOne">
+        <h2>1: Exploring Planet X <a class="descript">Speed</a><h2>
+        </a>
+      </div>
+      <div id="collapseOne" class="collapse">
+        <div class="card-body">
+          <p>A team of scientists wish to land a rover on Planet X, to explore and document its surface.
+            <br>
+            It takes the planet 88 Earth days to orbit the sun, and 176 Earth days to complete a rotation of its axis.
+            <br>
+            The rover they wish to use is solar powered. They will need to power-down during night on the planet.
+            <br>
+            This will mean the rover is only operational for 88 Earth days in a row, before powering down for 88 Earth days.
+            <br>
+            A researcher has suggested that with the planet being so small (3,030 miles diameter), and the day so long, it might be possible to keep the rover active permanently by having it travel around the equator at a constant speed.
+            <br>
+            This would mean the rover remains in daylight for its solar charging throughout the mission and would never need powering-down.
+            <br>
+            How fast would the rover need to travel?
+          </p>
+          <p> <button onclick="showHint1()">Hints:</button> </p>
+          <p id="hint1">
+            Speed = distance &divide; time
+            <br>
+            <br>
+            The distance is the circumference of the planet
+            <br>
+            <br>
+            Circumference = &pi; x diameter
+            <br>
+            <br>
+            Time = 176 Earth days
+          </p>
+          <p> <button onclick="showAnswer1()">Answer:</button> </p>
+          <p id="answer1">
+            speed = distance (miles) &divide; time (hours)
+            <br>
+            <br>
+            speed = (&pi; x 3030) &divide; (176 x 24)
+            <br>
+            <br>
+            using &pi; = 3.14
+            <br>
+            <br>
+            speed = 9514.2 &divide; 4224
+            <br>
+            <br>
+            <strong>speed = 2.25 mph (to 2 d.p)</strong>
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <a class="collapsed card-link" data-toggle="collapse" href="#collapseTwo">
+          <h2>2: Loose Change <a class="descript">Simultaneous Equations</a></h2>
+        </a>
+      </div>
+      <div id="collapseTwo" class="collapse">
+        <div class="card-body">
+          <p>
+            Ffion has &pound;4.40 in 2p and 5p coins.
+            <br>
+            She has 100 coins altogether.
+            <br>
+            How many of each type of coin does she have?
+          </p>
+          <p> <button onclick="showHint2()">Hints:</button> </p>
+          <p id="hint2">Using <strong><em>x</em></strong> = number of 2p coins and <strong><em>y</em></strong> = number of 5p coins
+            <br>We can write these two equations:
+            <br><strong><em>x</em></strong> + <strong><em>y</em></strong> = 100
+            <br>2<strong><em>x</em></strong> + 5<strong><em>y</em></strong> = 440
+            <p> <button onclick="showAnswer2()">Answer</button> </p>
+            <div id="answer2">
+              <p>&#9461; <strong><em>x</em></strong> + <strong><em>y</em></strong> = 100
+                <br>&#9462; 2<strong><em>x</em></strong> + 5<strong><em>y</em></strong> = 440</p>
+                <p>5 x &#9461; 5<strong><em>x</em></strong> + 5<strong><em>y</em></strong> = 500
+                  <br>Subtract &#9462;
+                  <br> 5<strong><em>x</em></strong> + 5<strong><em>y</em></strong> = 500
+                  <br><u>-2<strong><em>x</em></strong> + 5<strong><em>y</em></strong> = 440</u>
+                  <br>3<strong><em>x</em></strong> + 0 = 60
+                  <br>
+                  <br>So <strong><em>x</em></strong> = 20
+                </p>
+                <p>sub <strong><em>x</em></strong> = 20 into &#9461;
+                  <br>20 + <strong><em>y</em></strong> = 100
+                  <br>So <strong><em>y</em></strong> = 80
+                </p>
+                <p><strong>Ffion has 20 2p coins and 80 5p coins</strong></p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header">
+            <a class="collapsed card-link" data-toggle="collapse" href="#collapseThree">
+              <h2>3: Kendoku<a class="descript">Logic and Basic Operations</a></h2>
+            </a>
+          </div>
+          <div id="collapseThree" class="collapse">
+            <div class="card-body">
+              <p>To complete this puzzle you need to fill all the empty squares with the numbers 1-4.
+                <br>
+                Like a sudoku, no number can appear more than once in the same row or column.
+                <br>
+                The main difference is that there are smaller blocks present which are labelled with the result of the numbers inside using the operation given.
+                <br>
+                For example: A block of 4 numbers is labelled as 10+, this means all four numbers in it must add up to 10; A block of two numbers labelled as 8x means the numbers must equal 8 when multiplied together.
+              </p>
+              <img src="./Images/kendoku.jpg" alt="A 4x4 kendoku puzzle grid. Starting from the top left; the first two grid squares across the top row are labelled as 8x. The next square is joined to the one directly below and the one to the left of that with the label of 6x. The last square on the top row is connected to the one directly below it and is labelled as 7+. The centre two squares on the first column are joined with the label of 2 divide. Across the bottom row; The bottom two left squares join with the second square in (from the left) on the second row up with the label of 12x. The last two squares of the third column are joined and labelled as 1-. The final two squares in the fourth column are joined with the label of 2 divide.">
+              <br>
+              <a class="accessLink" href="../Accessibility/PP3_3Puzzle.xlsx">Excel version of the Kendoku puzzle grid for screen readers</a>
+              <p> <button onclick="showHint3()">Hints:</button> </p>
+              <p id="hint3">Start by look in the top left corner of the puzzle.
+                <br>The two numbers in the block labelled 8x must be 2 and 4.
+                <br>This means that the 2&divide; block beneath must be 2 and 1 because it cannot be 4 and 2 without repeating a number in a column.</p>
+                <p> <button onclick="showAnswer3()">Answer:</button> </p>
+                <br>
+                <div id="answer3">
+                  <img src="./Images/kendokuAnswer.jpg" alt="Reading left to right, starting at the top left corner: 4,2,1,3 then 1,3,2,4 then 2,4,3,1 and last row; 3,1,4,2">
+                  <br>
+                  <a class="accessLink" href="../Accessibility/PP3_3Answer.xlsx">Excel version of the completed Kendoku grid for screen readers</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-header">
+              <a class="card-link" data-toggle="collapse" href="#collapseFour">
+                <h2>4: Paddling Pools<a class="descript">Volume</a> </h2>
+              </a>
+            </div>
+            <div id="collapseFour" class="collapse">
+              <div class="card-body">
+                <p>
+                  For Tomos's birthday the family unpack their two paddling pools.
+                  <br>
+                  Tomos's paddling pool is cylindrical. It is 60cm deep and has a diameter of 1.8m.
+                  <br>
+                  Steve's paddling pool is a cuboid 2m wide, 1.3m long and 80cm deep.
+                  <br>
+                  If Tomos fills his paddling pool completely, yet Steve only three-quarter fills his, which has the most water and by how much?
+                  <br>
+                </p>
+                <p> <button onclick="showHint4()">Hints:</button> </p>
+                <p id="hint4">The volume of a cylinder is calculated using the equation:
+                  <br>volume = (&pi; x radius<sup>2</sup>) x height
+                  <br>
+                  <br>The volume of a cuboid is calculated using the equation:
+                  <br>volume = width x length x height</p>
+                  <p><button onclick="showAnswer4()">Answer:</button></p>
+                  <div id="answer4">
+                    <p>volume of a cylinder = (&pi; x radius<sup>2</sup>) x height
+                      <br>
+                      radius = diameter &divide; 2
+                      <br>
+                      volume of Tomos's paddling pool = (&pi; x (0.9m)<sup>2</sup>) x 0.6m
+                      <br>
+                      volume of Tomos's paddling pool = (&pi; x 0.81) x 0.6
+                      <br>
+                      if we take &pi; = 3.14
+                      <br>
+                      volume of Tomos's paddling pool = 1.53m<sup>3</sup> (to 2 d.p)</p>
+                      <p>volume of a cuboid = width x length x height
+                        <br>
+                        height = 3&frasl;4 of 80cm = 60cm or 0.6m
+                        <br>
+                        volume of Steve's paddling pool = 2m x 1.3m x 0.6m = 1.56m<sup>3</sup></p>
+                        <p><strong>Steve's paddling pool has approximately 0.3m<sup>3</sup> more water in it than Tomos's</strong></p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseFive">
+                      <h2>5: Creating a Single Sided 3D Shape<a class="descript">Fun for all Ages</a></h2>
+                    </a>
+                  </div>
+                  <div id="collapseFive" class="collapse">
+                    <div class="card-body">
+                      <p>For this exercise you will require a strip of paper (2cm x 20cm works well), and some sellotape or a glue stick.</p>
+                      <h4><em>Challenge: To try and create a shape with the strip of paper that only has <strong>one</strong> side.</em></h4>
+                      <p> <button onclick="showHint5()">Hints:</button> </p>
+                      <div id="hint5">
+                        <p>You do not need to cut or tear the paper at all.
+                          <br>You will only need to stick the ends together.
+                          <br>There is a twist to this challenge.</p>
+                        </div>
+                        <p> <button onclick="showAnswer5()">Answer:</button> </p>
+                        <div id="answer5">
+                          <p>Before sticking the ends together in a loop, put a single twist into the paper.</p>
+                          <p>This is called a M&ouml;bius Strip.</p>
+                          <p>To test, try to run your finger or pencil along the outside edge and you should find yourself also travelling the inside edge without lifting your finger/pencil</p>
+                          <img src="./Images/mobiusStrip.jpg" alt="a m&ouml;bius strip" width="40%">
+                          <p class="imgRef">By David Benbennick - Own work, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=50359</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div>
+                    <br>
+                    <p><center><button onclick="goBack()">Home</button></center></p>
+                  </div>
+                </body>
+                </html>

@@ -1,0 +1,148 @@
+body {
+  background-color: white;
+}
+button {
+  background-color: LightGray;
+  width: fit-content;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  border-radius: .5rem;
+  font-weight: bold;
+  }
+button:hover {
+  color: blue;
+}
+h1 {
+  text-align: center;
+  background: linear-gradient(90deg, Gold 2%, Dimgray 2%);
+  color: white;
+  padding-left: 5%;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+h3, h2 {
+  text-align: left;
+  background: linear-gradient(90deg, Gold 2%, Dimgray 2%);
+  color: white;
+  padding-left: 5%;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.adaLovelace {
+  grid-area: ada;
+}
+.adaLovelaceBio {
+  grid-area: adaBio;
+  text-align: center;
+}
+.adaLovelacePic {
+  grid-area: adaPic;
+  text-align: right;
+  font-size: smaller;
+  color: Olive;
+  font-style: italic;
+}
+.bioGrid {
+  display: grid;
+  grid-template-areas:
+  'ada ada ada'
+  'adaBio adaBio adaPic'
+  'rosa rosa rosa'
+  'rosaPic rosaBio rosaBio'
+  'kath kath kath'
+  'kathBio kathBio kathPic'
+  'marie marie marie'
+  'mariePic marieBio marieBio'
+  'mayim mayim mayim'
+  'mayimBio mayimBio mayimPic';
+  grid-gap: 10px;
+  padding: 10px;
+  background-color: White;
+}
+.heading {
+  text-align: center;
+}
+.katherineJohnson {
+  grid-area: kath;
+}
+.katherineJohnsonBio {
+  grid-area: kathBio;
+  text-align: center;
+}
+.katherineJohnsonPic {
+  grid-area: kathPic;
+  text-align: right;
+  font-size: smaller;
+  color: Olive;
+  font-style: italic;
+}
+.lang {
+  width: 98%;
+  font-weight: bold;
+  text-align: right;
+}
+.langTab:link {
+  color: black;
+  text-decoration: none;
+}
+.langTab:visited {
+  color: black;
+}
+.marieCurie {
+  grid-area: marie;
+}
+.marieCurieBio {
+  grid-area: marieBio;
+  text-align: center;
+}
+.marieCuriePic {
+  grid-area: mariePic;
+  text-align: left;
+  font-size: smaller;
+  color: Olive;
+  font-style: italic;
+}
+.mayimBialik {
+  grid-area: mayim;
+}
+.mayimBialikBio {
+  grid-area: mayimBio;
+  text-align: center;
+}
+.mayimBialikPic {
+  grid-area: mayimPic;
+  text-align: right;
+  font-size: smaller;
+  color: Olive;
+  font-style: italic;
+}
+.pic {
+  height: 20rem;
+}
+.query {
+  font-style: italic;
+  color: DarkRed;
+}
+.quote {
+  font-style: italic;
+}
+.ref {
+  font-size: smaller;
+  color: Olive;
+  font-style: italic;
+}
+.rosalindFranklin {
+  grid-area: rosa;
+}
+.rosalindFranklinBio {
+  grid-area: rosaBio;
+  text-align: center;
+}
+.rosalindFranklinPic {
+  grid-area: rosaPic;
+  text-align: left;
+  font-size: smaller;
+  color: Olive;
+  font-style: italic;
+}

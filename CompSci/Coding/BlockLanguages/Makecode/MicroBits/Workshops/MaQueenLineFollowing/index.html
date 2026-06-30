@@ -1,0 +1,185 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Line Following</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
+
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../Introduction/blocks.css">
+  <script src="../../../../../../../Templates/Scripts/guidePages.js"></script>
+  <script src="../Introduction/blocks.js"></script>
+  
+</heading>
+<body onload="activateJS('compSci', 'done', '4')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div id="mainBody"></div>
+
+  <div id="cymraeg" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" onclick="guideLang('0')">English</a></p>
+    </div>
+    <!--Welsh content here-->
+  </div>
+  <div id="english" style="display: none;">
+    <div class="lang">
+      <!--<p><a class="langTab" onclick="guideLang('1')">Cymraeg</a></p>-->
+    </div>
+    <h1>Micro:Bit Maqueen: Line Following</h1>
+    <div id="selectedContent"></div>
+    <div id="section0" style="display: none;">
+      <p>This activity is designed as part of a workshop offered by our outreach team. We recommend you finish the <a class="brandedLink" href="../MaQueenRemotes/index.html">Remote Control Challenge</a> first.</p>
+      <h2>Getting Started</h2>
+      <p>For this challenge you will be working in pairs with a BBC Micro:Bit. As there are a limited number of the Maqueen robots, please try to be considerate during testing.</p>
+      <p>Open a New Project on <a href="https://makecode.microbit.org" target="_blank">Makecode</a> called 'line following'.</p>
+      <p><strong>You will then need to go to 'Extensions' in the block menu, then search for 'maqueen' and click on the "DFRobot_MaqueenPlus_v20" option.</strong></p>
+      <p>Now, you have all the blocks necessary for this activity.</p>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section1" style="display: none;">
+      <h2>The Challenge</h2>
+      <center><p><strong>Can you program a Maqueen robot to successfully follow a line?</strong></p></center>
+      <p>This activity will take you through each step of making your own program.</p>
+      <h2>How can the Maqueen 'see' the line?</h2>
+      <p>The robot you'll be using has 5 line-following sensors underneath - as shown in the below image.</p>
+      <img width="50%" src="./Images/LineFollowSensors.png" alt="An image of the robot from underneath with the 5 line-follow sensors highlighted. One on either side (R2 and L2) and three next to each other at the front labelled R1, M, and L1 (reading left to right).">
+      <p>We'll only be using the sensors labelled 'R1', 'M', and 'L1' for this challenge as we want the robot to try and stay central on the line.</p>
+      <p>These sensors are digital - this means they have two options: 0 (does not see black) and 1 (sees black).</p>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section2" style="display: none;">
+      <h2>Programming blocks</h2>
+      <p>For this activity you will need:</p>
+      <ul>
+        <li>An if, else if (several), and else statement inside the forever block.</li>
+        <li>You may wish to use the 'and' logic block that allows an if / else if statement two rules. This is the approach used in our examples.</li>
+        <li>Another option is to have if statements inside the main if statement.</li>
+        <li>The line sensor and motor blocks (with speed control) for the Maqueen.</li>
+        <li>A catch-all safety that stops the robot written inside the else statement.</li>
+      </ul>
+      <button id="button1" style="display: block;" class="largeRevealButton" onclick="reveal('button1'); reveal('helpMe'); ifStatement('para1', 'notch1', 'white', 'noExt', 'code1'); logicPara('and','para1'); logicPara('=', 'para1a'); maqueenPlusValue('line', 'L1', 'para1aa'); editValue('0', 'para1ab'); logicPara('=', 'para1b'); maqueenPlusValue('line', 'M', 'para1ba'); editValue('1', 'para1bb'); maqueenPlusMotorSpeed('left', 'rotate forward', '#', 'notch1'); maqueenPlusMotorSpeed('right', 'backward', '#', 'notch1');">Show example</button>
+      <div id="helpMe" style="display: none;">
+        <p>Here is an example of a possible starting point for your if statement.</p>
+        <div id="code1"></div>
+        <p>This looks quite complicated, so let's break it down:</p>
+        <ol>
+          <li>This if statement is asking for 2 things to be true at the same time - that the L1 sensor does not see the line whilst the M sensor does.</li>
+          <li>This means the robot is starting to move left off the line.</li>
+          <li>The blocks inside this statement are telling the robot motors to start turning right to correct.</li>
+          <li>You will need to decide on the speed for your motors (between 0 and 255).</li>
+        </ol>
+        <p><strong>Remember:</strong> Higher speeds = lower accuracy.</p>
+        <p>You will then need to add an else if statement for when the robot starts leaving the line towards the right. This will then correct by moving left.</p>
+        <p>More else if statements may be needed for any other sensor reading possibilities - depending on the width of the line.</p>
+        <p>The else statement created will need to use motor stop blocks for both the left and right motors.</p>
+        <button id="button2" style="display: block;" class="largeRevealButton" 
+        onclick="reveal('button2'); reveal('solution'); 
+        ifStatement('para2', 'notch2', 'white', 'if1', 'code2'); logicPara('and','para2'); 
+        logicPara('=', 'para2a'); 
+        maqueenPlusValue('line', 'L1', 'para2aa'); 
+        editValue('0', 'para2ab'); 
+        logicPara('=', 'para2b'); 
+        maqueenPlusValue('line', 'M', 'para2ba'); 
+        editValue('1', 'para2bb'); 
+        maqueenPlusMotorSpeed('left', 'rotate forward', '#', 'notch2'); 
+        maqueenPlusMotorSpeed('right', 'backward', '#', 'notch2');
+        elseif('para3', 'notch3', 'white', 'if1');
+        logicPara('and','para3'); 
+        logicPara('=', 'para3a'); 
+        maqueenPlusValue('line', 'R1', 'para3aa'); 
+        editValue('0', 'para3ab'); 
+        logicPara('=', 'para3b'); 
+        maqueenPlusValue('line', 'M', 'para3ba'); 
+        editValue('1', 'para3bb');
+        commentBox('Need to steer left to correct', 'notch3');
+        elseif('para4', 'notch4', 'white', 'if1');
+        logicPara('=', 'para4');
+        maqueenPlusValue('line', 'L1', 'para4a');
+        editValue('0', 'para4b');
+        commentBox('Need to reverse to the right', 'notch4');
+        elseif('para5', 'notch5', 'white', 'if1');
+        logicPara('=', 'para5');
+        maqueenPlusValue('line', 'R1', 'para5a');
+        editValue('0', 'para5b');
+        commentBox('Need to reverse to the left', 'notch5');
+        elseif('para6', 'notch6', 'white', 'if1');
+        logicPara('=', 'para6');
+        maqueenPlusValue('line', 'M', 'para6a');
+        editValue('0', 'para6b');
+        commentBox('Need to reverse straight back', 'notch6');
+        elseif('para7', 'notch7', 'white', 'if1');
+        logicPara('=', 'para7');
+        maqueenPlusValue('line', 'M', 'para7a');
+        editValue('1', 'para7b');
+        commentBox('Drive straight forward', 'notch7');
+        elseStatement('notch8', 'white', 'if1');
+        maqueenPlusMotorStop('left', 'notch8');
+        maqueenPlusMotorStop('right', 'notch8');">
+        Show full example</button>
+        <div id="solution" style="display: none;">
+          <p>We've added red boxes inside each empty statement with the directions you need to program the motors for.</p>
+          <div id="code2"></div>
+        </div>        
+      </div>
+      <p><strong>Remember:</strong> The program works down the blocks in order. With a multiple else-if statement, it will stop the first time the conditions are met.</p>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section3" style="display: none;">
+      <h2>Testing</h2>
+      <p><strong>SAFETY:</strong> Please keep long hair tied back to reduce the risk of it getting trapped in any wheels.</p>
+      <p>There are several different black lines provided to test your program on.</p>
+      <p>The best program is the one that works on all of them, without having to change the program.</p>
+      <p>Please start with the level one line and do not move up a level until your robot has completed it.</p>
+      <p>To test your program, you will need to plug your Micro:Bit into the computer and download the program onto it.</p>
+      <p>Place the Maqueen robot on your chosen track, insert the Micro:Bit, turn it on and watch. Be ready to carefully pick it up if it risks going too far / crashing - if the wheels are still turning, switch off the robot.</p> 
+      <p><strong>SAFETY:</strong> Do not touch or stop the wheels from turning as this may cause injury and will damage the motors.</p>
+      <p class="lineBreak"></p> 
+    </div>
+    <div id="section4" style="display: none;">
+      <h2>Extensions</h2>
+      <center><p style="font-size: xx-large;"><strong>Congratulations on completing the challenge!</strong></p></center>
+      <p>There are still a couple of things we could add to this program:</p>
+      <ol>
+        <li>Use button A and button B on the Micro:Bit to decide whether to use a fast program or a slow one. The lower level lines can be completed at higher speeds than the harder ones.</li>
+        <br>
+        <li>See if you can figure out how to use the ultrasonic sensor on front of the robot to make it pause its program when it detects something in front of it.</li>
+        <br>
+        <button id="button3" style="display: block;" class="largeRevealButton" onclick="reveal('button3'); reveal('ultraHint'); setVariable('distance', 'value1', 'code1'); maqueenPlusUSValue('value1'); ifStatement('para1', 'notch1', 'empty', 'noExt', 'code2'); logicPara('<=', 'para1'); variable('distance', 'para1a'); editValue('#', 'para1b')">Show hint</button>
+        <div id="ultraHint" style="display: none;">
+          <p>The only ultrasonic block available in the Maqueen Plus menu is a value block (rounded ends).</p>
+          <p>This means you will need to <em>create a new variable</em> (called 'distance') to store the reading in and then use it at the start of your line following if statement.</p>
+          <p>Here is an example of setting variable:</p>
+          <div id="code1"></div>
+          <p>This needs to be at the very start of your forever loop to keep it updated.</p>
+          <p>You can then use it in an if statement:</p>
+          <div id="code2"></div>
+          <p>The # will need to be replaced by how far away an object is in cm to start being detected.</p>
+        </div>
+        <br>
+        <li><p>You could also help other people in the class if they want you to.</p></li>
+        <li>We also have other Micro:Bit challenges available in our <a class="brandedLink" href="../../../../../../BBCMicroBit/microBitSeries.html" target="_blank">Online Micro:Bit Workshop Series</a>. These include virtual pets (Session 2), traffic lights (Session 4), sound meters (Session 5), railway crossings (Session 6) and a Magic 8 Ball (Extra).</li>
+      </ol>
+      <strong><p>We hope you've enjoyed this workshop!</p></strong>
+      <p class="lineBreak"></p>
+    </div>
+  </div>
+  
+  <div id="homePageButton"></div>
+</body>
+</html>
+

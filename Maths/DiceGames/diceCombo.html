@@ -1,0 +1,285 @@
+<!doctype html>
+<html>
+<head>
+  <title>Gaming with different dice</title>
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
+
+  <link rel="stylesheet" href="../../Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../Templates/Styles/tables.css">
+  <link rel="stylesheet" href="../../Templates/Styles/grids.css">
+
+  <script src="../../Templates/Scripts/generic.js"></script>
+</head>
+<body onload="activateJS('maths', 'done')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div class="lang">
+    <p><a class="langTab" href="./diceComboCy.html">Cymraeg</a></p>
+  </div>
+  <div>
+    <h1 class="tallyFont">Investigating Different Dice Combinations</h1>
+    <p class="tallyFont">In this investiagtion we shall be looking at how changing dice alters probabilities.</p>
+    <p class="tallyFont">To start with you will need to have a look at the <a href="./dragonRacing.html">dragon racing game</a> from the KS2 activity. Feel free to make your own version as some people work better with a real-world application to try it on</p>
+    <h2 class="tallyFont">12-sided die</h2>
+    <p class="tallyFont">If we were to play the dragon racing game or any game of chance involving the use of a single 12-sided dice, there is the equal chance or probability of rolling any number. This means that we would not be able to mathematically predict the winning value. If you want to give this a try, here is the template for a <a href="../../ImageLibrary/Maths/FunMaths/DiceTemplates/12SidedDice.png">12-sided die</a> to make, if you don't have access to one.</p>
+    <p class="tallyFont">The probability of any number being rolled can be written as 1 in 12 or <sup>1</sup>&frasl;<sub>12</sub>. We can also calculate the percentage chance using 1 &divide; 12 &times; 100 (remember you always do division before multiplication). So you have a 8.33% chance of rolling a 1, 8.33% chance of rolling a 2, etc.</p>
+    <h2 class="tallyFont">Using two 6-sided dice</h2>
+    <p class="tallyFont">Using probability we can predict which numbers are most likely to win in a race. By replacing a single 12-sided die with two 6-sided dice we have changed the possibilities. Firstly we have made it impossible to roll a 1 so we know not to back that dragon. What other effects has this change made?</p>
+    <p class="tallyFont">If you haven't already I would advise you 'play' the dragon racing game a few times, using the <a href="./Pdfs/blankResultsTable.pdf">blank results table</a> provided, boardgame, or by mentally recording your dice rolls. Here is a <a href="./Images/diceTemplate.png">6-sided dice template</a> if you cannot find any</p>
+    <p class="tallyFont">When we used a single 12-sided die there were only 12 possible outcomes. Each time you rolled the die, you were going to get a value between 1 and 12 everytime. With two 6-sided dice the total is now limited to any number between 2 and 12, however, the number of combinations of dice values has increased. How can we calculate how many different dice combinations there are? We could write them down and then add up how many there are;</p>
+    <center>
+      1 + 2 = 3
+      <br>
+      5 + 4 = 9
+      <br>
+      2 + 1 = 3
+      <br>
+      6 + 3 = 9
+      <br>
+      etc...
+    </center>
+    <br>
+    <p class="tallyFont">This could take a while, and if you miss a combination, your total will be wrong and any probability calculations you do later will be incorrect. Another method would be to produce a matrix:</p>
+    <center><img src="./Matrices/2d6MatrixAnswers.png" alt="A completed matrix for two six-sided dice" width="30%">
+      <br>
+      <a class="accessLink" href="./Accessibility/completed2d6Matrix.xlsx">Excel version of a two six-sided dice matrix for screen-readers</a></center>
+    <br>
+    <p class="tallyFont">Now we can see all possible dice rolls and easily determine there are 36 different combinations. We can also see that more combinations add up to 7 than any other number. This means we mathematically know that the number 7 dragon will win more often. Now, if we ignore the race and just focus on the dice rolls, what is the probability, in the form of fractions <strong>and</strong> percentages, of rolling each number?</p>
+    <p class="tallyFont">Let me give an example to set you on the way: The probability of rolling a total of 5 is 4 in 36. This is the number of combinations that equal 5 in the matrix out of the total number of possible combinations. As a fraction we could write <sup>4</sup>&frasl;<sub>36</sub>. However, we should always write a fraction in it's simplest form, in this case <sup>4</sup>&frasl;<sub>36</sub> = <sup>1</sup>&frasl;<sub>9</sub>. Here is the link to an external website that explains about <a href="https://www.mathsisfun.com/simplifying-fractions.html">simplifying fractions</a> if you need a reminder or have not yet covered this in class. As a percentage this would then be 1 &divide; 9 &times; 100 = 11.11%. This means we are more likely to roll a total of 5 on two 6-sided dice than we are on a 12-sided die.</p>
+    <h2 class="tallyFont">Using unusual dice</h2>
+    <p class="tallyFont">We have now seen the effect of changing from one 12-sided die to two 6-sided dice on probability. What if we could use a combination of two different dice that add up to 12? Would this alter the chances of certain totals being rolled? Let's find out.</p>
+    <p contenteditable="tallyFont">Let us imagine we have a 5-sided and a 7-sided dice. The maximum total is still 12, but how many combinations are there? You will need to draw a new matrix to work out how many combinations and there totals are.</p>
+    <p class="tallyFont">Once you've completed the matrix, calculate the probabilities for each number between 2 and 12 being rolled in both fraction and percentage form.</p>
+    <p class="tallyFont">Now do the same; a matrix and probability calculations, for using a 4-sided with an 8-sided dice.</p>
+    <h2 class="tallyFont">Using three 4-sided dice</h2>
+    <p class="tallyFont">There is one instantly noticeable issue with using three dice; we now can no longer roll a 1 or a 2. A mathematical issue is that we cannot use a single matrix to demonstrate the different combinations. We can however determine how many combinations there are. Looking back at your previous matrices you can see that when we had two 6-sided dice there were 36 combinations; a 5-sided and a 7-sided dice has 35 combinations; and the 4-sided and 8-sided dice has 32. Can you see the pattern?</p>
+    <p class="tallyFont">If we multiply the total number of sides of each dice together we get the total number of possible combinations. So to calculate the number for three 4-sided dice we need to do 4 &times; 4 &times; 4 = 64 combinations!</p>
+    <p class="tallyFont">We could display all this different combinations across four matrices with the first having an extra 1 added to each total to represent a roll of one on the third dice, the second has +2, the third +3 and the fourth +4 as shown below:</p>
+    <div class="twoColumnGrid">
+      <div>
+        <center>
+          <table class="matrix">
+            <tr>
+              <th style="border: solid black; padding: 1rem;">Add 1</th>
+              <th></th>
+              <th colspan="4">Dice 1<br><br></th>
+            </tr>
+            <tr>
+              <th></th>
+              <th class="matrixWidth"></th>
+              <th class="matrixWidth">1</th>
+              <th class="matrixWidth">2</th>
+              <th class="matrixWidth">3</th>
+              <th class="matrixWidth">4</th>
+            </tr>
+            <tr>
+              <th rowspan="4" style="transform: rotate(-90deg);">Dice 2</th>
+              <th class="matrixHeight">1</th>
+              <td><a class="redFont">3</a></td>
+              <td><a class="redFont">4</a></td>
+              <td><a class="redFont">5</a></td>
+              <td><a class="redFont">6</a></td>
+            </tr>
+            <tr>
+              <th class="matrixHeight">2</th>
+              <td><a class="redFont">4</a></td>
+              <td><a class="redFont">5</a></td>
+              <td><a class="redFont">6</a></td>
+              <td><a class="redFont">7</a></td>
+            </tr>
+            <tr>
+              <th class="matrixHeight">3</th>
+              <td><a class="redFont">5</a></td>
+              <td><a class="redFont">6</a></td>
+              <td><a class="redFont">7</a></td>
+              <td><a class="redFont">8</a></td>
+            </tr>
+            <tr>
+              <th class="matrixHeight">4</th>
+              <td><a class="redFont">6</a></td>
+              <td><a class="redFont">7</a></td>
+              <td><a class="redFont">8</a></td>
+              <td><a class="redFont">9</a></td>
+            </tr>
+          </table>
+        </center>
+      </div>
+      <div>
+        <center>
+          <table class="matrix">
+            <tr>
+              <th style="border: solid black; padding: 1rem;">Add 2</th>
+              <th></th>
+              <th colspan="4">Dice 1<br><br></th>
+            </tr>
+            <tr>
+              <th></th>
+              <th class="matrixWidth"></th>
+              <th class="matrixWidth">1</th>
+              <th class="matrixWidth">2</th>
+              <th class="matrixWidth">3</th>
+              <th class="matrixWidth">4</th>
+            </tr>
+            <tr>
+              <th rowspan="4" style="transform: rotate(-90deg);">Dice 2</th>
+              <th class="matrixHeight">1</th>
+              <td><a class="redFont">4</a></td>
+              <td><a class="redFont">5</a></td>
+              <td><a class="redFont">6</a></td>
+              <td><a class="redFont">7</a></td>
+            </tr>
+            <tr>
+              <th class="matrixHeight">2</th>
+              <td><a class="redFont">5</a></td>
+              <td><a class="redFont">6</a></td>
+              <td><a class="redFont">7</a></td>
+              <td><a class="redFont">8</a></td>
+            </tr>
+            <tr>
+              <th class="matrixHeight">3</th>
+              <td><a class="redFont">6</a></td>
+              <td><a class="redFont">7</a></td>
+              <td><a class="redFont">8</a></td>
+              <td><a class="redFont">9</a></td>
+            </tr>
+            <tr>
+              <th class="matrixHeight">4</th>
+              <td><a class="redFont">7</a></td>
+              <td><a class="redFont">8</a></td>
+              <td><a class="redFont">9</a></td>
+              <td><a class="redFont">10</a></td>
+            </tr>
+          </table>
+        </center>
+      </div>      
+    </div>
+    <br>
+    <br>
+    <div class="twoColumnGrid">
+      <div>
+        <center>
+          <table class="matrix">
+            <tr>
+              <th style="border: solid black; padding: 1rem;">Add 3</th>
+              <th></th>
+              <th colspan="4">Dice 1<br><br></th>
+            </tr>
+            <tr>
+              <th></th>
+              <th class="matrixWidth"></th>
+              <th class="matrixWidth">1</th>
+              <th class="matrixWidth">2</th>
+              <th class="matrixWidth">3</th>
+              <th class="matrixWidth">4</th>
+            </tr>
+            <tr>
+              <th rowspan="4" style="transform: rotate(-90deg);">Dice 2</th>
+              <th class="matrixHeight">1</th>
+              <td><a class="redFont">5</a></td>
+              <td><a class="redFont">6</a></td>
+              <td><a class="redFont">7</a></td>
+              <td><a class="redFont">8</a></td>
+            </tr>
+            <tr>
+              <th class="matrixHeight">2</th>
+              <td><a class="redFont">6</a></td>
+              <td><a class="redFont">7</a></td>
+              <td><a class="redFont">8</a></td>
+              <td><a class="redFont">9</a></td>
+            </tr>
+            <tr>
+              <th class="matrixHeight">3</th>
+              <td><a class="redFont">7</a></td>
+              <td><a class="redFont">8</a></td>
+              <td><a class="redFont">9</a></td>
+              <td><a class="redFont">10</a></td>
+            </tr>
+            <tr>
+              <th class="matrixHeight">4</th>
+              <td><a class="redFont">8</a></td>
+              <td><a class="redFont">9</a></td>
+              <td><a class="redFont">10</a></td>
+              <td><a class="redFont">11</a></td>
+            </tr>
+          </table>
+        </center>
+      </div>
+      <div>
+        <center>
+          <table class="matrix">
+            <tr>
+              <th style="border: solid black; padding: 1rem;">Add 4</th>
+              <th></th>
+              <th colspan="4">Dice 1<br><br></th>
+            </tr>
+            <tr>
+              <th></th>
+              <th class="matrixWidth"></th>
+              <th class="matrixWidth">1</th>
+              <th class="matrixWidth">2</th>
+              <th class="matrixWidth">3</th>
+              <th class="matrixWidth">4</th>
+            </tr>
+            <tr>
+              <th rowspan="4" style="transform: rotate(-90deg);">Dice 2</th>
+              <th class="matrixHeight">1</th>
+              <td><a class="redFont">6</a></td>
+              <td><a class="redFont">7</a></td>
+              <td><a class="redFont">8</a></td>
+              <td><a class="redFont">9</a></td>
+            </tr>
+            <tr>
+              <th class="matrixHeight">2</th>
+              <td><a class="redFont">7</a></td>
+              <td><a class="redFont">8</a></td>
+              <td><a class="redFont">9</a></td>
+              <td><a class="redFont">10</a></td>
+            </tr>
+            <tr>
+              <th class="matrixHeight">3</th>
+              <td><a class="redFont">8</a></td>
+              <td><a class="redFont">9</a></td>
+              <td><a class="redFont">10</a></td>
+              <td><a class="redFont">11</a></td>
+            </tr>
+            <tr>
+              <th class="matrixHeight">4</th>
+              <td><a class="redFont">9</a></td>
+              <td><a class="redFont">10</a></td>
+              <td><a class="redFont">11</a></td>
+              <td><a class="redFont">12</a></td>
+            </tr>
+          </table>
+        </center>
+      </div>
+      
+    </div>
+    <br>
+    <p class="tallyFont">Now you've been provided with the matrices you can calculate the probabilies of each total being rolled as both a fraction and a percentage</p>
+    <h2 class="tallyFont">Using three different dice</h2>
+    <p class="tallyFont">Finally, it is time for you to implement all the above methodology and calculate the percentage probabilities for each possible roll total when using the combination of a 3-sided, a 4-sided and a 5-sided dice.</p>
+    <h2 class="tallyFont">Extension</h2>
+    <p class="tallyFont">How would you investigate and calculate the possibilities involved if we were to use four 3-sided dice? Give it a go.</p>
+    <p class="tallyFont">So which dice combination is best for each of the dragons in the race?</p>
+    <h2 class="tallyFont">Answers</h2>
+    <p class="tallyFont">Here is a link to the <a href="./Answers/diceComboAnswers.html">answers page</a>. In it are provided all the answers with workings. Please only use if you have finished all the sections you can or are completely stuck.</p>
+  </div>
+  <div id="homePageButton"></div>
+</body>
+</html>

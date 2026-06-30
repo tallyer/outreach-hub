@@ -1,0 +1,537 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Logic and Reasoning</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
+
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../../Templates/Styles/grids.css">
+  <link rel="stylesheet" href="./puzzleGrids.css">
+  <script src="../../../Templates/Scripts/guidePages.js"></script>
+  
+</heading>
+<!--When adding sections, don't forget to increase the totalSections parameter...-->
+<body onload="activateJS('maths', 'underDev', '6')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div id="mainBody"></div>
+
+  <div id="cymraeg" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" onclick="guideLang('0')">English</a></p>
+    </div>
+    <h1>Posau Rhesymeg a Rhesymu</h1>
+    <div id="selectedContent">
+      
+    </div>
+    <div id="section0" style="display: none;">
+      <p>A series of reasoning and logic-based puzzles which increase in complexity as you progress.</p>
+    </div>
+    <div id="section1" style="display: none;">
+      <h2>Pos: Ysgrifennu Rhifau</h2>
+      <p>If seven thousand, seven hundred and seven pounds is written as £7,707, how should thirteen thousand, thirteen hundred and thirteen pounds be written?</p>
+      <button class="revealButton" onclick="reveal('hint')">Hint</button>
+      <div id="hint" style="display: none;">
+        <p>The <em>thirteen hundred</em> prevents us from repeating the same number writing pattern.</p>
+        <button class="revealButton" onclick="reveal('answer')">Answer</button>
+        <div id="answer" style="display: none;">
+          <p>The correct approach: Thirteen thousand + thirteen hundred + thirteen</p>
+          <p>The answer: 13,000 + 1,300 + 13 = 14,313</p>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+      <div class="twoColumnGrid">
+        <div>
+        
+        </div>
+        <div>
+          <a href="./index.html?puzzle=riddle2"><button class="largeRevealButton">Next</button></a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div id="english" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" onclick="guideLang('1')">Cymraeg</a></p>
+    </div>
+    <h1>Logic and Reasoning Puzzles</h1>
+    <div id="selectedContent">
+      
+    </div>
+    <div id="section0" style="display: none;">
+      <p>A series of reasoning and logic-based puzzles which increase in complexity as you progress.</p>
+    </div>
+    <div id="section1" style="display: none;">
+      <h2>Riddle: Writing Numbers</h2>
+      <p>If seven thousand, seven hundred and seven pounds is written as £7,707, how should thirteen thousand, thirteen hundred and thirteen pounds be written?</p>
+      <button class="revealButton" onclick="reveal('hint')">Hint</button>
+      <div id="hint" style="display: none;">
+        <p>The <em>thirteen hundred</em> prevents us from repeating the same number writing pattern.</p>
+        <button class="revealButton" onclick="reveal('answer')">Answer</button>
+        <div id="answer" style="display: none;">
+          <p>The correct approach: Thirteen thousand + thirteen hundred + thirteen</p>
+          <p>The answer: 13,000 + 1,300 + 13 = 14,313</p>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section2" style="display: none;">
+      <h2>Riddle: Building Bridges</h2>
+      <p>Imagine two bridges that are exactly alike except that every dimension of one bridge is twice as large as the other.</p>
+      <p>Which of the two bridges would be stronger, or is their strength the same?</p>
+      <button class="revealButton" onclick="reveal('hint')">Hint</button>
+      <div id="hint" style="display: none;">
+        <p>What effect will doubling the dimensions have on the mass?</p>
+        <button class="revealButton" onclick="reveal('answer')">Answer</button>
+        <div id="answer" style="display: none;">
+          <p>By multiplying all dimension by two you are causing a mass increase of x8. The larger bridge would therefore collapse under its own weight.</p>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section3" style="display: none;">
+      <h2>Riddle: 'Simple' Fractions</h2>
+      <p>If you divide forty by a half and add ten, what is the answer?</p>
+      <button class="revealButton" onclick="reveal('hint')">Hint</button>
+      <div id="hint" style="display: none;">
+        <p>You need to remember the special rule for dividing by fractions</p>
+        <p>If you have not covered this yet, think about how many halves fit into 40.</p>
+        <button class="revealButton" onclick="reveal('answer')">Answer</button>
+        <div id="answer" style="display: none;">
+          <p>40 &divide; &frac12; + 10 = 90</p>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section4" style="display: none;">
+      <h2>Riddle: Birthday Conundrum</h2>
+      <p>The day before yesterday Jasmin was nine years old. Next year she will be twelve. How is this possible?</p>
+      <button class="revealButton" onclick="reveal('hint')">Hint</button>
+      <div id="hint" style="display: none;">
+        <p>This can only be true on if her birthday falls on a specific day of the year</p>
+        <button class="revealButton" onclick="reveal('answer')">Answer</button>
+        <div id="answer" style="display: none;">
+          <p>It is the 1st January and Jasmin's birthday is on the 31st December. This means she was 9 on the 30th December, 10 on the 31st December, will be eleven at the end of this year and then 12 at the end of next.</p>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section5" style="display: none;">
+      <h2>Riddle: No Time for School</h2>
+      <p>Ioan explained to his father that he would not be attending school anymore.</p>
+      <p>He said he had been doing some figuring and found that he just didn't have the time for classes.</p>
+      <p>He reasoned, "I sleep eight hours a day and that totals 2,920 hours or 122 days a year. Saturdays and Sundays add up to 104 days a year. If I allow three hours a day for meals, that comes to 45 days a year. The summer holidays add up to 60 days and if I allow just two hours a day for TV and recreation, this amounts to an additional 30 days. If I add all these days, they total 361 and that's not including Christmas, Easter and the other holiday's we get."</p>
+      <p>What is the flaw in Ioan's reasoning?</p>
+      <button class="revealButton" onclick="reveal('hint')">Hint</button>
+      <div id="hint" style="display: none;">
+        <p>How many times has he counted each aspect?</p>
+        <button class="revealButton" onclick="reveal('answer')">Answer</button>
+        <div id="answer" style="display: none;">
+          <p>The error in his logic is that he has counted certain activities multiple times. He didn't take into account the fact he'd already counted all meals, recreation and bed times for weekends and the summer holiday before counting them as complete days.</p>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section6" style="display: none;">
+      <h2>Hexadoku</h2>
+      <p>This is a sudoku that uses the hexadecimal system of 16 characters (0,1,2,3,4,5,6,7,8,9,A,B,C,D,E,F).</p>
+      <p>The rules are the same as for a normal Sudoku, just with extra characters to include.</p>
+      <center>
+        <div>
+          <span id="block1" class="visually-hidden">Block 1</span>
+          <span id="block2" class="visually-hidden">Block 2</span>
+          <span id="block3" class="visually-hidden">Block 3</span>
+          <span id="block4" class="visually-hidden">Block 4</span>
+
+          <span id="block5" class="visually-hidden">Block 5</span>
+          <span id="block6" class="visually-hidden">Block 6</span>
+          <span id="block7" class="visually-hidden">Block 7</span>
+          <span id="block8" class="visually-hidden">Block 8</span>
+
+          <span id="block9" class="visually-hidden">Block 9</span>
+          <span id="block10" class="visually-hidden">Block 10</span>
+          <span id="block11" class="visually-hidden">Block 11</span>
+          <span id="block12" class="visually-hidden">Block 12</span>
+
+          <span id="block13" class="visually-hidden">Block 13</span>
+          <span id="block14" class="visually-hidden">Block 14</span>
+          <span id="block15" class="visually-hidden">Block 15</span>
+          <span id="block16" class="visually-hidden">Block 16</span>
+
+          <table class="hexadokuGrid" aria-label="16 by 16 hexadoku puzzle made up of 16 4x4 blocks">
+            <tr>
+              <!-- Block 1 (rows 1–4, cols 1–4) -->
+              <td aria-describedby="block1" aria-label="empty"></td>
+              <td aria-describedby="block1">8</td>
+              <td aria-describedby="block1">C</td>
+              <td aria-describedby="block1" aria-label="empty"></td>
+              <!-- Block 2 (rows 1–4, cols 5–8) -->
+              <td aria-describedby="block2">E</td>
+              <td aria-describedby="block2">1</td>
+              <td aria-describedby="block2" aria-label="empty"></td>
+              <td aria-describedby="block2" aria-label="empty"></td>
+              <!-- Block 3 (rows 1–4, cols 9–12) -->
+              <td aria-describedby="block3" aria-label="empty"></td>
+              <td aria-describedby="block3">7</td>
+              <td aria-describedby="block3">9</td>
+              <td aria-describedby="block3" aria-label="empty"></td>
+              <!-- Block 4 (rows 1–4, cols 13–16) -->
+              <td aria-describedby="block4" aria-label="empty"></td>
+              <td aria-describedby="block4" aria-label="empty"></td>
+              <td aria-describedby="block4" aria-label="empty"></td>
+              <td aria-describedby="block4" aria-label="empty"></td>
+            </tr>
+            <tr>
+              <!-- Block 1 (rows 1–4, cols 1–4) -->
+              <td aria-describedby="block1">5</td>
+              <td aria-describedby="block1">4</td>
+              <td aria-describedby="block1" aria-label="empty"></td>
+              <td aria-describedby="block1" aria-label="empty"></td>
+              <!-- Block 2 (rows 1–4, cols 5–8) -->
+              <td aria-describedby="block2" aria-label="empty"></td>
+              <td aria-describedby="block2">2</td>
+              <td aria-describedby="block2" aria-label="empty"></td>
+              <td aria-describedby="block2" aria-label="empty"></td>
+              <!-- Block 3 (rows 1–4, cols 9–12) -->
+              <td aria-describedby="block3" aria-label="empty"></td>
+              <td aria-describedby="block3" aria-label="empty"></td>
+              <td aria-describedby="block3" aria-label="empty"></td>
+              <td aria-describedby="block3" aria-label="empty"></td>
+              <!-- Block 4 (rows 1–4, cols 13–16) -->
+              <td aria-describedby="block4">0</td>
+              <td aria-describedby="block4">1</td>
+              <td aria-describedby="block4" aria-label="empty"></td>
+              <td aria-describedby="block4" aria-label="empty"></td>
+            </tr>
+            <tr>
+              <!-- Block 1 (rows 1–4, cols 1–4) -->
+              <td aria-describedby="block1">3</td>
+              <td aria-describedby="block1" aria-label="empty"></td>
+              <td aria-describedby="block1" aria-label="empty"></td>
+              <td aria-describedby="block1" aria-label="empty"></td>
+              <!-- Block 2 (rows 1–4, cols 5–8) -->
+              <td aria-describedby="block2" aria-label="empty"></td>
+              <td aria-describedby="block2" aria-label="empty"></td>
+              <td aria-describedby="block2">C</td>
+              <td aria-describedby="block2">5</td>
+              <!-- Block 3 (rows 1–4, cols 9–12) -->
+              <td aria-describedby="block3">8</td>
+              <td aria-describedby="block3" aria-label="empty"></td>
+              <td aria-describedby="block3" aria-label="empty"></td>
+              <td aria-describedby="block3">4</td>
+              <!-- Block 4 (rows 1–4, cols 13–16) -->
+              <td aria-describedby="block4" aria-label="empty"></td>
+              <td aria-describedby="block4" aria-label="empty"></td>
+              <td aria-describedby="block4" aria-label="empty"></td>
+              <td aria-describedby="block4">B</td>
+            </tr>
+            <tr>
+              <!-- Block 1 (rows 1–4, cols 1–4) -->
+              <td aria-describedby="block1">0</td>
+              <td aria-describedby="block1" aria-label="empty"></td>
+              <td aria-describedby="block1" aria-label="empty"></td>
+              <td aria-describedby="block1" aria-label="empty"></td>
+              <!-- Block 2 (rows 1–4, cols 5–8) -->
+              <td aria-describedby="block2">D</td>
+              <td aria-describedby="block2" aria-label="empty"></td>
+              <td aria-describedby="block2">7</td>
+              <td aria-describedby="block2">4</td>
+              <!-- Block 3 (rows 1–4, cols 9–12) -->
+              <td aria-describedby="block3" aria-label="empty"></td>
+              <td aria-describedby="block3" aria-label="empty"></td>
+              <td aria-describedby="block3" aria-label="empty"></td>
+              <td aria-describedby="block3">E</td>
+              <!-- Block 4 (rows 1–4, cols 13–16) -->
+              <td aria-describedby="block4">2</td>
+              <td aria-describedby="block4">C</td>
+              <td aria-describedby="block4" aria-label="empty"></td>
+              <td aria-describedby="block4">8</td>
+            </tr>
+            <tr>
+              <!-- Block 5 (rows 5-8, cols 1–4) -->
+              <td aria-describedby="block5">6</td>
+              <td aria-describedby="block5" aria-label="empty"></td>
+              <td aria-describedby="block5" aria-label="empty"></td>
+              <td aria-describedby="block5" aria-label="empty"></td>
+              <!-- Block 6 (rows 5-8, cols 5–8) -->
+              <td aria-describedby="block6" aria-label="empty"></td>
+              <td aria-describedby="block6" aria-label="empty"></td>
+              <td aria-describedby="block6">0</td>
+              <td aria-describedby="block6" aria-label="empty"></td>
+              <!-- Block 7 (rows 5-8, cols 9–12) -->
+              <td aria-describedby="block7" aria-label="empty"></td>
+              <td aria-describedby="block7">C</td>
+              <td aria-describedby="block7">B</td>
+              <td aria-describedby="block7">7</td>
+              <!-- Block 8 (rows 5-8, cols 13–16) -->
+              <td aria-describedby="block8" aria-label="empty"></td>
+              <td aria-describedby="block8" aria-label="empty"></td>
+              <td aria-describedby="block8">E</td>
+              <td aria-describedby="block8" aria-label="empty"></td>
+            </tr>
+            <tr>
+              <!-- Block 5 (rows 5-8, cols 1–4) -->
+              <td aria-describedby="block5" aria-label="empty"></td>
+              <td aria-describedby="block5">D</td>
+              <td aria-describedby="block5" aria-label="empty"></td>
+              <td aria-describedby="block5" aria-label="empty"></td>
+              <!-- Block 6 (rows 5-8, cols 5–8) -->
+              <td aria-describedby="block6" aria-label="empty"></td>
+              <td aria-describedby="block6">3</td>
+              <td aria-describedby="block6" aria-label="empty"></td>
+              <td aria-describedby="block6" aria-label="empty"></td>
+              <!-- Block 7 (rows 5-8, cols 9–12) -->
+              <td aria-describedby="block7">4</td>
+              <td aria-describedby="block7" aria-label="empty"></td>
+              <td aria-describedby="block7" aria-label="empty"></td>
+              <td aria-describedby="block7">0</td>
+              <!-- Block 8 (rows 5-8, cols 13–16) -->
+              <td aria-describedby="block8" aria-label="empty"></td>
+              <td aria-describedby="block8" aria-label="empty"></td>
+              <td aria-describedby="block8" aria-label="empty"></td>
+              <td aria-describedby="block8" aria-label="empty"></td>
+            </tr>
+            <tr>
+              <!-- Block 5 (rows 5-8, cols 1–4) -->
+              <td aria-describedby="block5">B</td>
+              <td aria-describedby="block5">A</td>
+              <td aria-describedby="block5">F</td>
+              <td aria-describedby="block5" aria-label="empty"></td>
+              <!-- Block 6 (rows 5-8, cols 5–8) -->
+              <td aria-describedby="block6">8</td>
+              <td aria-describedby="block6" aria-label="empty"></td>
+              <td aria-describedby="block6">9</td>
+              <td aria-describedby="block6" aria-label="empty"></td>
+              <!-- Block 7 (rows 5-8, cols 9–12) -->
+              <td aria-describedby="block7" aria-label="empty"></td>
+              <td aria-describedby="block7">3</td>
+              <td aria-describedby="block7" aria-label="empty"></td>
+              <td aria-describedby="block7" aria-label="empty"></td>
+              <!-- Block 8 (rows 5-8, cols 13–16) -->
+              <td aria-describedby="block8">4</td>
+              <td aria-describedby="block8" aria-label="empty"></td>
+              <td aria-describedby="block8" aria-label="empty"></td>
+              <td aria-describedby="block8">C</td>
+            </tr>
+            <tr>
+              <!-- Block 5 (rows 5-8, cols 1–4) -->
+              <td aria-describedby="block5" aria-label="empty"></td>
+              <td aria-describedby="block5">1</td>
+              <td aria-describedby="block5">0</td>
+              <td aria-describedby="block5" aria-label="empty"></td>
+              <!-- Block 6 (rows 5-8, cols 5–8) -->
+              <td aria-describedby="block6">2</td>
+              <td aria-describedby="block6" aria-label="empty"></td>
+              <td aria-describedby="block6" aria-label="empty"></td>
+              <td aria-describedby="block6" aria-label="empty"></td>
+              <!-- Block 7 (rows 5-8, cols 9–12) -->
+              <td aria-describedby="block7">D</td>
+              <td aria-describedby="block7">F</td>
+              <td aria-describedby="block7">E</td>
+              <td aria-describedby="block7">6</td>
+              <!-- Block 8 (rows 5-8, cols 13–16) -->
+              <td aria-describedby="block8" aria-label="empty"></td>
+              <td aria-describedby="block8">5</td>
+              <td aria-describedby="block8">8</td>
+              <td aria-describedby="block8" aria-label="empty"></td>
+            </tr>
+            <tr>
+              <!-- Block 9 (rows 9-12, cols 1–4) -->
+              <td aria-describedby="block9">F</td>
+              <td aria-describedby="block9">3</td>
+              <td aria-describedby="block9">A</td>
+              <td aria-describedby="block9" aria-label="empty"></td>
+              <!-- Block 10 (rows 9-12, cols 5–8) -->
+              <td aria-describedby="block10" aria-label="empty"></td>
+              <td aria-describedby="block10">B</td>
+              <td aria-describedby="block10">1</td>
+              <td aria-describedby="block10" aria-label="empty"></td>
+              <!-- Block 11 (rows 9-12, cols 9–12) -->
+              <td aria-describedby="block11" aria-label="empty"></td>
+              <td aria-describedby="block11">D</td>
+              <td aria-describedby="block11">0</td>
+              <td aria-describedby="block11" aria-label="empty"></td>
+              <!-- Block 12 (rows 9-12, cols 13–16) -->
+              <td aria-describedby="block12">9</td>
+              <td aria-describedby="block12" aria-label="empty"></td>
+              <td aria-describedby="block12" aria-label="empty"></td>
+              <td aria-describedby="block12">E</td>
+            </tr>
+            <tr>
+              <!-- Block 9 (rows 9-12, cols 1–4) -->
+              <td aria-describedby="block9">D</td>
+              <td aria-describedby="block9" aria-label="empty"></td>
+              <td aria-describedby="block9" aria-label="empty"></td>
+              <td aria-describedby="block9" aria-label="empty"></td>
+              <!-- Block 10 (rows 9-12, cols 5–8) -->
+              <td aria-describedby="block10" aria-label="empty"></td>
+              <td aria-describedby="block10" aria-label="empty"></td>
+              <td aria-describedby="block10" aria-label="empty"></td>
+              <td aria-describedby="block10">6</td>
+              <!-- Block 11 (rows 9-12, cols 9–12) -->
+              <td aria-describedby="block11" aria-label="empty"></td>
+              <td aria-describedby="block11" aria-label="empty"></td>
+              <td aria-describedby="block11" aria-label="empty"></td>
+              <td aria-describedby="block11">9</td>
+              <!-- Block 12 (rows 9-12, cols 13–16) -->
+              <td aria-describedby="block12" aria-label="empty"></td>
+              <td aria-describedby="block12">7</td>
+              <td aria-describedby="block12">0</td>
+              <td aria-describedby="block12">4</td>
+            </tr>
+            <tr>
+              <!-- Block 9 (rows 9-12, cols 1–4) -->
+              <td aria-describedby="block9">1</td>
+              <td aria-describedby="block9" aria-label="empty"></td>
+              <td aria-describedby="block9">9</td>
+              <td aria-describedby="block9" aria-label="empty"></td>
+              <!-- Block 10 (rows 9-12, cols 5–8) -->
+              <td aria-describedby="block10" aria-label="empty"></td>
+              <td aria-describedby="block10" aria-label="empty"></td>
+              <td aria-describedby="block10">D</td>
+              <td aria-describedby="block10" aria-label="empty"></td>
+              <!-- Block 11 (rows 9-12, cols 9–12) -->
+              <td aria-describedby="block11">2</td>
+              <td aria-describedby="block11" aria-label="empty"></td>
+              <td aria-describedby="block11">C</td>
+              <td aria-describedby="block11" aria-label="empty"></td>
+              <!-- Block 12 (rows 9-12, cols 13–16) -->
+              <td aria-describedby="block12">A</td>
+              <td aria-describedby="block12" aria-label="empty"></td>
+              <td aria-describedby="block12" aria-label="empty"></td>
+              <td aria-describedby="block12">6</td>
+            </tr>
+            <tr>
+              <!-- Block 9 (rows 9-12, cols 1–4) -->
+              <td aria-describedby="block9" aria-label="empty"></td>
+              <td aria-describedby="block9">5</td>
+              <td aria-describedby="block9">6</td>
+              <td aria-describedby="block9" aria-label="empty"></td>
+              <!-- Block 10 (rows 9-12, cols 5–8) -->
+              <td aria-describedby="block10">A</td>
+              <td aria-describedby="block10">0</td>
+              <td aria-describedby="block10" aria-label="empty"></td>
+              <td aria-describedby="block10" aria-label="empty"></td>
+              <!-- Block 11 (rows 9-12, cols 9–12) -->
+              <td aria-describedby="block11" aria-label="empty"></td>
+              <td aria-describedby="block11" aria-label="empty"></td>
+              <td aria-describedby="block11" aria-label="empty"></td>
+              <td aria-describedby="block11" aria-label="empty"></td>
+              <!-- Block 12 (rows 9-12, cols 13–16) -->
+              <td aria-describedby="block12" aria-label="empty"></td>
+              <td aria-describedby="block12">F</td>
+              <td aria-describedby="block12">D</td>
+              <td aria-describedby="block12">2</td>
+            </tr>
+            <tr>
+              <!-- Block 13 (rows 13-16, cols 1–4) -->
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <!-- Block 14 (rows 13-16, cols 5–8) -->
+              <td aria-describedby="block14">B</td>
+              <td aria-describedby="block14">C</td>
+              <td aria-describedby="block14" aria-label="empty"></td>
+              <td aria-describedby="block14" aria-label="empty"></td>
+              <!-- Block 15 (rows 13-16, cols 9–12) -->
+              <td aria-describedby="block15" aria-label="empty"></td>
+              <td aria-describedby="block15">4</td>
+              <td aria-describedby="block15" aria-label="empty"></td>
+              <td aria-describedby="block15">F</td>
+              <!-- Block 16 (rows 13-16, cols 13–16) -->
+              <td aria-describedby="block16" aria-label="empty"></td>
+              <td aria-describedby="block16" aria-label="empty"></td>
+              <td aria-describedby="block16">1</td>
+              <td aria-describedby="block16" aria-label="empty"></td>
+            </tr>
+            <tr>
+              <!-- Block 13 (rows 13-16, cols 1–4) -->
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <!-- Block 14 (rows 13-16, cols 5–8) -->
+              <td aria-describedby="block14">7</td>
+              <td aria-describedby="block14" aria-label="empty"></td>
+              <td aria-describedby="block14" aria-label="empty"></td>
+              <td aria-describedby="block14" aria-label="empty"></td>
+              <!-- Block 15 (rows 13-16, cols 9–12) -->
+              <td aria-describedby="block15" aria-label="empty"></td>
+              <td aria-describedby="block15">E</td>
+              <td aria-describedby="block15">5</td>
+              <td aria-describedby="block15" aria-label="empty"></td>
+              <!-- Block 16 (rows 13-16, cols 13–16) -->
+              <td aria-describedby="block16" aria-label="empty"></td>
+              <td aria-describedby="block16">2</td>
+              <td aria-describedby="block16" aria-label="empty"></td>
+              <td aria-describedby="block16">0</td>
+            </tr>
+            <tr>
+              <!-- Block 13 (rows 13-16, cols 1–4) -->
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <td aria-describedby="block13">B</td>
+              <!-- Block 14 (rows 13-16, cols 5–8) -->
+              <td aria-describedby="block14" aria-label="empty"></td>
+              <td aria-describedby="block14" aria-label="empty"></td>
+              <td aria-describedby="block14" aria-label="empty"></td>
+              <td aria-describedby="block14">E</td>
+              <!-- Block 15 (rows 13-16, cols 9–12) -->
+              <td aria-describedby="block15" aria-label="empty"></td>
+              <td aria-describedby="block15" aria-label="empty"></td>
+              <td aria-describedby="block15" aria-label="empty"></td>
+              <td aria-describedby="block15" aria-label="empty"></td>
+              <!-- Block 16 (rows 13-16, cols 13–16) -->
+              <td aria-describedby="block16">5</td>
+              <td aria-describedby="block16">3</td>
+              <td aria-describedby="block16" aria-label="empty"></td>
+              <td aria-describedby="block16">F</td>
+            </tr>
+            <tr>
+              <!-- Block 13 (rows 13-16, cols 1–4) -->
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <td aria-describedby="block13">E</td>
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <!-- Block 14 (rows 13-16, cols 5–8) -->
+              <td aria-describedby="block14" aria-label="empty"></td>
+              <td aria-describedby="block14" aria-label="empty"></td>
+              <td aria-describedby="block14">F</td>
+              <td aria-describedby="block14" aria-label="empty"></td>
+              <!-- Block 15 (rows 13-16, cols 9–12) -->
+              <td aria-describedby="block15" aria-label="empty"></td>
+              <td aria-describedby="block15" aria-label="empty"></td>
+              <td aria-describedby="block15">6</td>
+              <td aria-describedby="block15">B</td>
+              <!-- Block 16 (rows 13-16, cols 13–16) -->
+              <td aria-describedby="block16" aria-label="empty"></td>
+              <td aria-describedby="block16">9</td>
+              <td aria-describedby="block16">4</td>
+              <td aria-describedby="block16" aria-label="empty"></td>
+            </tr> 
+          </table>
+        </div>
+      </center>
+    </div>
+  </div>
+  <div id="homePageButton"></div>
+</body>
+</html>
+

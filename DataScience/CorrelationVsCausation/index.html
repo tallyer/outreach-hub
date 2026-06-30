@@ -1,0 +1,332 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Correlation and Causation</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="Mae'r gweithgaredd hwn wedi'i gynllunio i helpu dysgwyr i ddeall beth yw ystyr cydberthyniad ac achosiad. This activity is designed to help learners understand what is meant by correlation and causation.">
+  <meta name="keywords" content="data science, gwyddor data, outreach, allgymorth, addysgol, educational, graphs, graffiau, cydberthyniad, correlation, achosiad, causation, GCSE, TGAU, A-level, Safon Uwch, Aberystwyth University, Prifysgol Aberystwyth">
+  <meta name="author" content="nar25">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cymharu Cydberthyniad ac Achosiad. Correlation Vs Causation">
+  <meta name="twitter:description" content="Mae'r gweithgaredd hwn wedi'i gynllunio i helpu dysgwyr i ddeall beth yw ystyr cydberthyniad ac achosiad. This activity is designed to help learners understand what is meant by correlation and causation.">
+  <meta name="twitter:image" content="https://outreach-hub.aber.ac.uk/DataScience/CorrelationVsCausation/Images/cVc-tile.png">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="outreach-hub.aber.ac.uk" />
+  <meta property="og:title" content="Cymharu Cydberthyniad ac Achosiad. Correlation Vs Causation" />
+  <meta property="og:description" content="Mae'r gweithgaredd hwn wedi'i gynllunio i helpu dysgwyr i ddeall beth yw ystyr cydberthyniad ac achosiad. This activity is designed to help learners understand what is meant by correlation and causation." />
+  <meta property="og:site_name" content="Outreach Hwb Allgymorth" />
+  <meta property="og:image" content="https://outreach-hub.aber.ac.uk/DataScience/CorrelationVsCausation/Images/cVc-tile.png" />
+
+  <link rel="stylesheet" href="../../Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../Templates/Styles/grids.css">
+  <script src="../../Templates/Scripts/guidePages.js"></script>
+  
+</heading>
+<body onload="activateJS('dataSci', 'done', '4')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div id="mainBody"></div>
+
+  <div id="cymraeg" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" onclick="guideLang('0')">English</a></p>
+    </div>
+    <h1>Cymharu Cydberthyniad ac Achosiad</h1>
+    <div id="selectedContent"></div>
+    <div id="section0" style="display: none;">
+      <p>Mae'r gweithgaredd hwn wedi'i gynllunio i helpu dysgwyr i ddeall beth yw ystyr cydberthyniad ac achosiad.</p>
+      <p>Byddwn yn dechrau gyda rhai diffiniadau cyffredinol, defnydd ac enghreifftiau. Yna byddwn yn edrych ar sut mae un yn gallu bodoli heb y llall.</p>
+      <p>Cliciwch ar y botwm 'Nesaf' isod i gychwyn.</p>
+      <p class="lineBreak"></p>
+      
+    </div>
+    <div id="section1" style="display: none;">
+      <h2>Diffiniadau</h2>
+      <p><strong><em>Cydberthyniad</em></strong> - pan fydd dwy set o ddata yn rhannu patrwm.</p>
+      <p>Mae'r gallu gan gydberthyniad i fod naill ai'n gadarnhaol (mae'r ddwy set ddata yn symud gyda'i gilydd) neu'n negyddol (mae'r ddwy set ddata yn symud i gyfeiriadau cyferbyniol).</p>
+      <p><button class="revealButton" onclick="reveal('corEgs')">Dangos enghreifftiau</button></p>
+      <div id="corEgs" style="display: none;">
+        <p><strong>Cydberthyniad cadarnhaol:</strong></p>
+        <p>Pan fydd y ddau newidyn neu set ddata yn cynyddu neu'n gostwng gyda'i gilydd.</p>
+        <div class="twoColumnGrid">
+          <div><img width="90%" src="./Images/PosiCor1.png" alt=""></div>
+          <div><img width="90%" src="./Images/PosiCor2.png" alt=""></div>
+        </div>
+        <p>Mae cydberthyniad/patrwm y data sy'n cynyddu/gostwng gyda'i gilydd ac yn aros yn lefel gyda'i gilydd yn bodoli hyd yn oed pan fydd gwerthoedd uwch gan un set ddata na'r llall, fel sy'n cael ei ddangos yma:</p>
+        <img style="margin-left: 2.5%;" width="45%" src="./Images/PosiCor3.png" alt="">
+        <p class="lineBreak"></p>
+        <p><strong>Cydberthyniad negyddol:</strong></p>
+        <p>Mae un newidyn yn cynyddu pan fydd y llall yn gostwng.</p>
+        <div class="twoColumnGrid">
+          <div><img width="90%" src="./Images/NegCor1.png" alt=""></div>
+          <div><img width="90%" src="./Images/NegCor2.png" alt=""></div>
+        </div>
+        <p>Mae cydberthyniad/patrwm y data sy'n symud i gyfeiriadau cyferbyniol ac yn aros yn lefel gyda'i gilydd yn bodoli hyd yn oed pan fydd gwerthoedd uwch gan un set ddata na'r llall, fel sy'n cael ei ddangos yma:</p>
+        <img style="margin-left: 2.5%;" width="45%" src="./Images/NegCor3.png" alt="">
+        <p>Mae'r enghreifftiau hyd yn hyn yn defnyddio dwy set ddata wahanol gyda newidyn annibynnol cyffredin. Fodd bynnag, mae cydberthyniad hefyd yn berthnasol i setiau data unigol:</p>
+        <div class="twoColumnGrid">
+          <div>
+            <p><strong>Cydberthyniad cadarnhaol</strong></p>
+            <img width="90%" src="./Images/PosiCor4.png" alt="">
+            <p>Mae gwerth echelin y yn codi wrth i werth echelin x gynyddu.</p>
+          </div>
+          <div>
+            <p><strong>Cydberthyniad negyddol</strong></p>
+            <img width="90%" src="./Images/NegCor4.png" alt="">
+            <p>Mae gwerth echelin y yn gostwng wrth i werth echelin x gynyddu.</p>
+          </div>
+        </div>
+        <p>Mae'r uchod i gyd yn enghreifftiau perffaith o gydberthyniad. Mae'n anarferol iawn gweld canlyniadau mor daclus gyda data go iawn, yn bennaf oherwydd bod llawer o newidynnau eraill ar waith.</p>
+      </div>
+      
+      <!--Look at including and expanding the below
+      <p>To prove the correlation we can use trigonometry.</p>-->
+      <p class="lineBreak"></p>
+      <p><strong><em>Achosiad</em></strong> - Pan fydd un newidyn yn achosi newid mewn newidyn arall.</p>
+      <p>Er mwyn pennu achosiad, mae angen i ni wybod beth yw'r ddwy set ddata ac a oes cysylltiad rhyngddyn nhw, gydag un newidyn yn effeithio ar un arall.</p>
+      <p><button class="revealButton" onclick="reveal('causEgs')">Dangos enghreifftiau</button></p>
+      <div id="causEgs" style="display: none;">
+        <strong>Enghraifft 1</strong>
+        <p>Set ddata 1: Pa mor wlyb yw cath pan ddaw i mewn
+          <br>
+          Set ddata 2: Faint o law sydd yna.</p> 
+        <p>Mae'r glaw <em>yn achosi</em> i'r gath fod yn wlyb.</p>
+        <strong>Enghraifft 2</strong>
+        <p>Set ddata 1: Cyflog am waith &acirc; th&acirc;l fesul awr
+          <br>
+          Set ddata 2: Nifer yr oriau gwaith</p>
+        <p>Mae nifer yr oriau <em>yn achosi</em>'r newid i'r cyflog.</p>
+        <strong>Enghraifft 3</strong>
+        <p>Set ddata 1: Synau pwnio sy'n cael eu clywed mewn gofod
+          <br>
+          Set ddata 2: Pan fydd p&ecirc;l yn bownsio oddi ar wal yn yr un gofod.</p>
+        <p>Mae'r b&ecirc;l yn bownsio oddi ar y wal <em>yn achosi</em>'r synau pwnio.</p>
+        <p>Mae'n bwysig cofio nad yw'r enghreifftiau hyn yn ystyried ffactorau a/neu newidynnau eraill. Er enghraifft, wrth edrych ar wlypter cath a'r glaw y tu allan, rydyn ni'n anwybyddu senarios eraill posib lle gallai'r gath fod wedi gwlychu, fel syrthio i mewn i bwll. Byddai'r rhain yn achosi canlyniadau 'anarferol' o fewn y data.</p>
+      </div>
+      <p class="lineBreak"></p>
+      
+    </div>
+    <div id="section2" style="display: none;">
+      <h2>Cydberthyniad heb achosiad</h2>
+      <p>Pan fydd cydberthyniad yn digwydd mewn un neu fwy o setiau data, nid yw hynny o reidrwydd yn golygu bod achosiad yn bresennol. Edrychwch ar y gymhariaeth isod i weld enghreifftiau o gydberthyniad gyda a heb achosiad.</p>
+      <div class="twoColumnGrid">
+        <div>
+          <p><strong>Cydberthyniad <em>gydag</em> Achosiad</strong></p>          
+          <img width="90%" src="./Images/CatVsRainCy.png" alt="">
+          <div style="text-align: left !important;">
+            <p>Mae cydberthyniad <em>cadarnhaol</em> rhwng y glaw a gwlypter y gath, gan fod glaw <em>yn achosi</em> i gathod wlychu.</p>
+            <p>Mae'r canlyniadau anarferol neu'r <em>allanolion</em> yn dangos bod ffactorau eraill posib ar waith - fel pwll gardd neu borth cysgodol.</p>
+          </div>          
+        </div>
+        <div>
+          <p><strong>Cydberthyniad yn unig</strong></p>          
+          <img width="90%" src="./Images/CatVsUmbrellasCy.png" alt="">
+          <div style="text-align: left !important;">
+            <p>Mae cydberthyniad <em>cadarnhaol</em> rhwng gwlypter cathod a nifer yr ymbarelau sy'n cael eu defnyddio.</p>
+            <p>Nid oes unrhyw achosiad, gan nad yw cathod gwlyb yn achosi gorfod defnyddio ymbar&eacute;l, ac nid yw'r defnydd o ymbar&eacute;l yn achosi cathod gwlyb.</p>
+            <p>Mae hon yn enghraifft o sut mae cydberthyniad yn bodoli oherwydd ffactor arall nad yw'n cael ei gynnwys - yn yr achos hwn, glaw (sef yr achos gwirioneddol).</p>
+          </div>
+        </div>        
+      </div>
+      <p class="lineBreak"></p>
+      
+    </div>
+    <div id="section3" style="display: none;">
+      <h2>Cydberthyniad sy'n esgor ar gamwybodaeth</h2>
+      <p>Mae cydberthyniad sy'n digwydd yn sgil newidyn coll (fel glaw yn yr enghraifft uchod o wlypter cathod ac ymbarelau) yn gallu creu problemau a chamwybodaeth.</p>
+      <p><strong>Enghreifftiau</strong></p>
+      <p>1. Canfuwyd cydberthyniad cadarnhaol yn y 1950au rhwng achosion newydd o polio (feirws) a gwerthiant diodydd meddal. Arweiniodd hyn at ofnau bod diodydd meddal yn achosi polio neu eu bod yn ei ledaenu mewn rhyw ffordd. Y newidyn coll oedd tymheredd. Po uchaf oedd y tymheredd, y cyflymaf y gallai'r feirws ledaenu, a'r mwyaf y byddai pobl yn yfed.</p>
+      <p>2. Yn ystod yr Ail Ryfel Byd, wrth i fwy o filwyr wisgo helmedau, gwelwyd cynnydd yn nifer y clwyfau pen - cydberthyniad cadarnhaol. Yn y lle cyntaf, arweiniodd hyn i ymchwilwyr ystyried bod yr helmedau yn achosi anafiadau. Y gwir oedd bod mwy o filwyr yn goroesi ac yn rhoi gwybod am glwyfau pen yn hytrach na chael eu lladd yn syth.</p>
+      <p>3. Oherwydd cydberthyniad cadarnhaol rhwng gwerthiant hufen i&acirc; a chyfraddau boddi, y ddadl hanesyddol oedd bod bwyta hufen i&acirc; yn cynyddu'r risg o foddi. Dechreuodd rhai llefydd ymateb i'r wybodaeth hon a cheisio cyfyngu ar werthiant hufen i&acirc;, yn hytrach na gwella gwasanaethau achub bywyd. Ond y gwir oedd eu bod nhw wedi anwybyddu newidyn, sef tymheredd. Roedd nifer y bobl yn nofio (ac felly mewn perygl o foddi) a gwerthiant hufen i&acirc; yn cynyddu mewn tywydd poethach.</p>
+      <p class="lineBreak"></p>
+      
+    </div>
+    <div id="section4" style="display: none;">
+      <h2>Cydberthyniad cyd-ddigwyddol</h2>
+      <p>Gyda chymaint o ddata yn cael ei gasglu yn y byd, ar draws pob math o feysydd, mae'n hawdd dod o hyd i gydberthyniad rhwng setiau data sydd heb unrhyw fath o gysylltiad.</p>
+      <p><strong>Enghraifft:</strong> Sut mae defnydd margar&icirc;n yn yr Unol Daleithiau yn cydberthyn &acirc;'r gyfradd ysgaru yn nhalaith Maine dros yr un cyfnod.</p>
+      <center><img width="90%" src="./Images/MargeVsDivorceCy.png" alt=""></center>
+      <p>Daw'r data yn y graff hwn gan Adran Amaethyddiaeth yr Unol Daleithiau ac ystadegau bywyd cenedlaethol y CDC.</p>
+      <p class="lineBreak"></p>
+      <p><strong>Enghraifft:</strong> Sut mae nifer y bobl sy'n gweithio fel cogyddion bwyd cyflym yng Ngorllewin Virginia yn cydberthyn &acirc; gwerth stoc Tesla yn ystod yr un cyfnod.</p>
+      <center><img width="90%" src="./Images/FastfoodVsTeslaCy.png" alt=""></center>
+      <p>Daw'r data yn y graff hwn o'r Bureau of Labor Statistics a LSEG Analytics.</p>
+      <p class="lineBreak"></p>
+      <p><strong>Enghraifft:</strong> Sut mae faint o gaws Cheddar sy'n cael ei fwyta yn cydberthyn &acirc;'r ynni solar sy'n cael ei gynhyrchu yn Haiti yn ystod yr un cyfnod.</p>
+      <center><img width="90%" src="./Images/CheeseVsSolarCy.png" alt=""></center>
+      <p>Daw'r data yn y graff hwn gan yr USDA a'r Energy Information Administration.</p>
+      <p class="lineBreak"></p>
+      <p>Ym mhob un o'r enghreifftiau uchod, nid oes unrhyw achosiad (uniongyrchol neu anuniongyrchol) yn bodoli. Yn syml ddigon, maen nhw'n enghreifftiau o gydberthyniad cyd-ddigwyddol sy'n cael eu hybu gan y dewis o raddfeydd echelin.</p>
+      <p>Am fwy o enghreifftiau o gydberthyniad ar hap a rhai esboniadau hwyliog wedi'u cynhyrchu gan AI, ewch i ffynhonnell ein henghreifftiau ni, <a href="https://tylervigen.com/spurious-correlations" class="brandedLink" target="_blank">TylerVigen.com</a>.</p>
+      <p class="lineBreak"></p>
+      
+    </div>
+    <div id="section5" style="display: none;">
+      <h2>Exercise</h2>
+      <!--Need to create-->
+      <p class="lineBreak"></p>
+      
+    </div>
+    <div id="section6" style="display: none;">
+      <h2>Extension</h2>
+      <!--Need to create-->
+      <p class="lineBreak"></p>
+      
+    </div>
+  </div>
+  <div id="english" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" onclick="guideLang('1')">Cymraeg</a></p>
+    </div>
+    <h1>Correlation vs Causation</h1>
+    <div id="selectedContent">
+
+    </div>
+    <div id="section0" style="display: none;">
+      <p>This activity is designed to help learners understand what is meant by correlation and causation.</p>
+      <p>We shall start with some general definitions, usage, and examples. Then we shall look at how one can exist without the other.</p>
+      <p>Click on the next button below to get started.</p>
+      <p class="lineBreak"></p>
+      
+    </div>
+    <div id="section1" style="display: none;">
+      <h2>Definitions</h2>
+      <p><strong><em>Correlation</em></strong> - When two sets of data share a pattern.</p>
+      <p>Correlation can be either positive (both data sets move together) or negative (both data sets move in opposite directions).</p>
+      <p><button class="revealButton" onclick="reveal('corEgs')">Show examples</button></p>
+      <div id="corEgs" style="display: none;">
+        <p><strong>Positive Correlation:</strong></p>
+        <p>When both variables or datasets increase or decrease together.</p>
+        <div class="twoColumnGrid">
+          <div><img width="90%" src="./Images/PosiCor1.png" alt=""></div>
+          <div><img width="90%" src="./Images/PosiCor2.png" alt=""></div>
+        </div>
+        <p>The correlation/pattern of the data going up/down together and staying level together also exists even when one data set is of higher values than the other, as demonstrated here:</p>
+        <img style="margin-left: 2.5%;" width="45%" src="./Images/PosiCor3.png" alt="">
+        <p class="lineBreak"></p>
+        <p><strong>Negative Correlation:</strong></p>
+        <p>One variable increases when the other decreases.</p>
+        <div class="twoColumnGrid">
+          <div><img width="90%" src="./Images/NegCor1.png" alt=""></div>
+          <div><img width="90%" src="./Images/NegCor2.png" alt=""></div>
+        </div>
+        <p>The correlation/pattern of the data going in opposite directions and staying level together also exists even when one data set is of higher values than the other, as demonstrated here:</p>
+        <img style="margin-left: 2.5%;" width="45%" src="./Images/NegCor3.png" alt="">
+        <p>The examples so far are using two different datasets with a shared independent variable. However, correlation also applies to single datasets:</p>
+        <div class="twoColumnGrid">
+          <div>
+            <p><strong>Positive Correlation</strong></p>
+            <img width="90%" src="./Images/PosiCor4.png" alt="">
+            <p>The y-axis value goes up as the x-axis value increases.</p>
+          </div>
+          <div>
+            <p><strong>Negative Correlation</strong></p>
+            <img width="90%" src="./Images/NegCor4.png" alt="">
+            <p>The y-axis value goes down as the x-axis value increases.</p>
+          </div>
+        </div>
+        <p>All the above are perfect examples of correlation. It is very unusual to see such clean results in real-world data, mainly because there are lots of other variables involved.</p>
+      </div>
+      
+      <!--Look at including and expanding the below
+      <p>To prove the correlation we can use trigonometry.</p>-->
+      <p class="lineBreak"></p>
+      <p><strong><em>Causation</em></strong> - When one variable is causing the change in another.</p>
+      <p>To determine causation, we need to know what the two data sets are and whether they are linked together with one variable affecting another.</p>
+      <p><button class="revealButton" onclick="reveal('causEgs')">Show examples</button></p>
+      <div id="causEgs" style="display: none;">
+        <strong>Example 1</strong>
+        <p>Dataset 1: How wet a cat is when it comes inside
+          <br>
+          Dataset 2: How much rain there is.</p> 
+        <p>The rain <em>causes</em> the cat to be wet.</p>
+        <strong>Example 2</strong>
+        <p>Dataset 1: Paycheck for hourly paid work
+          <br>
+          Dataset 2: The number of hours worked</p>
+        <p>The number of hours <em>causes</em> the change in pay check.</p>
+        <strong>Example 3</strong>
+        <p>Dataset 1: Thump sounds detected in a space
+          <br>
+          Dataset 2: When a ball bounces off a wall in the same space.</p>
+        <p>The ball bouncing off the wall <em>causes</em> the thump sounds.</p>
+        <p>Please be aware that these examples do not take other factors and/or variables into account. For example, when looking at the wetness of a cat and the rainfall outside we are ignoring other scenarios for when a cat gets wet, such as falling into a pond. These would cause 'anomalous' results within the data.</p>
+      </div>
+      <p class="lineBreak"></p>
+      
+    </div>
+    <div id="section2" style="display: none;">
+      <h2>Correlation without causation</h2>
+      <p>When we have a correlation in one or more datasets it does <strong>not</strong> automatically mean there is causation. See the comparison below for examples of correlation with and without causation.</p>
+      <div class="twoColumnGrid">
+        <div>
+          <p><strong>Correlation <em>with</em> Causation</strong></p>          
+          <img width="90%" src="./Images/CatVsRain.png" alt="">
+          <div style="text-align: left !important;">
+            <p>There is a <em>positive</em> correlation of rainfall and cat wetness as rain <em>causes</em> the cats to be wet.</p>
+            <p>The anomalous results or <em>outliers</em> indicate that there may be other factors in play - such as a garden pond, or a sheltered porch.</p>
+          </div>          
+        </div>
+        <div>
+          <p><strong>Just Correlation</strong></p>          
+          <img width="90%" src="./Images/CatVsUmbrellas.png" alt="">
+          <div style="text-align: left !important;">
+            <p>There is a <em>positive</em> correlation between cat wetness and the number of umbrellas being used.</p>
+            <p>There is no <strong>causation</strong> as wet cats do not cause the use of umbrellas and the use of umbrellas do not cause wet cats.</p>
+            <p>This is an example of how correlation exists beacuse of another factor not included - in this case rainfall (the actual cause).</p>
+          </div>
+        </div>        
+      </div>
+      <p class="lineBreak"></p>
+     
+    </div>
+    <div id="section3" style="display: none;">
+      <h2>Misinformation caused by correlation</h2>
+      <p>Correlations caused by a missing variable (such as rainfall in the above example of cat wetness and umbrellas) can create problems and misinformation.</p>
+      <p><strong>Examples</strong></p>
+      <p>1. A positive correlation was detected in the 1950s between new cases of Polio (a virus) and the sales of soft drinks. This led to fears that soft drinks caused Polio or were somehow spreading it. The missing variable was temperature. The hotter the temperature the faster the virus could spread and the more people drank.</p>
+      <p>2. During World War II, it was discovered that as more soldiers wore helmets, the number of head wounds increased - a positive correlation. This led to investigators to initially consider that the helmets were causing injuries. The truth was that more soldiers were surviving to report head wounds rather than being killed outright.</p>
+      <p>3. Due to a positive correlation between ice-cream sales and drowning rates, it was historically argued that eating ice cream increased your risk of drowning. Some places acted on this information and tried to curb ice-cream sales rather than improve lifeguarding services. In truth, they'd missed the variable of temperature. Both the number of people swimming (therefore at risk of drowning) and ice-cream sales increased in hotter weather.</p>
+      <p class="lineBreak"></p>
+      
+    </div>
+    <div id="section4" style="display: none;">
+      <h2>Coincidental correlations</h2>
+      <p>With so much collected data in the world, across everything you can think of, correlations can easily be found between completely unrelated datasets.</p>
+      <p><strong>Example:</strong> How the consumption of margarine in the US correlates with the divorce rate in the state of Maine over the same period.</p>
+      <center><img width="90%" src="./Images/MargeVsDivorce.png" alt=""></center>
+      <p>The data in this graph comes from the US Department of Agriculture and the CDC National Vital Statistics.</p>
+      <p class="lineBreak"></p>
+      <p><strong>Example:</strong> How the number of people working as fast-food cooks in West Virginia correlates with Tesla's stock value over the same period.</p>
+      <center><img width="90%" src="./Images/FastfoodVsTesla.png" alt=""></center>
+      <p>The data in this graph comes from the Bureau of Labor Statistics and LSEG Analytics.</p>
+      <p class="lineBreak"></p>
+      <p><strong>Example:</strong> How Cheddar cheese consumption correlates with the solar power generated in Haiti during the same  period.</p>
+      <center><img width="90%" src="./Images/CheeseVsSolar.png" alt=""></center>
+      <p>The data in this graph comes from the USDA and the Energy Information Administration.</p>
+      <p class="lineBreak"></p>
+      <p>In all the above, there is no causation (direct or indirect) present, they are simply coincidental correlations assisted by chosen axis scales.</p>
+      <p>For more random correlations and some fun AI generated explanations, visit <a href="https://tylervigen.com/spurious-correlations" class="brandedLink" target="_blank">TylerVigen.com</a> where we sourced our examples.</p>
+      <p class="lineBreak"></p>
+      
+    </div>
+    <div id="section5" style="display: none;">
+      <h2>Exercise</h2>
+      <!--Need to create-->
+      <p class="lineBreak"></p>
+      
+    </div>
+    <div id="section6" style="display: none;">
+      <h2>Extension</h2>
+      <!--Need to create-->
+      <p class="lineBreak"></p>
+      
+    </div>
+  </div>
+  
+  <div id="homePageButton"></div>
+</body>
+</html>
+

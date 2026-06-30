@@ -1,0 +1,115 @@
+<!doctype html>
+<html>
+<heading>
+  <title></title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
+
+  <link rel="stylesheet" href="../../Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../Templates/Styles/grids.css">
+  <script src="../../Templates/Scripts/genericV2.js"></script>
+  
+</heading>
+<body onload="activateJS('maths', 'underDev')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div id="mainBody"></div>
+
+  <div id="cymraeg" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" href="./index.html?cy=0">English</a></p>
+    </div>
+    <!--Welsh content here-->
+  </div>
+  <div id="english" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" href="./index.html?cy=1">Cymraeg</a></p>
+    </div>
+    <h1>Puzzles</h1>
+    <div class="twoColumnGrid1to3">
+      <div>
+        <br>
+        <button class="sideMenuHeader">Puzzle Type</button>
+        <button class="sideMenuLink" onclick="contentSelection('logicMenu', 'menuSelection')">Logic & Reasoning</button>
+        <button class="sideMenuLink" onclick="contentSelection('geoMenu', 'menuSelection')">Geometry</button>
+        <button class="sideMenuLink" onclick="contentSelection('numMenu', 'menuSelection')">Number</button>
+        <button class="sideMenuLink" onclick="contentSelection('algMenu', 'menuSelection')">Algebra</button>
+        <button class="sideMenuLink" onclick="contentSelection('statsMenu', 'menuSelection')">Probability & Statistics</button>
+        <button class="sideMenuLink" onclick="contentSelection('mixMenu', 'menuSelection')">Mixed</button>
+      </div>
+      <div id="menuSelection">
+        <h2>Selection</h2>
+        <p>Select a puzzle type to get started.</p>
+      </div> 
+    </div>   
+
+    <div id="logicMenu" style="display: none;">
+      <h2>Lateral Thinking</h2>
+      <center><p>A selection of puzzles requiring the use of <em>lateral thinking</em> - solving problems in a creative, unexpected way instead of following the expected steps.</p></center>
+      <h3>All Ages</h3>
+      <div class="threeColumnGrid">
+        <div>
+          <center><a href="./LogicAndReasoning/index.html?section=1"><button class="buttonTile">Riddle: Writing Numbers</button></a></center>
+          <br>
+        </div>
+        <div>
+          <center><a href="./LogicAndReasoning/index.html?section=2"><button class="buttonTile">Riddle: Building Bridges</button></a></center>
+          <br>
+        </div>
+        <div>
+          <center><a href="./LogicAndReasoning/index.html?section=3"><button class="buttonTile">Riddle: Simple Fractions</button></a></center>
+          <br>
+        </div>
+        <div>
+          <center><a href="./LogicAndReasoning/index.html?section=4"><button class="buttonTile">Riddle: Birthday Conundrum</button></a></center>
+          <br>
+        </div>
+        <div>
+          <center><a href="./LogicAndReasoning/index.html?section=5"><button class="buttonTile">Riddle: No Time for School</button></a></center>
+          <br>
+        </div>
+      </div>
+    </div>
+    <div id="geoMenu" style="display: none;">
+      <h2>Geometry</h2>
+      <center><p>A selection of puzzles involving the mathematics of shapes.</p></center>
+      <h3>All Ages</h3>
+      <div class="threeColumnGrid">
+        <div>
+          <center><a href="./Geometry/index.html?section=2"><button class="buttonTile">Areas: Infinite Chocolate</button></a></center>
+          <br>
+        </div>
+      </div>
+      <h3>KS3 (aged 11-14)</h3>
+      <div class="threeColumnGrid">
+        <div>
+          <center><a href="./Geometry/index.html?section=1"><button class="buttonTile">Co-ordinates: A Mysterious Note</button></a></center>
+          <br>
+        </div>
+        
+      </div>
+    </div>
+    
+    <div id="" style="display: none;">
+
+    </div>
+  </div>
+  <p class="lineBreak"></p>
+  <div id="homePageButton"></div>
+</body>
+</html>
+

@@ -1,0 +1,346 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Introduction to Circuits</title>
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
+  <!--Other groups including Google+-->
+  <meta itemprop='url' content=''/>
+  <meta itemprop="name" content="">
+  <meta itemprop='description' content='' />
+  <meta itemprop='image' content='' />
+
+  
+  <link rel="stylesheet" href="../../Templates/Styles/banners.css">
+  <link rel="stylesheet" href="../../Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../Templates/Styles/grids.css">
+  <script src="../../Templates/Scripts/generic.js"></script>
+  <!--Collapsibles.js is activated at the bottom of the body of this html-->
+
+
+</heading>
+<body>
+  <div>
+    <img class="aberLogo" src="https://outreach-hub.aber.ac.uk/Images/AberLogo.png" width="35%">
+  </div>
+  <div class="lang">
+    <p><a class="langTab" href="./intro2CircuitsCy.html">Cymraeg</a></p>
+  </div>
+  <!--<div class="constructionBanner">
+    <p>THIS PAGE IS UNDERGOING CHANGES - PLEASE RETURN SHORTLY</p>
+  </div>-->
+  <div class="heading">
+    <h1>Introduction to Circuits</h1>
+    <p>This activity will introduce learners to the basic concepts of building, drawing, and programming circuits.</p>
+    <p>We have included exercises designed to use a free in-browser software called <a href="https://www.tinkercad.com" target="_blank" rel="noopener noreferrer">TinkerCad</a> - this requires a TinkerCad account, or you can log in using an existing Google, Apple, Microsoft, or Facebook account.</p>
+    <p>Click on the below headings to expand each section.</p>
+  </div>
+  <button type="button" class="collapsible">What is a circuit?</button>
+  <div class="collapsibleContent">
+    <p>A circuit is a system around which electricity can flow.</p>    
+    <img width="25%" src="./Images/Simple-Circuit.jpg" alt="A battery connected to a lightbulb with wires.">
+    <p>Electricity flows away from the negative end of a power supply (such as a battery) and towards the positive.</p>
+    <p>This means that the circuit must loop all the way around. Any breaks/gaps in the system will stop the flow of electricity.</p>
+    <p>For example, the below circuit shows no power reaching the lightbulb, this is because we've broken the circuit by opening the switch on the left.</p>
+    <img width="25%" src="../../Engineering/Electronics/Images/CircuitsIRL/Open-Switch-Circuit.jpg" alt="A circuit containing a battery, lightbulb, and a switch which is open (breaking the circuit).">
+    <p>If we close the switch, completing the circuit, electricity can flow again, turning the light on.</p>
+    <img width="25%" src="./Images/Closed-Switch-Circuit.jpg" alt="A circuit containing a battery, lightbulb, and a closed switch.">
+  </div>
+  <br>
+  <button type="button" class="collapsible">Drawing circuits</button>
+  <div class="collapsibleContent">
+    <p>How would you draw this circuit?</p>
+    <img width="25%" src="./Images/Simple-Circuit.jpg" alt="A battery connected to a lightbulb with wires.">
+    <p>To make things easier to both draw and understand, a standard system is used by scientists and engineers.</p>
+    <p>This circuit would be drawn as:</p>
+    <img width="25%" src="../../ImageLibrary/Engineering/Circuits/Diagrams/Simple-circuit-diagram.png" alt="A battery connected to a filament lightbulb with wires.">
+    <h3>Drawing wires:</h3>
+    <p>The wires are shown as straight lines with 90&deg; corners.</p> 
+    <p>When drawing circuits, you should always use a ruler.</p>
+    <h3>Drawing the battery:</h3>
+    <p>The battery is drawn like this:</p>
+    <br>
+    <img style="margin-left: 7.5%;" width="10%" src="./Images/Battery-Diagram.png" alt="The battery symbol which looks like two H's where the same side of each 'H' is longer in both directions">
+    <p>The shorter lines indicate the positive end of the battery.</p>
+    <h3>Drawing the lightbulb</h3>
+    <p>In this example circuit we are using a filament lightbulb.</p>
+    <img style="margin-left: 7.5%;" width="10%" src="./Images/Filament-lightbulb.png" alt="A filament lightbulb">
+    <p>A filament lightbulb creates light by passing electricity through a very thin piece of wire that gets very hot and glows, producing light.</p>
+    <p>The symbol for a filament lightbulb is a circle where the wires enter slightly on both sides and are then joined by a half-circle arc:</p>
+    <img style="margin-left: 7.5%;" width="10%" src="./Images/Filament-Bulb-Symbol.png" alt="The symbol for a filament lightbulb">
+    <p>You may have come across this symbol:</p>
+    <img style="margin-left: 7.5%;" width="10%" src="./Images/Generic-Light-Bulb-Symbol.png" alt="The symbol for a generic lightbulb: a circle with a cross inside">
+    <p>This is the symbol used to show any type of lightbulb.</p>
+    <h3>Adding a switch</h3>
+    <p>A switch has different symbols to show whether it is open or closed.</p>
+    <p>An open switch:</p>
+    <img style="margin-left: 7.5%;" width="5%" src="../../Engineering/Electronics/Images/Symbols/Open-switch.png" alt="The symbol for an open switch: A small circle above another with a straight line from the bottom centre that goes out in a slight diagonal to show it is not connected to the bottom circle.">
+    <p>A closed switch:</p>
+    <img style="margin-left: 7.5%;" src="./Images/Closed-switch-symbol.png" alt="The symbol for a closed switch: A small circle above another with a straight line from the bottom centre that connects to the left side of the bottom circle.">
+    <p>Let us look at an example of how switches are included in our circuit diagrams.</p>
+    <div class="twoColumnGrid">
+      <div>
+        <p> <strong>Open Switch</strong> </p>
+      </div>
+      <div>
+        <p> <strong>Closed Switch</strong> </p>
+      </div>
+      <div>
+        <img width="80%" src="../../Engineering/Electronics/Images/CircuitsIRL/Open-Switch-Circuit.jpg" alt="A circuit containing a battery, lightbulb, and a switch which is open (breaking the circuit)">
+      </div>
+      <div>
+        <img width="80%" src="./Images/Closed-Switch-Circuit.jpg" alt="A circuit containing a battery, lightbulb, and a closed switch">
+      </div>
+      <div>
+        <img width="60%" src="../../ImageLibrary/Engineering/Circuits/Diagrams/Open-switch-circuit-diagram.png" alt="A circuit diagram of a battery connected to a filament lightbulb with an open switch">
+      </div>
+      <div>
+        <img width="60%" src="./Images/Closed-switch-circuit-diagram.png" alt="A circuit diagram of a battery connected to a filament lightbulb with a closed switch">
+      </div>
+    </div>
+    <br>
+    <br>
+  </div>
+  <br>
+  <button type="button" class="collapsible">Using TinkerCad</button>
+  <div class="collapsibleContent">
+    <p>TinkerCad is free software that can allow users to build and test circuits in a simulation.</p>
+    <h3>Logging into TinkerCad</h3>
+    <p>To get started, go to <a href="https://www.tinkercad.com" target="_blank" rel="noopener noreferrer">www.tinkercad.com</a>.</p>
+    <p>In the top right select Log In. A new menu will appear, select Personal accounts, and then choose a log in method. The more sign-in options include Microsoft, meaning most school accounts can be used for this. If you do not have any of these accounts, then select the Join Tinkercad option and create an account with them (free of charge).</p>
+    <h3>Creating a new circuit design</h3>
+    <p>Once you've logged in, you will need to select designs from the left menu and then + New in the top right, before selecting Circuit from the drop-down produced.</p>
+    <h3>How to create a circuit in TinkerCad</h3>
+    <p>You can click and drag the components you want to use from the menu onto the main work area.</p>
+    <p>To create wires, you click on a component's connection point to start (for example, the negative point on a battery). When you click on the connection of another component the wire will join the two (such as a terminal on a lightbulb). You can create corners in a wire by selecting it, double clicking on a part of it and then dragging the new circle point to where you want the wire to bend.</p>
+    <p>Once you've completed your circuit, you can test it using the Start Simulation button above the component menu.</p>
+    <p><a class="parentalSupervision">Note: The circuit cannot be altered whilst the simulation is running.</a></p>
+    <h3>Practice exercises</h3>
+    <ol>
+      <li>
+        <p>Can you recreate this circuit in TinkerCad?</p>
+        <img width="25%" src="../../ImageLibrary/Engineering/Circuits/Diagrams/Simple-circuit-diagram.png" alt="A battery connected to a lightbulb with wires">
+        <p>Note: To find the lightbulb component you will need to change the components menu to All instead of Basic or use the search bar.</p>
+      </li>
+      <button type="button" class="collapsibleAnswer">Answer</button>
+      <div class="collapsibleContent">
+        <p>This is one possible solution:</p>
+        <br>
+        <img width="25%" src="./Images/Tinkercad-simple-circuit.png" alt="An AA 1.5V battery connected to a filament lightbulb.">
+        <p>Note: With a filament lightbulb, it doesn't matter which way round it is wired.</p>
+      </div>
+      <li>
+        <p>Can you recreate this circuit in TinkerCad?</p>        
+        <img width="25%" src="./Images/Closed-switch-circuit-diagram.png" alt="A circuit diagram of a battery connected to a filament lightbulb with a closed switch">
+        <p>Hint: Instead of trying to find a switch in the component menu, you can select the battery in your circuit and, in the pop-up blue menu, set Built-in Switch to yes.</p>
+        <img style="margin-left: 5%;" width="15%" src="./Images/Battery-settings.png" alt="The settings menu that appears when you select the battery">
+      </li>
+      <button type="button" class="collapsibleAnswer">Answer</button>
+      <div class="collapsibleContent">
+        <p>Here are three possible solutions:</p>
+        <div class="threeColumnGrid">
+          <div>
+            <p>Using the built-in switch on the battery</p>
+            <img width="80%" src="./Images/Tinkercad-Battery-Switch-Circuit.png" alt="">
+          </div>
+          <div>
+            <p>Using a slide-switch in the circuit</p>
+            <img width="80%" src="./Images/Tinkercad-Switch-Circuit.png" alt="">
+          </div>
+          <div>
+            <p>Using a push-button in the circuit - this allows the light to turn on only while the button is pressed down.</p>
+            <img width="80%" src="../../ImageLibrary/Engineering/Tinkercad/SessionSolutions/Intro2Circuits/Tinkercad-Button-Circuit.png" alt="">
+          </div>
+        </div>
+        
+      </div>
+    </ol>
+  </div>
+  <br>
+  <button type="button" class="collapsible">Current</button>
+  <div class="collapsibleContent">
+    <p>The speed/rate of the flow of electricity in a circuit is called the <strong>current</strong>. This is measured in Amperes/Amps using a device called an Ammeter.</p>
+    <p>The circuit diagram symbol for an Ammeter is an A in a circle. We can connect this anywhere in the circuit.</p>
+    <p>So, if I wanted to measure the current in a circuit that just contained a battery and a filament lightbulb, this is what the diagram would look like:</p>
+    <img width="25%" src="./Images/Ammeter-circuit-diagram.png" alt="A circuit with one battery, a filament lightbulb and an Ammeter">
+    <p>It doesn't matter where in this circuit we insert the Ammeter because the electricity will be flowing at the same rate at all points.</p>
+    <p>Note: If you get a negative value on your Ammeter, it means the wires are the wrong way round.</p>
+    <h3>Exercises</h3>
+    <p>TinkerCad does not have a separate Ammeter in the component menu. Instead, it has a Multimeter which can be set to read current by changing the Mode to Amperage in the component settings.</p>
+    <img width="30%" src="./Images/Tinkercad-multimeter-amperage.png" alt="The TinkerCad Multimeter and settings menu showing the Mode as Amperage.">
+    <ol>
+      <li>
+        <p>First, let us measure the current of a 1.5V AA battery in TinkerCad.</p>
+        <img width="25%" src="./Images/Battery-current-diagram.png" alt="A circuit with just a battery and an Ammeter">
+        <p>What is the current flowing around our circuit?</p>
+      </li>
+      <button type="button" class="collapsibleAnswer">Answer</button>
+      <div class="collapsibleContent">
+        <br>
+        <img width="15%" src="./Images/Tinkercad-battery-current.png" alt="A battery connected to an Ammeter">
+        <p>This shows us that the current is 3A (Amps/Amperes) for this battery.</p>
+      </div>
+      <li>
+        <p>Recreate this circuit in TinkerCad:</p>
+        <img width="25%" src="./Images/Ammeter-circuit-diagram.png" alt="A circuit with one battery, a filament lightbulb and an Ammeter">
+        <p>What is the current of this circuit?</p>
+      </li>
+      <button type="button" class="collapsibleAnswer">Answer</button>
+      <div class="collapsibleContent">
+        <br>
+        <img width="25%" src="./Images/Tinkercad-Ammeter-Circuit.png" alt="A circuit with one battery, a filament lightbulb and an Ammeter">
+        <p>The Ammeter tells us that the current in this circuit is now 30.9mA (milli-Amperes) which is the same as 0.0309 Amperes.</p>
+      </div>
+      <li>
+        <p>Add a second lightbulb to the circuit in TinkerCad.</p>
+        <img width="25%" src="./Images/2-Lightbulb-current-circuit-diagram.png" alt="A circuit with a battery, two filament lightbulbs and an Ammeter">
+        <p>What is the current now?</p>
+      </li>
+      <button type="button" class="collapsibleAnswer">Answer</button>
+      <div class="collapsibleContent">
+        <br>
+        <img width="25%" src="./Images/2-Bulb-Current-Circuit-Tinkercad.png" alt="A circuit with a battery, two filament lightbulbs and an Ammeter">
+        <p>The Ammeter now tells us the current has gone down to 15.5mA.</p>
+      </div>
+
+    </ol>
+  </div>  
+  <br>
+  <button type="button" class="collapsible">Voltage</button>
+  <div class="collapsibleContent">
+    <p>The amount of energy being carried and used by components in a circuit is called the <strong>voltage</strong>. So a 1.5V battery supplies 1.5V (Volts) of energy to the circuit. This can be measured using a Voltmeter.</p>
+    <p>When we use a Voltmeter in a circuit, we are measuring how many volts a component is using. This means a Voltmeter is attached to a circuit either side of the component we're investigating, rather than inside the circuit like an Ammeter.</p>
+    <p>The circuit diagram symbol for a Voltmeter is a V in a circle.</p>
+    <p>So, if we want to know how much energy a lightbulb is using in a circuit, we connect a Voltmeter both before and after it.</p>
+    <img width="25%" src="../../ImageLibrary/Engineering/Circuits/Diagrams/voltmeter-circuit-diagram.png" alt="A circuit containing a battery and a lightbulb with a Voltmeter connected either side of the lightbulb">
+    <h3>Exercises</h3>
+    <p>TinkerCad does not have a separate Voltmeter in the component menu. Instead, it has a Multimeter which can be set to read voltage by changing the Mode to Voltage in the component settings.</p>
+    <img width="30%" src="../../ImageLibrary/Engineering/Tinkercad/Screenshots/Voltmeter-Tinkercad.png" alt="The TinkerCad Multimeter and settings menu showing the Mode as Voltage.">
+    
+    <ol>
+      <li>
+        <p>Create the below circuit in TinkerCad.</p>
+        <img width="25%" src="../../ImageLibrary/Engineering/Circuits/Diagrams/voltmeter-circuit-diagram.png" alt="A circuit containing a battery and a lightbulb with a Voltmeter connected either side of the lightbulb">
+        <p>Note: In TinkerCad you cannot create a wire junction like those used in the circuit diagram. Instead you connect the Multimeter to the lightbulb's terminals/connectors.</p>
+        <p>What is the voltage across the lightbulb?</p>
+        <p>Note: If the Voltmeter gives you a negative value, it means the wires are the wrong way round</p>
+      </li>
+      <button type="button" class="collapsibleAnswer">Answer</button>
+      <div class="collapsibleContent">
+        <br>
+        <img width="25%" src="./Images/tinkercad-voltage-one-bulb.png" alt="A circuit containing a battery and a lightbulb with a Voltmeter connected to each terminal of the lightbulb">
+        <p>This tells us that the lightbulb in this circuit is using 1.48 Volts.</p>
+      </div>
+      <li>
+        <p>Create this circuit in TinkerCad:</p>
+        <img width="25%" src="./Images/Two-bulb-circuit-diagram.png" alt="A circuit containing one battery and two filament lightbulbs.">
+        <p>Add a Multimeter to each lightbulb to measure the voltage.</p>
+        <p>How much voltage does each lightbulb use?</p>
+      </li>
+      <button type="button" class="collapsibleAnswer">Answer</button>
+      <div class="collapsibleContent">
+        <br>
+        <img width="25%" src="./Images/two-bulb-voltage-tinkercad.png" alt="A circuit containing one battery and two filament lightbulbs with a Voltmeter measuring across each lightbulb.">
+        <p>The voltage for each lightbulb is 746mV (milli-Volts) which is 0.746 Volts.</p>
+      </div>
+      <br>
+      <li>
+        <p>If you were to build these circuits in real life, what would you notice about the lightbulb brightness for one in a circuit compared to two?</p>
+        
+      </li>
+      <button type="button" class="collapsibleAnswer">Answer</button>
+      <div class="collapsibleContent">
+        <p>The more lightbulbs in a circuit, the dimmer they would appear until there were too many for the battery to power - then they would all fail.</p>
+      </div>
+    </ol>
+  </div>  
+  <br>
+  <button type="button" class="collapsible">Resistance</button>
+  <div class="collapsibleContent">
+    <p>When we did the exercises in the current section, we noticed that the lightbulbs slowed the flow of electricity around the circuit. This is because they added <strong>resistance</strong>.</p>
+    <p>Filament lightbulbs have a lot of resistance because they produce light by 'squeezing' the electricity through a very fine strip of metal to produce heat and light.</p>
+    <p>It's not just filament lightbulbs. All components, even wires, add some type of resistance to a circuit, slowing down the flow of the electricity around the circuit.</p>
+    <p>The resistance of a component is measured in Ohms (&ohm;).</p>
+    
+    <p>This value can be calculated using Ohm's Law: 
+      <br>
+      <br>
+      Voltage = Current x Resistance. 
+      <br>
+      <br>
+      This equation can be rearranged:
+      <br>
+      <br>
+      Resistance = Voltage &divide; Current.</p>
+    
+    <p>So, the longer the wires, and the larger the number of components, the more resistance in the circuit.</p>
+    <p>This may sound like a bad thing, but some components need a lower current to work. If the current is too high, it can break the component or shorten its lifespan.</p>
+    <h3>LEDs (Light Emitting Diodes)</h3>
+    <p>LEDs are one of the components requiring a low current to operate.</p>
+    <p>An LED has two connections - an anode and a cathode. The anode connects to the positive of the battery, the cathode to the negative.</p>
+    <p>The diagram symbol for an LED is:</p>
+    <img width="10%" src="./Images/LED-Symbol.png" alt="A circle containing a triangle with two parallel arrows pointing from one triangle edge to outside the circle overlaying the wire line.">
+    <h3>Exercise</h3>
+    <p>Recreate this circuit in TinkerCad <strong>using a 3V power supply</strong>:</p>
+    <img width="25%" src="../../ImageLibrary/Engineering/Circuits/Diagrams/Just-LED-Circuit-Diagram.png" alt="A circuit containing a battery and a LED">
+    <br>
+    <button type="button" class="collapsibleAnswer">Answer</button>
+    <div class="collapsibleContent">
+      <p>Here are two possible solutions:</p>
+      <div class="threeColumnGrid">
+        <div>
+          <img width="60%" src="../../ImageLibrary/Engineering/Tinkercad/SessionSolutions/Intro2Circuits/Tinkercad-3V-LED-only-V1.png" alt="An LED connected to a 3V coin battery. The simulator gives an error warning that the current is too high and will shorten the lifespan of the LED">
+        </div>
+        <div>
+          <img width="60%" src="./Images/Tinkercad-3V-LED-only-V2.png" alt="An LED connected to two 1.5V AA batteries. The LED is marked with an explosion symbol to indicate the current is too high and would blow the LED">
+        </div>
+        <div>
+          <!--Empty grid column-->
+        </div>
+        
+      </div>
+      <p>Note: If your LED does not light up when you start the simulator, the wires are probably connected the wrong way round. Remember: Anode connects to the positive, cathode to the negative.</p>
+    </div>
+    <p>This exercise shows how important a lower current is for some components. In this case we either shortened the lifespan of an LED or blew it up. Thankfully this is a simulator, so we don't need to buy replacement LEDs.</p>
+    <h3>Resistors</h3>
+    <p>So how can we reduce the current in a circuit to support LEDs and other sensitive components?</p>
+    <p>We need to add some resistance to slow the flow of the electricity.</p>
+    <p>To do this, we can use a component call a <strong>resistor</strong>.</p>
+    <p>Resistors come in lots of different strengths. The higher the resistor value, the lower the current.</p>
+    <p>It doesn't matter whether a resistor goes before or after a component in a circuit. Consider the flow as a string loop rotating, it has only one speed, which is determined by the total resistance of the circuit.</p>
+    <p>The circuit diagram symbol for a resistor is simply an empty rectangle, normally with its value written next to it.</p>
+    <h3>Exercise</h3>
+    <p>Recreate this circuit in TinkerCad:</p>
+    <img width="25%" src="./Images/LED-Resistor-Circuit-Diagram.png" alt="A circuit with a 3V battery, LED and a 1k&ohm; resistor.">
+    <p>Note: 1k&ohm; (1000&ohm;) is the default resistor on TinkerCad. You can alter the resistance in the resistor settings.</p>
+    <button type="button" class="collapsibleAnswer">Answer</button>
+    <div class="collapsibleContent">
+      <p>A possible solution:</p>
+      <img width="25%" src="./Images/LED-Resistor-Tinkercad.png" alt="A circuit with a 3V battery, LED and a 1k&ohm; resistor.">
+      <p>The LED now lights up without any warnings.</p>
+    </div>
+
+  </div>  
+  <br>
+  
+
+  <div>
+    <br>
+    <p><center><button class="homeButton" onclick="goBack1home()">Home</button></center></p>
+  </div>
+  <script src="../../Templates/Scripts/collapsibles.js"></script>
+</body>
+</html>

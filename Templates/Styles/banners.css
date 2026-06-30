@@ -1,0 +1,304 @@
+.constructionBanner {
+  border: solid 4px red;
+  border-radius: 5rem;
+  font-size: 2.5vw;
+  font-weight: bolder;
+  color: DarkBlue;
+  text-align: center;
+}
+.smallConstructionBanner {
+  margin-left: auto;
+  margin-right: auto;
+  border: solid 2px red;
+  border-radius: 5rem;
+  font-size: 1.5vw;
+  font-weight: bolder;
+  color: DarkBlue;
+  text-align: center;
+  width: 50%;
+}
+.moreInfoBanner {
+  border: solid 4px #242753;
+  border-radius: 5rem;
+  font-size: larger;
+  font-weight: bolder;
+  color: Black;
+  text-align: center;
+  width: 50%;
+}
+.mourningBanner {
+  border: solid 4px #121212;
+  background-color: #121212;
+}
+.noticeBanner {
+  background-color: #242753;
+  border: solid 8px #ffcc00;
+  color: white;
+  text-align: center;
+  border-radius: 5rem;
+  font-size: calc(2vw + 1.5rem);
+  font-weight: bolder;
+  width: 98%;
+  margin-top: 2%;
+}
+/*For single image banners*/
+.bannerYellowImage {
+  width: 98%;
+  margin-left: 1%;
+  background-color: #ffcc00;
+}
+/*Easter Banner*/
+.leftEasterImage {
+  grid-area: lEast;
+  border-radius: 5rem;
+}
+.rightEasterImage {
+  grid-area: rEast;
+  border-radius: 5rem;
+}
+.easterBannerImage {
+  border-radius: 5rem;
+  width: 90%;
+
+}
+.easterGrid {
+  display: grid;
+  grid-template-areas:
+  'lEast eMess eMess eMess rEast';
+  grid-gap: 10px;
+  padding: 10px;
+  text-align: center;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  background-image: url(../Banners/Images/EasterBannerBackground.jpg);
+  border-radius: 5rem;
+  border: solid 1rem lawngreen;
+}
+.easterMessage {
+  grid-area: eMess;
+  font-family: Segoe Script;
+  font-weight: bold;
+  font-size: 3.5vw;
+  vertical-align: center;
+  border-radius: 5rem;
+}
+.easterLink {
+  color: black;
+  font-size: 2.5vw;
+}
+.easterLink:hover {
+  color: Darkgreen;
+}
+
+/*Hot Topic Banners*/
+.hotTopicBanner {
+  color: red;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 4rem;
+  border: solid 2rem Red;
+  border-radius: 5rem;
+}
+.hotTopicBannerImage {
+  width: 10vw;
+}
+.hotTopicBusiness {
+  grid-area: hotBus;
+}
+.hotTopicCompSci {
+  grid-area: hotCS;
+}
+.hotTopicDIS {
+  grid-area: hotDIS;
+}
+.hotTopicFullBanner {
+  color: red;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 4rem;
+  border: solid 2rem Red;
+  border-radius: 5rem;
+}
+.hotTopicGrid {
+  display: grid;
+  grid-template-areas:
+  'hotBus hotCS hotDIS hotMaths hotPhys';
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;;
+}
+.hotTopicImage {
+  height: 15rem;
+}
+.hotTopicImageMirrored {
+  height: 15rem;
+  transform: scaleX(-1);
+}
+.hotTopicMaths {
+  grid-area: hotMaths;
+}
+.hotTopicPhysics {
+  grid-area: hotPhys;
+}
+.hotTopicTab {
+  font-weight: bold;
+  font-size: 2rem;
+  text-decoration: none;
+}
+.hotTopicTab:link {
+  color: black;
+  text-decoration: none;
+}
+.hotTopicTab:visited {
+  color: black;
+}
+.hotTopicTab:hover {
+  color: blue;
+}
+
+
+
+/*Dwynwen and Valentine Banners*/
+.loveBanner {
+  border: Red 2rem solid;
+  border-radius: 5rem;
+  background-color:Black;
+  color: White;
+  text-align: center;
+  font-family: Segoe Script;
+  font-weight: bold;
+  font-size: 4rem;
+}
+.loveBusiness {
+  grid-area: busiXmas;
+  font-family: Comic Sans MS;
+  font-size: 1.5rem;
+}
+.loveCompSci {
+  grid-area: csXmas;
+  font-family: Comic Sans MS;
+  font-size: 1.5rem;
+}
+.loveDate {
+  font-size: 2rem;
+}
+.loveDIS {
+  grid-area: disXmas;
+  font-family: Comic Sans MS;
+  font-size: 1.5rem;
+}
+.loveMaths {
+  grid-area: mathsXmas;
+  font-family: Comic Sans MS;
+  font-size: 1.5rem;
+}
+.lovePhysics {
+  grid-area: physXmas;
+  font-family: Comic Sans MS;
+  font-size: 1.5rem;
+}
+.loveGrid {
+  display: grid;
+  grid-template-areas:
+  'busiXmas csXmas disXmas mathsXmas physXmas';
+  grid-gap: 10px;
+  padding: 10px;
+}
+.loveImage {
+  width: 10vw;
+  height: 10vw;
+  background-color: white;
+}
+.loveTab {
+  color: white;
+}
+.loveTab:link {
+  color: white;
+  text-decoration: none;
+}
+.loveTab:visited {
+  color: white;
+}
+
+
+/*St David Banners*/
+.leftDragon {
+  grid-area: ldrag;
+}
+.rightDragon {
+  grid-area: rdrag;
+}
+.stDavidsGrid {
+  display: grid;
+  grid-template-areas:
+  'ldrag dMess dMess dMess rdrag';
+  grid-gap: 10px;
+  padding: 10px;
+  background: linear-gradient(180deg, White 50%, Green 50%);
+  text-align: center;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+}
+.stDavidsMessage {
+  grid-area: dMess;
+  font-family: Segoe Script;
+  font-weight: bold;
+  font-size: 3.5vw;
+  vertical-align: center;
+
+}
+
+/*Xmas Banners*/
+.xmasBanner {
+  border: #CC231E 2rem solid;
+  border-radius: 5rem;
+  background-color:#0F8A5F;
+  color: White;
+  text-align: center;
+  font-family: Segoe Script;
+  font-weight: bold;
+  font-size: 4rem;
+}
+.xmasBusiness {
+  grid-area: busiXmas;
+  font-family: Comic Sans MS;
+  font-size: 1.5rem;
+}
+.xmasCompSci {
+  grid-area: csXmas;
+  font-family: Comic Sans MS;
+  font-size: 1.5rem;
+}
+.xmasDIS {
+  grid-area: disXmas;
+  font-family: Comic Sans MS;
+  font-size: 1.5rem;
+}
+.xmasMaths {
+  grid-area: mathsXmas;
+  font-family: Comic Sans MS;
+  font-size: 1.5rem;
+}
+.xmasPhysics {
+  grid-area: physXmas;
+  font-family: Comic Sans MS;
+  font-size: 1.5rem;
+}
+.xmasGrid {
+  display: grid;
+  grid-template-areas:
+  'busiXmas csXmas disXmas mathsXmas physXmas';
+  grid-gap: 10px;
+  padding: 10px;
+}
+.xmasImage {
+  width: 10vw;
+  height: 10vw;
+  background-color: white;
+}
+.xmasTab {
+  color: white;
+}
+.xmasTab:link {
+  color: white;
+  text-decoration: none;
+}
+.xmasTab:visited {
+  color: white;
+}

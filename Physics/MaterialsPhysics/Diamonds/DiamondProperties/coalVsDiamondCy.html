@@ -1,0 +1,311 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Glo yn erbyn Diemwntau</title>
+  <meta name="description" content="A workshop comparing the properties of coal and diamond">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <meta property="og:image" content="../../../Materials/CoalVsDiamonds/Images/minecraftOres.jpg">
+  <link rel="stylesheet" href="../../../../Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../../../Templates/Styles/grids.css">
+  <script src="../../../../Templates/Scripts/generic.js"></script>
+</heading>
+<body onload="activateJS('physicsCy', 'done')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div class="lang">
+    <p><a class="langTab" href="./coalVsDiamond.html">English</a></p>
+  </div>
+  <div class="heading">
+    <h1>Glo yn erbyn Diemwntau</h1>
+    <center><img src="../../../Materials/CoalVsDiamonds/Images/minecraftOres.jpg" alt="Bloc o fwyn glo yn erbyn bloc o fwyn diemwnt o Minecraft " width="75%"></center>
+    <p>Bydd y gweithdy ar-lein hwn yn edrych ar briodweddau glo a diemwntau.</p>
+    <p class="inTextQuestion">Pam y ddau ddefnydd cwbl wahanol yma?</p>
+    <p>Yn ystod y gweithgaredd hwn, gobeithiwn egluro nad ydyn nhw mor wahanol &acirc; hynny, wedi'r cyfan.</p>
+  </div>
+  <button type="button" class="collapsible">Cliciwch yma i ddysgu mwy am lo</button>
+  <div class="collapsibleContent">
+    <div class="twoColumnGrid">
+      <div>
+        <center><img class="coalImage" src="./Images/coalPile.jpg" alt="pentwr o lo" width="75%"></center>
+      </div>
+      <div style="text-align: left;">
+        <p>Mae glo yn cael ei ddefnyddio fel tanwydd ers tua 3000 o flynyddoedd. Mae'n cael ei greu wrth i ddefnydd organig (anifeiliaid a phlanhigion marw) gael ei gladdu o dan ddigon o bwysau i'w wasgu at ei gilydd yn wyth&iuml;en solet (bloc mawr) o graig ddu. Dyna pam rydym yn galw glo yn danwydd ffosil - mae'n cael ei greu o anifeiliaid a phlanhigion a fu farw filiynau o flynyddoedd yn &ocirc;l. Mae'n golygu hefyd mai cyflenwad cyfyngedig sydd gennym gan y bydd yn cymryd ychydig filiynau o flynyddoedd eto i'w gyflenwi o'r newydd.</p>
+      </div>
+    </div>
+    <h3>Ymarfer 1:</h3>
+    <p class="question">Sut byddech chi'n disgrifio darn o lo i rywun sydd heb ei weld, na chlywed amdano, o'r blaen?</p>
+    <p>Ceisiwch feddwl am bum gwahanol briodwedd (disgrifiad) o lo.</p>
+    <button type="button" class="collapsibleAnswer">Awgrymiadau:</button>
+    <div class="collapsibleContent">
+      <ul>
+        <li>Pa mor drwm yw glo?</li>
+        <li>Pa liw yw glo?</li>
+        <li>Pam mae glo mor 'fudr'?</li>
+      </ul>
+      <button type="button" class="collapsibleAnswer">Atebion:</button>
+      <div class="collapsibleContent">
+        <p>Mae glo:</p>
+        <ul>
+          <li>Yn lliw du neu lwyd tywyll</li>
+          <li>Yn ysgafn</li>
+          <li>Yn torri'n rhwydd</li>
+          <li>Yn bowdrog neu'n llychlyd - bydd trafod glo yn troi eich dwylo'n ddu</li>
+          <li>Yn aml, gellir gweld yr haenau tu mewn i'r creigiau</li>
+          <li>Yn dyllog - ag amryw dyllau yn ei arwyneb</li>
+        </ul>
+      </div>
+    </div>
+    <h3>Ar gyfer beth mae glo yn cael ei ddefnyddio?</h3>
+    <p class="question">Cliciwch ar y lluniau isod am ragor o wybodaeth.</p>          
+    <div class="threeColumnGrid">
+      <div>
+        <p><strong>Gorsaf B&wcirc;er</strong></p>
+        <center><button onclick="reveal('powerStation')"><img src="./Images/powerStation.jpg" alt="Gorsaf B&wcirc;er" width="100%"></button></center>
+        <div id="powerStation" style="display: none;">
+          <p>Mae glo yn danwydd sy'n cael ei ddefnyddio mewn rhai gorsafoedd p&wcirc;er i gynhyrchu trydan. Yn y DU erbyn hyn, dim ond os nad oes digon o danwyddau neu ffynonellau ynni eraill mae glo yn cael ei ddefnyddio. Mae'r gwledydd sy'n datblygu yn dal i ddefnyddio glo fel prif ffynhonnell ynni.</p>
+        </div>        
+      </div>
+      <div>
+        <p><strong>St&ocirc;f</strong></p>
+        <center><button onclick="reveal('stove')"><img src="./Images/stove.jpg" alt="st&ocirc;f a thegell arni" width="100%"></button></center>
+        <div id="stove" style="display: none;">
+          <p id="coalImageDescript2">Gellir defnyddio glo fel tanwydd mewn lleoedd t&acirc;n, stofiau, a ffyrnau.</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>Ffwrnais Minecraft</strong></p>
+        <center><button onclick="reveal('mcFurnace')"><img src="./Images/minecraftFurnace.jpg" alt="Ffwrnais o Minecraft" width="100%"></button></center>
+        <div id="mcFurnace" style="display: none;">
+          <p id="coalImageDescript3">Fel yn y byd go iawn, mae glo yn cael ei ddefnyddio fel tanwydd ym Minecraft</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>Amser bath</strong></p>
+        <center><button onclick="reveal('bathTime')"><img src="./Images/bathtime.jpg" alt="Cart&wcirc;n o ddyn mewn twb ymolchi gyda hwyaden rwber a photeli cynnyrch" width="100%"></button></center>
+        <div id="bathTime" style="display: none;">
+          <p id="coalImageDescript4">Mae rhai siamp&wcirc;au a sebonau meddyginiaethol yn cynnwys col-tar - hylif tywyll, tew, sy'n cael ei greu wrth wneud tanwyddau mwy arbenigol o lo.</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>Ffermio</strong></p>
+        <center><button onclick="reveal('farming')"><img id="coalImage5" src="./Images/farming.jpg" alt="Cae o wenith" width="100%"></button></center>
+        <div id="farming" style="display: none;">
+          <p id="coalImageDescript5">Mae glo yn cael ei ddefnyddio i gynhyrchu cemegyn o'r enw amonia. Mae rhai ffermwyr a garddwyr yn defnyddio amonia yn eu gwrtaith.</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>Defnyddiau adeiladu</strong></p>
+        <center><button onclick="reveal('buildMaterials')"><img id="coalImage6" src="./Images/buildingMaterials.jpg" alt="arwyneb palmantog" width="100%"></button></center>
+        <div id="buildMaterials" style="display: none;">
+          <p id="coalImageDescript6">Mae llawer o wahanol ddefnyddiau adeiladu yn cael eu gwneud gyda chynnyrch gwastraff o ddefnyddio glo mewn diwydiant; mae'r rhain yn cynnwys tar, concrit a sment.</p>
+        </div>        
+      </div>
+      <div>
+        <p><strong>Sgriwiau Dur Gwrthstaen</strong></p>
+        <center><button onclick="reveal('screws')"><img id="coalImage7" src="./Images/steelScrews.jpg" alt="pentwr o sgriwiau dur gwrthstaen" width="100%"></button></center>
+        <div id="screws" style="display: none;">
+          <p id="coalImageDescript7">Caiff haearn a dur eu cynhyrchu trwy doddi'r mwynau &acirc; golosg. Golosg yw enw'r tanwydd sy'n cael ei gynhyrchu wrth goginio glo.</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>D&wcirc;r Yfed</strong></p>
+        <center><button onclick="reveal('water')"><img id="coalImage8" src="../../../../ImageLibrary/Physics/MaterialPhysics/DiamondVsCoal/water.jpg" alt="gwydraid o dd&wcirc;r" width="100%"></button></center>
+        <div id="water">
+          <p id="coalImageDescript8">Mae llawer o'n d&wcirc;r tap a d&wcirc;r potel wedi mynd trwy hidlydd wedi'i wneud o <b>garbon actifedig</b>, sydd yn aml yn cael ei wneud o lo.  </p>
+        </div>
+      </div>
+      <div>
+        <p><strong>Asbirin</strong></p>
+        <center><button onclick="reveal('aspirin')"><img id="coalImage9" src="./Images/pillBottle.jpg" alt="Fersiwn cart&wcirc;n o botel bils" width="100%"></button></center>
+        <div id="aspirin" style="display: none;">
+          <p id="coalImageDescript9">Cynhwysyn actif asbirin (meddyginiaeth ar gyfer lleddfu poen) yw cynnyrch gwastraff o ddefnyddio col-tar i wneud llifynnau.</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>Beiciau Mynydd</strong></p>
+        <center><button onclick="reveal('mountBikes')"><img id="coalImage10" src="./Images/mountainBiking.jpg" alt="beiciwr mynydd yn stynt-neidio dros glegyr" width="100%"></button></center>
+        <div id="mountBikes" style="display: none;">
+          <p id="coalImageDescript10">Mae'r rhan fwyaf o gyfarpar chwaraeon newydd, yn cynnwys beiciau mynydd a racedi tennis wedi'u gwneud o Ffeibr Carbon. Mae'r defnydd ysgafn, gwydn hwn yn cael ei wneud trwy ddefnyddio glo.</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>Losin</strong></p>
+        <center><button onclick="reveal('sweets')"><img id="coalImage11" src="../../../../ImageLibrary/Physics/MaterialPhysics/DiamondVsCoal/sweeties.jpg" alt="detholiad o ffa jeli lliwgar" width="100%"></button></center>
+        <div id="sweets" style="display: none;">
+          <p id="coalImageDescript11">Wrth ymchwilio i sut y gallai col-tar gael ei ddefnyddio, mi wnaeth gwyddonwyr greu lliw bwyd o'r enw Tartas&icirc;n (E102 neu Felyn 5). Dyma un o'r lliwiau bwyd melyn sydd yn cael ei ddefnyddio amlaf heddiw, er nad yw col-tar yn cael ei ddefnyddio mor aml ynddo.</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>Ffrwydron</strong></p>
+        <center><button onclick="reveal('explosives')"><img id="coalImage12" src="../../../Materials/CoalVsDiamonds/Images/bomb.jpg" alt="Cart&wcirc;n o fom crwn &acirc;'i ffiws wedi'i chynnau" width="100%"></button></center>
+        <div id="explosives">
+          <p id="coalImageDescript12">Heb fanylu'n ormodol, gellir prosesu glo yn sylweddau ffrwydrol iawn</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <button type="button" class="collapsible">Cliciwch yma i ddarganfod mwy am ddiemwnt</button>
+  <div class="collapsibleContent">
+    <div class="twoColumnGrid">
+      <div>
+        <center><a title="Swamibu, CC BY 2.0 &lt;https://creativecommons.org/licenses/by/2.0&gt;, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Diamonds.jpg" target="_blank" rel="noopener noreferrer"><img class="diamondImage" width="75%" alt="Diemwntau " src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Diamonds.jpg/512px-Diamonds.jpg"></a></center>
+      </div>
+      <div>
+        <p>Mae diemwntau yn cael eu defnyddio mewn gemwaith ers dros 2000 o flynyddoedd. Achubwyd y cyntaf o'r gemau gwerthfawr hyn o afonydd trwy ddull sy'n debyg i banio am aur. Ni ddechreuwyd cloddio diemwntau tan y 19<sup>eg</sup> ganrif. Maen nhw'n ddrud iawn oherwydd eu bod nhw mor brin ac yn anodd i'w cloddio a'u prosesu.</p>
+      </div>
+    </div>
+    <h3>Ymarfer:</h3>
+    <p class="question">Sut byddech chi'n disgrifio diemwnt i rywun sydd heb ei weld, na chlywed amdano, o'r blaen?</p>
+    <p>Ceisiwch feddwl am bum gwahanol briodwedd (disgrifiad) o ddiemwntau.</p>
+    <button type="button" class="collapsibleAnswer">Awgrymiadau:</button>
+    <div class="collapsibleContent">
+      <ul>
+        <li>Pa mor gryf yw diemwnt?</li>
+        <li>Pa liw yw diemwnt? </li>
+        <li>Pam mae diemwntau yn cael eu defnyddio mewn gemwaith?</li>
+      </ul>
+      <button type="button" class="collapsibleAnswer">Atebion:</button>
+      <div class="collapsibleContent">
+        <p>Mae diemwnt:</p>
+        <ul>
+          <li>Yn em clir - ar &ocirc;l ei brosesu ar gyfer creu gemwaith.</li>
+          <li>Yn gryf iawn</li>
+          <li>Yn disgleirio</li>
+          <li>Yn em bach - byddech yn gallu dal y diemwnt mwyaf yn y byd yn eich dwylo ac mae'n pwyso tua 600g</li>
+          <li>Yn adlewyrchol</li>
+          <li>Ar gael mewn gwahanol liwiau</li>
+        </ul>
+      </div>
+    </div>
+    <h3>Ar gyfer beth mae diemwnt yn cael ei ddefnyddio? </h3>
+    <p class="question">Cliciwch ar y lluniau isod am ragor o wybodaeth.</p>
+    <div class="threeColumnGrid"> 
+      <div>
+        <p><strong>Gemwaith</strong></p>
+        <button onclick="reveal('jewellery')"><img src="./Images/jewelry.jpg" alt="Modrwy ddiemwnt grawennog" width="100%"></button>
+        <div id="jewellery" style="display: none;">
+          <p>Soniwyd eisoes mai'r defnydd mwyaf adnabyddus o ddiemwntau yw mewn gemwaith.</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>T&wcirc;ls</strong></p>
+        <button onclick="reveal('tools')"><img src="../../../Materials/CoalVsDiamonds/Images/diamondPickaxe.jpg" alt="Caib Ddiemwnt Minecraft" width="100%"></button>
+        <div id="tools" style="display: none;">
+          <p>Heblaw'r diwydiant gemwaith, defnyddir diemwntau yn bennaf ar gyfer cynhyrchu t&wcirc;ls - driliau, llafnau a ffeiliau. Gan fod diemwnt yn wydn ac yn gryf, dyma'r defnydd gorau er mwyn peri i beiriannau gwaith trwm ac offer p&wcirc;er bara'n hirach heb dorri. Fel ym Minecraft, byddai diemwnt yn sicr yn gwneud caib neu gleddyf gryf - ond byddai'n costio llawer gormod i'w creu, felly efallai mai caib &acirc; blaen o lwch diemwnt fyddai'r dewis mwyaf ymarferol?</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>Cyfrifiaduron</strong></p>
+        <button onclick="reveal('computers')"><img src="../../../../ImageLibrary/Physics/MaterialPhysics/DiamondVsCoal/computer.jpg" alt="Cyfrifiadur bwrdd gwaith" width="100%"></button>
+        <div id="computers" style="display: none;">
+          <p>Mae diemwntau'n dda iawn am gadw electroneg yn oer trwy amsugno'r gwres. Maen nhw hefyd yn oeri'n gynt na defnyddiau eraill wedyn. Gelwir y dyfeisiau sy'n gwneud hyn y tu mewn i systemau electronig (fel cyfrifiaduron) yn <strong>suddfannau gwres</strong>.</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>Triniaethau Canser Arbrofol</strong></p>
+        <button onclick="reveal('cancerTreat')"><img src="../../../Materials/CoalVsDiamonds/Images/syringe.jpg" alt="rhai ffiolau meddyginiaethol a chwistrell " width="100%"></button>
+        <div id="cancerTreat" style="display: none;">
+          <p>Mae gwaith ymchwil yn cael ei wneud ar hyn o bryd ar gyfer defnyddio nano-ddiemwntau (darnau bach iawn, iawn o ddiemwnt) wrth helpu i wneud triniaethau canser i weithio'n well yn y corff dynol.</p>
+      </div>
+    </div>
+      <div>
+        <p><strong>Microsgopau</strong></p>
+        <button onclick="reveal('microscopes')"><img src="../../../Materials/CoalVsDiamonds/Images/microscope.jpg" alt="agoslun o'r arae lens ar ficrosgop" width="100%"></button>
+        <div id="microscopes" style="display: none;">
+          Gall diemwntau wneud lensys main, ond cryf iawn ar gyfer offer optegol fel microsgopau ac ysbienddrychau.
+        </div>
+      </div>
+      <div>
+        <p><strong>Gemau</strong></p>
+        <button onclick="reveal('gems')"><img src="./Images/gemstones.jpg" alt="Detholiad o ddiemwntau a gemau" width="100%"></button>
+        <div id="gems" style="display: none;">
+          <p>Gan fod diemwntau yn cael eu defnyddio i greu'r offer torri a sgleinio cryfaf, maen nhw'n cael eu defnyddio, felly i baratoi diemwntau a gemau eraill</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>Deintyddiaeth</strong></p>
+        <button onclick="reveal('dentist')"><img src="./Images/teeth.jpg" alt="Set o ddannedd gosod" width="100%"></button>
+        <div id="dentist" style="display: none;">
+          <p>Mae hyd yn oed y diemwntau lleiaf yn cadw'n gryf. O ganlyniad, mae llwch diemwntau yn gorchuddio, neu'n cael eu rhoi ar flaen y rhan fwyaf o'r offer bach mae deintydd yn eu defnyddio.</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>Systemau Sain</strong></p>
+        <button onclick="reveal('speakers')"><img src="./Images/speakers.jpg" alt="dau seinydd stereo" width="100%"></button>
+        <div id="speakers" style="display: none;">
+          <p>Beth yw'r defnydd gorau ar gyfer eich seinyddion cerdd? Ie, mae diemwntau yn dda iawn ar gyfer cynhyrchu dirgryniadau hyfryd a chlir heb ymddatod dros amser. Ond, gan fod diemwntau yn costio cymaint ar hyn o bryd, dim ond yr electroneg orau sy'n eu cynnwys.</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>Laserau</strong></p>
+        <button onclick="reveal('laser')"><img src="./Images/laser.jpg" alt="paladr laser coch yn cael ei rannu trwy lens" width="100%"></button>
+        <div id="laser" style="display: none;">
+          <p>Mae natur adlewyrchiadol diemwntau ynghyd &acirc;'u gallu i greu lensys cryf a thenau, yn eu gwneud yn ddefnydd sy'n cael ei ddefnyddio'n aml wrth ymchwilio i baladrau laserau.</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>Gwydr</strong></p>
+        <button onclick="reveal('glass')"><img title="Eric Magnan, CC BY-SA 3.0 &lt;https://creativecommons.org/licenses/by-sa/3.0&gt;, via Wikimedia Commons" src="./Images/vacuumChamber.jpg" alt="Siambr wactod" width="100%"></button>
+        <div id="glass" style="display: none;">
+          <p>Trwy gymysgu llwch diemwntau &acirc; defnyddiau eraill, gall ychwanegu cryfder ychwanegol. Er enghraifft, gellir ychwanegu diemwnt at wydr i'w wneud yn gryfach eto ar gyfer gwrthrychau sydd dan bwysau, fel siambr wactod (cynhwysydd y mae'r holl aer wedi'i dynnu oddi wrtho). Mae diemwnt hefyd yn gwneud gwydr yn wrth-belydredd, all gael ei ddefnyddio ar longau gofod ac mewn ysbytai.</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>Gofal Croen</strong></p>
+        <button onclick="reveal('skinCare')"><img src="../../../../ImageLibrary/Physics/MaterialPhysics/DiamondVsCoal/skincare.jpg" alt="Eicon o wahanol gynnyrch croen" width="100%"></button>
+        <div id="skinCare" style="display: none;">
+          <p>Mae rhai cynhyrchion gofal croen yn cynnwys llwch diemwntau - yn cynnwys math o chwistrell sy'n rhoi lliw haul a ddefnyddiwyd gan Kim Kardashian ar gyfer ei phriodas. Nid oes tystiolaeth wyddonol fod diemwntau o unrhyw fudd i'r croen.</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>Watshis</strong></p>
+        <button onclick="reveal('watches')"><img src="../../../Materials/CoalVsDiamonds/Images/watch.jpg" alt="Watsh arddwrn analog elfennol gyda strap lledr" width="100%"></button>
+        <div id="watches" style="display: none;">
+          <p>Roedd y mecanwaith cadw amser mewn watshis analog (sef y rhai &acirc; dwylo sy'n teithio o amgylch yr wyneb) yn cynnwys yn wreiddiol emau fel diemwnt oherwydd eu bod yn gryf a ddim yn gwisgo dros amser. Heddiw, mae'r watshis hyn yn defnyddio saffirau neu ruddemau synthetig gwneud er mwyn gwneud yr un gwaith.</p>
+        </div>
+      </div>
+    </div>
+    <br>
+    <br>
+    <br>
+    <br>
+  </div>
+  <button type="button" class="collapsible">Cliciwch yma i ganfod beth sy'n gyffredin rhwng glo a diemwnt</button>
+  <div class="collapsibleContent">
+    <p>Rydym wedi edrych ar briodweddau glo a diemwnt, a rhai o'r defnyddiau sydd iddyn nhw.</p>
+    <p class="inTextQuestion">A oes perthynas bosib rhwng y ddau ddefnydd?</p>
+    <p>Mae'n wir y byddai'n anodd canfod dau ddefnydd mwy gwahanol na'i gilydd, ar yr olwg gyntaf. Ond, os edrychwn yn fanylach ar eu cynhwysion, efallai y cewch eich synnu.</p>
+    <h3>Atomau</h3>
+    <p><b>Mae pob dim</b> yn cael ei greu o ronynnau bychain, bach iawn, iawn, sef atomau.</p>
+    <p>Gan fod y rhain mor fach, ni all hyd yn oed y microsgopau mwyaf pwerus dynhau'r lens ddigon er mwyn inni eu 'gweld'. Ceir rhai microsgopau trawiadol sy'n gallu canfod a/neu fapio ymddangosiad atomau.</p>
+    <p>Er mwyn rhoi syniad i chi faint fyddai'n rhaid ichi dynhau'r lens er mwyn gweld atom, edrychwch ar <a class="pageLink" href="https://learn.genetics.utah.edu/content/cells/scale/" target="_blank" rel="noopener noreferrer">faint y gell hon a'r animeiddiad o'i graddfa</a>. Er mai'r nod yw dangos maint cell - mae'n mynd yr holl ffordd i lawr at atom carbon.</p>
+    <p>Ceir sawl gwahanol fath o atom - mae pob un o'r rhain i'w gweld ar Dabl Cyfnodol yr Elfennau. Byddwn yn edrych ar garbon, sydd wedi'i uwcholeuo ar y fersiwn isod o'r Tabl Cyfnodol.</p>
+    <img title="Family Periodic Table Drawing from https://pixy.org/1042369/" src="./Images/periodicTable.jpg" alt="Fersiwn o'r Tabl Cyfnodol" width="60%">
+    <p class="inTextQuestion">Pam nad yw'n cael ei alw'n Dabl Cyfnodol yr Atomau? Beth yw'r gwahaniaeth rhwng atomau ac elfennau?</p>
+    <p>Elfen yw gr&wcirc;p o atomau unfath all fod wedi'u huno, neu beidio.</p>
+    <p>Gadewch inni edrych yn fanylach ar un o'r elfennau hyn - carbon.</p>
+    <h3>Carbon</h3>
+    <img class="carbonImage" src="./Images/carbonPowder.jpg" alt="Pentwr o lwch carbon" width="20%">
+    <p>Mae carbon yn elfen sydd wedi'i wneud o un math o atom yn unig. O'r llun hwn, mae carbon yn edrych fel llwch du. Ni ddylai eich synnu, felly, pe bawn ni'n dweud wrthych chi fod glo wedi'i wneud o garbon yn bennaf. Cofiwch; nid yw glo yn elfen oherwydd mae cymysgedd o atomau eraill ynddo.</p>
+    <p>Yr hyn sy'n ddiddorol am garbon yw fod yr atomau yn gallu cysylltu &acirc;'i gilydd mewn sawl gwahanol ffordd. Mae'r ffordd y maen nhw'n uno yn gallu newid priodweddau strwythur y carbon.</p>
+    <img title="Rob Lavinsky, iRocks.com - CC-BY-SA-3.0, CC BY-SA 3.0 &lt;https://creativecommons.org/licenses/by-sa/3.0&gt;, via Wikimedia Commons" alt="Graffit" src="../../../../ImageLibrary/Physics/MaterialPhysics/DiamondVsCoal/graphite.jpg" width="20%">
+    <p>Dyma graffit. Mae wedi'i wneud o atomau carbon sy'n ffurfio mewn haenau. Lliw llwyd ariannaidd ydyw ac mae'n cael ei ddefnyddio ym 'mhlwm' penselau.</p>
+    <img src="./Images/pencil.jpg" alt="graffit blaen pensel" width="25%">
+    <p>Allwch chi weld y tebygrwydd rhwng hwn a glo? Y gwahaniaeth yw mai carbon pur yw graffit, ond bod atomau eraill wedi'u cymysgu yn strwythur glo.</p>
+    <p>Ond beth sy'n digwydd os yw'r carbon yn cael ei orfodi, trwy wasgedd uchel iawn, i gymryd yr ardal leiaf posib? Wel, yn hytrach na ffurfio haenau o atomau, mae'n ffurfio gwaith grid 3D solet ohonyn nhw. Gadewch inni edrych ar ei olwg pan ddaw allan o'r tir:</p>
+    <img title="Photograph from The New York Times" src="./Images/uncutDiamond.jpg" alt="" width="20%">
+    <p>Mae'n edrych yn eithaf tebyg i ddarn o graffit hynod sgleiniog, neu efallai ddarn o fetel arianlliw.</p>
+    <p class="inTextQuestion">Beth rydym yn galw'r math hwn o garbon?</p>
+    <p>Mae'r llun uchod yn dangos Diemwnt Sewelo - un o ddiemwntau <b>heb eu torri</b> mwyaf y byd.</p>
+    <p class="inTextQuestion">Sut mai diemwnt yw hwnnw?</p>
+    <p>Ydych chi'n cofio'r hyn a ddywedwyd yn gynharach am ddiemwnt? Mae'n rhaid eu prosesu. Daw diemwnt heb ei dorri yn syth o gloddfa. Maen nhw'n cael eu torri a'u sgleinio i'w gwneud yn emau. Gweler isod gynrychiolaeth o edrychiad diemwnt Sewelo pe bai'n cael ei brosesu yn un em mawr:</p>
+    <img src="./Images/giantDiamond.jpg" alt="Gem diemwnt enfawr" width="30%">
+    <p class="inTextQuestion">Ydy hynny'n golygu y gallwn ni droi glo yn ddiemwntau?</p>
+    <p>Ydy, mae'n bosib troi glo yn ddiemwntau, ond ni fyddai'n gwneud diemwntau da iawn oherwydd bod atomau eraill heblaw carbon mewn glo - byddai graffit yn well dewis o lawer. Fodd bynnag, byddai angen gwasgedd enfawr ar gyfer gwneud hyn ac offer arbenigol drud iawn a llawer o drydan. Rydym yn s&ocirc;n am wasgedd sy'n uwch na 17,000 o eliffantod wedi'u pentyrru ar ben ei gilydd (yn creu t&wcirc;r sy'n fwy na chwe gwaith yn uwch na Mynydd Everest).</p>
+  </div>
+  <div id="homePageButton"></div>
+  <script src="../../../../Templates/Scripts/collapsibles.js"></script>
+</body>
+</html>

@@ -1,0 +1,427 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Snowball Catapult</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="nar25, Copilot assist">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
+
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../../../Templates/Styles/grids.css">
+  <script src="../../../../Templates/Scripts/genericV2.js"></script>
+  
+</heading>
+<body onload="activateJS('advent', 'done'); contentSelection('intro','shownText')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div id="mainBody"></div>
+
+  <div id="cymraeg" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" href="./index.html?cy=0">English</a></p>
+    </div>
+    <div>
+      <h1>Rhyfel Eira Rhyd-y-Rhew</h1>
+      <div id="shownText"></div>
+    </div>
+
+    <div id="intro" style="display: none;">
+      <div class="twoColumnGrid1to2Left">
+        <div>
+          <center><img src="./Images/Glim.png" width="75%" alt="An imagining of Glim beckoning for help"></center>
+        </div>
+        <div>
+          <p>Ymysg eira swynol Rhyd-y-Rhew, lle mae'r clychau i&acirc;'n canu'n hudolus a'r plu eira'n sibrwd yn llawn hud a lledrith, mae corrach o'r enw Glim yn byw - Peiriannydd y Gaeaf.</p>
+          <p>Mae Glim yn wahanol i'r corachod eraill sydd yn treulio eu dyddiau yn sledio a sipio diod dail pinwydd.  Mae'n grefftwr, adeiladwr a breuddwydiwr.</p>
+          <p>Ond, y gaeaf hwn, mae trychineb wedi digwydd.</p>
+          <p>Mae <strong>Bwystfil Eira'r Gogledd</strong> wedi deffro o'i gwsg gaeafol.  Gyda phob anadl, mae'n rhewi pethau Nadoligaidd y pentref - anrhegion, lanternau, hyd yn oed y pwdin ar gyfer Gwledd yr Heuldro.  Mae Glim wedi tr&iuml;o popeth: menig hud, corachod ffug ar ben slediau, hyd yn oed trap wedi'i orchuddio ag eira.  Doedd dim byd yn gweithio.</p>
+          <p>Nawr, mae Glim angen dy gymorth di.</p>
+        </div>
+      </div>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div></div>
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('mission','shownText')">Nesaf</button></div>
+        <div></div>
+      </div>
+    </div>
+
+    <div id="mission" style="display: none;">
+      <h2>Dy Dasg: Mae angen achub Rhyd-y-Rhew!</h2>
+      <div class="twoColumnGrid2to1">
+        <div>
+          <p>Mae Glim wedi pori drwy archifau ei deulu er mwyn dod o hyd i ddatrysiad.  Mewn hen lyfr llychlyd wedi ei orchuddio ag i&acirc;, daeth o hyd i gynllun hynafol ar gyfer catapwlt peli eira a chafodd ei ddefnyddio yn y Rhyfel Eira.</p>
+          <p>Mae'r cynllun yn glir.  Mae'r cyfarwyddiadau yno o hyd.  Ond mae'r manylion pwysicaf - sef y mesuriadau - wedi diflannu dros y blynyddoedd.</p>
+          <p>Mae angen dy gymorth di ar Glim i ailadeiladu'r peiriant chwedlonol hwn.</p>
+          <p>Dy dasg di yw creu fersiwn syml o'r catapwlt a chynnal profion i ddarganfod:</p>
+          <ul>
+            <li>Beth yw'r hyd gorau ar gyfer y fraich daflu</li>
+            <li>Yr ongl orffwys fwyaf effeithiol ar gyfer saethu</li>
+            <li>Y safle delfrydol ar gyfer y colyn (pivot) er mwyn taflu'r belen cyn belled ag sy'n bosib</li>
+          </ul>
+          <p>Defnyddia dy sgiliau peirianyddol, dy ddychymyg a'th glyfrwch corachlyd er mwyn ail-greu'r dyluniad.  Mae pob ymgais yn dod &acirc; Glim yn nes at achub Rhyd-y-Rhew!</p>
+        </div>
+        <div>
+          <center><img src="./Images/GlimTinkering.png" alt="Glim attempting to build a catapult" width="75%"></center>
+        </div>
+      </div>
+      
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('intro','shownText')">&Ocirc;l</button></div>
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('equipment','shownText')">Nesaf</button></div>
+        <div></div>
+      </div>
+    </div>
+    <div id="equipment" style="display: none;">
+      <h2>Rhestr Ddeunyddiau</h2>
+      <p>Ar gyfer y gweithgaredd hwn bydd angen y canlynol arnoch:</p>
+      <ul>
+        <li>15 ffon lolipop</li>
+        <br>
+        <li>Sgiwer pren</li>
+        <br>
+        <li>Gwelltyn yfed</li>
+        <br>
+        <li>Band elastig</li>
+        <br>
+        <li>Cwpan papur</li>
+        <br>
+        <li>Pelenni "eira" - Gallet ddefnyddio gwl&acirc;n cotwm, pom-poms, neu beli polystyren</li>
+        <br>
+        <li>Blu-tack</li>
+        <br>
+        <li>Siswrn, glud/selotep/glud poeth</li>
+        <br>
+      </ul>
+      <p><strong>RHYBUDD: </strong>Bydd yn ofalus wrth ddefnyddio siswrn a glud poeth, a hynny gydag oedolyn yn bresennol.</p>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('mission','shownText')">&Ocirc;l</button></div>
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('instructions','shownText')">Nesaf</button></div>
+        <div></div>
+      </div>
+    </div>
+    <div id="instructions" style="display: none;">
+      <h2>Cyfarwyddiadau Adeiladu</h2>
+      <h3>Y Ffr&acirc;m</h3>
+      <div class="twoColumnGrid2to1">
+        <div>
+          <p>Yn gyntaf, mae angen i ni adeiladu ffr&acirc;m y catapwlt gan ddefnyddio 10 ffon lolipop a glud/t&acirc;p.</p>
+      <ol>
+        <li>Defnyddia glud neu d&acirc;p i greu triongl &acirc; thair ffon lolipop (bydd pennau'r ffyn yn gorgyffwrdd &acirc;'i gilydd i ffurfio'r corneli). </li>
+        <br>
+        <li>Gwna hyn unwaith eto er mwyn creu triongl arall.</li>
+        <br>
+        <li>Rho un o'r trionglau ar ei sefyll - fel ei bod yn sefyll yn syth i fyny - ac wedyn, rho ddwy ffon y tu mewn i'r ddwy gornel ar waelod y triongl, fel eu bod yn ymestyn allan, ar un ochr, ryw 3cm.</li>
+        <br>
+        <li>Clyma bennau eraill y ffyn hyn wrth gorneli cyfatebol yr ail driongl, gan sicrhau eu bod nhw'n estyn allan ryw 3cm ar yr ochr arall hefyd.</li>
+        <br>
+        <li>Yn olaf, gluda/tapia ddwy ffon lolipop ar draws gwaelod y ffr&acirc;m - gallet ddefnyddio'r rhain er mwyn glynu'r catapwlt at arwyneb gan ddefnyddio t&acirc;p/glud, i'w atal rhag  symud o gwmpas wrth lansio braich y catapwlt.</li>
+      </ol>
+        </div>
+        <div>
+          <center><img src="./Images/Frame.jpg" width="75%" alt="Llun o'r ffr&acirc;m fel y'i disgrifiwyd yn y cyfarwyddiadau"></center>
+        </div>
+      </div>
+      
+      <h3>Y Colyn</h3>
+      <div class="twoColumnGrid2to1">
+        <div>
+          <p>Nesaf, mae angen i ni greu'r colyn (pivot) y bydd braich y catapwlt yn troi arno.</p>
+          <ol>
+            <li>Cymera sgiwer pren neu ffon goctel fawr a thynna unrhyw bennau miniog oddi arni yn ofalus.</li>
+            <br>
+            <li>Torra'r gwelltyn yfed fel ei fod yn mesur 2cm.</li>
+            <br>
+            <li>Rho'r sgiwer/ffon trwy'r gwelltyn.</li>
+            <br>
+            <li>Gluda/tapia'r ffon ar draws y tu mewn i gorneli uchaf y trionglau - gyda'r gwelltyn yfed yn gwneud llawes yn y canol rhyngddynt.</li>
+            <p><strong>PWYSIG:</strong> Gwna'n si&wcirc;r nad yw'r gwelltyn yfed yn sownd i unrhyw beth - mae angen iddo allu troelli'n rhydd o amgylch y ffon.</p>
+          </ol>
+        </div>
+        <div>
+          <center><img src="./Images/PivotAttachment.jpg" alt="Y model ar &ocirc;l i'r colyn gael ei ychwanegu" width="75%"></center>
+        </div>
+      </div>
+      
+      <h3>Y Fraich</h3>
+      <p>Nawr, byddwn yn creu'r fraich/lansiwr y catapwlt.</p>
+      <ol>
+        <li>Tapia/gluda ddwy ffon lolipop i ffurfio si&acirc;p 'T'.</li>
+        <br>
+        <li>Rho ffon arall ar ben rhan fertigol y si&acirc;p 'T' hon, gan glymu'r pennau yn y top at ei gilydd &acirc; glud/t&acirc;p. </li>
+        <br>
+        <li>Defnyddia fand elastig er mwyn dal y pen arall ynghyd.</li>
+        <br>
+        <li>Torra ddarn gwaelod y cwpan papur (rhyw 3cm o ddyfnder) er mwyn creu'r fasged ar gyfer ein catapwlt</li>
+        <br>
+        <li>Cymera ffon lolipop arall a gluda/tapia'r fasged at un pen.</li>
+        <br>
+        <li>Rho'r pen arall rhwng y ffyn ar waelod y si&acirc;p 'T' (lle mae'r band elastig) - mi fydd hwn yn ein galluogi i addasu hyd y fraich daflu yn hawdd.</li>
+        <br>
+        <center><img src="./Images/Arm.jpg" alt="Braich y catapwlt wedi ei chwblhau" width="50%"></center>
+        <br>
+        <li>Defnyddia Blu-tack er mwyn cysylltu'r fraich at diwb gwelltyn y colyn. </li>
+      </ol>
+      <div></div>
+      <h3>Y Bar Gorffwys</h3>
+      <p>Bydd gennyt un ffon lolipop ar &ocirc;l, gobeithio.  Gellir defnyddio Blu-tack i gysylltu honno &acirc; chefn y ffr&acirc;m er mwyn creu gorffwysfa ar gyfer pen y lansiwr sydd &acirc;'r fasged.</p>
+      <center><img src="./Images/Catapult.jpg" alt="Bar gorffwys y catapwlt wedi ei chwblhau" width="50%"></center>
+      <p>Rydym nawr yn barod i ddechrau rhoi prawf ar ein dyluniadau!</p>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('equipment','shownText')">&Ocirc;l</button></div>
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('testing','shownText')">Nesaf</button></div>
+        <div></div>
+      </div>
+    </div>
+    <div id="testing" style="display: none;">
+      <h2>Profi</h2>
+      <p>Mae'r dyluniad yn golygu y gallwn addasu'r catapwlt mewn 3 ffordd wahanol:</p>
+      <ol>
+        <li>Gellir defnyddio'r cymal wrth y band elastig i wneud y fraich yn fyrrach neu'n hirach.</li>
+        <br>
+        <li>Drwy atodi'r fraich i'r colyn &acirc; Blu-tack, rydym yn gallu newid y man cysylltu ar hyd y fraich.</li>
+        <br>
+        <li>Mae'r un peth yn wir am y bar gorffwys.</li>
+      </ol>
+      <p>Allet ti ddarganfod y gosodiad gorau ar gyfer dy ddyluniad er mwyn lansio'r belen eira cyn belled &acirc; phosib?</p>
+      <p>Pan fyddi di'n fodlon &acirc;'r holl addasiadau, gallet eu clymu'n sownd &acirc; glud/t&acirc;p.</p>
+      <p>Beth am gynnal cystadleuaeth gyda dy ffrindiau neu dy deulu?  Neu, efallai hoffet wneud addasiadau i'r dyluniad, y deunyddiau neu i faint y catapwlt.</p>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('instructions','shownText')">&Ocirc;l</button></div>
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('ack','shownText')">Nesaf</button></div>
+        <div></div>
+      </div>
+    </div>
+    <div id="ack" style="display: none;">
+      <h2>Cydnabyddiaeth</h2>
+      <p>Mae'r cyfarwyddiadau a'r dyluniad i'r gweithgaredd hwn yn fersiwn wedi'i haddasu o'r gwreiddiol ar y wefan <a href="https://frugalfun4boys.com/popsicle-stick-catapult/" target="_blank"><em>Frugal Fun for Boys and Girls</em></a>.</p>
+      <p>Hoffwn hefyd ddiolch i'r rhai a helpodd i ddylunio a phrofi'r addasiadau - cawsom ni dipyn o sbri!</p>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('testing','shownText')">&Ocirc;l</button></div>
+      </div>
+    </div>
+  </div>
+  <div id="english" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" href="./index.html?cy=1">Cymraeg</a></p>
+    </div>    
+    <div id="mainBody">
+      <h1>The Snow Siege of Frostmere</h1>
+      <div id="shownText"></div>
+    </div>
+
+    <div id="intro" style="display: none;">
+      <div class="twoColumnGrid1to2Left">
+        <div>
+          <center><img src="./Images/Glim.png" width="75%" alt="An imagining of Glim beckoning for help"></center>
+        </div>
+        <div>
+          <p>Deep in the enchanted snows of Frostmere Hollow, where icicles hum with ancient magic and snowflakes whisper forgotten runes, lives a goblin named Glim - the Winter Engineer.</p>
+          <p>Glim isn't like the other goblins who spend their days sledding and sipping pine-needle punch. He's a tinkerer, a builder, a dreamer.</p>
+          <p>But this winter, disaster struck.</p>
+          <p>The <strong>Snow Wyrm of the North</strong> has awoken from its icy slumber. With each breath, it freezes the village's festive supplies - gifts, lanterns, even the pudding scrolls meant for the Solstice Feast. Glim tried everything: enchanted mittens, sled-mounted decoys, even a snow covered pit-trap. Nothing worked.</p>
+          <p>Now, Glim needs <em>your</em> help.</p>        
+        </div>
+      </div>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div></div>
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('mission','shownText')">Next</button></div>
+        <div></div>
+      </div>
+    </div>
+
+    <div id="mission" style="display: none;">
+      <h2>Your Mission: Save Frostmere!</h2>
+      <div class="twoColumnGrid2to1">
+        <div>
+          <p>Glim has raided his ancestors' archives in search of a solution. Deep within a dusty tome bound in frostbitten leather, he uncovered a faded blueprint - an ancient design for a snowball catapult once used in the Great Snow Siege.</p>
+          <p>The structure is clear. The instructions are intact. But the most crucial details - the measurements - have vanished with time.</p>
+          <p>Glim needs you to help rebuild this legendary machine.</p>
+          <p>Your task is to create a prototype catapult and test:</p>
+          <ul>
+            <li>The best length for the throwing arm</li>
+            <li>The most effective resting angle for launch</li>
+            <li>The ideal pivot position for maximum snowball distance</li>
+          </ul>
+          <p>Use your engineering skills, imagination, and goblin flair to bring the design back to life. Every test brings Glim closer to saving Frostmere!</p>
+        </div>
+        <div>
+          <center><img src="./Images/GlimTinkering.png" alt="Glim attempting to build a catapult" width="75%"></center>
+        </div>
+      </div>
+      
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('intro','shownText')">Previous</button></div>
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('equipment','shownText')">Next</button></div>
+        <div></div>
+      </div>
+    </div>
+
+    <div id="equipment" style="display: none;">
+      <h2>Material List</h2>
+      <p>For this activity you will need the following:</p>
+      <ul>
+        <li>15 lollypop sticks</li>
+        <br>
+        <li>A wooden skewer</li>
+        <br>
+        <li>A drinking straw</li>
+        <br>
+        <li>An elastic band</li>
+        <br>
+        <li>A paper cup</li>
+        <br>
+        <li>"Snowball" ammunition - This could be cotton wool, pom-poms, or polystyrene balls</li>
+        <br>
+        <li>Blu-tack</li>
+        <br>
+        <li>Scissors, glue/sellotape/hot glue</li>
+        <br>
+      </ul>
+      <p><strong>WARNING: </strong>Please use scissors and hot glue safely under adult supervision.</p>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('mission','shownText')">Previous</button></div>
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('instructions','shownText')">Next</button></div>
+        <div></div>
+      </div>
+    </div>
+    <div id="instructions" style="display: none;">
+      <h2>Building Instructions</h2>
+      <h3>The Frame</h3>
+      <div class="twoColumnGrid2to1">
+        <div>
+          <p>We first need to build the Catapult frame using 10 lollypop sticks with glue/tape.</p>
+      <ol>
+        <li>Glue/tape three lollypop sticks into a triangle (the ends of these sticks overlap to create the corners).</li>
+        <br>
+        <li>Repeat to create another triangle.</li>
+        <br>
+        <li>Stand a triangle upright, lay two lollypop sticks inside the bottom corners of the trianglular hole with approximately 3cm overhang on one side</li>
+        <br>
+        <li>Attach the other end of these sticks, with the same overlap into the matching corners of the second triangle.</li>
+        <br>
+        <li>Finally, glue/tape two lollypop sticks across the base of your frame - these can be used to attach the whole build to a surface using tape/glue to keep it stable during launch.</li>
+      </ol>
+        </div>
+        <div>
+          <center><img src="./Images/Frame.jpg" width="75%" alt="A photograph of the frame as described in the instructions"></center>
+        </div>
+      </div>
+      
+      <h3>The Pivot</h3>
+      <div class="twoColumnGrid2to1">
+        <div>
+          <p>Next, we need to create the pivot point for our catapult arm to rotate on.</p>
+          <ol>
+            <li>Take a wooden skewer or large cocktail stick and carefully remove any points.</li>
+            <br>
+            <li>Cut a section of drinking straw (about 2cm long).</li>
+            <br>
+            <li>Insert the skewer/stick through this.</li>
+            <br>
+            <li>Glue/tape the stick across the inside top corners of the triangles - with the drinking straw sleeve in the middle between them.</li>
+            <p><strong>IMPORTANT:</strong> Make sure the drinking straw section is not stuck to anything - it needs to spin freely around the stick.</p>
+          </ol>
+        </div>
+        <div>
+          <center><img src="./Images/PivotAttachment.jpg" alt="The model with the newly added pivot" width="75%"></center>
+        </div>
+      </div>
+      
+      <h3>The Arm</h3>
+      <p>Now, we shall create the catapult arm/launcher.</p>
+      <ol>
+        <li>Attach two lollypop sticks into a T-shape.</li>
+        <br>
+        <li>Lay another of these sticks on top of the vertical part of this T-shape and glue/tape the top ends together.</li>
+        <br>
+        <li>Use an elastic band to hold the other end together.</li>
+        <br>
+        <li>Cut the bottom section of the paper cup (about 3cm deep) to create a basket for our catapult</li>
+        <br>
+        <li>Grab another of the lollypop sticks and glue/tape the basket to one end.</li>
+        <br>
+        <li>Insert the other end between the T-structure base sticks (where the elastic band is) - this will allow us to adjust the length of the throwing arm easily.</li>
+        <br>
+        <center><img src="./Images/Arm.jpg" alt="The completed catapult arm" width="50%"></center>
+        <br>
+        <li>Use blu-tack to attach the arm to the straw sleeve of the pivot.</li>
+      </ol>
+      <div></div>
+      <h3>The Resting Bar</h3>
+      <p>Hopefully, you have one remaining lollypop stick. This can be stuck onto the back of the frame with Blu Blu-tack to create a rest stop for the basket end of the launcher.</p>
+      <center><img src="./Images/Catapult.jpg" alt="The completed catapult arm" width="50%"></center>
+      <p>We are now ready to start testing our designs!</p>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('equipment','shownText')">Previous</button></div>
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('testing','shownText')">Next</button></div>
+        <div></div>
+      </div>
+    </div>
+    <div id="testing" style="display: none;">
+      <h2>Testing</h2>
+      <p>This design allows us to make 3 different adjustments:</p>
+      <ol>
+        <li>The length of the arm can be lengthened or shortened at the elastic band joint.</li>
+        <br>
+        <li>By attaching the arm to the pivot with Blu-Tack, we are able to change where on the arm it connects.</li>
+        <br>
+        <li>The same is true for the resting bar.</li>
+      </ol>
+      <p>Can you work out the best settings for your design to get maximum distance on your launches?</p>
+      <p>Once you are happy with all the positions, feel free to make the attachments more permanent with glue/tape.</p>
+      <p>Perhaps you could have a competition with friends or family. Alternatively, you may wish to make changes to the design, materials and/or size.</p>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('instructions','shownText')">Previous</button></div>
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('ack','shownText')">Next</button></div>
+        <div></div>
+      </div>
+    </div>
+    <div id="ack" style="display: none;">
+      <h2>Acknowledgments</h2>
+      <p>The instructions and design used in this activity are a modified version of one on the <a href="https://frugalfun4boys.com/popsicle-stick-catapult/" target="_blank"><em>Frugal Fun for Boys and Girls</em></a> website.</p>
+      <p>I'd also like to thank those involved in helping with designing and testing the modifications for this - It was fun!</p>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('testing','shownText')">Previous</button></div>
+      </div>
+    </div>
+  </div>
+  <p class="lineBreak"></p>
+  <div id="homePageButton"></div>
+</body>
+</html>
+

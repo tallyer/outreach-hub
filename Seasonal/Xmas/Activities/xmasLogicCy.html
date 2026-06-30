@@ -1,0 +1,406 @@
+<!doctype html>
+<html>
+<heading>
+  <title>P&ocirc;s Rhesymeg</title>
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="nar25">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="P&ocirc;s Rhesymeg">
+  <meta name="twitter:description" content="Gweithgaredd hwyliog fel rhan o gyfres calendr adfent">
+  <meta name="twitter:image" content="https://outreach-hub.aber.ac.uk/Seasonal/Xmas21/Activities/Images/xmas-gifts-icon.jpg">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
+  <!--Other groups including Google+-->
+  <meta itemprop='url' content=''/>
+  <meta itemprop="name" content="">
+  <meta itemprop='description' content='' />
+  <meta itemprop='image' content='' />
+
+  <link rel="stylesheet" href="../../../Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../../Templates/Styles/banners.css">
+  <link rel="stylesheet" href="../../../Templates/Styles/grids.css">
+  <link rel="stylesheet" href="../../../Templates/Styles/tiles.css">
+  <link rel="stylesheet" href="../../../Templates/Styles/Snowfall/snowTest.css">
+
+  <script src="../../../Templates/Scripts/generic.js"></script>
+
+</heading>
+<body>
+  <div>
+    <img class="aberLogo" src="../../../Images/AberLogo.png" width="35%">
+    <img class="xmasPic" src="../Images/FlyingSanta.png" alt="Silouhette of santa's sleigh" width="45%">
+  </div>
+  <div id="snowOff">
+    <center><p><button class="snowButton" onclick="snowOff()">Gorffen yr eira</button></p></center>
+  </div>
+  <div id="snowOn">
+    <center><p><button class="snowButton" onclick="snowOn()">Dechrau'r eira</button></p></center>
+  </div>
+  <div class="lang">
+    <p><a class="langTab" href="./xmasLogic.html">English</a></p>
+  </div>
+  <!--<div class="constructionBanner">
+    <p>YN AROS AM GYFIEITHIAD - DYCHWELWCH YN FUAN</p>
+  </div>-->
+  <div class="heading">
+    <h1 class="xmasH1">P&ocirc;s Rhesymeg</h1>
+    <p>Mae Si&ocirc;n Corn wedi cael noson hir yn dosbarthu anrhegion.</p>
+    <p>Mae'n cyrraedd y stryd olaf o dai ac yn darganfod bod y pum anrheg olaf yn ei sach wedi disgyn allan o'u papur lapio ac wedi colli eu tagiau enw yn ystod y daith drwy dywydd garw ar gyflymder uchel.</p>
+    <p>Diolch byth, mae gan Si&ocirc;n Corn restr wirio ar gyfer enwau a chyfeiriadau, felly mae'n ei thynnu allan o'i boced, yn crafu'r briwsion mins pei oddi arni, ac yn syllu arni mewn dychryn. Mae'r ysgrifen wedi'i gwlychu gan law ac o bosibl, rhywfaint o frandi.</p>
+    <p>Dim ond rhywfaint o'r wybodaeth y gall ei darllen. Allwch chi ei helpu i ddarganfod pa blentyn sy'n cael pob tegan, beth yw rhif eu t&ycirc; a pha liw papur lapio ddylai'r tegan fod ynddo?</p>
+    <br>
+  </div>
+  <div class="imbalancedTwoColumnGrid">
+    <div>
+      <ol class="noDotList">
+        <li>Rhifau'r tai sydd ar &ocirc;l yw 1, 2, 3, 4, a 5.</li>
+        <br>
+        <li>Mae anrheg Glenwen wedi'i lapio mewn papur glas.</li>
+        <br>
+        <li>Nid yw'r g&ecirc;m cyfrifiadur i Dafydd.</li>
+        <br>
+        <li>Mae'r bocs celf i Gwion sy'n byw mewn t&ycirc; &acirc; rhif is na'r plentyn sydd ag anrheg mewn papur lapio piws.</li>
+        <br>
+        <li>Mae rhif t&ycirc; Bronwyn yn is na rhif t&ycirc; Gwion.</li>
+        <br>
+        <li>Mae'r tedi mewn papur lapio coch ar gyfer y plentyn y mae rhif eu t&ycirc; yn is na'r t&ycirc; lle mae angen dosbarthu'r anrheg mewn papur lapio gwyrdd.</li>
+        <br>
+        <li>Nid yw anrheg Seren wedi'i lapio mewn papur gwyrdd.</li>
+        <br>
+        <li>Nid yw Dafydd yn byw yn nh&ycirc; rhif 3.</li>
+        <br>
+        <li>Mae angen dosbarthu'r robot anwes i d&ycirc; sydd &acirc; rhif is na'r t&ycirc; ble mae'r tedi'n mynd.</li>
+        <br>
+        <li>Ni ddylid dosbarthu'r anrheg coch i d&ycirc; rhif 1.</li>
+        <br>
+        <li>Mae angen dosbarthu'r Lego i d&ycirc; sydd &acirc; rhif un yn fwy na ble mae angen dosbarthu'r anrheg coch iddo.</li>
+        <br>
+        <li>Mae t&ycirc; rhif 3 yn disgwyl anrheg wedi'i lapio mewn papur melyn.</li>
+      </ol>
+    </div>
+    <div class="">
+      <img width="60%" src="./Images/xmas-logic-grid-Cy.jpg" alt="Grid rhesymeg gwag ar gyfer y p&ocirc;s hwn ">
+    </div>
+  </div>
+  <br>
+  <br>
+  <div class="">
+    <!--Table for answers-->
+    <center><table class="xmasTable">
+      <tr>
+        <th class="xmasTH">Rhif y T&ycirc;</th>
+        <th class="xmasTH">Enw'r Plentyn</th>
+        <th class="xmasTH">Tegan</th>
+        <th class="xmasTH">Papur Lapio</th>
+      </tr>
+      <tr>
+        <td class="xmasTD"></td>
+        <td class="xmasTD"></td>
+        <td class="xmasTD"></td>
+        <td class="xmasTD"></td>
+      </tr>
+      <tr>
+        <td class="xmasTD"></td>
+        <td class="xmasTD"></td>
+        <td class="xmasTD"></td>
+        <td class="xmasTD"></td>
+      </tr>
+      <tr>
+        <td class="xmasTD"></td>
+        <td class="xmasTD"></td>
+        <td class="xmasTD"></td>
+        <td class="xmasTD"></td>
+      </tr>
+      <tr>
+        <td class="xmasTD"></td>
+        <td class="xmasTD"></td>
+        <td class="xmasTD"></td>
+        <td class="xmasTD"></td>
+      </tr>
+      <tr>
+        <td class="xmasTD"></td>
+        <td class="xmasTD"></td>
+        <td class="xmasTD"></td>
+        <td class="xmasTD"></td>
+      </tr>
+      <tr>
+      </tr>
+    </table></center>
+  </div>
+  <div class="heading">
+    <br>
+    <a href="../../../ResourceLibrary/Accessibility/Seasonal/Advent/xmas-logic-grid-Cy.pdf" target="_blank" rel="noopener noreferrer"><button type="button" name="pdfButton">Grid Argraffadwy (pdf)</button></a>
+    <br>
+    <br>
+    <a href="../../../ResourceLibrary/Accessibility/Seasonal/Advent/xmas-logic-grid-Cy.pptx"><button type="button" name="pptButton">Grid Argraffadwy (ppt)</button></a>
+    <br>
+    <br>
+  </div>
+  <div class="xmasBanner">
+    Nadolig Llawen!
+  </div>
+  <div>
+    <br>
+    <p><center><button class="homeButton" onclick="goBackAdventCy()">Calendr Adfent</button></center></p>
+  </div>
+  <div id="snowfall" class="snowfall">
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+  </div>
+</body>
+</html>

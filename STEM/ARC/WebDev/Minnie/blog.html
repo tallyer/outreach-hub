@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>MinE 2013 Design Blog</title>
+        <link rel="stylesheet" href="./style.css"> 
+        <script src="./script.js"></script> 
+    </head>
+    <body>
+        <div class="title">
+            <!--BRONZE: Page Title to go here-->
+            <h1>MinE 2013 Design Blog</h1>
+        </div>
+        <div class="blogGrid">
+            <div class="aboutMe">
+                <!--BRONZE: Introduction section. Who are you? What is this page about? Why are you making this page?-->
+                <h2>About the creator</h2>
+                <p>Hello, my name is Minnie and I am 10 years old. I was first intrested in robotics when I was in yr 4 and my class did microbits. I joined robotics club september 2022 and I enjoy it a lot looking forward to the session every week.</p>
+            </div>
+            <div class="aboutDesign">
+                <!--BRONZE: Talk about your design here-->
+                <h2>About my design</h2>
+                <p>Over the past few weeks I have been designing my cool race car. It includes a few things I like including my favourite colours <b>(green + yellow)</b> and skulls. And if you are a good detectives you've proboly noticed one of my fave details the monkey heads in the wheels.</p>
+                <p>Inbetween the two headlights sits a <b><em>ultrasonic sensor</b></em> to stop the car from bumping into walls.</p>
+
+                    <p> Instead of a living thing siting in the drivers seat sits the <b><em>arduino uno</b></em> which controls the MinE 2013.</p>
+                    <p>Inside the bonnet rests the <b><em>motors</b></em> and the <b><em>motor conroller</b></em>. </p>
+            </div>
+            <div class="carDiv">
+                <!--BRONZE: Image of your design-->
+                <img id="version1" class="carPhoto" src="Images/Minnie1.png" alt="A green racecar infront of some trees." width="100%">
+                <img id="version2" class="carPhoto" src="Images/car.png" alt="front view of car." width="100%">
+                <button onclick="showV1()">side view</button>
+                <button onclick="showV2()">front view</button>
+            </div>
+            <!--EXTENSION: Add more images to your webpage, in their own division tags-->
+        </div>
+        <div class="analysis">
+            <!--SILVER: Analysis and Evaluation of your design goes here-->
+            <h2>Things that went well and what I would change next time</h2>
+            <p>I enjoyed puting details on the MinE 2013 and I think it went pretty well. I also love the fact that the arduino is driving!</p>
+                <p>Next time I would probably change the shape of the car so it's still aerodynamic but is a more round shape. I would also have put actual LED's as the headlights instead of solid shapes.</p>
+                <p>Whilst doing this design I learnt how to make hollow shapes in Tinkercad and how to use the program itself.</p> 
+
+        </div>
+        <div class="club">
+            <!--GOLD: Talk about the Robotics Club here. What have you learnt? What was your favourite topic? What have you found difficult?-->
+            <h2>Robotics Club</h2>
+            <p>My fave topic was designing my coooool car!</p>
+           <p>And anyone who is in robotics club will know it's the 100% best club ever!</p>
+           <p>I also greatly enjoyed learning the arduino coding last year, even thought it was the most challangeing thing yet.</p>
+           <button onclick="arcLink()">Robotics Club Website</button>
+           <h2>Tips and Tricks for begginer coders</h2>
+           <button onclick="hideShow()">show tips</button>
+           <div id="collapsibleText">
+           <p>If you want to know some tricks about coding in arduino uno you are in the right place. Here I will show you how to do three things.</p>
+           <p>1. Before the Start, forever loop and functions <b>ALWAYS</b> put the word <em>void</em>.</p>
+           <p>2. When doing functions remember to put <b>()<b> </p>
+           </div>
+            <!--EXTENSION: Add a hyperlink to the Aber Robotics Club page in a section about how to join.-->
+        </div>
+    </body>
+</html>

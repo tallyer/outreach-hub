@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>
+    <script>
+    function goBack() {
+      window.location.href ="../../homePageCy.html";
+    }
+    </script>
+    <link rel="stylesheet" href="../../../Templates/Styles/generic.css">
+    <link rel="stylesheet" href="../../../Templates/Styles/accordions.css">
+    <link rel="stylesheet" href="../../../Templates/Styles/images.css">
+
+    <title>G&ecirc;m Gofod yn Scratch</title>
+  </head>
+  <body>
+    <div>
+      <img class="aberLogo" src="../../../Images/AberLogo.png" width="35%">
+    </div>
+    <div class="lang">
+      <p><a class="langTab" href="./spaceGame.html">English</a></p>
+    </div>
+    <div>
+      <h1 class="workshopTitleH1">Sut i Greu G&ecirc;m Gofod Sylfaenol yn Scratch</h1>
+      <center><p>Rydym wedi ceisio sicrhau bod ein gweithdy allgymorth arferol ar gaeol i bob oedran ar-lein. Rydym yn croesawu pob adborth i helpu i wella'r dudalen hon. Os byddwch yn mynd yn hollol sownd neu ddim yn gwybod pam nad yw eich rhaglen yn gweithio, anfonwch y ffeil at nar25@aber.ac.uk a byddwn yn cysylltu'n &ocirc;l.</p></center>
+    </div>
+    <div class="container">
+      <div id="accordion">
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseLayout">
+              Defnyddio Scratch - ei gynllun sylfaenol
+            </a>
+          </div>
+          <div id="collapseLayout" class="collapse">
+            <div class="card-body">
+		    <p class="workshopText">Gallwch ddefnyddio  <a href="https://scratch.mit.edu/projects/editor">Scratch mewn porwr</a> neu  <a href="https://scratch.mit.edu/download">lawrlwytho'r fersiwn bwrdd gwaith</a>. Yn y llun isod mae trefn a chynllun cyffredinol Scratch. Rwyf wedi ychwanegu labeli ar gyfer rhannau allweddol y sgrin i'ch helpu chi i ddod o hyd i'ch ffordd o gwmpas - chwiliwch am y <a class="workshopLabel">testun sydd wedi'i uwcholeuo</a> sy'n dangos pan ddefnyddir y labeli hyn.</p>
+              <center><img class="workshopFullscreenImage" src="./img/scratchInterfaceCy.png" alt="Ciplun o ardal waith rhagosodedig Scratch. Mae'n dangos y ddewislen blociau i lawr yr ochr chwith, yr ardal sgriptiau yn y canol a'r llwyfan yn y dde uchaf gyda'r Rhestr Corluniau a chynnwys y llwyfan islaw." width="100%"></center>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseStepOne">
+            Cam 1: Dechrau arni
+          </a>
+          </div>
+          <div id="collapseStepOne" class="collapse">
+            <div class="card-body">
+              <p class="workshopText">Y peth cyntaf yw creu enw ffeil ar gyfer eich g&ecirc;m. Gallwch wneud hyn drwy roi'r enw a ddewiswch yn y bocs sydd wedi'i uwcholeuo isod</p>
+              <img class="workshopHalfscreenImage" src="../../Coding/BlockLanguages/Scratch/SpaceGame/Images/scratchFileNameCy.png" alt="Sgw&acirc;r coch yn dangos maes enw ffeil ar far offer Scratch">
+	      <p class="workshopText">Nawr cymerwch ychydig o amser i edrych ar y 'blociau' yn y <a class="workshopLabel">Ddewislen Blociau</a></p>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseStepTwo">
+	      Cam 2: Newid Cymeriad
+            </a>
+          </div>
+          <div id="collapseStepTwo" class="collapse">
+            <div class="card-body">
+		    <p class="workshopText">Os edrychwch ar eich <a class="workshopLabel">Llwyfan</a> fe welwch lun cath. Gelwir y llun yn <a class="workshopTerminology">gorlun</a> (<em>sprite</em> yn Saesneg). Gallwch hefyd ei weld yn y <a class="workshopLabel">Rhestr Corluniau</a>.</p>
+              <br>
+	      <p class="workshopText">Beth am ddewis cymeriad sy'n fwy addas i'r Gofod ar gyfer y g&ecirc;m hon? Bydd yn rhaid i ni ddileu'r gath o'n Rhestr Corluniau drwy ddefnyddio'r llun bin a ddangosir isod.</p>
+              <img class="workshopHalfscreenImage" src="./img/scratchDeleteSpriteCy.png" alt="Eicon bin sbwriel yng nghornel dde uchaf y llun cath yn y rhestr corluniau">
+	      <p>Nawr mae ein <a class="workshopLabel">Llwyfan</a> yn wag. Gallwn ychwanegu <a class="workshopTerminology">Corlun</a> newydd drwy ddefnyddio'r eicon yn y <a class="workshopLabel">Rhestr Corluniau</a> fel y dangosir isod.</p>
+              <img class="workshopHalfscreenImage" src="./img/scratchAddSprite.png" alt="Y botwm ychwanegu corlun ar gornel chwith waelod y Rhestr Corluniau">
+              <p>Bydd hyn yn llwytho detholiad o <a class="workshopTerminology">Gorluniau</a> gwahanol. Chwiliwch am y 'Retro Robot' a dewiswch hwnnw.</p>
+	      <p>Dylai eich <a class="workshopLabel">Llwyfan</a> edrych fel hyn nawr...</p>
+              <img class="workshopHalfscreenImage" src="./img/scratchStageStepOne.png" alt="Corlun robot ar y Llwyfan">
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseStage">
+		    Defnyddio Scratch - y Llwyfan
+            </a>
+          </div>
+          <div id="collapseStage" class="collapse">
+            <div class="card-body">
+		    Y <a class="workshopLabel">llwyfan</a> yw lle gallwch roi eich rhaglen ar brawf. Wrth ysgrifennu rhaglen, mae'n syniad da ei phrofi ar &ocirc;l pob newid <a class="workshopTerminology">sgript</a>. Isod mae llun yn dangos sut i ddefnyddio'r llwyfan.</p>
+              <center><img class="workshopFullscreenImage" src="./img/scratchStageCy.png" alt="Ar ochr chwith uchaf y llwyfan, mae baner werdd i ddechrau rhaglen, ac octagon coch i'w stopio. Ar y dde uchaf mae opsiwn i ehangu'r llwyfan i sgrin lawn." width="100%"></center>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseStepThree">
+              Cam 3: Symud ein Robot gyda'r Llygoden
+            </a>
+          </div>
+          <div id="collapseStepThree" class="collapse">
+            <div class="card-body">
+              <div>
+                <img class="workshopLeftImage" src="./img/scratchBlockListGoToCy.png" alt="Lleoliad y bloc 'mynd i rywle arall ar hap' yn adran Symud y Ddewislen Blociau." width="25%">
+                <br>
+                <p>Mae'n bryd nawr gwneud ein <a class="workshopTerminology">sgript</a> gyntaf. Rydyn ni am i'r robot fod yn brif gymeriad i ni a symud gyda'n llygoden o amgylch y sgrin.</p>
+                <br>
+                <p>Dewch o hyd i'r bloc 'Ewch i' (Go To) yn y  <a class="workshopLabel">Rhestr Blociau</a>, fel y dangosir yn y llun ar y chwith, a newid y 'safle ar hap' (random position) i 'bwyntydd y llygoden' (mouse-pointer) ar y gwymplen.</p>
+                <br>
+                <p>Nawr cliciwch ar y bloc a'i lusgo i'r <a class="workshopLabel">Ardal Sgriptiau</a>.</p>
+                <br>
+                <p>Da iawn, rydych wedi creu eich llinell rhaglennu gyntaf ar gyfer y g&ecirc;m hon.</p>
+              </div>
+              <div>
+                <br>
+                <p>Mae'r bloc sydd gennym nawr yn yr <a class="workshopLabel">Ardal Sgriptiau</a> yn dweud wrth y robot i fynd i ble mae'r llygoden ar y sgrin. Y broblem yw nad ydym wedi dweud wrtho pryd na pha mor aml. Rydyn ni am i'r robot ddilyn y llygoden drwy gydol y g&ecirc;m gyfan. I wneud hyn mae angen i ni roi'r bloc hwn y tu mewn i <a class="workshopTerminology">'ddolen para am byth'</a> (forever loop). Mae hyn yn golygu y bydd y gorchymyn i fynd at bwyntydd y llygoden yn ailadrodd 'am byth'.</p>
+                <img class="workshopRightImage" src="./img/scratchScriptOneCy.png" alt="Sgript gyfan bloc 'am byth' gyda bloc 'mynd at bwyntydd y llygoden' wedi'i roi ynddo.">
+                <br>
+                <p>I wneud hyn, bydd angen i chi ddod o hyd i'r bloc am byth yn y <a class="workshopLabel">Rhestr Blociau</a> a'i lusgo i'r <a class="workshopLabel">Ardal Sgriptiau</a>. Yna gallwn symud y blociau gyda'i gilydd fel jig-so felly mae'r gorchymyn 'mynd i' y tu mewn i'r 'ddolen am byth'. Gallwch weld hyn yn y llun ar y dde.</p>
+                <br>
+                <p>Dydi'r <a class="workshopTerminology">sgript</a> ddim wedi gorffen yn llwyr. Nawr mae angen i ni ddweud wrtho pryd i ddechrau'r rhan hon o'r rhaglen. Rydyn ni am iddo ddechrau o'r cychwyn cyntaf, a dyna pryd rydyn ni'n clicio eicon y faner werdd ar y <a class="workshopLabel">Llwyfan</a>. Ar gyfer hyn mae angen i ni ddod o hyd i'r bloc sy'n dweud wrtho 'pan fydd y faner werdd yn cael ei chlicio', a'i llusgo i ben ein <a class="workshopTerminology">sgript</a>.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseTestOne">
+              Prawf 1
+            </a>
+          </div>
+          <div id="collapseTestOne" class="collapse">
+            <div class="card-body">
+              <p>Ar &ocirc;l cwblhau <a class="workshopTerminology">sgript</a>, dylem nawr brofi ein rhaglen. Gallwn wneud hyn yn y <a class="workshopLabel">Llwyfan</a> trwy glicio ar y faner werdd. I stopio'r rhaglen, cliciwch ar yr eicon coch wrth ymyl y faner. Cofiwch y gallwch chi hefyd wneud y llwyfan i lenwi'r sgrin i gyd er mwyn gweld y symudiad yn iawn.</p>
+              <p>Ydi eich robot yn dilyn y llygoden i ble bynnag rydych chi'n ei symud hi? Os ydi, yna gweithiodd y <a class="workshopTerminology">sgript</a>. Os nac ydi, edrychwch eto ar y cyfarwyddiadau yng Ngham 3.</p>
+              <p><a class="workshopTerminology">Awgrym</a> - Dylai fod gennych <a class="workshopTerminology">dri</a> bloc wedi dod at ei gilydd fel jig-so yn eich <a class="workshopTerminology">sgript</a>.</p>
+              <br>
+              <p>Os ydych chi wir, wir, wir yn sownd... Dyma sut i <a href="./solutionsCy.html">ddatrys Cam 3</a>.</p>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseStepFour">
+              Cam 4: Ychwanegu Cefndir
+            </a>
+          </div>
+          <div id="collapseStepFour" class="collapse">
+            <div class="card-body">
+              <p>Rydyn ni nawr angen cefndir ar gyfer ein g&ecirc;m. Rydyn ni'n gwneud hyn mewn ffordd debyg iawn i ychwanegu <a class="workshopTerminology">corlun</a> newydd. Mae eicon ychwanegu cefndir ar waelod <a class="workshopLabel">Cynnwys y Llwyfan</a>. Gweler y llun isod.</p>
+              <img class="workshopHalfscreenImage" src="./img/scratchAddBackground.png" alt="Yr eicon 'ychwanegu cefndir' ar y dde ar y gornel isaf, ar waelod ardal Cynnwys y Llwyfan.">
+              <p>Dewiswch ddelwedd wyneb y lleuad o'r rhestr. Nawr dylai eich <a class="workshopLabel">Llwyfan</a> edrych rhywbeth fel hyn:</p>
+              <img class="workshopHalfscreenImage" src="../../../ImageLibrary/CompSci/Programming/Scratch/SpaceGame/scratchStageStepFourCy.png" alt="Y llwyfan gyda chefndir llun lleuad y tu &ocirc;l i gorlun y robot">
+              <p>Cofiwch, os ydych chi wedi rhedeg y rhaglen, bydd y robot yn y safle olaf i chi stopio'r rhaglen, gan olygu y bydd fwy na thebyg rhyw hanner oddi ar y sgrin yn y gornel chwith uchaf. Gallwch chi symud <a class="workshopTerminology">corlun</a> y robot i leoliad gwahanol ar y <a class="workshopLabel">Llwyfan</a> trwy glicio a llusgo.</p>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseStepFive">
+              Cam 5: Ychwanegu Gwrthrych
+            </a>
+          </div>
+          <div id="collapseStepFive" class="collapse">
+            <div class="card-body">
+              <p>Yn y cam hwn byddwn yn ychwanegu <a class="workshopTerminology">corlun</a> neu eitem arall i'r g&ecirc;m.</p>
+              <br>
+              <p>Oherwydd ei fod ar y lleuad does dim llawer o bethau i'r robot ei gasglu, felly byddwn yn trefnu iddo godi creigiau i'w hastudio gan wyddonwyr ar y Ddaear.</p>
+              <br>
+              <p>I wneud hyn mae angen i ni ychwanegu corlun newydd fel y gwnaethom yng Ngham 2 ar gyfer ein robot, y tro hwn byddwn yn dewis creigiau o'r rhestr.</p>
+              <br>
+              <p>Dylech nawr fedru gweld eich robot a'ch pentwr o greigiau ar eich <a class="workshopLabel">Llwyfan</a></p>
+              <br>
+              <p class="workshopQuestion">Beth ydych chi'n meddwl fydd yn digwydd os byddwn yn rhedeg y rhaglen nawr?</p>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseTestTwo">
+              Prawf 2
+            </a>
+          </div>
+          <div id="collapseTestTwo" class="collapse">
+            <div class="card-body">
+            <p>Beth am i ni redeg y rhaglen i weld beth ddigwyddith...</p>
+            <br>
+            <p>Dylai eich robot fod yn dal yn symud o gwmpas gyda phwyntydd y llygoden.</p>
+            <br>
+            <p>Dydi'r graig ddim yn gwneud dim byd.</p>
+            <br>
+            <p>Mae'r robot yn symud drwy'r graig fel petai hi ddim yno.</p>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseStepSix">
+              Cam 6: Gwneud i wrthrychau ryngweithio &acirc;'i gilydd
+            </a>
+          </div>
+          <div id="collapseStepSix" class="collapse">
+            <div class="card-body">
+              <p>Rydyn ni eisiau i'r g&ecirc;m wneud rhywbeth pan fydd y robot yn cyffwrdd &acirc;'r graig, yn yr adran hon byddwn ni'n edrych ar sut i wneud hyn.</p>
+              <p>Ydych chi wedi sylwi bod eich <a class="workshopTerminology">sgript</a> wedi diflannu pan wnaethon ni ychwanegu'r Creigiau at ein rhaglen?</p>
+              <p>Mae hyn oherwydd bod gan bob eitem neu <a class="workshopTerminology">corlun</a> ei <a class="workshopLabel">Ardal Sgriptiau</a> ei hun. Os cliciwch ar gorlun y Robot yn y <a class="workshopLabel">Rhestr Corluniau</a> bydd y sgript yn ailymddangos. Mae yna hefyd lun bach yng nghornel dde uchaf yr <a class="workshopLabel"> Ardal Sgriptiau</a> sy'n dangos pa eitem rydyn ni'n edrych arni.</p>
+              <p>Nawr dewiswch <a class="workshopTerminology">gorlun</a> y Creigiau i agor ei <a class="workshopLabel">Ardal Sgriptiau</a> sy'n wag. Rydyn ni eisiau dweud wrth y creigiau i wneud rhywbeth pan fydd y robot yn eu cyffwrdd.</p>
+              <p>I ddechrau arni rhaid i chi osod y <a class="workshopTerminology">sgript</a> isod at ei gilydd.</p>
+              <img src="./img/scratchRockScriptFrameworkCy.png" alt="Bloc sgriptiau yn dechrau gyda bloc 'pan fydd y faner werdd yn cael ei chlicio', wedi'i ddilyn gan floc 'am byth' sydd &acirc; bloc 'aros tan' wedi'i gynnwys ynddo. Mae'r hecsagon i gynrychioli 'beth y mae angen i'r gorchymyn aros tan' yn wag.">
+              <p>Ydych chi'n gallu gweld beth sydd ar goll? Mae yna ran dywyll heb unrhyw gyfarwyddyd ynghylch beth y mae angen i'r creigiau aros amdano. Edrychwch i weld a allwch chi ddod o hyd i'r bloc cywir i fynd y tu mewn iddo a fydd yn dweud wrth y creigiau i aros hyd nes cyffwrdd &acirc; Retro Robot ('wait until touching Retro Robot').</p>
+              <p>Dydyn ni ddim yn gallu profi i weld a wnaethoch ei gael yn iawn eto, oherwydd dydyn ni ddim eto wedi dweud wrth y creigiau beth i'w wneud pan fyddant yn cyffwrdd &acirc;'r robot. Fe ddechreuwn ni trwy ddweud wrthyn nhw am wneud s&wcirc;n popian. Dewch o hyd i'r bloc sy'n dweud 'chwarae s&wcirc;n popian nes ei fod wedi gorffen' (play sound pop until done) a'i roi y tu mewn i'r ddolen am byth o dan y bloc 'aros tan' (wait until).</p>
+              <p>Nawr mae gennym set gyflawn o gyfarwyddiadau i'r graig eu dilyn. Mae'n bryd ei brofi a gweld a wnaethoch chi e'n iawn.</p>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseTestThree">
+              Prawf 3
+            </a>
+          </div>
+          <div id="collapseTestThree" class="collapse">
+            <div class="card-body">
+              <p>Beth sy'n digwydd pan ydych chi'n rhedeg y rhaglen nawr?</p>
+              <p>Beth <a class="workshopTerminology">ddylai</a> ddigwydd?</p>
+              <p>- Dylai'r robot symud gyda'r llygoden</p>
+              <p>- Dylai'r graig sefyll yn llonydd</p>
+              <p>- Pan mae'r robot yn cyffwrdd &acirc;'r graig mae'n gwneud s&wcirc;n popian nes eich bod yn symud y robot i ffwrdd</p>
+              <br>
+              <p>Problemau posibl:</p>
+              <p>Dydi'r robot ddim yn symud - Gwnewch yn siwr fod gennych un <a class="workshopTerminology">sgript</a> yn y <a class="workshopTerminology">corlun</a> robot ac un yn y <a class="workshopTerminology">corlun</a> creigiau.</p>
+              <p>Mae'r graig yn symud ond nid y robot - gwnewch yn siwr fod gan bob eitem y <a class="workshopTerminology">sgript</a> gywir</p>
+              <p>Dim s&wcirc;n - ydi eich sain ymlaen?</p>
+              <p>Dim ond yn popian unwaith - Gwnewch yn siwr fod eich sgript i'r creigiau yn dweud chwarae'r s&wcirc;n 'pop' nes ei fod <a class="workshopTerminology">wedi gorffen</a> (<em>until done</em>)</p>
+              <br>
+              <p>Os ydych wir yn sownd, edrychwch yma am yr <a href="./solutionsCy.html">ateb i Gam 6</a>.</p>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseStepSeven">
+              Cam 7: Casglu Eitemau
+            </a>
+          </div>
+          <div id="collapseStepSeven" class="collapse">
+            <div class="card-body">
+              <p>Nawr mae angen i ni drefnu bod y robot yn 'codi' neu'n casglu'r creigiau. Un ffordd y gallwn wneud hyn yw iddyn nhw neidio i leoliad newydd pan fydd y robot yn eu cyffwrdd. Mae hyn yn golygu y gall y chwaraewr gwrso'r creigiau a rhedeg ar eu holau o amgylch y sgrin.</p>
+              <p>I wneud hyn mae angen i ni ddod o hyd i floc y gallwn ei roi yn sgript corlun y graig, y tu mewn i'r 'ddolen am byth' (<em>forever loop</em>) sydd i'w ganfod o dan y gorchymyn chwarae s&wcirc;n, sef yr un sy'n dweud wrth y graig i 'fynd i rywle arall ar hap' (<em>'go to random position'</em>)</p>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseTestFour">
+              Prawf 4
+            </a>
+          </div>
+          <div id="collapseTestFour" class="collapse">
+            <div class="card-body">
+              <p>Gan ein bod wedi gwneud newid newydd i'r <a class="workshopTerminology">sgript</a> ar gyfer y rhaglen dylem ei phrofi i sicrhau ei bod yn gweithio.</p>
+              <p>Nawr dylai'r graig wneud un s&wcirc;n pop pan fydd y robot yn ei chyffwrdd ac yna neidio i leoliad newydd. Dylai hyn gael ei ailadrodd pryd bynnag y bydd y robot yn cyffwrdd &acirc;'r graig.</p>
+              <p>Os na fydd yn gwneud hyn, edrychwch eto ar y cyfarwyddiadau yng Ngham 7.</p>
+              <p>Os ydych yn dal yn cael problemau yna chwiliwch am yr <a href="./solutionsCy.html">ateb ar gyfer Cam 7</a>.</p>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseStepEight">
+              Cam 8: Sgorio
+            </a>
+          </div>
+          <div id="collapseStepEight" class="collapse">
+            <div class="card-body">
+              <p>Ar hyn o bryd mae'n edrych fel petai'r creigiau yn bod yn gas wrth y robot ac yn rhedeg i ffwrdd o hyd.
+                <img class="workshopRightImage" src="./img/scratchScoreVariableCy.png" alt="Yn yr adran Newidynnau yn y Ddewislen Blociau, os oes tic ar y bloc 'sgoriau' mae hyn yn golygu bod modd ei weld ar y Llwyfan.">
+                Yn lle hynny, rydyn ni am wneud iddi edrych fel petai'r robot yn eu casglu. Un ffordd o wneud hyn yw ychwanegu system sgorio i ddweud wrth y chwaraewr sawl gwaith maen nhw wedi casglu'r creigiau.</p>
+              <p>Y broblem yw, ble allwn ni ddod o hyd i floc ar gyfer sgorio?</p>
+              <p>Er mwyn gallu olrhain a chadw gwybodaeth mewn g&ecirc;m - pethau fel sg&ocirc;r, rhestr eiddo neu nifer y bywydau - yna mae angen i ni gael <a class="workshopTerminology">newidynnau</a>. Mae'r rhain yn werthoedd penodol y gallwn eu newid.</p>
+              <p>I greu newidyn ar gyfer sgorio mae angen i ni ddod o hyd i'r opsiwn 'Gwneud Newidyn' (<em>'Make a Variable'</em>) ar y <a class="workshopLabel">Ddewislen Blociau</a>, cliciwch arno a'i enwi yn 'Sg&ocirc;r'.</p>
+              <p>Dylech fedru gweld y bloc newydd hwn yn y Ddewislen Blociau, fel y dangosir yn y llun. Mae'r tic yn y bocs nesaf ato yn rhoi'r bocs sg&ocirc;r ar y <a class="workshopLabel">Llwyfan</a>, os cliciwch i dynnu'r tic i ffwrdd (dad-dicio) yna nid yw'r chwaraewr yn gallu gweld y sg&ocirc;r bellach. Rydyn ni eisiau i'r chwaraewr wybod bod sg&ocirc;r felly gwnewch yn si&wcirc;r bod y bocs hwn wedi'i dicio.</p>
+              <p>Nawr mae angen i ni ddod o hyd i ffordd i ddweud wrth y rhaglen sut i gadw sg&ocirc;r.</p>
+              <p>Wrth i ni ennill pwyntiau trwy gyffwrdd &acirc;'r creigiau byddwn yn ychwanegu'r cyfarwyddiadau sgorio at <a class="workshopTerminology">sgript</a> y creigiau. Er mwyn sicrhau bod gennych yr <a class="workshopLabel">Ardal Sgriptiau</a> gywir ar agor, gwnewch yn siwr mai'r llun sydd yn y gornel dde uchaf yw llun gwan o <a class="workshopTerminology">gorlun</a> y creigiau.</p>
+              <p>Yn gyntaf mae angen i ni ddweud wrth y rhaglen y dylai'r sg&ocirc;r fod yn sero ar ddechrau'r g&ecirc;m drwy ddefnyddio'r bloc sy'n darllen 'gosod y sg&ocirc;r ar 0' (<em>'set score to 0'</em>). Yna, mae angen ail floc arnom sy'n dweud wrth y sg&ocirc;r i godi 1 bob tro y bydd y graig yn cael ei chyffwrdd, sef bloc sy'n darllen 'codi'r sg&ocirc;r bob yn 1' (<em>'change score by 1'</em>).</p>
+              <p>Ewch ati i weld a allwch chi ddod o hyd i'r blociau cywir a'u rhoi yn y lleoedd iawn yn y <a class="workshopTerminology">sgript</a>.</p>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseTestFive">
+              Prawf 5
+            </a>
+          </div>
+          <div id="collapseTestFive" class="collapse">
+            <div class="card-body">
+              <p>Dewch i ni weld a ddaethoch o hyd i'r bloc cywir a'u rhoi yn y lleoedd iawn. Rhedwch y rhaglen yn y <a class="workshopLabel">Llwyfan</a>, chwaraewch &acirc; hi ac edrychwch beth sy'n digwydd i'r sg&ocirc;r. Yna stopiwch y rhaglen a'i hailgychwyn i sicrhau bod y sg&ocirc;r yn dechrau ar 0 eto.</p>
+
+              <p>Dylai'r sg&ocirc;r godi un pwynt bob tro yr ydych chi'n cyffwrdd &acirc; chraig, a dylai ailosod i sero pan fyddwch chi'n dechrau g&ecirc;m newydd.</p>
+              <p>Peidiwch &acirc; phoeni os na fydd yn gweithio y tro cyntaf, yr eildro, neu hyd yn oed y trydydd tro gan fod hyn yn dipyn o her.</p>
+              <p>Mae'r sgript gywir wedi'i dangos yn y llun ar y dde.</p>
+              <img src="./img/scratchRockScoreScriptCy.png" alt="Mae'r sgript yn dechrau gyda'r bloc 'pan fydd y faner werdd yn cael ei chlicio' wedi'i gysylltu &acirc; bloc 'gosod y sg&ocirc;r ar 0' cyn cysylltu &acirc; bloc 'am byth' ac ynddo flociau: 'aros nes cyffwrdd?', 'newid y Sg&ocirc;r bob yn 1',  'chwarae sŵn popian nes ei fod wedi gorffen' a 'mynd i rywle arall ar hap' (yn y drefn honno).">
+              <p>Sylwch fod y gorchymyn i osod y sg&ocirc;r i sero <strong>ddim</strong> y tu mewn i'r ddolen am byth. Petai yn y fan honno, byddai'r g&ecirc;m yn ailosod y sg&ocirc;r i sero o hyd am byth, dim ond unwaith rydyn ni eisiau iddi wneud hynny, sef ar y dechrau un.</p>
+              <p>Mae'r gorchymyn newid sg&ocirc;r wedyn y tu mewn i'r ddolen felly mae'n digwydd bob tro mae'r robot yn ei gyffwrdd.</p>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseStepNine">
+              Cam 9: Ychwanegu Cymeriad Cyfrifiadurol (NPC)
+            </a>
+          </div>
+          <div id="collapseStepNine" class="collapse">
+            <div class="card-body">
+
+              <p>Mae'n bryd gwneud y g&ecirc;m yn fwy heriol, gadewch i ni ddod ag NPC i mewn - Cymeriad na reolir gan y Chwaraewr (<em>Non-Player Character</em>) - i gystadlu ag ef.</p>
+              <p>Mae hyn yn golygu ychwanegu <a class="workshopTerminology">corlun</a> newydd. Y tro hwn byddwch chi'n dewis pwy ddylai'ch gelyn fod trwy bigo'r <a class="workshopTerminology">corlun</a>. Sicrhewch ei fod yn wahanol i'r creigiau a'r robot retro neu gallai'r g&ecirc;m ddod yn ddryslyd iawn. Os oes angen nodyn atgoffa arnoch chi ar sut i ychwanegu <a class="workshopTerminology">corlun</a>, ewch i Gam 2 eto.</p>
+              <p>Ar &ocirc;l i chi ddewis eich cymeriad arall (NPC) mae angen i ni roi <a class="workshopTerminology">sgript</a> iddo ar gyfer beth i'w wneud. Ar y dde mae <a class="workshopTerminology">sgript</a> sylfaenol i chi ei hychwanegu at yr <a class="workshopLabel">Ardal Sgriptiau</a> gwag ar gyfer <a class="workshopTerminology">corlun</a> eich NPC. Mae'n cyfarwyddo ein cymeriad newydd i symud tuag at y creigiau 10 cam ar y tro.</p>
+              <img src="./img/scratchNPCScriptCy.png" alt="Mae'r sgript yn dechrau gyda'r 'pan fydd y faner werdd yn cael ei chlicio' ac yna'n cysylltu &acirc; bloc 'am byth' sydd yn cynnwys bloc 'pwyntio tuag at Greigiau' a bloc 'symud 10 cam' (yn y drefn honno).">
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseTestSix">
+              Prawf 6
+            </a>
+          </div>
+          <div id="collapseTestSix" class="collapse">
+            <div class="card-body">
+              <p>Beth am i ni brofi ein <a class="workshopTerminology">sgript</a> newydd drwy redeg y rhaglen.</p>
+              <p><a class="workshopTerminology">O NA!</a> Beth sy'n digwydd?</p>
+              <p>Dylai'r rhaglen yn dal fod yn gadael i robot y chwaraewr godi'r creigiau a chael sg&ocirc;r heb unrhyw broblem gan fod y gelyn yn cwrso a rhedeg ac yn cwympo dros y creigiau wrth beidio ag aros y ffordd iawn i fyny.</p>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseStepTen">
+              Cam 10: Dadfygio'r NPC
+            </a>
+          </div>
+          <div id="collapseStepTen" class="collapse">
+            <div class="card-body">
+              <p>Pan fydd rhaglen yn dechrau gwneud rhywbeth nad oeddech chi'n ei ddisgwyl, rydyn ni'n galw hyn yn 'byg'. Dadfygio (<em>debugging</em>) yw'r enw ar y cywiro y mae'n rhaid i ni ei wneud i ddatrys y problemau.</p>
+              <p>Y 'byg' cyntaf y byddwn yn ei drwsio yw bod yr NPC yn gwrthod aros y ffordd iawn fyny wrth iddo symud o gwmpas.</p>
+              <p>Mae hyn yn eithaf hawdd i'w gywiro, y cyfan sydd angen i ni ei wneud yw ychwanegu bloc sy'n darllen 'gosod y ffordd mae'n cylchdroi...' (<em>'set rotation style...'</em>). Yna dewiswch 'peidio cylchdroi' (<em>'don't rotate'</em>) yn y gwymplen. Ychwanegwch y bloc hwn at sgript y NPC - y tu mewn i'r 'ddolen am byth' er mwyn iddo beidio byth &acirc; throelli.</p>
+              <p>Er mwyn datrys yr ail broblem bod yr NPC yn hofran dros y creigiau yn gwneud dim i atal y chwaraewr, mae angen i ni wneud i'r NPC ddwyn y creigiau.</p>
+              <p>Dyma amser da i ddweud wrthoch chi fod corlun yn gallu cael mwy nag un sgript o gyfarwyddiadau. Gan fod angen i'r graig ymateb nawr pan fydd y gelyn yn ei chyffwrdd mae angen i ni greu ail sgript yng nghorlun y Creigiau.</p>
+              <p>Dylai'r sgript newydd ddechrau gyda'r bloc 'pan fydd (baner werdd) wedi'i chlicio' (<em>'When (green flag) Clicked'</em>), yna dolen am byth gyda blociau 'aros nes cyffwrdd (corlun NPC)' (<em>'wait until touching (NPC sprite)'</em>) a 'mynd i rywle arall ar hap' (<em>'go to random position'</em>) y tu mewn iddo.</p>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseTestSeven">
+              Prawf 7
+            </a>
+          </div>
+          <div id="collapseTestSeven" class="collapse">
+            <div class="card-body">
+              <p>Ar &ocirc;l cyflwyno sgript newydd i'n rhaglen mae angen i ni ei phrofi eto, felly rhedwch y rhaglen i ni weld beth sy'n digwydd.</p>
+              <p>Dylai'r NPC nawr fod yn dwyn y creigiau os yw'n cyrraedd yno gyntaf, mae hi nawr yn ras i gasglu pob craig.</p>
+              <p>Os yw problemau yn parhau gyda'ch rhaglen a dydych chi ddim yn gallu eu trwsio neu eich bod yn sownd, yna dyma'r <a href="./solutionsCy.html">ateb ar gyfer sgript y creigiau ac ateb ar gyfer Sgript yr NPC</a>.</p>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseStepEleven">
+              Cam 11: G&ecirc;m-drosodd
+            </a>
+          </div>
+          <div id="collapseStepEleven" class="collapse">
+            <div class="card-body">
+              <p>Nawr mae angen i ni ddweud wrth y rhaglen pryd i stopio yn hytrach na mynd ymlaen heb unrhyw her go iawn am byth. I wneud hyn mae angen i ni stopio'r g&ecirc;m pan fydd y NPC yn cyffwrdd &acirc;'r chwaraewr. Wedyn y g&ecirc;m fydd casglu'r creigiau wrth geisio osgoi'r NPC.</p>
+              <p>I wneud hyn byddwn yn ychwanegu sgript newydd at gorlun y chwaraewr (sef y Retro Robot). Bydd angen i chi ddechrau gyda'r un bloc 'pan fydd (baner werdd) wedi'i chlicio' sydd ynghlwm wrth 'ddolen am byth'. Y tu mewn i'r 'ddolen am byth' honno mae angen i ni ychwanegu cyfarwyddyd i aros nes cyffwrdd (<em>NPC</em>) a bloc i ddweud wrth y rhaglen i 'stopio popeth' pan fydd hyn yn digwydd.</p>
+              <p>A allwch chi ddod o hyd i'r holl flociau hyn a'u rhoi at ei gilydd yn gywir? Os ydych chi'n cael trafferth cael hyn i weithio, yna edrychwch ar yr <a href="./solutionsCy.html">ateb ar gyfer Cam 11</a>.</p>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseStepTwelve">
+              Cam 12: Newid maint corlun
+            </a>
+          </div>
+          <div id="collapseStepTwelve" class="collapse">
+            <div class="card-body">
+              <p>Y peth olaf y gallem ei wneud yw ceisio gwneud y corluniau yn ein g&ecirc;m yn llai o faint er mwyn rhoi mwy o le i'r chwaraewyr symud o gwmpas. Rwyf wedi gwneud hyn ar gyfer sgript y Retro Robot sy'n cael ei ddangos yn yr <a href="./solutionsCy.html">ateb ar gyfer Cam 11</a>. Mae angen i chi gop&iuml;o ac yna ailadrodd yn un o'r sgriptiau yn unig ar gyfer pob un o'r corluniau. Does dim ots pa un o'r sgriptiau gan fod y cyfarwyddyd yn mynd rhwng y man cychwyn a'r ddolen am byth.</p>
+              <p>Mae'ch g&ecirc;m nawr yn barod i'w chwarae. Chwaraewch i weld pwy all gael y sg&ocirc;r uchaf. Mae croeso i chi edrych ar yr adran nesaf i gael syniadau ar sut i wella ac/neu sut i bersonoli'ch g&ecirc;m. Chi sydd piau hi cofiwch! Mwynhewch!</p>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseIdeas">
+              Syniadau eraill
+            </a>
+          </div>
+          <div id="collapseIdeas" class="collapse">
+            <div class="card-body">
+              <p>Isod, rwyf wedi ychwanegu rhestr o syniadau ynghylch sut y gallech bersonoli'ch g&ecirc;m a pharhau i'w datblygu</p>
+              <p>Rhagor o effeithiau sain...</p>
+              <p>Cerddoriaeth gefndir...</p>
+              <p>Corluniau gwahanol...</p>
+              <p>Rhagor o gorluniau...</p>
+              <p>Cefndir gwahanol...</p>
+              <p>Sgrin dechrau...</p>
+              <p>Neges G&ecirc;m Drosodd...</p>
+              <p>Newid pa mor gyflym y mae'r NPC yn symud...</p>
+              <p>Ychwanegu sg&ocirc;r Cyfrifiadur...</p>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseShare">
+            Rhannu ag eraill
+          </a>
+          </div>
+          <div id="collapseShare" class="collapse">
+            <div class="card-body">
+              <p>Byddem wrth ein bodd yn gweld beth rydych wedi'i greu wrth ddefnyddio'r gweithdy hwn a byddem wrth ein boddau petaech yn anfon eich ffeiliau Scratch atom i nar25@aber.ac.uk</p>
+              <p>Gobeithiwn rannu eich prosiectau ag eraill</p>
+              <a href="https://scratch.mit.edu/projects/397415433">G&ecirc;m Gofod gan Malay</a>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseFAQ">
+            Cwestiynau cyffredin
+          </a>
+          </div>
+          <div id="collapseFAQ" class="collapse">
+            <div class="card-body">
+              Os oes gennych unrhyw gwestiynau sy'n gysylltiedig &acirc;'r gweithdy hwn, e-bostiwch nar25@aber.ac.uk a byddaf yn postio'r cwestiwn a'r ateb ar y rhan hon o'r dudalen.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <p><center><button class="homeButton" onclick="goBack()">Cartref</button></center></p>
+    </div>
+  </body>
+</html>

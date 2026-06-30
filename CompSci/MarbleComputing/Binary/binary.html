@@ -1,0 +1,178 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Marble Computing: Counting</title>
+  <link rel="stylesheet" href="../../../Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../../Templates/Styles/grids.css">
+  <script src="../../../Templates/Scripts/generic.js"></script>
+</heading>
+<body onload="activateJS('compSci', 'done')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div class="lang">
+    <p><a class="langTab" href="./binaryCy.html">Cymraeg</a></p>
+  </div>
+  <div class="heading">
+    <h1>Marble-Powered Computing: Counting</h1>
+    <p>This online workshop will be looking at how to 'program' a marble computer to count out a specific number within the range of 0 to 15.</p>
+  </div>
+  <div class="intro">
+    <h2>What is a 'Marble-Powered Computer'?</h2>
+    <p>A marble computer is a mechanical representation of what is happening inside a computer. Instead of electrons flowing through the circuits, you have marbles flowing through set pathways.</p>
+    <p>The marble computer used in the images and videos here, is built using a kit called 'Turing Tumble'</p>
+    <img src="../Images/TuringTumbleBox.jpg" alt="Turing Tumble Box Lid" width="40%">
+    <p class="referral">For more information about this kit, visit the <a class="referral" href="https://www.turingtumble.com/">Turing Tumble website</a></p>
+    <p>If you wish to experiment with this marble-powered computer set-up, but do not have access to the above kit, here is a basic <a href="https://www.lodev.org/jstumble/">online simulator</a></p>
+    <h3>Programming a Marble-Powered Computer</h3>
+    <p>For this workshop we shall be using the below components:</p>
+    <div class="fourColumnGrid">
+      <div>
+        <p><strong>Ramp</strong></p>
+        <img src="../../../ImageLibrary/CompSci/Computing/TuringTumble/Ramp.jpg" alt="The ramp component for our marble powered circuit" width="70%">
+        <p>These control the directional flow of the marbles through the program.</p>
+      </div>
+      <div>
+        <p><strong>Stop</strong></p>
+        <img src="../Images/Stop.jpg" alt="The stop component" width="70%">
+        <p>The role of this is to capture a marble and stop the program</p>
+      </div>
+      <div>
+        <p><strong>Switch</strong></p>
+        <img src="../Images/Switch0.jpg" alt="The switch component in the 'off' position" width="70%">
+        <p>This is a switch component in the 'off' position</p>
+      </div>
+      <div>
+        <p><strong>Switch</strong></p>
+        <img src="../Images/Switch1.jpg" alt="The switch component in the 'on' position" width="70%">
+        <p>This is a switch component in the 'on' position</p>
+      </div>
+      
+    </div>
+    <h3>The completed set-up</h3>
+    <center><p>The below image show the completed set-up for this marble-powered computer program with all the switches in their 'off' position.</p>
+      <img src="./Images/Program.png" alt="A vertical marble drop with various parts inserted. The ball feeder leads a marble onto a ramp towards the first switch of four in a vertical column. If a switch is in the 'off' position it will roll the marble to the right where a ramp will redirect it to the next switch in the column. On the fourth switch if 'off' the marble will be fed into a stopper ending the 'program'. If a switch is in the 'on' position it will feed the ball onto a series of ramps on the left, away from the other switches and towards the base of the ball-drop where it will trigger the release of the next ball before resting in the output tray." width="75%"></center>
+    </div>
+    <div class="activity1">
+      <h2>Activity One: Switch Values</h2>
+      <p>For the first run-through we shall leave all the switches in their 'off' position as illustrated in the set-up image above.</p>
+      <p class="workshopQuestion">Will any marbles reach the output bar?</p>
+      <p>Watch the below video to see if you were right.</p>
+      <iframe alt="The ball exits the feeder, goes down a ramp to the first switch, exits to a ramp on the right (flicking the switch into the 'on' position as it passes through), that leads to the second switch. The marble then exits to the right (flicking the switch into the 'on' position as it passes through) onto a ramp leading to switch three (flicking the switch into the 'on' position as it passes through), the same occurs again to switch four where the ball again exits right (flicking the switch into the 'on' position as it passes through) but is then captured in the stop tray. No balls have made it to the output tray below the trigger for the ball feeder." width="30%" height="500rem" src="https://www.youtube.com/embed/gH3PGbEvSnA" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      <h3>What Does Each Switch Do?</h3>
+      <p>Let us start by giving each switch a label:</p>
+      <img src="./Images/RegisterLabels.png" alt="Each of the switches is labelled. The top switch in the column is labelled 'D', the second switch in the column is 'C', the third is 'B' and the last in the column is switch 'A'." width="30%">
+      <h4>Switch D</h4>
+      <p>Now, we will look at what effect Switch D has on the program by moving it to the 'on' position.</p>
+      <p class="workshopQuestion">How many marbles will reach the output bar now?</p>
+      <p>Watch the below video to see if you were right.</p>
+      <iframe alt="This time switch 'D', the top switch on the board, is in the 'on' position whilst the others remain in the off position. The first ball is released. It rolls down the ramp into switch D, flipping it into the off position whilst exiting left where it travels down a series of ramps to the bottom, triggering a second ball before coming to a stop in the output tray. The second marble travels down through all the switches - which are now all in their 'off' positions, matching the journey of the marble in the previous video, ending in the capture tray. This means one marble in total has managed to reach the output tray." width="30%" height="500rem" src="https://www.youtube.com/embed/twVQBwzm8es" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      <p>We now know what happens when Switch D is 'turned on'.</p>
+      <h4>Switch C</h4>
+      <p>Next, we shall reset the program and change it so only Switch C is in the 'on' position.</p>
+      <p class="workshopQuestion">How many marbles will reach the output bar now?</p>
+      <p>Watch the below video to see if you were right.</p>
+      <iframe alt="The marble drop is now set up with switches A, B and D in the off position whilst C is in the on position. The first marble travels through switch D, flipping it into the on position whilst exiting right and being fed into switch C. Here it flips the switch into the off position whilst exiting left and traveling down the ramps to the feeder trigger and then the output tray. Now the switches match the same layout as the switch D exercise and so the same occurs as there. This means the 'program' ends with two marbles in the output tray." width="30%" height="500rem" src="https://www.youtube.com/embed/1lU-mhAxCEY" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      <h4>Switch B</h4>
+      <p>Let us run the program again, but this time, we shall only have Switch B in the 'on' position.</p>
+      <p class="workshopQuestion">How many marbles will reach the output bar now?</p>
+      <p>Watch the below video to see if you were right.</p>
+      <iframe alt="The first marble travels through D, flipping it into the on position, exiting left where it is then fed into C. This switch is also flipped into the on position whilst the ball exits right to be fed into switch B. Here it flips the switch into the off position and exits left towards the feeder trigger before resting in the output tray. The second ball travels into D, flips it to off, exits left and travels down to the feeder trigger and output tray. Now the only switch on is C and so the rest of the program runs identical to the Switch C exercise. In the end there are 4 marbles within the output tray." width="30%" height="500rem" src="https://www.youtube.com/embed/0liZD07oULk" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      <h4>Switch A</h4>
+      <p>Yes, you guessed it, we will now repeat the program with only Switch A in the 'on' position.</p>
+      <p class="workshopQuestion">How many marbles will reach the output bar now?</p>
+      <p>Watch the below video to see if you were right.</p>
+      <iframe width="30%" height="500rem" src="https://www.youtube.com/embed/DoioNTUbw8o" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen  alt="The first marble travels through D, flipping it into the on position, exiting left where it is then fed into C. This switch is also flipped into the on position whilst the ball exits right to be fed into switch B. B is then flipped into the on position whilst the ball exits right and is fed into A. Switch A is then flipped into the off position as the ball exits left and travels down to the feeder trigger and output tray. The second ball then reaches D where it flips the switch off and exits left to travel down to the feeder trigger and the output tray. The third marble travels through D, flipping it to the on position and exiting right to be fed into C where it flips the switch off as it exits left and travels to the feeder trigger and output tray. The fourth ball reaches switch D, flipping it back into the off position whilst exiting left and travelling to the feeder trigger and the output tray. Now only switch B is in the on position meaning the rest of the program repeats what happened in the Switch B exercise. The program ends with eight marbles in the output tray."></iframe>
+    </div>
+    <div class="activity2">
+      <h2>Activity Two: Combining Values</h2>
+      <p>We now know how many marbles each switch allows through.</p>
+      <p class="workshopQuestion">So, how many marbles will be output if we start the program with all the switches at the 'on' position?</p>
+      <p>Watch the below video to see if you were right.</p>
+      <iframe alt="The first marble starts with all switches on, once it reaches the output tray D is off, C is on, B is on and A is on. The second marble travels through to the output tray. Now D is on, C is off, B is on and A is on. The third marble reaches the output tray and now D is off, C is off, B is on and A is on. The fourth marble reaches the output tray and now D is on, C is on, B is off and A is on. The fifth marble reaches the output tray and now D if off, C is on, B is off and A is on. The sixth marble travels through to the output tray and now D is on, C is off, B is off and C is on. The seventh marble travels through to the output tray and now D is off, C is off, B is off and A is on. Now the switches match the start position of those in the Switch A exercise and the program now replicates that. It terminates with a total of fifteen marbles in the output tray." width="30%" height="500rem" src="https://www.youtube.com/embed/s9WuNxCnZzQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      <p>This shows us the maximum number of marbles that this system can output.</p>
+      <p class="workshopQuestion">Using what we've seen so far, can you predict the output number of marbles if we set switches B and C to 'on', whilst A and D are 'off'?</p>
+      <p>Watch the below video to see if you were right.</p>
+      <iframe alt="The first marble starts out with D off, C on, B on and D off, once it reaches the output tray: D is on, C is off, B is on and A is off. The second marble travels through to the output tray, now D is off, C is off, B is on and A is off. Now the switches match those in the Switch B exercise and the program continues by replicating that. When it ends there are 6 marbles in the output tray." width="30%" height="500rem" src="https://www.youtube.com/embed/ecwOy4CC628" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      <p class="workshopQuestion">How could we program the switches to output 7 marbles? Which switches will need to be 'on'?</p>
+      <p class="workshopQuestion">Which switches would give of an output of 13?</p>
+      <p class="workshopQuestion">Is it possible to program this system for any output value between 0 and 15?</p>
+    </div>
+    <div class="activity3">
+      <h2>Binary</h2>
+      <p>Computers store information in their memory. Today, this is measured most commonly in gigabytes. So, when you hear about a 32GB phone it tells you that the phone can store 32 gigabytes of information.</p>
+      <p>What is a gigabyte? A gigabyte is 1024 megabytes. A megabyte is 1024 kilobytes. A kilobyte is 1024 bytes. So, in total, a gigabyte = 1,073,741,824 bytes.</p>
+      <p>Ok, but what is a byte? A byte is made up of 8 bits. A bit is a single digit with the value of 0 or 1.</p>
+      <p>This means that all information in a computer's memory is stored in 1s and 0s. This system of counting in only ones and zeroes, is called binary.</p>
+      <p><em>That doesn't explain what any of this has to do with the marble-powered computer above...</em></p>
+      <p>First, let us look at the binary for the numbers of 0 to 15</p>
+      <table>
+        <tr>
+          <th class="number">Number</th>
+          <th class="binary">Binary</th>
+          <th class="number">Number</th>
+          <th class="binary">Binary</th>
+        </tr>
+        <tr>
+          <td class="number">0</td>
+          <td class="binary">0000</td>
+          <td class="number">8</td>
+          <td class="binary">1000</td>
+        </tr>
+        <tr>
+          <td class="number">1</td>
+          <td class="binary">0001</td>
+          <td class="number">9</td>
+          <td class="binary">1001</td>
+        </tr>
+        <tr>
+          <td class="number">2</td>
+          <td class="binary">0010</td>
+          <td class="number">10</td>
+          <td class="binary">1010</td>
+        </tr>
+        <tr>
+          <td class="number">3</td>
+          <td class="binary">0011</td>
+          <td class="number">11</td>
+          <td class="binary">1011</td>
+        </tr>
+        <tr>
+          <td class="number">4</td>
+          <td class="binary">0100</td>
+          <td class="number">12</td>
+          <td class="binary">1100</td>
+        </tr>
+        <tr>
+          <td class="number">5</td>
+          <td class="binary">0101</td>
+          <td class="number">13</td>
+          <td class="binary">1101</td>
+        </tr>
+        <tr>
+          <td class="number">6</td>
+          <td class="binary">0110</td>
+          <td class="number">14</td>
+          <td class="binary">1110</td>
+        </tr>
+        <tr>
+          <td class="number">7</td>
+          <td class="binary">0111</td>
+          <td class="number">15</td>
+          <td class="binary">1111</td>
+        </tr>
+      </table>
+      <p>Now, let us look at our marble-powered computer. We had four switches which could be either 'on' or 'off'.</p>
+      <p><strong>For example;</strong> to get an output of 11, we'd have to have switches A, C and D in the 'on' position, whist B was in the 'off' position.</p>
+      <p>Let us then write that in the order of ABCD. This would give us 'on''off''on''on'.</p>
+      <p>Instead of writing 'off' we can use 0, and instead of 'on' we can use 1</p>
+      <p>Now, in the order of ABCD, 'on''off''on''on', gives us 1011</p>
+      <p>Look at the above table and you will see that we have matched the binary value for 11.</p>
+      <p class="workshopQuestion">Repeat this process for how we would have the switches set on the marble machine for each output value between 0 and 15. Do your results match with the table above?</p>
+      <p></p>
+      <h3>What does this mean?</h3>
+      <p>It means, that our marble machine is a computer with a 4 bit (or <sup>1</sup>/<sub>2</sub> byte) memory</p>
+      <p>It also means, you have now learnt how to count in binary from 0 to 15</p>
+    </div>
+    <div id="homePageButton"></div>
+  </body>
+  </html>

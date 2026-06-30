@@ -1,0 +1,1150 @@
+<!doctype html>
+<html>
+<heading>
+  <title>The Maths of Drawing Hearts</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+  <meta name="description" content="Free online educational activities and resources from Aberystwyth University">
+  <meta name="keywords" content="Aberystwyth University, Maths, home-schooling, classroom resources, educational material, workshops, outreach, Santes Dwynwen, St. Dwynwen, Hearts, Geometry, Shapes, Trigonometry, parametric equations, mobius strip, Valentines">
+  <meta name="author" content="Ms Natalie Roberts (nar25@aber.ac.uk)">
+  <meta name="references" content="http://www.mathematische-basteleien.de/heart.htm, https://mathscareers.org.uk/valentines-day-maths-what-is-the-equation-for-a-heart/, https://mathworld.wolfram.com/Cardioid.html, https://www.mathscareers.org.uk/valentines-maths-mobius-hearts/">
+  <link rel="stylesheet" href="../snowTest.css">
+  <script src="../LoveWorkshops.js"></script>
+  <link rel="stylesheet" href="../loveWorkshops.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>
+  <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <script>
+  MathJax = {
+    chtml: { displayAlign: 'left' }
+  };
+  </script>
+</heading>
+<body>
+  <div>
+    <img class="aberLogo" src="../../Images/AberLogo.png" width="35%">
+  </div>
+  <div id="snowOff">
+    <center><p><button class="snowButton" onclick="snowOff()">Turn hearts off</button></p></center>
+  </div>
+  <div id="snowOn">
+    <center><p><button class="snowButton" onclick="snowOn()">Turn hearts on</button></p></center>
+  </div>
+  <div class="lang">
+    <p><a class="langTab" href="./drawingHeartsCy.html">Cymraeg</a></p>
+  </div>
+  <!--<div class="constructionBanner">
+    <p>THIS PAGE IS UNDERGOING CHANGES - PLEASE RETURN SHORTLY</p>
+  </div>-->
+  <div class="heading">
+    <h1>The Mathematics of Drawing Hearts</h1>
+    <p>This workshop looks at how to draw hearts using various mathematical skills of increasing difficulty.</p>
+    <p>Click on the title for your chosen level to reveal the challenges, then see how far you can push yourself.</p>
+  </div>
+  <div class="section1">
+    <div class="card">
+      <div class="card-header-alt">
+        <a class="card-link" data-toggle="collapse" href="#collapseOne">
+          <h2>Difficulty Level: Primary</h2>
+        </a>
+      </div>
+      <div id="collapseOne" class="collapse">
+        <div class="card-body">
+          <div class="challenge">
+            <p>Each of the below challenges require the use of different shapes. We provide the templates for all of these in our <a href="./Images/primaryTemplates.pdf" target="_blank" rel="noopener noreferrer">Primary Templates pdf</a></p>
+            <br>
+            <h3>Challenge 1:</h3>
+            <p>Can you produce a heart using these shapes?</p>
+            <img width="50%" src="./Images/challenge1.png" alt="A square and two semi-circles. The straight side on each semi-circle is the same length as a side of the square">
+            <br>
+            <div class="card">
+              <div class="card-header">
+                <a class="card-link" data-toggle="collapse" href="#collapseHintOne">
+                  Hint:
+                </a>
+              </div>
+              <div id="collapseHintOne" class="collapse">
+                <div class="card-body">
+                  <p>Rotate the square to rest on one point like this:</p>
+                  <img width="15%" src="./Images/challenge1Hint.png" alt="The square rotated to look like a diamond">
+                </div>
+              </div>
+            </div>
+            <br>
+            <div class="card">
+              <div class="card-header">
+                <a class="card-link" data-toggle="collapse" href="#collapseAnswerOne">
+                  Answer:
+                </a>
+              </div>
+              <div id="collapseAnswerOne" class="collapse">
+                <div class="card-body">
+                  <img width="20%" src="./Images/challenge1Ans.png" alt="The square rotated to look like a diamond. The semi-circles and then laid with their straight edges along the top two sides of the diamond. The overall affect is a recognisable heart design">
+                </div>
+              </div>
+            </div>
+          </div>
+          <br>
+          <div class="challenge">
+            <h3>Challenge 2:</h3>
+            <p>Can you produce a heart using these shapes?</p>
+            <img width="40%" src="./Images/challenge2.png" alt="Two identical right-angled triangles and two identical semi-circles. The straight edges of the semi-circles are the same length as the shortest side of the triangles">
+            <br>
+            <br>
+            <div class="card">
+              <div class="card-header">
+                <a class="card-link" data-toggle="collapse" href="#collapseHintTwo">
+                  Hint:
+                </a>
+              </div>
+              <div id="collapseHintTwo" class="collapse">
+                <div class="card-body">
+                  <p>Start by matching up the straight side of a semi-circle with a side of the same length on a triangle</p>
+                  <!--<img width="15%" src="./Images/challenge2Hint.png" alt="">-->
+                </div>
+              </div>
+            </div>
+            <br>
+            <div class="card">
+              <div class="card-header">
+                <a class="card-link" data-toggle="collapse" href="#collapseAnswerTwo">
+                  Answer:
+                </a>
+              </div>
+              <div id="collapseAnswerTwo" class="collapse">
+                <div class="card-body">
+                  <img width="20%" src="./Images/challenge2Ans.png" alt="The semi-circles are each positioned with their straight edge on the matching length side on each triangle. These form the top curves of a heart shape whilst the triangle sides can then be matched up to form an isosceles triangle.">
+                </div>
+              </div>
+            </div>
+          </div>
+          <br>
+          <div class="challenge">
+            <h3>Challenge 3:</h3>
+            <p>Can you produce a heart-like design using these shapes?</p>
+            <img width="40%" src="../../ImageLibrary/Seasonal/StDwynwen/DrawingHearts/Answers/C3.png" alt="A large semi-circle and two identical smaller ones. These smaller ones have a straight edge half the length of the one on the larger semi-circle.">
+            <br>
+            <br>
+            <div class="card">
+              <div class="card-header">
+                <a class="card-link" data-toggle="collapse" href="#collapseHintThree">
+                  Hint:
+                </a>
+              </div>
+              <div id="collapseHintThree" class="collapse">
+                <div class="card-body">
+                  <p>Each shape in this challenge only has one straight edge. The straight edges need to rest against each other.</p>
+                </div>
+              </div>
+            </div>
+            <br>
+            <div class="card">
+              <div class="card-header">
+                <a class="card-link" data-toggle="collapse" href="#collapseAnswerThree">
+                  Answer:
+                </a>
+              </div>
+              <div id="collapseAnswerThree" class="collapse">
+                <div class="card-body">
+                  <img width="20%" src="./Images/challenge3Ans.png" alt="The larger semi-circle represents the bottom half of a circle whilst the two smaller rest on top meeting at the mid-point.">
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="challenge">
+            <h3>Heart Weaving Activity</h3>
+            <p>As a fun additional to this exercise we have included these instructions for how to create your own woven heart designs.</p>
+            <img width="25%" src="./Images/weavingTemplates.png" alt="these two templates are made up of a square with a semi-circle attached along the full length of one edge. There is a solid line marking this joining edge. The square is then broken down in 10 columns from the joining edge line to the opposite side of the square with dashed lines.">
+            <p>You can either draw your own version of these shapes or use our <a href="./Images/weavingTemplates.pdf"  target="_blank" rel="noopener noreferrer">printable woven heart templates</a>.</p>
+            <p>We recommend you use card instead of paper to prevent accidental tearing.</p>
+            <p class="warning">As this activity involves the use of scissors, please make sure there is a responsible adult supervising.</p>
+            <p>You need to cut the two shapes around the full outline - Do not cut the solid line that goes through the shapes.</p>
+            <p>Now cut along each of the dashed lines up to the solid line</p>
+            <p>Carefully weave the strands together, as shown in the below images:</p>
+            <img width="25%" src="Images/weaving1.jpg" alt="the heart templates after the first blue strand has been woven across the red">
+            <br>
+            <img width="25%" src="Images/weaving2.jpg" alt="the heart templates after the second blue strand has been woven across the red">
+            <p>Once completed it should look something like this:</p>
+            <img width="25%" src="Images/weaving3.jpg" alt="a completed woven heart design">
+            <p>Tips: You could use paperclips to hold strands in place until completed. You can also use clear tape on the back to hold it all in place</p>
+            <p>Want to do more? Try out different colours, sizes and numbers of strands.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <br>
+  <div class="section2">
+    <div class="card">
+      <div class="card-header-alt">
+        <a class="card-link" data-toggle="collapse" href="#collapseTwo">
+          <h2>Difficulty Level: Secondary</h2>
+        </a>
+      </div>
+      <div id="collapseTwo" class="collapse">
+        <div class="card-body">
+          <p>These challenges are designed to test your knowledge of shape and line descriptions.</p>
+          <!--Insert a hidden revision sheet for terminology-->
+          <p>You will need a pencil, ruler, protractor and drawing compass.</p>
+          <br>
+          <div class="challenge">
+            <h3>Challenge 4:</h3>
+            <p>Follow these instructions:</p>
+            <ol>
+              <li><p>Draw an isosceles triangle standing on its point. It should be 5cm wide and 7cm tall</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns4S1">
+                      Answer:
+                    </a>
+                  </div>
+                  <div id="collapseAns4S1" class="collapse">
+                    <div class="card-body">
+                      <img width="15%" src="./Images/challenge4S1Ans.png" alt="a triangle with parameters to meet this step">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>Call the points on the horizontal line A (on the left) and B (on the right), whilst the point at its base is C</p></li>
+              <li><p>At point A, draw a 5cm line perpendicular to line AC in the upwards direction.</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseHint4S3">
+                      Hint:
+                    </a>
+                  </div>
+                  <div id="collapseHint4S3" class="collapse">
+                    <div class="card-body">
+                      <p class="question">What does <b>perpendicular</b> mean?</p>
+                      <p>To be perpendicular to a line it needs to be at right angles (90&deg;) to it</p>
+                    </div>
+                  </div>
+                </div>
+                <br>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns4S3">
+                      Answer:
+                    </a>
+                  </div>
+                  <div id="collapseAns4S3" class="collapse">
+                    <div class="card-body">
+                      <img width="15%" src="../../Seasonal/StDwynwen/DrawingHearts/Images/C4S3Ans.png" alt="a line added to the previous triangle from point A, at a 90&deg angle to the line AC.">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>At point B, draw a line perpendicular to line BC, it crosses the line drawn in the previous step at point D</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns4S4">
+                      Answer:
+                    </a>
+                  </div>
+                  <div id="collapseAns4S4" class="collapse">
+                    <div class="card-body">
+                      <img width="15%" src="./Images/challenge4S4Ans.png" alt="The triangle formed by adding point D">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>Using a compass, draw an arc clockwise from point A to D</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseHint4S5">
+                      Hint:
+                    </a>
+                  </div>
+                  <div id="collapseHint4S5" class="collapse">
+                    <div class="card-body">
+                      <p class="question">What is an <b>arc</b>?</p>
+                      <p>An arc is a section of a circle's circumference (edge).</p>
+                      <p class="question">How do I set up the compass for this arc?</p>
+                      <p>The compass spike should be in the centre of the circle, which will be on the mid-point of line AD.</p>
+                      <p>The compass should be opened up so as the pencil starts on point A.</p>
+                    </div>
+                  </div>
+                </div>
+                <br>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns4S5">
+                      Answer:
+                    </a>
+                  </div>
+                  <div id="collapseAns4S5" class="collapse">
+                    <div class="card-body">
+                      <img width="15%" src="./Images/challenge4S5Ans.png" alt="The addition of a semi-circular arc joining points A and D">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>Using a compass, draw an arc anti-clockwise from point B to D</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns4S6">
+                      Answer:
+                    </a>
+                  </div>
+                  <div id="collapseAns4S6" class="collapse">
+                    <div class="card-body">
+                      <img width="15%" src="./Images/challenge4S6Ans.png" alt="The addition of a second semi-circular arc joining points B and D">
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ol>
+          </div>
+          <div class="challenge">
+            <h3>Challenge 5:</h3>
+            <p>Follow these instructions:</p>
+            <ol>
+              <li><p>Draw a 5cm horizontal line</p></li>
+              <li><p>Mark one end point A and the other point B</p></li>
+              <li><p>Using point A as the centre, draw a circle with a radius of 2.5cm</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseHint5S3">
+                      Hint:
+                    </a>
+                  </div>
+                  <div id="collapseHint5S3" class="collapse">
+                    <div class="card-body">
+                      <p class="question">What is the <b>radius</b> of a circle?</p>
+                      <p>The radius is the distance between the centre of the circle to any point on the arc/circumference.</p>
+                      <img width="30%" src="../../ImageLibrary/Seasonal/StDwynwen/DrawingHearts/Images/radius.png" alt="Three circles each with a line joining the centre to different parts of the circle's arc/circumference">
+                    </div>
+                  </div>
+                </div>
+                <br>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns5S3">
+                      Answer:
+                    </a>
+                  </div>
+                  <div id="collapseAns5S3" class="collapse">
+                    <div class="card-body">
+                      <img width="15%" src="./Images/challenge5S3Ans.png" alt="A circle with a radius of 2.5cm and a 5cm horizontal line from its centre and out to the right.">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>Using point B as the centre, draw a circle with a diameter of 5cm</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseHint5S4">
+                      Hint:
+                    </a>
+                  </div>
+                  <div id="collapseHint5S4" class="collapse">
+                    <div class="card-body">
+                      <p class="question">What is the <b>diameter</b> of a circle?</p>
+                      <p>The diameter is the distance between opposite points on the arc/circumference of a circle.</p>
+                      <img width="30%" src="./Images/diameter.png" alt="Three circles each with a line joining two different opposite points on their arcs/circumferences">
+                    </div>
+                  </div>
+                </div>
+                <br>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns5S4">
+                      Answer:
+                    </a>
+                  </div>
+                  <div id="collapseAns5S4" class="collapse">
+                    <div class="card-body">
+                      <img width="15%" src="./Images/challenge5S4Ans.png" alt="Two identical circles with their centres at either end of a horizontal line, touching in the middle of the line.">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>Where the two circles meet, draw a straight line downwards 7 cm. The line end is point C</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns5S5">
+                      Answer:
+                    </a>
+                  </div>
+                  <div id="collapseAns5S5" class="collapse">
+                    <div class="card-body">
+                      <img width="15%" src="../../ImageLibrary/Seasonal/StDwynwen/DrawingHearts/Answers/C5Step5.png" alt="Two identical circles with their centres at either end of a horizontal line, touching in the middle of the line. An additional 7cm line goes down vertically from the mid-point of line AB (where the circles meet)">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>Draw the tangent line for each circle that will connect to point C</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseHint5S6">
+                      Hint:
+                    </a>
+                  </div>
+                  <div id="collapseHint5S6" class="collapse">
+                    <div class="card-body">
+                      <p class="question">What is a <b>tangent</b> line?</p>
+                      <p>A tangent to a circle is any straight line that touches on the edge of a circle without passing through the circle's arc.</p>
+                      <img width="30%" src="./Images/tangent.png" alt="Three circles each with a straight line touching a different point on the circle's arc/circumference">
+                    </div>
+                  </div>
+                </div>
+                <br>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns5S6">
+                      Answer:
+                    </a>
+                  </div>
+                  <div id="collapseAns5S6" class="collapse">
+                    <div class="card-body">
+                      <img width="15%" src="../../Seasonal/StDwynwen/DrawingHearts/Images/C5S6Answer.png" alt="Two identical circles with their centres at either end of a horizontal line, touching in the middle of the line. A 7cm line goes down vertically from the mid-point of line AB (where the circles meet). Two more lines have been added from point C, one to each of the circles and connecting at a tangent">
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ol>
+          </div>
+          <div class="challenge">
+            <h3>Challenge 6:</h3>
+            <p>Follow these instructions:</p>
+            <ol>
+              <li><p>Draw a square with an area of 36cm<sup>2</sup></p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseHint6S1">
+                      Hint:
+                    </a>
+                  </div>
+                  <div id="collapseHint6S1" class="collapse">
+                    <div class="card-body">
+                      <p class="question">How do I work out the length of the sides?</p>
+                      <p>The area of any square or rectangle = width x height.</p>
+                      <p>A square has the same width and height.</p>
+                      <img width="30%" src="./Images/area.png" alt="Three squares, the first has sides 1cm in length and therefore has an area of 1cm squared, the second has 2cm sides and therefore has an area of 2 &times; 2 = 4cm squared, and the third has sides of 3cm and an area = 3 x 3 = 9cm squared">
+                    </div>
+                  </div>
+                </div>
+                <br>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns6S1">
+                      Answer:
+                    </a>
+                  </div>
+                  <div id="collapseAns6S1" class="collapse">
+                    <div class="card-body">
+                      <img width="15%" src="../../Seasonal/StDwynwen/DrawingHearts/Images/C6S1Answer.png" alt="A square with sides 6cm in length">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>Label the corners A, B, C and D, in a clockwise direction, with A being the top left.</p></li>
+              <li><p>Draw a circle of 6cm diameter with point A as the centre</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseHint6S3">
+                      Hint:
+                    </a>
+                  </div>
+                  <div id="collapseHint6S3" class="collapse">
+                    <div class="card-body">
+                      <p class="question">What is the <b>diameter</b> of a circle?</p>
+                      <p>The diameter is the distance between opposite points on the arc/circumference of a circle.</p>
+                      <img width="30%" src="./Images/diameter.png" alt="Three circles each with a line joining two different opposite points on their arcs/circumferences">
+                    </div>
+                  </div>
+                </div>
+                <br>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns6S3">
+                      Answer:
+                    </a>
+                  </div>
+                  <div id="collapseAns6S3" class="collapse">
+                    <div class="card-body">
+                      <img width="15%" src="./Images/challenge6S3Ans.png" alt="A square and circle of equal widths overlaid, with the centre of the circle on the top left corner of the square">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>Repeat the last step using points B, C and D as the centres</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns6S4">
+                      Answer:
+                    </a>
+                  </div>
+                  <div id="collapseAns6S4" class="collapse">
+                    <div class="card-body">
+                      <img width="15%" src="./Images/challenge6S4Ans.png" alt="A square and four circles of equal widths overlaid, with the centre of each circle being on one of the square's corners">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>Using a red pen/pencil, colour in the circles surrounding points A and B</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns6S5">
+                      Answer:
+                    </a>
+                  </div>
+                  <div id="collapseAns6S5" class="collapse">
+                    <div class="card-body">
+                      <img width="15%" src="./Images/challenge6S5Ans.png" alt="The shapes and design from the previous step with the top two circles highlighted">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>With the same red pen/pencil colour in the shape formed inside the square by the arcs of all four circles</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns6S6">
+                      Answer:
+                    </a>
+                  </div>
+                  <div id="collapseAns6S6" class="collapse">
+                    <div class="card-body">
+                      <img width="15%" src="https://outreach-hub.aber.ac.uk/Maths/Seasonal/DrawingHearts/Answers/C6Step6.png" alt="The same shapes and design as for the previous step with the shape formed inside the square by the arcs of the four different circles also highlighted - all these highlighted areas now produce a variation on the heart design">
+                      <p>To help show the final heart design, we have deleted the shape outlines in the below version:</p>
+                      <img width="15%" src="./Images/challenge6Ans.png" alt="The above design but with the outlines of the square and the bottom two circles erased, leaving us with just the heart shape">
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ol>
+          </div>
+          <br>
+          <br>
+          <b><p>This next selection of challenges will require the use of scissors, glue and tape.</p></b>
+          <div class="challenge">
+            <h3>Challenge 7:</h3>
+            <ol>
+              <li><p>Get an A4 piece of paper or card.</p></li>
+              <li><p>Cut off a strip 2cm in width.</p></li>
+              <li><p>Using this single strip of paper (which has two sides), try to create a single-sided shape.</p></li>
+            </ol>
+            <p>You will <b>not</b> need to use scissors, but you will need some tape.</p>
+            <div class="card">
+              <div class="card-header">
+                <a class="card-link" data-toggle="collapse" href="#collapseHint7">
+                  Hint:
+                </a>
+              </div>
+              <div id="collapseHint7" class="collapse">
+                <div class="card-body">
+                  <p class="question">Surely this is impossible? The paper will always have two sides.</p>
+                  <p>It is possible. There is a 'twist' to this challenge when taping the ends together.</p>
+                </div>
+              </div>
+            </div>
+            <br>
+            <div class="card">
+              <div class="card-header">
+                <a class="card-link" data-toggle="collapse" href="#collapseAns7">
+                  Answer:
+                </a>
+              </div>
+              <div id="collapseAns7" class="collapse">
+                <div class="card-body">
+                  <p>To create a one-sided shape, tape the paper into a loop with a single twist. To test it, take a pen or pencil and draw a line along the centre of the strip - it should join together without being removed from the paper, proving it is one-sided.</p>
+                  <img width="20%" src="./Images/challenge7Ans.jpg" alt="A strip of card with its ends taped together to form a loop with a single twist in it">
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="challenge">
+            <h3>Challenge 8:</h3>
+            <p>This single-sided shape is called a M&ouml;bius Strip.</p>
+            <ol>
+              <li><p>Either create a new M&ouml;bius Strip or use the one from challenge 7, draw a line down the centre.</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseHint8S1">
+                      Reveal Image
+                    </a>
+                  </div>
+                  <div id="collapseHint8S1" class="collapse">
+                    <div class="card-body">
+                      <img width="20%" src="./Images/challenge7Ans.jpg" alt="A strip of card with its ends taped together to form a loop with a single twist in it. A line has been marked along the centre of the strip.">
+                    </div>
+                  </div>
+                </div>
+
+              </li>
+              <li><p>What shape(s) would we get if we cut along this line? Consider this, don't do it yet.</p></li>
+              <li><p>Think about (or even experiment with) what would happen if you cut a simple loop (no twists) of paper along the centre line.</p></li>
+              <li><p>Let us find us out. Cut your M&ouml;bius Strip along the centre line.</p></li>
+              <li><p>What shape(s) have you ended up with? How many sides?</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns8S5">
+                      Answer:
+                    </a>
+                  </div>
+                  <div id="collapseAns8S5" class="collapse">
+                    <div class="card-body">
+                      <p>We now have a loop with two sides (an inside and an outside edge) which has <b>four</b> twists!</p>
+                      <img width="20%" src="./Images/challenge8S5Ans.jpg" alt="A larger loop with 4 twists">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>How many twists are there in the shape(s)? You can check by cutting through the strip and counting how many times you need to turn the paper to untwist it.</p></li>
+            </ol>
+          </div>
+          <div class="challenge">
+            <h3>Challenge 9:</h3>
+            <ol>
+              <li><p>Get two new strips of card or paper of the same size and glue them together in a cross.</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseHint9S1">
+                      Reveal Image
+                    </a>
+                  </div>
+                  <div id="collapseHint9S1" class="collapse">
+                    <div class="card-body">
+                      <img width="20%" src="../../ImageLibrary/Maths/FunMaths/Mobius/cross.jpg" alt="Two strips of card glued at their centres to form a cross">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>Tape one of these strips into a simple loop, the other as a M&ouml;bius Strip.</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseHint9S2">
+                      Reveal Image
+                    </a>
+                  </div>
+                  <div id="collapseHint9S2" class="collapse">
+                    <div class="card-body">
+                      <img width="20%" src="./Images/challenge9S2.jpg" alt="A simple loop of black card attached at right-angles to a M&ouml;bius Strip.">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>Cut along the central line of both, <b>not</b> including the joining section.</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseHint9S3">
+                      Reveal Image
+                    </a>
+                  </div>
+                  <div id="collapseHint9S3" class="collapse">
+                    <div class="card-body">
+                      <img width="20%" src="./Images/challenge9S3.jpg" alt="A simple loop of black card attached at right-angles to a M&ouml;bius Strip. Both have been cut along the strips' centre lines round from and to where they are joined.">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>Before we complete the cuts across the glued section, think about what shape(s) you think this action will create.</p>
+                <p>We already know from the previous challenge what happened with just a M&ouml;bius Strip, and we know that a single simple loop cut along the centre line will produce two loops.</p></li>
+              <li><p>When you're ready to check your predictions/thoughts, complete the cuts through the last section - you will need to hold them in place between the two cuts.</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns9S5">
+                      Answer:
+                    </a>
+                  </div>
+                  <div id="collapseAns9S5" class="collapse">
+                    <div class="card-body">
+                      <p>We now have a square!</p>
+                      <img width="20%" src="../../Seasonal/StDwynwen/DrawingHearts/Images/C9S5Answer.jpg" alt="A square frame of card strips">
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ol>
+            <p>Was this what you expected?</p>
+          </div>
+          <div class="challenge">
+            <h3>Challenge 10:</h3>
+            <ol>
+              <li><p>With two new strips of paper/card, glue them together in the same cross configuration as step 1 of challenge 9</p></li>
+              <li><p>This time we will tape them both as M&ouml;bius Strips with <b>opposite</b> twists. This means one will be twisted clockwise before taping, the other anti-clockwise.</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseHint10S2">
+                      Reveal Image
+                    </a>
+                  </div>
+                  <div id="collapseHint10S2" class="collapse">
+                    <div class="card-body">
+                      <img width="20%" src="./Images/challenge10S2.jpg" alt="Two M&ouml;bius Strips of identical length and opposite twist directions attached at right angles to each other.">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>Cut along the central lines of each strip, up to the sides of, but not through, the joining section</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseHint10S3">
+                      Reveal Image
+                    </a>
+                  </div>
+                  <div id="collapseHint10S3" class="collapse">
+                    <div class="card-body">
+                      <img width="20%" src="./Images/challenge10S3.jpg" alt="Two M&ouml;bius Strips of identical length and opposite twist directions attached at right angles to each other. Both have been cut along the strips' centre lines round from and to where they are joined.">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>Before we complete both the central cuts through the joining section, let's consider what we think might happen this time.</p></li>
+              <li><p>Once you are ready, complete the cuts to see how accurate your predictions were.</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns10S5">
+                      Answer:
+                    </a>
+                  </div>
+                  <div id="collapseAns10S5" class="collapse">
+                    <div class="card-body">
+                      <p>We now have two interlocked hearts.</p>
+                      <img width="20%" src="./Images/challenge10Ans.jpg" alt="Two interlocked heart shapes">
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ol>
+            <p>Tip: If you ended up with two separated shapes at this point it means the two M&ouml;bius Strips were twisted in the same direction, not opposite (as instructed in step 2).</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <br>
+  <div class="section3">
+    <div class="card">
+      <div class="card-header-alt">
+        <a class="card-link" data-toggle="collapse" href="#collapseFour">
+          <h2>Difficulty Level: A-Level</h2>
+        </a>
+      </div>
+      <div id="collapseFour" class="collapse">
+        <div class="card-body">
+          <div class="challenge">
+            <h3>Challenge 11:</h3>
+            <p>Follow the instructions below:</p>
+            <ol>
+              <li><p>Draw the graph of \[f(x) = \sin(x)\] for \[0 < x <{\pi \over 2}\]</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns11S1">
+                      Answer:
+                    </a>
+                  </div>
+                  <div id="collapseAns11S1" class="collapse">
+                    <div class="card-body">
+                      <img width="50%" src="../../ImageLibrary/Seasonal/StDwynwen/DrawingHearts/Answers/C11Step1.jpg" alt="The graph for the above equation.">
+                      <p class="imgRef">Graph produced using a problem-solving tool available on <a href="https://www.mathway.com/Trigonometry">Mathway.com</a></p>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>Rotate the curve produced by -90&deg;</p></li>
+              <li><p>Draw the reflection of this curve, touching at the base</p></li>
+              <li><p>Draw a horizontal line across the top to form a triangle with two curves and a straight side.</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns11S4">
+                      Answer:
+                    </a>
+                  </div>
+                  <div id="collapseAns11S4" class="collapse">
+                    <div class="card-body">
+                      <img width="15%" src="./Images/challenge11S4Ans.png" alt="A triangle made up of the above graph line, it's mirror image and a horizontal line">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>Mark the left end of this horizontal line point A, the right end as point B and the mid-point as C</p></li>
+              <li><p>Draw a 180&deg; arc joining point A to C in a clockwise direction, repeat to join point C to B</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns11S6">
+                      Answer:
+                    </a>
+                  </div>
+                  <div id="collapseAns11S6" class="collapse">
+                    <div class="card-body">
+                      <img width="15%" src="./Images/challenge11S6Ans.png" alt="A combination of the above to form a shape recognisable as a heart symbol">
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ol>
+          </div>
+          <div class="challenge">
+            <h3>Challenge 12:</h3>
+            <p>Follow the instructions below:</p>
+            <ol>
+              <li><p>Draw the graph of \[f(x) = \sin(x)\] for \[-{\pi \over 2} < x < {\pi \over 2}\]</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns12S1">
+                      Answer:
+                    </a>
+                  </div>
+                  <div id="collapseAns12S1" class="collapse">
+                    <div class="card-body">
+                      <img width="50%" src="./Images/challenge12S1Ans.jpg" alt="The graph for the above equation.">
+                      <p class="imgRef">Graph produced using a problem-solving tool available on <a href="https://www.mathway.com/Trigonometry">Mathway.com</a></p>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>Rotate the curve produced by -90&deg;</p></li>
+              <li><p>Draw the reflection of this curve, touching at the base</p></li>
+              <li><p>Draw a horizontal line across the top to form a triangle with two curves and a straight side.</p></li>
+              <li><p>Mark the left end of this horizontal line point A, the right end as point B and the mid-point as C</p></li>
+              <li><p>Draw a 180&deg; arc joining point A to C in a clockwise direction, repeat to join point C to B</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns12S6">
+                      Answer:
+                    </a>
+                  </div>
+                  <div id="collapseAns12S6" class="collapse">
+                    <div class="card-body">
+                      <img width="15%" src="./Images/challenge12S6Ans.png" alt="A combination of the above to form a shape recognisable as a heart symbol">
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ol>
+          </div>
+          <div class="challenge">
+            <h3>Challenge 13:</h3>
+            <p>Follow the instructions below:</p>
+            <ol>
+              <li><p>Draw a graph using the parametric equations \[x = \alpha \cos t (1 - \cos t)\] and \[y = \alpha \sin t (1 - \cos t)\]</p></li>
+              <li><p>Rotate the curve produced by -90&deg;</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns13S2">
+                      Answer:
+                    </a>
+                  </div>
+                  <div id="collapseAns13S2" class="collapse">
+                    <div class="card-body">
+                      <img width="50%" src="../../ImageLibrary/Seasonal/StDwynwen/DrawingHearts/Answers/C13Step2.jpg" alt="A cardioid - or a very curved representation of a heart.">
+                      <p class="imgRef">This graph was produced on the <a href="https://www.desmos.com/calculator/">Desmos.com Calculator</a> using the polar equation for this curve</p>
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ol>
+            <p>This shape is called a cardioid (cardio from the Greek for 'of the heart'). It is more curved then our normal heart designs.</p>
+            <p>Cardioids can be created naturally, for example through the  reflection of light in a circle.</p>
+            <p>The cardioid is also the main figure of the Mandelbrot set.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <br>
+  <div class="card">
+  <div class="card-header-alt">
+  <a class="card-link" data-toggle="collapse" href="#collapseExt">
+  <h2>Extension Activity</h2>
+</a>
+</div>
+<div id="collapseExt" class="collapse">
+<div class="card-body">
+  <p>We have another romantic themed workshop online called <a href="../CompSci/turtleFlowers.html">Turtle Flowers</a> aimed at drawing flowers through programming instructions.</p>
+  <p>Try to use this same program to accurately reproduce all the heart designs you created here.</p>
+</div>
+</div>
+</div>
+<br>
+<div class="card">
+<div class="card-header-alt">
+<a class="card-link" data-toggle="collapse" href="#collapseResources">
+  <h2>Additional Resources</h2>
+</a>
+</div>
+<div id="collapseResources" class="collapse">
+<div class="card-body">
+  <p>If you are interested in learning more about the mathematics behind hearts, please check out the following websites:</p>
+  <ul>
+    <li><p><a href="http://www.mathematische-basteleien.de/heart.htm">Heart Curve</a></p></li>
+    <li><p><a href="https://mathscareers.org.uk/valentines-day-maths-what-is-the-equation-for-a-heart/">Valentine's Day Maths: What is the equation for a heart?</a></p></li>
+    <li><p><a href="https://mathworld.wolfram.com/Cardioid.html">Cardioid</a></p></li>
+    <li><p><a href="https://www.mathscareers.org.uk/valentines-maths-mobius-hearts/">Valentine's Day Maths - Linked M&ouml;bius Hearts</a></p></li>
+  </ul>
+</div>
+</div>
+</div>
+  <!--<div class="card">
+  <div class="card-header">
+  <a class="card-link" data-toggle="collapse" href="#collapseOne">
+  Heading
+</a>
+</div>
+<div id="collapseOne" class="collapse">
+<div class="card-body">
+Body
+</div>
+</div>
+</div>-->
+
+<div>
+  <br>
+  <p><center><button onclick="goBackMaths()">Home</button></center></p>
+</div>
+<div id="snowfall" class="snowfall">
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+</div>
+</body>
+</html>

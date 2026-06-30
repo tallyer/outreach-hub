@@ -1,0 +1,124 @@
+.grid-container {
+    display: grid;
+    grid-template-areas:
+      'title title title imgbut imgbut'
+      'intro intro image image image'
+      'intro intro image image image'
+      'component wiring wireImg wireImg program'
+      'outro outro outro website program';
+    gap: 10px;
+    background:radial-gradient(rgba(0, 7, 37, 0.5) , rgba(0, 7, 37, 0.8) 80%);
+    padding: 10px;
+  }
+  pre {
+        white-space: pre-wrap;
+        background-color: rgb(0, 4, 20);
+        padding: 10px;
+        border-radius: 5px;
+        font-size: 15px;
+        text-align: left;
+      }
+  
+  .grid-container > div {
+    background-color: rgb(0, 7, 37);
+    text-align: Center;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px 0;
+    font-size: 30px;
+    color:white;
+  }
+  
+  .pageTitle {
+    color: rgba(204, 204, 204, 0.8);
+    grid-area: title;
+  }
+  
+  .pageIntro {
+    background-color: rgb(0, 7, 37);
+    color: white;
+    font: Roboto;
+    grid-area: intro;
+  }
+  
+  .imageSection {
+    grid-area: image;
+    color: white;
+    padding: 10px;
+  }
+  
+  .moreInfo {
+    grid-area: outro;
+    color: white;
+  }
+  
+  .componentList {
+    grid-area: component;
+    color: white;
+  }
+  
+  .wiringInstructions {
+    grid-area: wiring;
+    color: white;
+  }
+  
+  .programmingGuide {
+    grid-area: program;
+    color: white;
+  }
+  .wiringDiagram{
+      grid-area: wireImg;
+  }
+  
+  
+  
+  .buttone{
+    background-color:rgb(0, 7, 37);
+    color: white;
+    border:7px solid rgba(255,255,255, 0.1);
+    padding: 0px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 32px;
+    height:100%;
+    width:90%;
+    cursor:pointer;
+    font-family: Arial, Helvetica, sans-serif;
+  
+  
+  }
+  .imageButtons{
+     grid-area:imgbut;
+  }
+  .imageButtons > button{
+    background-color:rgb(0, 7, 37);
+    color: white;
+    padding: 15px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 32px;
+    height:100%;
+    cursor:pointer;
+    font-family: Arial, Helvetica, sans-serif;
+    width:30%;
+    border:7px solid rgba(255,255,255, 0.2);
+  }
+  .active {
+    background-color: rgba(0, 7, 37, 0.8);
+    border: 7px solid rgba(255, 255, 255, 0.5);}
+  
+    
+  
+  #version1 { 
+      display: block;
+      grid-area:image;
+  }
+  #version2 { 
+      display: none;
+      grid-area:image;
+  }
+  #version3 { 
+      display: none;
+      grid-area:image;
+  }

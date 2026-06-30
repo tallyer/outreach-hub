@@ -1,0 +1,632 @@
+<!doctype html>
+<html>
+<heading>
+  <title>NeoMatrix Series</title>
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/generic.css">
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/banners.css">
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/tiles.css">  
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/grids.css">
+  <script src="https://outreach-hub.aber.ac.uk/Templates/Scripts/generic.js"></script>
+  <!--collapsibles.js activated at bottom of page-->
+</heading>
+<body onload="activateJS('compSci', 'underDev')">
+  <div id="aberLogoHeader"></div>
+  <!--<div class="lang">
+    <p><a class="langTab" href="">Cymraeg</a></p>
+  </div>-->
+  <div id="banner"></div>
+  <div class="heading">
+    <h1>Online NeoMatrix Series</h1>
+    <p>This series of videos and exercises are designed to develop learners' Arduino C programming skills.</p>
+    <p>If you are new to Arduino C, we would recommend that you complete our online <a class="brandedLink" href="./Intro2ArduinoC.html">Introduction to Arduino C</a> and <a class="brandedLink" href="./elegooRobotCar.html">Programming a Self-Driving Robot</a> series first.</p>
+    <p>Select a session heading to get started.</p>
+  </div>
+  <button type="button" class="collapsible">Session One: Introducing the NeoMatrix</button>
+  <div class="">
+    <h3>Video Lesson</h3>
+    <!--To be reviewed/edited for public usage-->
+    <!--Major changes required to simplify the video for everyone-->
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/kEU3JpmPtEM?si=17jrbXFonrzR1PaN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <h3>Tinkercad Resources</h3>
+    <p><a class="brandedLink" href="https://Tinkercad.com">Tinkercad</a> is a free in browser software that allows users to build and program simulated circuits using a selection of micro-controllers.</p>
+    <p>You will need an account, these are free to register, or you can sign in using an existing Google, Apple, Microsoft, or Facebook account.</p>
+    <p>We have made our <a class="brandedLink" href="https://www.tinkercad.com/things/5TUvFQ3utgZ-neomatrix?sharecode=gVA5a1Bj0QmxrWj9QA6vQvvwc9bBHBe8KAmRh0bvSJc">NeoMatrix simulated circuit</a> available for these activities.</p>
+    <p>This file also includes a program for set-up - as Tinkercad cannot access the NeoMatrix library, the functions it contains have been pre-written into the code.</p>
+    <p>For more information regarding how to use Tinkercad, please visit our <a href="../../../Engineering/Tinkercad/electronicsSeries.html">Online Electronics Series</a>.</p>
+    <h3>Exercises</h3>
+    <p>We have put together a set of exercises for you to get started with programming a simulated NeoMatrix in <a class="brandedLink" href="https://tinkercad.com">Tinkercad</a>.</p>
+    <p>All learners should start with the bronze level and work their way up as far as they can.</p>
+    <p>Click on each challenge heading to expand.</p>
+    <button type="button" class="collapsibleH4">Bronze Level</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="bronzeLevel">
+        <p>The program we provide with the circuit includes the libraries and NeoMatrix set-up.</p>
+        <ol>
+          <li>
+            We have already provided a function called <code>randomColor</code>, but it is incomplete. Can you make it so that this function generates a random output value for the brightness of the red, green, and blue outputs?
+            <p><em>Tip: The lower and upper variables have already been set in the function's parameters.</em></p>
+            <p><em>Tip: Use the <code>return</code> command at the end, not <code>matrix.show()</code>. You should only use the show command inside the <code>void loop()</code>.</em></p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>
+                  We have already created the local variables for each colour as <code>r</code>, <code>g</code>, and <code>b</code>  and set them to zero.
+                </li>
+                <br>
+                <li>
+                  Call the <code>random()</code> function (already created as part of one of the libraries) for each colour's variable.
+                </li>
+                <br>
+                <li>
+                  The parameters for the <code>random()</code> function should be set to match the variables created inside the <code>randomColor()</code> parameters.
+                </li>
+                <br>
+                <li>
+                  For example, to set the brightness of the red colour to a random value;
+                  <br>
+                  <br>
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  r = random(lower, upper);
+                      </code>
+                    </pre>
+                  </div>
+                  <br>
+                  <br>
+                  This is then the same instruction for <code>g</code> and <code>b</code>.
+                </li>
+              </ul>
+              <br>
+              <br>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  uint16_t randomColor(uint8_t lower=0, uint8_t upper=255) 
+  {
+    uint8_t r,g,b = 0; 
+    r = random(lower, upper);
+    g = random(lower, upper);
+    b = random(lower, upper);
+    return matrix.Color(r, g, b); 
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Create a new function that will fill the whole matrix with a random colour.
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>
+                  You can call a function inside another function's parameters.
+                </li>
+                <br>
+                <li>
+                  Call the <code>matrix.fillScreen()</code> function (this is included in the libraries already added).
+                </li>
+                <br>
+                <li>
+                  Call your <code>randomColor()</code> function from inside the brackets of the <code>matrix.fillScreen()</code> command.  
+                </li>
+              </ul>
+              <br>
+              <br>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <p>For our answer program, we have called this new function 'randomFill'.</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  void randomFill()
+  {
+    matrix.fillScreen(randomColor());
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>              
+            </div>
+          </li>
+          <br>
+          <li>
+            Move the <code>matrix.fillRect()</code> command from the <code>void loop()</code> to a new function called 'redSquare'. Then, delete the rest of the <code>void loop()</code> program.
+            <br>
+            <br>
+            
+            <button type="button" class="collapsibleAnswer">Answer</button>
+            <div class="collapsibleContent">
+              <p>The new function:</p>
+              <div class="codingBox">
+                <pre>
+                  <code>
+  void redSquare()
+  {
+    matrix.fillRect (1, 1, 6, 6, matrix.Color(255, 0, 0));
+  }
+                  </code>
+                </pre>
+                <p>The <code>void loop()</code>:</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  void loop()
+  {
+
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            In the now empty <code>void loop()</code>, start a new program that does the following;
+            <br>
+            <br>
+            <ol>
+              <li>Clears the matrix.</li>
+              <li>Calls your function for filling the screen with a random colour.</li>
+              <li>Shows the results on the matrix.</li>
+              <li>Waits for a second.</li>
+            </ol>
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>
+                  Call the <code>matrix.Clear()</code> function from the supplied libraries to clear the screen.
+                </li>
+                <br>
+                <li>
+                  The <code>matrix.show()</code> function is called to refresh the matrix and display the current programmed image.
+                </li>
+              </ul>
+              <br>
+              <br>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  void loop()
+  {
+    matrix.clear();
+    randomFill();
+    matrix.show();
+    delay(1000);
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Use the documentation tags (<code>/**</code> and <code>*/</code>) to document (make notes on) your functions as a reminder of what they do, what the parameters are, and why. This will make it easier for you to understand when you look back through your code later.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Example Answer</button>
+            <div class="collapsibleContent">
+              <br>
+              <div class="codingBox">
+                <p class="brownFont">/** This function is a random colour generator for RGB pixels/LEDs.
+                  <br>
+                  The minimum brightness is 0 and the maximum is 255.
+                  <br>
+                  The function has local variables for the RGB values as well as the lower and upper limits of the brightness.
+                  <br>
+                  The lower and upper varaibles are created and set inside the function's parameters.*/
+                </p>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Silver Level</button>
+    <div class="collapsibleContent">
+      <p>This continues to build on the same program.</p>
+      <div class="silverLevel">
+        <br>
+        <ol>
+          <li>
+            Create a new function that will draw 3 different sized rectangles inside each other on the matrix using a random colour for each.
+            <p><em>Tip: You already have a <code>redSquare()</code> function you can look at for guidance, as well as the video for this session.</em></p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+            <ul>
+              <li>
+                First look at the <code>redSquare()</code> function. This uses one line of code to produce a square - a rectangle where all the sides are the same length.
+              </li>
+              <br>
+              <li>
+                The structure of the parameters is as follows:
+                <p><code>matrix.fillRect(Start Column, Start Row, Column Span, Row Span, Colour);</code></p>
+                <p>Remember, as this is a programming language, the first row and column are numbered as 0.</p>
+                <p>The column span is how many columns the rectangle is drawn over, whilst the row span is how many rows.</p>
+              </li>
+              <br>
+              <li>
+                The <code>randomColor()</code> function replaces the matrix.Color() for this exercise.
+              </li>
+              <br>
+              <li>
+                If using the <code>fillRect()</code>, the rectangles will be added to the neomatrix in the order you write them. This means you'll need to write the functions in order of largest first. Alternatively, you could use the <code>drawRect()</code> function which just produces an outline, removing this issue.
+              </li>
+            </ul>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <p>In our solution program, we have named this new function <code>tripleRect()</code>. Your rectangles may have different start points and/or dimensions.</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  void tripleRect()
+  {
+    matrix.fillRect (1, 1, 10, 6, randomColor());
+    matrix.fillRect (2, 2, 8, 4, randomColor());
+    matrix.fillRect (3, 3, 6, 2, randomColor());
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Document this new function and then call it in you <code>void loop()</code> program. Remember, you will need to clear the matrix before adding this new section of program.
+            <p><em>Tip: Add to the current program, as the next image, rather than deleting the previous exercise.</em></p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>
+                  Look at the four lines of code required for exercise 4 in the Bronze Level. Other than the name of the function being called, the rest is identical.
+                </li>
+                <br>
+                <li>
+                  You will need to include the <code>delay()</code> or else the image will not hold on the neomatrix long enough to see.
+                </li>
+              </ul>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  void tripleRect()
+  {
+    <a class="brownFont">//uses structure (Start Column, Start Row, Column Span, Row Span, Colour).</a>
+    matrix.fillRect (1, 1, 10, 6, randomColor());
+    matrix.fillRect (2, 2, 8, 4, randomColor());
+    matrix.fillRect (3, 3, 6, 2, randomColor());
+  }
+                    </code>
+                  </pre>
+                </div>
+                <br>
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  void loop() 
+  {
+    matrix.clear();
+    randomFill();
+    matrix.show();
+    delay(1000);
+    matrix.clear();
+    tripleRect();
+    matrix.show();
+    delay(1000);
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div> 
+          </li>
+          <br>
+          <li>
+            Repeat the previous two steps for a function that draws three different sized and randomly coloured circles on your matrix. You may decide on positioning/overlapping. Remember to include documentation again.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>
+                  You can use <code>matrix.fillCircle()</code> and/or <code>matrix.drawCircle()</code> functions.
+                </li>
+                <br>
+                <li>
+                  The parameters for circles are slightly different:
+                  <p><code>fillCircle(centre column, centre row, shape radius, colour):</code></p>
+                  <p>This means that we are positioning the centre of the circle, not the top left corner.</p>
+                </li>
+                <br>
+                <li>
+                  Remember to clear the screen and show the new design, with a delay, in the <code>void loop()</code>.
+                </li>
+                <br>
+                <li>
+                  You can increase the delay to give yourself the opportunity during testing to check positioning or to help debug.
+                </li>
+              </ul>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <p>Our function names, shape positionings and size may vary to your own.</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  void tripleCircle()
+  {
+    <a class="brownFont">//uses structure (Centre Column, Centre Row, Radius, Colour)</a>
+    matrix.fillCircle(4, 3, 3, randomColor());
+    matrix.fillCircle(9, 3, 3, randomColor());
+    matrix.drawCircle(6, 5, 2, randomColor());
+  }
+                    </code>
+                  </pre>
+                </div>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  void loop()
+  {
+    matrix.clear();
+    randomFill();
+    matrix.show();
+    delay(1000);
+    matrix.clear();
+    tripleRect();
+    matrix.show();
+    delay(1000);
+    matrix.clear();
+    tripleCircle();
+    matrix.show();
+    delay(1000);
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div> 
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Gold Level</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="goldLevel">
+        <p>This continues to build on the same program.</p>
+        <ol>
+          <li>
+            Write a function that will set all the pixels in a column the same colour, and fills the matrix with each column a different colour.
+            <p><em>Tip: This will require a nested for-loop.</em></p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>
+                  The video for this session covered how to fill the NeoMatrix up one pixel at a time, traveling in columns.
+                </li>
+                <br>
+                <li>
+                  This involved a nested for-loop to complete travelling in the y-direction before moving to the next column (x-value).
+                </li>
+                <br>
+                <li>
+                  The code looked like this:
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  for (int x = 0; x < width; x++)
+  {
+    for (int y = 0; y < height; y++)
+    {
+      matrix.drawPixel(x, y, matrix.Color(0, 0, 255));
+      matrix.show();
+      delay(50);
+    }
+  }
+                      </code>
+                    </pre>
+                  </div>
+                </li>
+                <br>
+                <li>
+                  We will need to add a new integer into this for loop to set a random colour for each column. 
+                </li>
+                <br>
+                <li>
+                  Setting this integer to call the random colour function will need to be done inside the x-value for-loop, but not in the y-value for-loop.
+                </li>
+              </ul>
+              <br>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  void randomColumns()
+  {
+    for (int x = 0; x < width; x++)
+    {
+      int color = randomColor();
+      for (int y = 0; y < height; y++)
+      {
+        matrix.drawPixel(x, y, color);
+        matrix.show();
+        delay(50);
+      }
+    }
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Write a function that will set all the pixels in a row the same colour, and fills the matrix with each row a different colour.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>
+                  Reverse the nesting order of the for-loops. Put the x-value for loop inside the y-value one.  
+                </li>
+                <br>
+                <li>
+                  Check that your colour variable is at the correct level to change between rows.
+                </li>
+              </ul>
+              <br>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <div class="codingBox">
+                  <code>
+                    <pre>
+    void randomRows() 
+    {
+      for (int y = 0; y < height; y++)
+      {
+        int color = randomColor();
+        for (int x = 0; x < width; x++)
+        {
+          matrix.drawPixel(x, y, color);
+          matrix.show();
+          delay(50);
+        }
+      }
+    }
+                    </pre>
+                  </code>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Call these functions from your <code>void loop()</code>, with screen clearings and pauses where needed.
+            <br>
+            <br>
+            <button class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>
+                  Use the same series of commands to add the calling of these functions to the void loop as used in the Bronze and Silver exercises.
+                </li>
+              </ul>
+              <br>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <div class="codingBox">
+                  <code>
+                    <pre>
+    void loop()
+    {
+      matrix.clear();
+      randomFill();
+      matrix.show();
+      delay(1000);
+      matrix.clear();
+      tripleRect();
+      matrix.show();
+      delay(1000);
+      matrix.clear();
+      tripleCircle();
+      matrix.show();
+      delay(1000);
+      matrix.clear();
+      randomColumns();
+      matrix.show();
+      delay(1000);
+      matrix.clear();
+      randomRows();
+      matrix.show();
+      delay(1000);
+    }
+                    </pre>
+                  </code>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Document your new functions.
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Extensions</button>
+    <div class="collapsibleContent">
+      <p>Here are some suggestions of other things you could attempt at this stage.</p>
+      <ol>
+        <li>Write a function that creates a circle with the fill a different colour to it's outline.</li>
+        <br>
+        <li>Use combinations and/or variations of your functions to generate different images.</li>
+        <br>
+        <li>Try adding a parameter to your circles function from Silver Level that will switch between drawing circle outlines and filling them.</li>
+      </ol>
+    </div>
+  </div>
+  <div id="homePageButton"></div>
+  <script src="../../../Templates/Scripts/collapsibles.js"></script>
+</body>
+</html>
+
+<!--
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <div class="codingBox">
+                  <pre>
+                    <code>
+                      
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>  
+-->

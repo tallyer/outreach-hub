@@ -1,0 +1,228 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Heriau mathemategol 3</title>
+  <link rel="stylesheet" href="./pack3Style.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>
+  <script src="./pack3Java.js"></script>
+</heading>
+<body>
+  <div>
+    <img class="aberLogo" src="../../../Images/AberLogo.png" width="35%">
+  </div>
+  <div class="lang">
+    <p><a class="langTab" href="./pack3.html">English</a></p>
+  </div>
+  <div class="header">
+    <h1>Heriau Mathemategol 3</h1>
+  </div>
+  <br>
+  <div class="card">
+    <div class="card-header">
+      <a class="card-link" data-toggle="collapse" href="#collapseOne">
+        <h2>1: Archwilio Planet X <a class="descript">Cyfyymder</a><h2>
+        </a>
+      </div>
+      <div id="collapseOne" class="collapse">
+        <div class="card-body">
+          <p>Mae t&icirc;m o wyddonwyr yn awyddus i lanio crwydrwr ar blaned X, er mwyn archwilio a dogfennu ei harwyneb.
+            <br>
+            Mae'n cymryd 88 o ddyddiau'r Ddaear i'r blaned fynd o amgylch yr haul, a 176 o ddyddiau'r Ddaear i gylchdroi yn llawn ar ei hechel.
+            <br>
+            Bwriad gwyddonwyr yw defnyddio crwydrwr p&wcirc;er solar. Bydd angen iddynt ddiffodd y p&wcirc;er yn ystod y nos ar y blaned.
+            <br>
+            Bydd hyn yn golygu mai dim ond am 88 o ddyddiau'r Ddaear yn olynol y bydd y crwydrwr yn weithredol, cyn diffodd ei b&wcirc;er am 88 o ddyddiau'r Ddaear.
+            <br>
+            Mae ymchwilydd wedi awgrymu y gallai fod yn bosibl, gan fod y blaned mor fach (diamedr o 3,030 milltir) i'r crwydrwr ddal i fynd yn barhaus trwy deithio o amgylch y cyhydedd ar gyflymder cyson.
+            <br>
+            Byddai hyn yn golygu bod y crwydrwr yn aros mewn golau dydd a chael ei wefru gan yr haul trwy gydol y daith ac na fyddai angen ei ddiffodd.
+            <br>
+            Pa mor gyflym y byddai angen i'r crwydrwr deithio?
+          </p>
+          <p> <button onclick="showHint1()">Awgrymiadau:</button> </p>
+          <p id="hint1">
+            Buanedd = pellter &divide; amser
+            <br>
+            <br>
+            Y pellter yw cylchedd y blaned
+            <br>
+            <br>
+            Cylchedd = &pi; x diamedr
+            <br>
+            <br>
+            Amser = 176 diwrnod Daear
+          </p>
+          <p> <button onclick="showAnswer1()">Ateb:</button> </p>
+          <p id="answer1">
+            buanedd = pellter (milltiroedd) &divide; time (oriau)
+            <br>
+            <br>
+            buanedd = (&pi; x 3030) &divide; (176 x 24)
+            <br>
+            <br>
+            gan ddefnyddio &pi; = 3.14
+            <br>
+            <br>
+            buanedd = 9514.2 &divide; 4224
+            <br>
+            <br>
+            <strong>buanedd = 2.25 mya (i 2 bwynt degol)</strong>
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <a class="collapsed card-link" data-toggle="collapse" href="#collapseTwo">
+          <h2>2: Newid M&acirc;n <a class="descript">Hafaliadau Cydamserol</a></h2>
+        </a>
+      </div>
+      <div id="collapseTwo" class="collapse">
+        <div class="card-body">
+          <p>
+            Mae gan Ffion &pound;4.40 mewn darnau arian 2c a 5c.
+            <br>
+            Mae ganddi gyfanswm o 100 o ddarnau arian.
+            <br>
+             Sawl un o bob math o ddarn arian sydd ganddi?
+          </p>
+          <p> <button onclick="showHint2()">Awgrymiadau:</button> </p>
+          <p id="hint2">Gan ddefnyddio <strong><em>x</em></strong> nifer y darnau 2 geiniog ac <strong><em>y</em></strong> = nifer y darnau 5 ceiniog
+            <br>Gallwn ysgrifennu'r ddau hafaliad yma:
+            <br><strong><em>x</em></strong> + <strong><em>y</em></strong> = 100
+            <br>2<strong><em>x</em></strong> + 5<strong><em>y</em></strong> = 440
+            <p> <button onclick="showAnswer2()">Ateb:</button> </p>
+            <div id="answer2">
+              <p>&#9461; <strong><em>x</em></strong> + <strong><em>y</em></strong> = 100
+              <br>&#9462; 2<strong><em>x</em></strong> + 5<strong><em>y</em></strong> = 440</p>
+              <p>5 x &#9461; 5<strong><em>x</em></strong> + 5<strong><em>y</em></strong> = 500
+                <br>Tynnwch &#9462;
+                <br> 5<strong><em>x</em></strong> + 5<strong><em>y</em></strong> = 500
+                <br><u>-2<strong><em>x</em></strong> + 5<strong><em>y</em></strong> = 440</u>
+                <br>3<strong><em>x</em></strong> + 0 = 60
+                <br>
+                <br>Felly <strong><em>x</em></strong> = 20
+              </p>
+              <p>Tynnwch <strong><em>x</em></strong> = 20 i mewn i &#9461;
+                <br>20 + <strong><em>y</em></strong> = 100
+                <br>Felly <strong><em>y</em></strong> = 80
+              </p>
+              <p><strong>Mae gan Ffion 20 darn 2 geiniog ac 80 darn 5 ceiniog</strong></p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <a class="collapsed card-link" data-toggle="collapse" href="#collapseThree">
+            <h2>3: Kendoku<a class="descript">Rhesymeg a Gweithrediadau Sylfaenol</a></h2>
+          </a>
+        </div>
+        <div id="collapseThree" class="collapse">
+          <div class="card-body">
+            <p>Er mwyn cwblhau'r pos hwn mae angen i chi lenwi'r sgwariau gwag i gyd gyda'r rhifau 1-4
+              <br>
+              Fel pos sudoku, ni chewch ddefnyddio'r un rhif fwy nag unwaith yn yr un rhes neu golofn.
+              <br>
+              Y prif wahaniaeth yw bod blociau llai yma sydd wedi eu labelu &acirc; chanlyniad y rhifau oddi mewn iddynt gan ddefnyddio'r gweithrediad a roddir.
+              <br>
+              Er enghraifft: Mae bloc o 4 rhif wedi ei labelu yn 10+, golyga hyn fod yn rhaid i'r pedwar rhif tu mewn iddo adio i roi 10; Mae bloc o ddau rif sydd wedi eu labelu yn 8x yn golygu bod yn rhaid i'r rhifau luosi i roi 8.
+            </p>
+            <img src="./Images/kendoku.jpg" alt="Grid Kendoku 4x4. Gan gychwyn o'r top ar y chwith; labelir y ddau sgw&acirc;r grid ar hyd y rhes uchaf fel 8x. Mae'r sgw&acirc;r nesaf wedi ei gysylltu &acirc;'r un sy'n uniongyrchol oddi tano a'r un nesaf ar y chwith i hwnnw ac wedi eu labelu fel 6x. Mae'r sgw&acirc;r olaf ar y rhes uchaf wedi ei gysylltu &acirc;'r un sy'n uniongyrchol oddi tano ac wedi ei labelu fel 7+. Mae'r ddau sgw&acirc;r canol yn y golofn gyntaf wedi eu cysylltu ac wedi eu labelu fel 2 rhannu. Ar hyd y rhes isaf; Mae'r ddau sgw&acirc;r isaf ar y chwith wedi eu cysylltu &acirc;'r ail sgw&acirc;r i mewn (o'r chwith) ar yr ail res i fyny ac wedi eu labelu fel 12x. Mae'r ddau sgw&acirc;r olaf yn y drydedd colofn wedi eu cysylltu ac wedi eu labelu fel 1-. Mae'r ddau sgw&acirc;r olaf yn y bedwaredd golofn wedi eu cysylltu ac wedi eu labelu fel 2 rhannu.">
+            <br>
+            <a class="accessLink" href="../Accessibility/PP3_3Puzzle.xlsx">Fersiwn Excel o grid y pos Kendoku i raglenni darllen sgrin.</a>
+            <p> <button onclick="showHint3()">Awgrymiadau:</button> </p>
+            <p id="hint3">Dechreuwch trwy edrych yng nghornel uchaf y pos ar y chwith.
+              <br>Rhaid mai 2 a 4 yw'r ddau rif yn y bloc sydd wedi'u labelu 8x.
+              <br>O ganlyniad, rhaid mai 2 ac 1 yw'r bloc o dan 2&divide; gan na all fod yn 4 a 2 heb ailadrodd rhif mewn colofn.</p>
+              <p> <button onclick="showAnswer3()">Ateb:</button> </p>
+              <br>
+              <img id="answer3" src="./Images/kendokuAnswer.jpg" alt="Yn darllen o'r chwith i'r dde, gan ddechrau ar y gornel uchaf ar y chwith. 4,2,1,3 yna 1,3,2,4 yna 2,4,3,1 a'r rhes olaf; 3,1,4,2">
+              <br>
+              <a class="accessLink" href="../Accessibility/PP3_3Answer.xlsx">Fersiwn Excel o grid y pos Kendoku wedi'i gwblhau i raglenni darllen sgrin.</a>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <a class="card-link" data-toggle="collapse" href="#collapseFour">
+            <h2>4: Pyllau Padlo<a class="descript">Cyfaint</a> </h2>
+          </a>
+        </div>
+        <div id="collapseFour" class="collapse">
+          <div class="card-body">
+            <p>
+              Ar gyfer pen-blwydd Tomos, mae'r teulu yn dadbacio eu dau bwll padlo.
+              <br>
+              Mae pwll padlo Tomos yn silindrog. Mae'n 60cm o ddyfnder ac mae ganddo ddiamedr o 1.8m.
+              <br>
+              Mae pwll padlo Steve yn giwboid 2m o led, 1.3m o hyd a 80cm o ddyfnder.
+              <br>
+              Os bydd Tomos yn llenwi ei bwll padlo yn llawn, a Steve yn llenwi ei un ef yn dri chwarter llawn, pa un sydd &acirc;'r mwyaf o dd&wcirc;r ac o faint?
+              <br>
+            </p>
+              <p> <button onclick="showHint4()">Awgrymiadau:</button> </p>
+              <p id="hint4">Cyfrifir cyfaint silindr trwy ddefnyddio'r hafaliad:
+                <br>cyfaint = (&pi; x radiws<sup>2</sup>) x uchder
+                <br>
+                <br>Cyfrifir cyfaint ciwboid trwy ddefnyddio'r un hafaliad:
+                <br>cyfaint = lled x hyd x uchder</p>
+                <p><button onclick="showAnswer4()">Ateb:</button></p>
+                <div id="answer4">
+                  <p>cyfaint silindr = (&pi; x radiws<sup>2</sup>) x uchder
+                    <br>
+                    radiws = diamedr &divide; 2
+                    <br>
+                    cyfaint pwll padlo Tomos = (&pi; x (0.9m)<sup>2</sup>) x 0.6m
+                    <br>
+                    cyfaint pwll padlo Tomos = (&pi; x 0.81) x 0.6
+                    <br>
+                    os cymerwn &pi; = 3.14
+                    <br>
+                    cyfaint pwll padlo Tomos = 1.53m<sup>3</sup> (i 2 bwynt degol)</p>
+                  <p>cyfaint ciwboid = lled x hyd x uchder
+                    <br>
+                    uchder = 3&frasl;4 o 80cm = 60cm neu 0.6m
+                    <br>
+                    cyfaint pwll padlo Steve = 2m x 1.3m x 0.6m = 1.56m<sup>3</sup></p>
+                  <p><strong>Mae tua 0.3m<sup>3</sup> mwy o dd&wcirc;r ym mhwll padlo Steve nag yn un Tomos</strong></p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-header">
+              <a class="card-link" data-toggle="collapse" href="#collapseFive">
+                <h2>5: Creu Si&acirc;p 3D Un Ochr<a class="descript">Hwyl i bobl o bob oed</a></h2>
+              </a>
+            </div>
+            <div id="collapseFive" class="collapse">
+              <div class="card-body">
+                <p>Ar gyfer yr ymarfer hwn bydd angen stribed o bapur arnoch (mae maint 2cm x 20cm yn gweithio'n dda), a rhywfaint o selotep neu ffon lud.</p>
+                <h4><em>Her: Ceisio creu si&acirc;p sydd &acirc; dim ond <strong>un</strong> ochr gyda'r stribed bapur.</em></h4>
+                <p> <button onclick="showHint5()">Awgrymiadau:</button> </p>
+                <div id="hint5">
+                  <p>Nid oes raid i chi dorri na rhwygo'r papur o gwbl.
+                  <br>Dim ond y pennau fydd yn rhaid ichi ludo at ei gilydd.
+                  <br>Ceir tro yng nghynffon yr her yma.</p>
+                  </div>
+                  <p> <button onclick="showAnswer5()">Ateb:</button> </p>
+                  <div id="answer5">
+                  <p>Cyn gludo'r pennau at ei gilydd mewn dolen, rhowch un tro yn y papur.</p>
+                  <p>Gelwir hyn yn Stribed M&ouml;bius.</p>
+                  <p>I'w brofi, ceisiwch redeg eich bys neu'ch pensel ar hyd yr ochr allanol ac mi ddylech hefyd allu teithio ar hyd yr ochr fewnol heb godi eich bys/pensel</p>
+                  <img src="./Images/mobiusStrip.jpg" alt="a m&ouml;bius strip" width="40%">
+                  <p class="imgRef">By David Benbennick - Own work, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=50359</p>
+                </div>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <br>
+              <p><center><button class="backBtnCy" onclick="goBackCy()">Cartref</button></center></p>
+            </div>
+          </body>
+          </html>

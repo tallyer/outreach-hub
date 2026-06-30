@@ -1,0 +1,88 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Diamonds</title>
+  <link rel="stylesheet" href="./diamondsStyle.css">
+  <link rel="stylesheet" href="../../../Templates/Styles/generic.css">
+  <script src="../../../Templates/Scripts/generic.js"></script>
+  <script>
+  function showMe() {
+    var x = document.getElementById("hints");
+    if (x.style.display === "none") {
+      x.style.display = "block";
+    }
+    else {
+      x.style.display = "none";
+    }
+  }
+  </script>
+</heading>
+<body onload="activateJS('physics', 'done')">
+  <div id="aberLogoHeader"></div>
+  <div class="lang">
+    <p><a class="langTab" href="./diamondsCy.html">Cymraeg</a></p>
+  </div>
+  <div id="banner"></div>
+  <div>
+    <center><p><a class="pageLink" href="./diamondsWorksheet.pdf">Downloadable pdf version</a></p></center>
+  </div>
+  <div>
+    <h1>Diamonds</h1>
+  </div>
+  <div>
+    <p>This activity is aimed at GCSE students. The material here is part of the WJEC curriculum for Chemistry and Double Science</p>
+    <br>
+    <h2>Carbon Revision</h2>
+    <br>
+    <img class="framedImage" src="../../../ImageLibrary/Physics/MaterialPhysics/Diamonds/periodicTable.png" alt="A copy of The Periodic Table">
+    <p class="imgRef">https://commons.wikimedia.org/wiki/File:Periodic_Table_Armtuk3.svg</p>
+    <br>
+    <p>Look at carbon's position on the Periodic Table of Elements shown above.</p>
+    <p class="question">What does its position on the table tell us about the properties and structure of Carbon?</p>
+    <p class="question">How many electrons does carbon have?</p>
+    <p class="question">How many shells does carbon have?</p>
+    <p class="question">How many electrons on the outer shell?</p>
+    <h2>Covalent Bonding</h2>
+    <p class="question">What is covalent bonding?</p>
+    <p>Carbon has four electrons in its outer shell meaning it can 'share' an electron with up to four other atoms.</p>
+    <p>This allows carbon to form giant covalent structures.</p>
+    <h2>Graphite</h2>
+    <p>The first giant covalent structure of carbon we shall look at, is graphite.</p>
+    <img class="framedImage" src="../../../ImageLibrary/Physics/MaterialPhysics/Diamonds/graphite.jpg" alt="A chunk of graphite" height=300px>
+    <p class="imgRef">https://commons.wikimedia.org/wiki/File:Graphite-233436.jpg<p>
+      <p>Graphite is the material used as 'lead' in pencils.</p>
+      <p class="question">With this is mind, what properties does graphite have?</p>
+      <p>Let us zoom in closer to see how the carbon atoms are bonded together.</p>
+      <img class="framedImage" src="./graphiteStructure.png" alt="Layers of carbon atom lattices making up the structure of graphite" width=300px>
+      <p>Each carbon atom is attached to three others in a 2-dimensional layer (called <a class="workshopTerminology">graphene</a>). The graphite is made up of lots of these layers.</p>
+      <p>With this information, try to work out the following:</p>
+      <p class="question">Why does graphite have a high melting point?</p>
+      <p class="question">Why is graphite soft and easily broken?</p>
+      <p class="question">Why can graphite conduct electricity?</p>
+      <button onclick="showMe()">Hints:</button>
+      <div id="hints">
+        <p>Covalent bonds are strong</p>
+        <p>There are only weak bonds between layers</p>
+        <p>The spare fourth electron from each atom moves freely between the layers</p>
+      </div>
+      <h2>Diamond</h2>
+      <p>Diamonds are another form of carbon in a giant covalent structure.</p>
+      <img class="framedImage" src="./diamond.jpg" alt="A diamond">
+      <p class="imgRef">https://www.flickr.com/photos/jurvetson/156830367</p>
+      <p>The below image shows the structure of carbon atoms within diamond.</p>
+      <img class="framedImage" src="./diamondStructure.png" alt="carbon connected together, each atom to 4 others in a 3d honeycomb-like structure" width=300px>
+      <p class="imgRef">https://commons.wikimedia.org/wiki/File:Carbon_allotropes.svg</p>
+      <p>Compare this to the structure of graphite to answer the following questions.</p>
+      <p class="question">Why does diamond have a higher melting point (approx. 4027 &#8451;) than graphite (approx. 3600 &#8451;)?</p>
+      <p class="question">Why is diamond a harder material than graphite?</p>
+      <p class="question">Can diamond conduct electricity? Explain your answer.</p>
+      <h2>Answers</h2>
+      <p>Here is the link to the <a class="pageLink" href="./diamondsAnswers.html">answer sheet</a>, please only use this once you have attempted the questions yourself.</p>
+    </div>
+    <div>
+      <h2>Past Exam Questions</h2>
+      <p>Here is a link to the <a class="pageLink" href="https://questionbank.wjec.co.uk/question-bank/question-search.html?subject=chemistry&level=gcse&s=diamond&language_id=1">WJEC Question Bank</a> regarding past exam questions related to this worksheet.</p>
+    </div>
+    <div id="homePageButton"></div>
+  </body>
+  </html>

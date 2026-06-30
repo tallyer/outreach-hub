@@ -1,0 +1,119 @@
+.card {
+  position:relative;
+  display:-ms-flexbox;
+  display:flex;
+  -ms-flex-direction:column;
+  flex-direction:column;
+  min-width:0;
+  word-wrap:break-word;
+  background-color:White;
+  background-clip:border-box;
+  /*border:1px solid rgba(0,0,0,.125);*/
+  border-radius:.25rem
+}
+.card-header {
+  padding:.75rem 1.25rem;
+  margin-bottom:0;
+  background-color: LightGray;
+  border-bottom:1px solid rgba(0,0,0,.125);
+  font-size: 1.5vw;
+  font-weight: bold;
+  text-align: left;
+}
+
+.card-link:visited {
+  color: Black;
+}
+.card-link:hover {
+  border-bottom: solid 5px Gold;
+}
+.collapse:not(.show) {
+  display:none
+}
+.card-body {
+  -ms-flex:1 1 auto;
+  flex:1 1 auto;
+  min-height:1px;
+  text-align: left;
+  padding-left: 2rem;
+  padding-bottom: 7px;
+}
+
+/*For central page accordion menus like the one on ../Archive/archive.html*/
+
+.central-card {
+  position:relative;
+  display:-ms-flexbox;
+  display:flex;
+  -ms-flex-direction:column;
+  flex-direction:column;
+  min-width:0;
+  word-wrap:break-word;
+  background-color:White;
+  background-clip:border-box;
+  /*border:1px solid rgba(0,0,0,.125);*/
+  border-radius:.25rem
+}
+.central-card-header {
+  padding:.75rem 1.25rem;
+  margin-bottom:0;
+  background-color: LightGray;
+  /*border-bottom:1px solid rgba(0,0,0,.125);*/
+  font-weight: bold;
+  text-align: center;
+  font-size: larger;
+  width: 50%;
+  margin-left: 25%;
+}
+.central-card-body {
+  -ms-flex:1 1 auto;
+  flex:1 1 auto;
+  min-height:1px;
+  text-align: center;
+  padding-left: 2rem;
+  padding-bottom: 7px;
+}
+.branded-card-header {
+  padding:10px 15px;
+  margin-bottom:0;
+  background: linear-gradient(90deg, #ffcc00 2%, #242753 2%);
+  border-bottom:1px solid rgba(0,0,0,.125);
+  color: white;
+  font-weight: bold;
+  font-size: 1.5vw;
+  text-align: left;
+  width: 75%;
+}
+.branded-card-link:link {
+  color: white;
+  text-decoration: none;
+  margin-left: 3%;
+}
+.branded-card-link:visited {
+  color: white;
+}
+.branded-card-link:hover {
+  border-bottom: solid 5px #ffcc00;
+}
+
+/*For h3 accordions*/
+.card-headerH3 {
+  text-align: left;
+  background: linear-gradient(90deg, #ffcc00 2%, #242753 2%);
+  color: white;
+  padding-left: 5%;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  width: 50%;
+  font-size: 1.5vw;
+}
+.card-linkH3:link {
+  color: White;
+  text-decoration: none;
+}
+.card-linkH3:visited {
+  color: White;
+}
+.card-linkH3:hover {
+  border-bottom: solid 5px Gold;
+}

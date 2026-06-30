@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Rasio'r Ddraig</title>
+    <!--Need metadata-->
+    <link rel="stylesheet" href="../../Templates/Styles/generic.css">
+    <link rel="stylesheet" href="../../Templates/Styles/tables.css">
+    <script src="../../Templates/Scripts/generic.js"></script>
+    <!--Add collapsibles-->
+  </head>
+  <body onload="activateJS('mathsCy', 'completeCy')">
+    <div id="aberLogoHeader"></div>
+    <div class="lang">
+      <p><a class="langTab" href="./dragonRacing.html">English</a></p>
+    </div>
+    <div id="banner"></div>
+    <div>
+      <h1>G&ecirc;m Rasio Dreigiau &acirc; Dis</h1>
+      <p>Yn yr ymarfer hwn, byddwn yn creu g&ecirc;m rasio sy'n defnyddio dis ac yna'n edrych ar y fathemateg y tu &ocirc;l i'r hyn sy'n digwydd. Mae'n debyg i arbrawf mathemateg y gallwch ei wneud gartref neu yn yr ysgol.</p>
+      <center> <img src="./Images/dragonRace.png" width="30%" alt="Images of home-made dragon racing game covered below"> </center>
+      <br>
+      <h2>Cychwyn arni</h2>
+      <br>
+      <p>Ar gyfer y g&ecirc;m hon, bydd angen 2 ddis chwe ochr arnoch (un ai wedi'i fenthyg o g&ecirc;m fwrdd neu wedi'i argraffu gan ddefnyddio'r <a href="./Images/diceTemplate.png" target="_blank" rel="noopener noreferrer">templed dis</a> hwn), papur a phensel</p>
+      <br>
+      <h2>Sut i chwarae'r g&ecirc;m</h2>
+      <br>
+      <p>Dychmygwch ras ar hyd llinell syth rhwng deuddeg draig (wedi'u rhifo rhwng 1 a 12). Mae'r trac yn 100m o hyd a'r cyntaf i groesi'r llinell derfyn fydd yn ennill. Yr anhawster yw na all pob draig &acirc; rhif arni ond symud 10 metr wrth i'w rhif gael ei rolio ar y dis. Er enghraifft, os ydych yn rholio tri a phedwar, bydd draig rhif 7 yn cael symud 10 metr tra bo'r holl ddreigiau eraill yn aros yn eu hunfan.</p>
+      <p>Pa ddraig fydd yn ennill, yn eich barn chi? Rhowch gynnig arni. Er mwyn cadw cofnod o symudiadau'r dreigiau, bydd angen tabl canlyniadau arnoch chi. Gallwch greu eich tabl eich hun, os dymunwch neu fe allech argraffu/cop&iuml;o'r <a href="./Pdfs/blankResultsTableCy.pdf">tabl canlyniadau gwag pdf</a> <!--pdf should be the printer friendly version. Full table to be created on webpage--> (ar gyfer darllenwyr sgrin, dyma'r <a href="./Accessibility/resultsTableCy.xlsx">tabl gwag o ganlyniadau ar ffurf Excel</a>) hwn i'w ddefnyddio (mae croeso i chi newid enwau'r dreigiau, os dymunwch). Bob tro bydd draig yn symud, rydych yn ticio'r blwch nesaf ati, felly os ydych eisoes wedi ticio'r blwch 10 metr wrth ymyl un o'r dreigiau a bod ei rhif yn cael ei rolio eto, yna ticiwch y blwch 20 metr. Cadwch i chwarae tan i holl flychau un o'r dreigiau gael eu ticio - y ddraig honno sy'n ennill.</p>
+      <center><video width="30%" controls>
+        <source src="./Videos/basicDragonRacing.mp4" alt="Mae'r fideo hon yn dangos sut i lenwi'r tabl canlyniadau trwy rolio'r dis a marcio'r rhes wag nesaf ar gyfer y rasiwr &acirc; rhif hwnnw nes bod un yn rhedeg allan o flychau yn ei res - mai un yw'r enillydd" type="video/mp4">
+      </video></center>
+      <br>
+      <p>Ai'r ddraig roeddech yn tybio fyddai'n ennill oedd yr enillydd? Er mwyn gwella'r arbrawf, bydd angen ailadrodd y prawf. Chwaraewch y g&ecirc;m bum gwaith eto i weld beth sy'n digwydd. Cofiwch gofnodi'r canlyniadau.</p>
+      <br>
+      <p>Os ydych yn teimlo'n greadigol, gallwch argraffu'r <a href="../../ResourceLibrary/Maths/DiceGames/12Dragons.pdf" target="_blank" rel="noopener noreferrer">templed draig</a> hwn neu lunio eich templed eich hun i greu dreigiau y gallwch eu torri allan er mwyn dylunio trac i chwarae arno gyda'ch teulu neu'ch ffrindiau. Cofiwch roi rhifau arnyn nhw, ac enwau hefyd.</p>
+      <!--Look at creating better video-->
+      <center><video width="30%" controls>
+        <source src="./Videos/creativeDragonRacing.mp4" alt="Yn dangos sut i chwarae'r g&ecirc;m hon gyda'r trac rasio a'r dreigiau cardiau. Yn lle'r bwrdd, symudwch y dreigiau ymlaem un sgw&acirc;r bob tro mae eu rhif yn cael ei rolio nes bod un yn cyrraedd y llinell derfyn ac yn ennill" type="video/mp4"
+      </video></center>
+      <br>
+      <h2>Edrych ar eich canlyniadau</h2>
+      <br>
+      <p>Felly, pam mae rhai dreigiau yn ennill yn fwy aml nag eraill? Er mwyn deall beth sy'n digwydd, gallwn lunio math arall o dabl - a elwir yn fatrics, er mwyn dangos holl gyfansymiau posibl rholio'r dis.</p>
+      <center>
+        <table class="matrix">
+          <tr>
+            <th></th>
+            <th></th>
+            <th colspan="6">Dis 1<br><br></th>
+          </tr>
+          <tr>
+            <th></th>
+            <th class="matrixWidth"></th>
+            <th class="matrixWidth">1</th>
+            <th class="matrixWidth">2</th>
+            <th class="matrixWidth">3</th>
+            <th class="matrixWidth">4</th>
+            <th class="matrixWidth">5</th>
+            <th class="matrixWidth">6</th>
+          </tr>
+          <tr>
+            <th rowspan="6" style="transform: rotate(-90deg);">Dis 2</th>
+            <th class="matrixHeight">1</th>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <th class="matrixHeight">2</th>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <th class="matrixHeight">3</th>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <th class="matrixHeight">4</th>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <th class="matrixHeight">5</th>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <th class="matrixHeight">6</th>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+        </table>
+      </center>
+      <p>Ond sut mae llenwi'r matrics? Er mwyn cwblhau'r matrics, rydym yn llenwi pob blwch gwag &acirc; chyfanswm gwerth y golofn a gwerth y rhes. Rwyf wedi llenwi fersiwn ar eich cyfer chi gan roi'r symiau angenrheidiol ar gyfer pob blwch:</p>
+      <center>
+        <table class="matrix">
+          <tr>
+            <th></th>
+            <th></th>
+            <th colspan="6">Dis 1<br><br></th>
+          </tr>
+          <tr>
+            <th></th>
+            <th class="matrixWidth"></th>
+            <th class="matrixWidth">1</th>
+            <th class="matrixWidth">2</th>
+            <th class="matrixWidth">3</th>
+            <th class="matrixWidth">4</th>
+            <th class="matrixWidth">5</th>
+            <th class="matrixWidth">6</th>
+          </tr>
+          <tr>
+            <th rowspan="6" style="transform: rotate(-90deg);">Dis 2</th>
+            <th class="matrixHeight">1</th>
+            <td>1+1</td>
+            <td>1+2</td>
+            <td>1+3</td>
+            <td>1+4</td>
+            <td>1+5</td>
+            <td>1+6</td>
+          </tr>
+          <tr>
+            <th class="matrixHeight">2</th>
+            <td>2+1</td>
+            <td>2+2</td>
+            <td>2+3</td>
+            <td>2+4</td>
+            <td>2+5</td>
+            <td>2+6</td>
+          </tr>
+          <tr>
+            <th class="matrixHeight">3</th>
+            <td>3+1</td>
+            <td>3+2</td>
+            <td>3+3</td>
+            <td>3+4</td>
+            <td>3+5</td>
+            <td>3+6</td>
+          </tr>
+          <tr>
+            <th class="matrixHeight">4</th>
+            <td>4+1</td>
+            <td>4+2</td>
+            <td>4+3</td>
+            <td>4+4</td>
+            <td>4+5</td>
+            <td>4+6</td>
+          </tr>
+          <tr>
+            <th class="matrixHeight">5</th>
+            <td>5+1</td>
+            <td>5+2</td>
+            <td>5+3</td>
+            <td>5+4</td>
+            <td>5+5</td>
+            <td>5+6</td>
+          </tr>
+          <tr>
+            <th class="matrixHeight">6</th>
+            <td>6+1</td>
+            <td>6+2</td>
+            <td>6+3</td>
+            <td>6+4</td>
+            <td>6+5</td>
+            <td>6+6</td>
+          </tr>
+        </table>
+      </center>
+      <!--Replace answer with matrix table on page inside a collapsible-->
+      <p>Os nad ydych yn sicr sut i lenwi'r matrics hwn, dyma gopi o'r <a href="./Pdfs/2d6MatrixAnswersCy.pdf" target="_blank" rel="noopener noreferrer">matrics wedi'i gwblhau ar ffurf pdf</a> (ar gyfer darllenwyr sgrin, dyma'r <a href="./Accessibility/completed2d6Matrix.xlsx">matrics wedi'i gwblhau ar furff Excel</a>)</p>
+      <br>
+      <p>Trwy edrych ar y matrics hwn, gallwn weld holl ganlyniadau posibl rholio 2 ddis chwe ochr. Pa rif sy'n ymddangos yn fwyaf aml? Ai dyma'r un rhif a enillodd y rhan fwyaf o'ch rasys? Pam na wnaeth draig rhif 1 symud o gwbl?</p>
+      <br>
+      <h2>Gweithgareddau Estynedig</h2>
+      <br>
+      <p>Beth fyddai'n digwydd pe bai chi'n defnyddio 3 dis pedair ochr yn lle'r dis oedd gennych? Er mwyn ymchwilio, bydd angen <a href="./Images/4SidedDice.jpg" target="_blank" rel="noopener noreferrer">templed dis pedair ochr</a> arnoch, oni bai fod un yn digwydd bod gennych. Allwch chi ddangos mathemateg yr hyn sy'n digwydd?  Ni fyddwch yn gallu defnyddio un matrics i ddangos y canlyniadau posibl, felly sut gallech chi? Er mwyn i chi wybod, mae 64 gwahanol gyfuniad o rifau wrth ddefnyddio 3 dis pedair ochr.</p>
+      <p>Pam na fyddem yn gweld yr un effaith pe bawn ni'n defnyddio dis 12 ochr?</p>
+    </div>
+    <div id="homePageButton"></div>
+  </body>
+</html>

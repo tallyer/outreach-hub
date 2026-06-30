@@ -1,0 +1,293 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Micro-Hydro</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
+
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../../../Templates/Styles/grids.css">
+  <link rel="stylesheet" href="../../../../Templates/Styles/tables.css">
+  <script src="https://outreach-hub.aber.ac.uk/Templates/Scripts/guidePages.js"></script>
+  
+</heading>
+<body onload="activateJS('stem', 'done', '3', 'maySeren', 'seren')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div id="mainBody"></div>
+
+  <div id="cymraeg" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" onclick="guideLang('0')">English</a></p>
+    </div>
+    <h1>Her Trydan D&wcirc;r Micro </h1>
+    <div id="selectedContent"></div>
+    <div id="section0" style="display: none;">
+      <h2>Cyflwyniad</h2>
+      <p>Mae cymuned fach ger Aberystwyth yn dymuno gosod tyrbin trydan d&wcirc;r micro yn yr afon leol. Eich tasg chi yw canfod a all yr afon gynhyrchu digon o drydan drwy gydol o flwyddyn ac a yw'n cyd-fynd ag anghenion ynni tymhorol y pentref.</p>
+      <p>Byddwn yn darparu'r hafaliadau peirianneg angenrheidiol, data llif yr afon a gofynion trydan cartrefi i'ch helpu i wneud penderfyniad.</p>
+      <p>Cliciwch y botwm 'nesaf' i ddechrau arni.</p>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section1" style="display: none;">
+      <h2>P&wcirc;er yr afon</h2>
+      <div class="twoColumnGridLeft">
+        <div>
+          <p>Mae gan y rhan o'r afon a ddewiswyd ar gyfer y gosodiad hwn gwymp uchder (neu ben) yn mesur 3.2 metr.</p>
+          <p>Byddai'r tyrbin a ddewiswyd yn rhedeg gyda gwerth effeithlonrwydd o 0.6 - sy'n golygu am bob joule o ynni potensial sy'n dod i mewn i'r system, caiff 0.6 joule o drydan ei gynhyrchu.</p>
+          <p>Mae rhai cysonion sydd angen i ni eu cadw mewn cof hefyd:</p>
+            <ul>
+              <li><p>Dwysedd d&wcirc;r = 1000kg/m<sup>3</sup> </p></li>
+              <li><p>Disgyrchiant = 9.8m/s<sup>2</sup></p></li>
+            </ul> 
+        </div>
+        <div>
+          <center><img src="./Images/WelshRiver.png" alt="delwedd a gynhyrchwyd o afon nodweddiadol yng Nghymru" width="80%"></center>
+        </div>
+      </div>
+      <h3>Hafaliad p&wcirc;er trydan d&wcirc;r</h3>
+      <p>Dyma'r hafaliad y mae peirianwyr yn ei ddefnyddio i gyfrifo cynhyrchu p&wcirc;er o dyrbin trydan d&wcirc;r:</p>
+      <p><strong>P = &rho;ghQ&eta;</strong></p>
+      <p>Gall hafaliadau deimlo'n frawychus weithiau, yn enwedig os ydyn nhw'n cynnwys llythrennau o wyddorau eraill (megis rho (&rho;) ac eta (&eta;) Groeg yn yr achos hwn).</p>
+      <p>Fodd bynnag, does dim symbolau mathemategol 'ynfyd' yn yr hafaliad hwn, dim ond pum newidyn a gynrychiolir gan wahanol lythrennau/symbolau a gaiff eu lluosi gyda'i gilydd i roi cyfanswm y p&wcirc;er (P) - a fesurir mewn watiau (jouleau fesul eiliad) - a gynhyrchir.</p>
+      <p>Gadewch i ni edrych ar beth sydd angen cymryd lle pob llythyren/symbol:</p>
+      <ul class="noDotList">
+        <li><p>&rho; = dwysedd d&wcirc;r (kg/m<sup>3</sup>)</p></li>
+        <li><p>g = disgyrchiant (m/s<sup>2</sup>)</p></li>
+        <li><p>h = uchder y cwymp (m)</p></li>
+        <li><p>Q = cyfradd llif (m<sup>3</sup>/s)</p></li>
+        <li><p>&eta; = cyfradd effeithlonrwydd y tyrbin</p></li>
+      </ul>
+      <p>Rydyn ni eisoes wedi darparu'r gwerthoedd ar gyfer popeth ar wah&acirc;n i gyfradd llif yn y manylion uchod. Trafodir y gwerth coll, Q, yn yr adran nesaf gan fod cyfradd llif afon yn dymhorol ac felly'n amrywio drwy gydol y flwyddyn.</p>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section2" style="display: none;">
+      <h2>Data a gasglwyd</h2>
+      <p>Mae ymchwil a gynhaliwyd ar yr afon yn darparu'r cyfartaleddau cyfradd llif hyn ar gyfer pob tymor:</p>
+      <table class="results">
+        <tr>
+          <th>Tymor</th>
+          <th>Cyfradd llif (m&sup3;/s)</th>
+          <th>Nodiadau</th>
+        </tr>
+        <tr>
+          <td>Gaeaf</td>
+          <td>1.8</td>
+          <td>Glawiad trwm, llif cryf</td>
+        </tr>
+        <tr>
+          <td>Gwanwyn</td>
+          <td>1.2</td>
+          <td>Llif cymedrol</td>
+        </tr>
+        <tr>
+          <td>Haf</td>
+          <td>0.6</td>
+          <td>Llif isel, perygl o sychder</td>
+        </tr>
+        <tr>
+          <td>Hydref</td>
+          <td>1.4</td>
+          <td>Glawiad cynyddol</td>
+        </tr>
+      </table>
+      <p>Gan ddefnyddio'r ffigurau cyfradd llif hyn dylech nawr allu cwblhau'r hafaliad cynhyrchu p&wcirc;er ar gyfer pob tymor.</p>
+      <button class="revealButton" onclick="reveal('help1')">Helpwch fi...</button>
+      <div id="help1" style="display: none;">
+        <p>Yr hafaliad yw P = &rho;ghQ&eta;</p>
+        <p>Mae hyn yn golygu yn y gaeaf:</p> 
+        <p>P = 1000 x 9.8 x 3.2 x 1.8 x 0.6</p>
+        <p>felly, P = 33,868.8 Wat neu 33.87kW (i 2 bwynt degol)</p>
+        <p>Ar gyfer y tymhorau eraill, ailadroddwch y broses uchod gan newid dim ond gwerth Q (1.8 yn yr uchod) am y gyfradd llif ar gyfer y tymor hwnnw fel y'i nodir yn y tabl uchod.</p>
+      </div>
+      <p class="lineBreak"></p>
+      <p>Nawr mae gennym ni syniad faint o ynni y gellid ei gynhyrchu gan y gwaith trydan d&wcirc;r micro - ond faint o b&wcirc;er sydd ei angen ar y pentref?</p>
+      <p>Mae arolygon o'r pentref yn dangos defnydd ynni tymhorol fesul aelwyd ar gyfartaledd. Mae'r canlyniadau i'w gweld yn y tabl canlynol.</p>
+      <table class="results">
+        <tr>
+          <th>Tymor</th>
+          <th>Cyfartaledd fesul Aelwyd (kW)</th>
+          <th>Nodiadau</th>
+        </tr>
+        <tr>
+          <td>Gaeaf</td>
+          <td>1.3</td>
+          <td>Y galw mwyaf: gwresogi, golau, gweithgaredd dan do </td>
+        </tr>
+        <tr>
+          <td>Gwanwyn</td>
+          <td>1.0</td>
+          <td>Tymor trosiannol, defnydd cymedrol</td>
+        </tr>
+        <tr>
+          <td>Haf</td>
+          <td>0.7</td>
+          <td>Y galw isaf: dyddiau hir o olau dydd, ychydig o wresogi</td>
+        </tr>
+        <tr>
+          <td>Hydref</td>
+          <td>1.1</td>
+          <td>Nosweithiau'n byrhau, gwresogi'n dechrau eto </td>
+        </tr>
+      </table>
+      <p>Mae <strong>20</strong> o aelwydydd yn y gymuned.</p>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section3" style="display: none;">
+      <h2>Casgliad</h2>
+      <p>Bellach mae gennych chi'r holl wybodaeth ynghylch cynhyrchu ynni tymhorol o'r gwaith trydan d&wcirc;r arfaethedig, ac anghenion ynni'r gymuned fach. Gyda hynny, ceisiwch ateb y cwestiynau canlynol:</p>
+      <ol>
+        <li><p>A all y tyrbin ddiwallu anghenion p&wcirc;er y gymuned drwy gydol y flwyddyn?</p></li>
+        <li><p>Os na all, a fyddai storfa batri yn cynnig ateb? Hynny yw, a oes digon o b&wcirc;er yn cael ei gynhyrchu drwy'r flwyddyn?</p></li>
+        <li><p>Allwch chi feddwl am ddewis 'gwyrdd' arall ar gyfer unrhyw brinder tymhorol?</p></li>
+      </ol>
+      <p class="lineBreak"></p>
+    </div>
+  </div>
+  <div id="english" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" onclick="guideLang('1')">Cymraeg</a></p>
+    </div>
+    <h1>Micro-Hydro Challenge</h1>
+    <div id="selectedContent"></div>
+    <div id="section0" style="display: none;">
+      <h2>Introduction</h2>
+      <p>A small community near Aberystwyth wants to install a micro-hydro turbine in their local river. Your job is to work out whether the river can generate enough electricity throughout the year and whether it matches the village's seasonal energy needs.</p>
+      <p>We shall provide you with the necessary engineering equations, river flow data, and household electricity demands to help you make a decision.</p>
+      <p>Click on the 'next' button below to get started.</p>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section1" style="display: none;">
+      <h2>The power of the river</h2>
+      <div class="twoColumnGridLeft">
+        <div>
+          <p>The chosen section of river for this installation has a height drop (or head) measuring 3.2 metres.</p>
+          <p>The chosen turbine would run with an efficiency value of 0.6 - meaning that for every joule of potential energy entering the system, 0.6 joules of electricity is produced.</p>
+          <p>There are some constants we need to remind ourselves of too:</p>
+            <ul>
+              <li><p>Water density = 1000kg/m<sup>3</sup> </p></li>
+              <li><p>Gravity = 9.8m/s<sup>2</sup></p></li>
+            </ul> 
+        </div>
+        <div>
+          <center><img src="./Images/WelshRiver.png" alt="a generated image of a typical Welsh river" width="80%"></center>
+        </div>
+      </div>
+      <h3>Hydroelectric power equation</h3>
+      <p>Here is the equation engineers use to calcualte power production from a hydroelectric turbine:</p>
+      <p><strong>P = &rho;ghQ&eta;</strong></p>
+      <p>Equations can sometimes seem daunting, especially with the inclusion of letters from other alphabets (such as the Greek rho (&rho;) and eta (&eta;) in this case).</p>
+      <p>However, there are no 'crazy' mathematical symbols in this equation, just five variables represented by different letters/symbols which are all multiplied together to give us the amount of power (P) - measured in watts (joules per second) - is produced.</p>
+      <p>So, let us look at what each letter/symbol needs replacing with:</p>
+      <ul class="noDotList">
+        <li><p>&rho; = water density (kg/m<sup>3</sup>)</p></li>
+        <li><p>g = gravity (m/s<sup>2</sup>)</p></li>
+        <li><p>h = drop height (m)</p></li>
+        <li><p>Q = flow rate (m<sup>3</sup>/s)</p></li>
+        <li><p>&eta; = efficiency ratio of the turbine</p></li>
+      </ul>
+      <p>We have already provided the values for everything except flow rate in the key details above. The missing Q value is covered in the next section as the flow rate of a river is seasonal and therefore varies throughout the year.</p>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section2" style="display: none;">
+      <h2>Collected data</h2>
+      <p>Research conducted on the river provides these flow rate averages for each season:</p>
+      <table class="results">
+        <tr>
+          <th>Season</th>
+          <th>Flow Rate (m&sup3;/s)</th>
+          <th>Notes</th>
+        </tr>
+        <tr>
+          <td>Winter</td>
+          <td>1.8</td>
+          <td>Heavy rainfall, strong flow</td>
+        </tr>
+        <tr>
+          <td>Spring</td>
+          <td>1.2</td>
+          <td>Moderate flow</td>
+        </tr>
+        <tr>
+          <td>Summer</td>
+          <td>0.6</td>
+          <td>Low flow, drought risk</td>
+        </tr>
+        <tr>
+          <td>Autumn</td>
+          <td>1.4</td>
+          <td>Increased rainfall</td>
+        </tr>
+      </table>
+      <p>Using these flow rate figures you should now be able to complete the power generation equation for each season.</p>
+      <button class="revealButton" onclick="reveal('help1')">Help me...</button>
+      <div id="help1" style="display: none;">
+        <p>The equation is P = &rho;ghQ&eta;</p>
+        <p>This means that in Winter:</p> 
+        <p>P = 1000 x 9.8 x 3.2 x 1.8 x 0.6</p>
+        <p>so, P = 33,868.8 Watts or 33.87kW (to 2 decimal places)</p>
+        <p>For the other seasons repeat the above process while only replacing the Q value (1.8 in the above) with the flow rate for that season as given in the table above.</p>
+      </div>
+      <p class="lineBreak"></p>
+      <p>We now have an idea of how much energy could be generated by our micro-hydroelectric plant - but how much power does the village need?</p>
+      <p>Surveys of the village show the following average seasonal usage of energy per household. The results are shown in the following table.</p>
+      <table class="results">
+        <tr>
+          <th>Season</th>
+          <th>Average per Household (kW)</th>
+          <th>Notes</th>
+        </tr>
+        <tr>
+          <td>Winter</td>
+          <td>1.3</td>
+          <td>Highest demand: heating, lighting, indoor activity</td>
+        </tr>
+        <tr>
+          <td>Spring</td>
+          <td>1.0</td>
+          <td>Transitional season, moderate use</td>
+        </tr>
+        <tr>
+          <td>Summer</td>
+          <td>0.7</td>
+          <td>Lowest demand: long daylight, little heating</td>
+        </tr>
+        <tr>
+          <td>Autumn</td>
+          <td>1.1</td>
+          <td>Nights drawing in, heating begins again</td>
+        </tr>
+      </table>
+      <p>There are <strong>20</strong> households in this community.</p>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section3" style="display: none;">
+      <h2>Conclusion</h2>
+      <p>You now have all the information regarding seasonal energy production from the proposed hydroelectric plant, and the energy needs of this small community. With this, please attempt the following questions:</p>
+      <ol>
+        <li><p>Can the turbine support the community's power needs throughout the year?</p></li>
+        <li><p>If not, would battery storage provide a solution? In other words, is enough power being produced throughout the year?</p></li>
+        <li><p>Can you think of another 'green' alternative to any seasonal shortfalls?</p></li>
+      </ol>
+      <p class="lineBreak"></p>
+    </div>
+  </div>
+  
+  <div id="homePageButton"></div>
+</body>
+</html>
+

@@ -1,0 +1,121 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Memory Game</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
+
+  <link rel="stylesheet" href="../../Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../Templates/Styles/grids.css">
+  <link rel="stylesheet" href="../../Templates/Styles/tiles.css">
+  <link rel="stylesheet" href="../../Templates/Styles/memGame.css">
+  
+  <script src="../../Templates/Scripts/tiles.js"></script>
+  <script src="../../Templates/Scripts/genericV2.js"></script>
+  <!--Memory Game Script activated at end of page-->
+  
+</heading>
+<body onload="activateJS('compSci', 'underDev');">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div id="mainBody"></div>
+
+  <div id="cymraeg" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" href="./index.html?cy=0">English</a></p>
+    </div>
+    <!--Welsh content here-->
+  </div>
+  <div id="english" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" href="./index.html?cy=1">Cymraeg</a></p>
+    </div>
+    <div>
+      <h1>Memory Game</h1>
+    </div>
+    <div id="mainBody">
+      <div id="startGame" style="display: block;">
+        <center>
+          <p><strong>Choose your cards:</strong></p>
+          <button id="themes" onclick="deckSelect('computing')">Computer Science</button>
+          <br>
+          <button id="themes" onclick="deckSelect('business')">Engineering</button>
+          <br>
+          <button id="themes" onclick="deckSelect('maths')">Mathematics</button>
+          <br>
+          <button id="themes" onclick="deckSelect('physics')">Physics</button>
+          <br>
+          <button id="themes hidden" onclick="deckSelect('easter')">Easter</button>
+        </center>
+      </div>
+      <div class="main">
+        <div id="memGameTiles">
+          <div class="memGameTileGrid">
+        <!-- <div class="fourColumnGrid"> -->
+          <div class="box play tile"></div>
+          <div class="box play tile"></div>
+          <div class="box play tile"></div>
+          <div class="box play tile"></div>
+          <div class="box play tile"></div>
+          <div class="box play tile"></div>
+          <div class="box play tile"></div>
+          <div class="box play tile"></div>
+          <div class="box play tile"></div>
+          <div class="box play tile"></div>
+          <div class="box play tile"></div>
+          <div class="box play tile"></div>
+          <div class="box play tile"></div>
+          <div class="box play tile"></div>
+          <div class="box play tile"></div>
+          <div class="box play tile"></div>
+          <div class="box play tile"></div>
+          <div class="box play tile"></div>
+          <div class="box play tile"></div>
+          <div class="box play tile"></div>
+        </div>
+      </div>
+      </div>
+      
+    </div>
+    
+    
+    <section id="post" class="hidden">
+      <div class="eefont">
+        <p>Congratulations!</p>
+        <p id="final"></p>
+        <br>
+        <p>
+          <a id="again">Play Again!</a>
+        </p>
+      </div>
+    </section>
+    <div class="bottomBar">
+      <center class="eefont" id="state">
+          <span id="time">0</span>
+          <span id="score">0</span>
+      </center>
+    </div>
+  </div>
+  <br>
+  <br>
+  <br>
+  <div class="lineBreak"></div>
+  <div id="homePageButton"></div>
+  <script src="../../Templates/Scripts/memGameV2.js"></script>
+</body>
+</html>
+

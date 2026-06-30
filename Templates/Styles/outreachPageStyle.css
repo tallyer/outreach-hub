@@ -1,0 +1,96 @@
+body {
+  background-color: white;
+}
+button {
+  background-color: LightGray;
+  width: fit-content;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  border-radius: .5rem;
+  font-weight: bold;
+  }
+button:hover {
+  color: blue;
+}
+h3 {
+  text-align: left;
+  background: linear-gradient(90deg, Gold 2%, Dimgray 2%);
+  color: white;
+  padding-left: 5%;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+h2 {
+  text-align: left;
+  background: linear-gradient(90deg, Gold 2%, Dimgray 2%);
+  color: DarkRed;
+  padding-left: 5%;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+.home {
+  width: 98%;
+  font-weight: bold;
+  text-align: right;
+}
+.homeTab:link {
+  color: black;
+  text-decoration: none;
+}
+.homeTab:visited {
+  color: black;
+}
+
+.item1 {
+  grid-area: header;
+  background: linear-gradient(90deg, Gold 2%, Dimgray 2%);
+  text-align: center;
+  color: white;
+  width: 100%;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+.item2 {
+  grid-area: intro;
+  background-color: White;
+}
+.item3 {
+  grid-area: mainImage;
+  background-color: White;
+}
+.item4 {
+  grid-area: status;
+  background-color: White;
+  text-align: center;
+  font-weight: bold;
+  color: DarkRed;
+}
+.item5 {
+  grid-area: outreach;
+  text-align: center;
+  background-color: White;
+}
+.item6 {
+  grid-area: online;
+  background-color: White;
+  text-align: center;
+}
+.item7 {
+  grid-area: contact;
+  background-color: White;
+  text-align: center;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-areas:
+  'header header header header header'
+  'intro intro intro mainImage mainImage'
+  'outreach outreach outreach mainImage mainImage'
+  'status status status status status'
+  'online online online online online'
+  'contact contact contact contact contact';
+  grid-gap: 10px;
+  padding: 10px;
+  background-color: White;
+}

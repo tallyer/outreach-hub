@@ -1,0 +1,364 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Dice Duelling</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
+
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../../Templates/Styles/tables.css">
+  <script src="https://outreach-hub.aber.ac.uk/Templates/Scripts/genericV2.js"></script>
+  
+</heading>
+<body onload="activateJS('maths', 'done')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div id="mainBody"></div>
+
+  <div id="cymraeg" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" href="./index.html?cy=0">English</a></p>
+    </div>
+    <div>
+      <h1>Gornest Ddisiau</h1>
+      <p>Yn y gweithgaredd hwn, byddwn yn edrych ar sut mae trefniant rhifau ar ddis yn newid tebygolrwydd unigolyn o ennill gornest ddisiau</p>
+      <h2>Gornest ddisiau sylfaenol</h2>
+      <p>I ddechrau, beth am inni ystyried g&ecirc;m lle mae dau chwaraewr yn rholio dis 6 ochr yr un a'r enillydd yw'r sawl fydd yn rholio'r rhif uchaf. Beth yw'r tebygolrwydd y bydd y naill neu'r llall yn ennill?</p>
+      <p>Os ydych eisoes wedi edrych ar y gweithgaredd <a href="../../DiceGames/diceComboCy.html">Ymchwilio i Gyfuniadau Disiau</a>, byddwch yn gwybod bod 36 gwahanol ffordd o rolio dau ddis 6 ochr. Yn yr achos hwn, yn hytrach na chynhyrchu matrics sy'n dangos y cyfansymiau, gallwn ddefnyddio'r un syniad i ddangos pa chwaraewr sy'n ennill.</p>
+      <center>
+        <table class="matrix">
+          <tr>
+            <th></th>
+            <th></th>
+            <th colspan="6">Dis 1<br><br></th>
+          </tr>
+          <tr>
+            <th></th>
+            <th class="matrixWidth"></th>
+            <th class="matrixWidth">1</th>
+            <th class="matrixWidth">2</th>
+            <th class="matrixWidth">3</th>
+            <th class="matrixWidth">4</th>
+            <th class="matrixWidth">5</th>
+            <th class="matrixWidth">6</th>
+          </tr>
+          <tr>
+            <th rowspan="6" style="transform: rotate(-90deg);">Dis 2<br></th>
+            <th class="matrixHeight">1</th>
+            <td class="redFont">-</td>
+            <td class="redFont">1</td>
+            <td class="redFont">1</td>
+            <td class="redFont">1</td>
+            <td class="redFont">1</td>
+            <td class="redFont">1</td>
+          </tr>
+          <tr>
+            <th class="matrixHeight">2</th>
+            <td class="redFont">2</td>
+            <td class="redFont">-</td>
+            <td class="redFont">1</td>
+            <td class="redFont">1</td>
+            <td class="redFont">1</td>
+            <td class="redFont">1</td>
+          </tr>
+          <tr>
+            <th class="matrixHeight">3</th>
+            <td class="redFont">2</td>
+            <td class="redFont">2</td>
+            <td class="redFont">-</td>
+            <td class="redFont">1</td>
+            <td class="redFont">1</td>
+            <td class="redFont">1</td>
+          </tr>
+          <tr>
+            <th class="matrixHeight">4</th>
+            <td class="redFont">2</td>
+            <td class="redFont">2</td>
+            <td class="redFont">2</td>
+            <td class="redFont">-</td>
+            <td class="redFont">1</td>
+            <td class="redFont">1</td>
+          </tr>
+          <tr>
+            <th class="matrixHeight">5</th>
+            <td class="redFont">2</td>
+            <td class="redFont">2</td>
+            <td class="redFont">2</td>
+            <td class="redFont">2</td>
+            <td class="redFont">-</td>
+            <td class="redFont">1</td>
+          </tr>
+          <tr>
+            <th class="matrixHeight">6</th>
+            <td class="redFont">2</td>
+            <td class="redFont">2</td>
+            <td class="redFont">2</td>
+            <td class="redFont">2</td>
+            <td class="redFont">2</td>
+            <td class="redFont">-</td>
+          </tr>
+        </table>
+      </center>
+      <br>
+      <p>Gallwn weld bellach fod pob chwaraewr yr un mor debygol o ennill &acirc;'i gilydd. Y tebygolrwydd y bydd y naill chwaraewr neu'r llall yn ennill yw 15 allan o 36, ac fel ffracsiwn syml, ysgrifennir hyn <sup>5</sup>&frasl;<sub>12</sub> (dyma ddolen gyswllt i'ch atgoffa <a href="https://www.mathsisfun.com/simplifying-fractions.html">sut i symleiddio ffracsiynau</a>). Er mwyn ysgrifennu'r tebygolrwydd o ennill mewn canrannau, rydym yn defnyddio 5 &divide; 12 &times; 100 = 41.67%</p>
+      <p>Beth yw tebygolrwydd g&ecirc;m gyfartal?</p>
+      <button class="revealButton" onclick="reveal('ans1')">Gwiriwch eich ateb</button>
+      <div id="ans1" style="display: none;"">
+        <p>Tebygolrwydd o g&ecirc;m gyfartal: 6 allan o 36: <sup>6</sup>&frasl;<sub>36</sub> = <sup>1</sup>&frasl;<sub>6</sub>: <sup>1</sup>&frasl;<sub>6</sub> &times; 100 = 16.67%</p>
+        <p class="lineBreak"></p>
+      </div>
+      <p>Nawr, dyweder fod Chwaraewr 1 yn ennill yn awtomatig os ceir g&ecirc;m gyfartal. Os felly, beth yw'r tebygolrwydd y bydd Chwaraewr 1 yn ennill (ar ffurf ffracsiwn a chanran)?</p>
+      <button class="revealButton" onclick="reveal('ans2')">Gwiriwch eich ateb</button>
+      <div id="ans2" style="display: none;"">
+        <br>
+        <img src="./Images/d6AdvantageP1Cy.png" width="30%" alt="Matrics ar gyfer raffl fuddugol Chwaraewr 1">
+        <br>
+        <a class="accessLink" href="./Images/d6AdvantageP1Cy.xlsx">Fersiwn Excel o fatrics ar gyfer raffl fuddugol Chwaraewr 1</a>
+        <p>Tebygolrwydd mai Chwaraewr 1 fydd yn ennill: 21 allan o 36: <sup>21</sup>&frasl;<sub>36</sub> = <sup>7</sup>&frasl;<sub>12</sub>: <sup>7</sup>&frasl;<sub>12</sub> &times; 100 = 58.33%</p>
+        <p>Tebygolrwydd mai Chwaraewr 2 fydd yn ennill: 15 allan o 36: <sup>15</sup>&frasl;<sub>36</sub> = <sup>5</sup>&frasl;<sub>12</sub>: <sup>5</sup>&frasl;<sub>12</sub> &times; 100 = 41.67%</p>
+        <p class="lineBreak"></p>
+      </div>
+      <p>Gan gadw'r rheol uchod fod chwaraewr 1 yn ennill g&ecirc;m gyfartal, ychwanegwch reol newydd fod chwaraewr 2 yn cael ychwanegu un at y rholio. Felly, os yw'r ddau yn rholio 2, er enghraifft, chwaraewr 2 fydd yn ennill gan y bydd yn cael ychwanegu +1 at y rholiad. Ond, os bydd chwaraewr 1 yn rholio 3 a chwaraewr 2 yn rholio 2, mae'n g&ecirc;m gyfartal a chwaraewr 1 sy'n ennill. Beth yw'r tebygolrwyddau newydd ar gyfer chwaraewr 1 a chwaraewr 2 yn ennill? Cofiwch gynnwys fformat ffracsiwn syml a'r canran.</p>
+      <button class="revealButton" onclick="reveal('ans3')">Gwiriwch eich ateb</button>
+      <div id="ans3" style="display: none;"">
+        <br>
+        <img src="./Images/d6P2Plus1Cy.png" width="30%" alt="Matrics ar gyfer Chwaraewr 2 gyda plws 1 a Chwaraewr 1 yn ennill tyniadau">
+        <br>
+        <a class="accessLink" href="./Images/d6P2Plus1Cy.xlsx">Fersiwn Excel o fatrics ar gyfer Chwaraewr 2 gyda plws 1 a Chwaraewr 1 yn ennill tyniadau</a>
+        <p>Tebygolrwydd mai Chwaraewr 1 fydd yn ennill: 15 allan o 36: <sup>15</sup>&frasl;<sub>36</sub> = <sup>5</sup>&frasl;<sub>12</sub>: <sup>5</sup>&frasl;<sub>12</sub> &times; 100 = 41.67%</p>
+        <p>Tebygolrwydd mai Chwaraewr 2 fydd yn ennill: 21 allan o  36: <sup>21</sup>&frasl;<sub>36</sub> = <sup>7</sup>&frasl;<sub>12</sub>: <sup>7</sup>&frasl;<sub>12</sub> &times; 100 = 58.33%</p>
+        <p class="lineBreak"></p>
+      </div>
+      <h2>Newid y dis</h2>
+      <p>Mae gan ddis 6 ochr arferol ochrau wedi'u labelu 1, 2, 3, 4, 5, 6. Beth yw gwerth <strong>cymedr</strong> cyfartaledd rholio'r dis? Dyma ddolen gyswllt i'ch atgoffa <a href="https://www.mathsisfun.com/mean.html">sut i gyfrifo cymedr cyfartaledd</a>, os oes angen.</p>
+      <button class="revealButton" onclick="reveal('ans4')">Gwiriwch eich ateb</button>
+      <div id="ans4" style="display: none;"">
+        <p>Cymedr cyfartaledd rholio dis 6 ochr safonol: (1 + 2 + 3 + 4 + 5 + 6) &divide; 6 = 3.5</p>
+        <p class="lineBreak"></p>
+      </div>
+      <p>Beth am inni gyflwyno ambell dis 6 ochr newydd:</p>
+      <center><font color="red"><p>Dis coch &acirc;'r ochrau wedi'u labelu 1, 4, 4, 4, 4, 4.</font></p>
+      <font color="green"><p>Dis gwyrdd &acirc;'r ochrau wedi'u labelu 2, 2, 2, 5, 5, 5.</font></p>
+      <font color="blue"><p>Dis glas &acirc;'r ochrau wedi'u labelu 3, 3, 3, 3, 3, 6.</font></p></center>
+      <p>Pa liw dis sydd orau ar gyfer gornestau, yn eich barn chi? Pam?</p>
+      <p>Beth yw gwerth cymedr cyfartaledd pob un o'r disiau hyn? A yw hyn yn newid eich meddwl o ran pa ddis sydd orau ar gyfer gornestau? Pam?</p>
+      <button class="revealButton" onclick="reveal('ans5')">Gwiriwch eich ateb</button>
+      <div id="ans5" style="display: none;"">
+        <p>Cymedr cyfartaledd rholio &acirc;'r dis coch: (1 + 4 + 4 + 4 + 4 + 4) &divide; 6 = 3.5</p>
+        <p>Cymedr cyfartaledd rholio &acirc;'r dis gwyrdd: (2 + 2 + 2 + 5 + 5 + 5) &divide; 6 = 3.5</p>
+        <p>Cymedr cyfartaledd rholio &acirc;'r dis glas: (3 + 3 + 3 + 3 + 3 + 6) &divide; 6 = 3.5</p>
+        <p class="lineBreak"></p>
+      </div>
+      <p>Os hoffech arbrofi, dyma ddolen gyswllt ar gyfer <a href="./Images/blank6dTemplate.jpg">patrymlun dis 6 ochr ag ochrau gwag</a> y gallwch ei gop&iuml;o neu ei argraffu</p>
+      <p>Ar gyfer yr ymarfer nesaf, bydd yn rhaid i chi greu tri matrics, yn debyg i'r un a ddefnyddiwyd ar gyfer yr ornest ddisiau sylfaenol, un ar gyfer coch yn erbyn glas, un ar gyfer glas yn erbyn gwyrdd ac un ar gyfer coch yn erbyn gwyrdd</p>
+      <p>Beth yw'r tebygolrwyddau ar gyfer pob un dis yn ystod y gornestau hyn? Pa ddis gurodd ba ddis? Pa liw oedd orau?</p>
+      <button class="revealButton" onclick="reveal('ans6')">Gwiriwch eich ateb</button>
+      <div id="ans6" style="display: none;"">
+        <img class="answerFont" src="./Images/redVsBlueCy.png" width="30%" alt="Matrics ar gyfer coch vs glas">
+        <br>
+        <a class="accessLink" href="./Images/redVsBlueCy.xlsx">Fersiwn Excel o fatrics ar gyfer coch vs glas</a>
+        <p>Tebygolrwydd mai coch fydd yn ennill: 25 allan o 36: <sup>25</sup>&frasl;<sub>36</sub>: <sup>25</sup>&frasl;<sub>36</sub> &times; 100 = 69.44%</p>
+        <p>Tebygolrwydd mai glas fydd yn ennill: 11 allan o 36: <sup>11</sup>&frasl;<sub>36</sub>: <sup>11</sup>&frasl;<sub>36</sub> &times; 100 = 30.56%</p>
+        <img class="answerFont" src="./Images/blueVsGreenCy.png" width="30%" alt="Matrics ar gyfer glas vs gwyrdd">
+        <br>
+        <a class="accessLink" href="./Images/blueVsGreenCy.xlsx">Fersiwn Excel o fatrics ar gyfer glas vs gwyrdd</a>
+        <p>Tebygolrwydd mai glas fydd yn ennill: 21 allan o 36: <sup>21</sup>&frasl;<sub>36</sub> = <sup>7</sup>&frasl;<sub>12</sub>: <sup>7</sup>&frasl;<sub>12</sub> &times; 100 = 58.33%</p>
+        <p>Tebygolrwydd mai gwyrdd fydd yn ennill: 15 allan o 36: <sup>15</sup>&frasl;<sub>36</sub> = <sup>5</sup>&frasl;<sub>12</sub>: <sup>5</sup>&frasl;<sub>12</sub> &times; 100 = 41.67%</p>
+        <img class="answerFont" src="./Images/redVsGreenCy.png" width="30%" alt="Matrics ar gyfer coch vs gwyrdd">
+        <br>
+        <a class="accessLink" href="./Images/redVsGreenCy.xlsx">Fersiwn Excel o fatrics ar gyfer coch vs gwyrdd</a>
+        <p>Tebygolrwydd mai coch fydd yn ennill: 15 allan o 36: <sup>15</sup>&frasl;<sub>36</sub> = <sup>5</sup>&frasl;<sub>12</sub>: <sup>5</sup>&frasl;<sub>12</sub> &times; 100 = 41.67%</p>
+        <p>Tebygolrwydd mai gwyrdd fydd yn ennill: 21 allan o 36: <sup>21</sup>&frasl;<sub>36</sub> = <sup>7</sup>&frasl;<sub>12</sub>: <sup>7</sup>&frasl;<sub>12</sub> &times; 100 = 58.33%</p>
+        <p>Felly, mae'r coch yn curo'r glas, mae'r glas yn curo'r gwyrdd, ond mae'r gwyrdd yn curo'r coch. Nid yw'r un o'r disiau yn ennill yn llwyr.</p>
+        <p class="lineBreak"></p>
+      </div>
+      <div>
+        <h2>Craig, papur, dis....</h2>
+        <p>Mi wnaeth y tri dis hyn ymddwyn yn yr un ffordd &acirc;'r g&ecirc;m boblogaidd craig, papur, siswrn. Nid oedd yr un lliw yn well na'r lleill i gyd. Gelwir trefnu gwrthrychau yn gylchol fel hyn yn drefn <strong>ddi-drosaidd</strong>.</p>
+        <h2>Tasgau Ymestynnol</h2>
+        <p>Beth sy'n digwydd os byddwch chi'n defnyddio 2 o bob math o ddis gyda'i gilydd. A yw dau ddis coch yn curo dau ddis glas, er enghraifft? A ydyn nhw'n ddi-drosaidd o hyd?</p>
+        <p>Hoffech chi ragor? Beth am gymysgu lliwiau'r disiau? A oes cyfuniad o ddau ddis yn well na'r lleill?</p> 
+      </div>      
+    </div>
+  </div>
+  <div id="english" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" href="./index.html?cy=1">Cymraeg</a></p>
+    </div>
+    <div>
+      <h1>Dice duelling</h1>
+      <p>In this activity we shall look at how the arrangement of numbers on a dice changes a person's probability of winning a dice-duel</p>
+      <h2>Basic dice duelling</h2>
+      <p>To start let's consider a game where two players each roll a 6-sided die and the winner is whoever rolls the highest number. What is the probability of either opponent winning?</p>
+      <p>If you've already looked at the <a href="../../DiceGames/diceCombo.html">Investigating Dice Combinations</a> activity, you will know that there are 36 different ways two standard 6-sided dice can be rolled. In this case instead of producing a matrix that illustrates totals, we can use the same idea to show which player wins.</p>
+      <center><img src="./Images/d6DuelMatrix.png" width="30%" alt="Matrix showing player 1 vs player 2"></center>
+      <br>
+      <p>We can now visually observe that each player is just as likely to win as the other. The probability of a win for either player is 15 out of 36, as a simplified fraction this is written as <sup>5</sup>&frasl;<sub>12</sub> (here's a link to remind you <a href="https://www.mathsisfun.com/simplifying-fractions.html">how to simplify fractions</a>). To write a percentage probability of winning we use 5 &divide; 12 &times; 100 = 41.67%</p>
+      <p>What is the probability of a draw?</p>
+      <button class="revealButton" onclick="reveal('ans1')">Check your answer</button>
+      <div id="ans1" style="display: none;">
+        <p>Probability of a draw: 6 out of 36: <sup>6</sup>&frasl;<sub>36</sub> = <sup>1</sup>&frasl;<sub>6</sub>: <sup>1</sup>&frasl;<sub>6</sub> &times; 100 = 16.67%</p>
+        <p class="lineBreak"></p>
+      </div>
+      <p>Now let's say that if there is a draw, Player 1 automatically wins. If this was the case, what is the probability of Player 1 winning (in both a fraction and a percentage)?</p>
+      <button class="revealButton" onclick="reveal('ans2')">Check your answer</button>
+      <div id="ans2" style="display: none;">
+        <br>
+        <img src="./Images/d6AdvantageP1.png" width="30%" alt="Matrix for Player 1 winning draws">
+        <br>
+        <a class="accessLink" href="./Images/d6AdvantageP1.xlsx">Excel version of Matrix for Player 1 winning draws</a>
+        <p>Probability of Player 1 winning: 21 out of 36: <sup>21</sup>&frasl;<sub>36</sub> = <sup>7</sup>&frasl;<sub>12</sub>: <sup>7</sup>&frasl;<sub>12</sub> &times; 100 = 58.33%</p>
+        <p>Probability of Player 2 winning: 15 out of 36: <sup>15</sup>&frasl;<sub>36</sub> = <sup>5</sup>&frasl;<sub>12</sub>: <sup>5</sup>&frasl;<sub>12</sub> &times; 100 = 41.67%</p>
+        <p class="lineBreak"></p>
+      </div>
+      <p>Keeping the above rule that player one wins on a draw, add a new rule that player 2 gets to add one to their roll. So, if they both roll a 2 for example, player 2 wins because they get +1 to their roll. However, if player 1 rolls a 3 and player 2 rolls a 2, then it is a draw and player 1 wins. What are the new probabilities for both player 1 and player 2 winning? Remember to include the simplified fraction format and the percentage.</p>
+      <button class="revealButton" onclick="reveal('ans3')">Check your answer</button>
+      <div id="ans3" style="display: none;"> 
+        <br>    
+        <img src="./Images/d6P2Plus1.png" width="30%" alt="Matrix for Player 2 having plus 1 and Player 1 wins draws">
+        <br>
+        <a class="accessLink" href="./Images/d6P2Plus1.xlsx">Excel version of matrix for Player 2 having plus 1 and Player 1 wins draws</a>
+        <p>Probability of Player 1 winning: 15 out of 36: <sup>15</sup>&frasl;<sub>36</sub> = <sup>5</sup>&frasl;<sub>12</sub>: <sup>5</sup>&frasl;<sub>12</sub> &times; 100 = 41.67%</p>
+        <p>Probability of Player 2 winning: 21 out of 36: <sup>21</sup>&frasl;<sub>36</sub> = <sup>7</sup>&frasl;<sub>12</sub>: <sup>7</sup>&frasl;<sub>12</sub> &times; 100 = 58.33%</p>
+      </div>
+      <h2>Changing the dice</h2>
+      <p>A normal 6-sided dice has sides labelled 1, 2, 3, 4, 5, 6. What is the <strong>mean</strong> average value of a dice roll? Here is a link to remind you <a href="https://www.mathsisfun.com/mean.html">how to calculate the mean average</a> if you need it.</p>
+      <button class="revealButton" onclick="reveal('ans4')">Check your answer</button>
+      <div id="ans4" style="display: none;">
+        <p>Mean average roll on a standard 6-sided die: (1 + 2 + 3 + 4 + 5 + 6) &divide; 6 = 3.5</p>
+        <p class="lineBreak"></p>
+      </div>
+      <p>Let's now introduce some new 6-sided dice:</p>
+      <center><font color="red"><p>A red die with the sides labelled 1, 4, 4, 4, 4, 4.</font></p>
+        <font color="green"><p>A green die with the sides labelled 2, 2, 2, 5, 5, 5.</font></p>
+        <font color="blue"><p>A blue die with the sides labelled 3, 3, 3, 3, 3, 6.</font></p></center>
+        <p>Which colour die do you think is the best for duelling? Why?</p>
+        <p>What is the mean average value of each of these dice? Does this change your mind in regards to which die is best for duelling? Why?</p>
+        <button class="revealButton" onclick="reveal('ans5')">Check your answer</button>
+        <div id="ans5" style="display: none;">
+          <p>Mean average roll with the red die: (1 + 4 + 4 + 4 + 4 + 4) &divide; 6 = 3.5</p>
+          <p>Mean average roll with the green die: (2 + 2 + 2 + 5 + 5 + 5) &divide; 6 = 3.5</p>
+          <p>Mean average roll with the blue die: (3 + 3 + 3 + 3 + 3 + 6) &divide; 6 = 3.5</p>
+          <p class="lineBreak"></p>
+        </div>
+        <!--Provide dice simulation instead of a template to make one out of card...-->
+        <p>If you wish to experiment with this here is a link for a <a href="./Images/blank6dTemplate.jpg">6-sided dice template with blank sides</a> for you to copy or print</p>
+        <p>For the next exercise you will need to create three matrices, like the one we used in the basic dice duelling, one for red vs blue, one for blue vs green and one for red vs green</p>
+        <p>What are the probabilites for each dice during these duels? Which dice beat which? Which colour was best?</p>
+        <button class="revealButton" onclick="reveal('ans6')">Check your answer</button>
+        <div id="ans6" style="display: none;">
+          <table class="matrix">
+          <tr>
+            <th></th>
+            <th></th>
+            <th colspan="6">Red Dice<br><br></th>
+          </tr>
+          <tr>
+            <th></th>
+            <th class="matrixWidth"></th>
+            <th class="matrixWidth">1</th>
+            <th class="matrixWidth">4</th>
+            <th class="matrixWidth">4</th>
+            <th class="matrixWidth">4</th>
+            <th class="matrixWidth">4</th>
+            <th class="matrixWidth">4</th>
+          </tr>
+          <tr>
+            <th rowspan="6" style="transform: rotate(-90deg);">Blue Dice<br></th>
+            <th class="matrixHeight">3</th>
+            <td class="blueFont">B</td>
+            <td class="redFont">R</td>
+            <td class="redFont">R</td>
+            <td class="redFont">R</td>
+            <td class="redFont">R</td>
+            <td class="redFont">R</td>
+          </tr>
+          <tr>
+            <th class="matrixHeight">3</th>
+            <td class="blueFont">B</td>
+            <td class="redFont">R</td>
+            <td class="redFont">R</td>
+            <td class="redFont">R</td>
+            <td class="redFont">R</td>
+            <td class="redFont">R</td>
+          </tr>
+          <tr>
+            <th class="matrixHeight">3</th>
+            <td class="blueFont">B</td>
+            <td class="redFont">R</td>
+            <td class="redFont">R</td>
+            <td class="redFont">R</td>
+            <td class="redFont">R</td>
+            <td class="redFont">R</td>
+          </tr>
+          <tr>
+            <th class="matrixHeight">3</th>
+            <td class="blueFont">B</td>
+            <td class="redFont">R</td>
+            <td class="redFont">R</td>
+            <td class="redFont">R</td>
+            <td class="redFont">R</td>
+            <td class="redFont">R</td>
+          </tr>
+          <tr>
+            <th class="matrixHeight">3</th>
+            <td class="blueFont">B</td>
+            <td class="redFont">R</td>
+            <td class="redFont">R</td>
+            <td class="redFont">R</td>
+            <td class="redFont">R</td>
+            <td class="redFont">R</td>
+          </tr>
+          <tr>
+            <th class="matrixHeight">6</th>
+            <td class="blueFont">B</td>
+            <td class="blueFont">B</td>
+            <td class="blueFont">B</td>
+            <td class="blueFont">B</td>
+            <td class="blueFont">B</td>
+            <td class="blueFont">B</td>
+          </tr>
+        </table>
+        <p>Probability of red winning: 25 out of 36: <sup>25</sup>&frasl;<sub>36</sub>: <sup>25</sup>&frasl;<sub>36</sub> &times; 100 = 69.44%</p>
+        <p>Probability of blue winning: 11 out of 36: <sup>11</sup>&frasl;<sub>36</sub>: <sup>11</sup>&frasl;<sub>36</sub> &times; 100 = 30.56%</p>
+        <img src="./Images/blueVsGreen.png" width="30%" alt="matrix for blue vs green">
+        <br>
+        <a class="accessLink" href="../Accessibility/blueVsGreen.xlsx">Excel version of a matrix for blue vs green</a>
+        <p>Probability of blue winning: 21 out of 36: <sup>21</sup>&frasl;<sub>36</sub> = <sup>7</sup>&frasl;<sub>12</sub>: <sup>7</sup>&frasl;<sub>12</sub> &times; 100 = 58.33%</p>
+        <p>Probability of green winning: 15 out of 36: <sup>15</sup>&frasl;<sub>36</sub> = <sup>5</sup>&frasl;<sub>12</sub>: <sup>5</sup>&frasl;<sub>12</sub> &times; 100 = 41.67%</p>
+        <img src="./Images/redVsGreen.png" width="30%" alt="matrix for red vs green">
+        <br>
+        <a class="accessLink" href="./Images/redVsGreen.xlsx">Excel version of a matrix for red vs green</a>
+        <p>Probability of red winning: 15 out of 36: <sup>15</sup>&frasl;<sub>36</sub> = <sup>5</sup>&frasl;<sub>12</sub>: <sup>5</sup>&frasl;<sub>12</sub> &times; 100 = 41.67%</p>
+        <p>Probability of green winning:  21 out of 36: <sup>21</sup>&frasl;<sub>36</sub> = <sup>7</sup>&frasl;<sub>12</sub>: <sup>7</sup>&frasl;<sub>12</sub> &times; 100 = 58.33%</p>
+        <p>So, red beats blue, blue beats green, but green beats red. None of the dice are an outright winner.</p>
+      </div>
+      <div>
+        <h2>Rock, paper, dice....</h2>
+        <p>These three dice acted in the same manner as the popular game of rock, paper, scissors. No one colour was better than all the others. This circular ordering of objects is called a <strong>non-transitive</strong> order.</p>
+        <!--Rock, papar, scissors, lizard, Spock addition with imagery-->
+        <!--Add the next two dice to demonstrate the continued non-transitivity-->
+        <h2>Extension</h2>
+        <p>See what happens when you use 2 of each type of dice together. Do two red dice beat two blue dice, for example? Are they still non-transitive?</p>
+        <p>Up for more? Then how about mixing the colours of dice? Is there a combination of two dice that are better than the others?</p>
+      </div>
+    </div>
+  </div>  
+  <div id="homePageButton"></div>
+</body>
+</html>
+

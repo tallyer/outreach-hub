@@ -1,0 +1,308 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Coal Vs Diamonds</title>
+  <meta name="description" content="A workshop comparing the properties of coal and diamond">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <meta property="og:image" content="../../../Materials/CoalVsDiamonds/Images/minecraftOres.jpg">
+  <link rel="stylesheet" href="../../../../Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../../../Templates/Styles/grids.css">
+  <script src="../../../../Templates/Scripts/generic.js"></script>
+  <!--Collapsibles Active-->>
+</heading>
+<body onload="activateJS('physics', 'done')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div class="lang">
+    <p><a class="langTab" href="./coalVsDiamondCy.html">Cymraeg</a></p>
+  </div>
+  <div class="heading">
+    <h1>Coal Vs Diamonds</h1>
+    <center><img src="../../../Materials/CoalVsDiamonds/Images/minecraftOres.jpg" alt="A block of coal ore vs a block of diamond ore from Minecraft" width="75%"></center>
+    <p>This online workshop will be looking at the properties of coal and diamonds.</p>
+    <p class="inTextQuestion">Why these two totally different materials?</p>
+    <p>During this activity we hope to explain how they are not as completely different as they first appear.</p>
+  </div>
+  <button type="button" class="collapsible">Click here to find out more about coal</button>
+  <div class="collapsibleContent">
+    <div class="twoColumnGrid">
+      <div>
+        <center><img class="coalImage" src="./Images/coalPile.jpg" alt="a pile of coal" width="75%"></center>
+      </div>
+      <div style="text-align: left;">
+        <p>Coal has been used as a fuel for approximately 3000 years. It is created when organic material (dead animals and plants) become buried under enough weight to press it together into a solid seam (large block) of black rock. This is why we call coal a fossil fuel - it is made up of animals and plants that died millions of year ago. It also means that once we only have a limited supply as it will take another few million years to replace it.</p>
+      </div>
+    </div> 
+    <h3>Exercise:</h3>
+    <p class="question">How would you describe a piece of coal to someone who had never seen or heard of it before?</p>
+    <p>Try to come up with five different properties (descriptions) of coal.</p>
+    <button type="button" class="collapsibleAnswer">Hints</button>
+    <div class="collapsibleContent">
+      <ul>
+        <li>How heavy is coal?</li>
+        <li>What colour is coal?</li>
+        <li>Why is coal so 'dirty'?</li>
+      </ul>
+      <button type="button" class="collapsibleAnswer">Answer</button>
+      <div class="collapsibleContent">
+        <p>Coal is:</p>
+              <ul>
+                <li>Black or dark grey in colour</li>
+                <li>Lightweight</li>
+                <li>Breaks apart easily</li>
+                <li>Powdery or dusty - handling coal will make your hands black</li>
+                <li>Can often see the layers within the rocks</li>
+                <li>Pitted - has various pits/holes in the surface</li>
+              </ul>
+      </div>
+    </div>
+    <h3>What is coal used for?</h3>
+    <p class="question">Click on the images below for more information.</p>
+    <div class="threeColumnGrid">
+      <div>
+        <p><strong>Power Station</strong></p>
+          <button onclick="reveal('powerStation')"><img src="./Images/powerStation.jpg" alt="Power station" width="100%"></button>
+          <div id="powerStation" style="display: none;">
+            <p>Coal is a fuel used in some power stations to create electricity. In the UK now, coal is only used in power stations if and when other fuels or energy sources are not enough. More developing countries still use coal as their main source of power.</p>
+          </div>
+      </div>
+      <div>
+        <p><strong>Stove</strong></p>
+        <button onclick="reveal('stove')"><img src="./Images/stove.jpg" alt="a stove with a kettle on" width="100%"></button>
+        <div id="stove" style="display: none;">
+          <p>Coal can be used as a fuel in fireplaces, stoves, and cookers.</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>Minecraft Furnace</strong></p>
+        <button onclick="reveal('mcFurnace')"><img src="./Images/minecraftFurnace.jpg" alt="a furnace from Minecraft" width="100%"></button>
+        <div id="mcFurnace" style="display: none;">
+          <p>As in real life, coal is used as a fuel in Minecraft</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>Bath time</strong></p>
+        <button onclick="reveal('bathTime')"><img src="./Images/bathtime.jpg" alt="A cartoon of a man in a bathtub with a rubber duck and bottles of products" width="100%"></button>
+        <div id="bathTime" style="display: none;">
+          <p>Some medicinal shampoos and soaps contain coal tar - a thick dark liquid created when making more specialist fuels from coal.</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>Farming</strong></p>
+        <button onclick="reveal('farming')"><img id="coalImage5" src="./Images/farming.jpg" alt="A field of wheat" width="100%"></button>
+        <div id="farming" style="display: none;">
+          <p>Coal is used to produce a chemical called ammonia. This is then used in some fertilisers by farmers and gardeners.</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>Building Materials</strong></p>
+        <button onclick="reveal('buildMaterials')"><img id="coalImage6" src="./Images/buildingMaterials.jpg" alt="a paved surface" width="100%"></button>
+        <div id="buildMaterials" style="display: none;">
+          <p>Several different building materials are made with waste products from using coal in industry, these include tar, concrete and cement.</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>Stainless Steel Screws</strong></p>
+        <button onclick="reveal('screws')"><img id="coalImage7" src="./Images/steelScrews.jpg" alt="a pile of stainless steel screws" width="100%"></button>
+        <div id="screws" style="display: none;">
+          <p>Iron and steel are produced through melting the ores with coke. No, not the drink, coke is also the name of a fuel made from cooking coal.</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>Drinking Water</strong></p>
+        <button onclick="reveal('water')"><img id="coalImage8" src="../../../../ImageLibrary/Physics/MaterialPhysics/DiamondVsCoal/water.jpg" alt="a glass of water" width="100%"></button>
+        <div id="water" style="display: none;">
+          <p>A lot of our tap water and bottled water has gone through a filter made up of <strong>activated carbon</strong>, which is often made from coal.</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>Aspirin</strong></p>
+        <button onclick="reveal('aspirin')"><img id="coalImage9" src="./Images/pillBottle.jpg" alt="a cartoon version of a pill bottle" width="100%"></button>
+        <div id="aspirin" style="display: none;">
+          <p>The active ingredient of aspirin (a pain-relief medicine) is a waste-product from using coal tar to make dyes.</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>Mountain Bikes</strong></p>
+        <button onclick="reveal('mountBikes')"><img id="coalImage10" src="./Images/mountainBiking.jpg" alt="a mountain biker stunt jumping over a crag" width="100%"></button>
+        <div id="mountBikes" style="display: none;">
+          <p>Most modern sports equipment, including mountain bikes and tennis rackets are made of Carbon Fibre. This lightweight, durable material is made using coal.</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>Sweets</strong></p>
+        <button onclick="reveal('sweets')"><img id="coalImage11" src="../../../../ImageLibrary/Physics/MaterialPhysics/DiamondVsCoal/sweeties.jpg" alt="a selection of brightly coloured jelly beans" width="100%"></button>
+        <div id="sweets" style="display: none;">
+          <p>When investigating how coal tar could be used, scientists created a food colouring called Tartrazine (E102 or Yellow 5). This is one of the most used yellow food colourings today, although coal tar is not used as often in it.</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>Explosives</strong></p>
+        <button onclick="reveal('explosives')"><img id="coalImage12" src="../../../Materials/CoalVsDiamonds/Images/bomb.jpg" alt="A cartoon of a round bomb with a lit fuse" width="100%"></button>
+        <div id="explosives" style="display: none;">
+          <p>Without going into too much detail, coal can be processed into very explosive substances</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <button type="button" class="collapsible">Click here to find out more about diamond</button>
+  <div class="collapsibleContent">
+    <div class="twoColumnGrid">
+      <div>
+        <!--REMOVE LINK FROM IMAGE!-->
+        <center><a title="Swamibu, CC BY 2.0 &lt;https://creativecommons.org/licenses/by/2.0&gt;, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Diamonds.jpg" target="_blank" rel="noopener noreferrer"><img class="diamondImage" width="75%" alt="Diamonds" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Diamonds.jpg/512px-Diamonds.jpg"></a></center>
+      </div>
+      <div style="text-align: left;">
+        <p>Diamonds have been used in jewellery for over 2000 years. The first of these precious stones were retrieved from rivers in a way similar to gold-panning. We didn't start mining diamonds until the 19<sup>th</sup> Century. They are very expensive due to their rarity and the difficulties of mining and processing them.</p>
+      </div>
+    </div>
+    <h3>Exercise 1:</h3>
+    <p class="question">How would you describe a diamond to someone who had never seen or heard of it before?</p>
+    <p>Try to come up with five different properties (descriptions) of diamonds.</p>
+    <button type="button" class="collapsibleAnswer">Hints</button>
+    <div class="collapsibleContent">
+      <ul>
+        <li>How strong is diamond?</li>
+        <li>What colour is diamond?</li>
+        <li>Why are diamonds used in jewellery?</li>
+      </ul>
+      <button type="button" class="collapsibleAnswer">Answer</button>
+      <div class="collapsibleContent">
+        <p>Diamond is:</p>
+        <ul>
+          <li>A clear gem - after processing for jewellery making.</li>
+          <li>Very strong</li>
+          <li>Sparkly</li>
+          <li>A small gemstone - The largest diamond in the world would still fit in your hands and weighs approximately 600g</li>
+          <li>Reflective</li>
+          <li>Available in different colours</li>
+        </ul>
+      </div>
+    </div>
+    <h3>What is diamond used for?</h3>
+    <p class="question">Click on the images below for more information.</p>
+    <div class="threeColumnGrid">
+      <div>
+        <p><strong>Jewellery</strong></p>
+        <button onclick="reveal('jewellery')"><img src="./Images/jewelry.jpg" alt="A diamond encrusted ring" width="100%"></button>
+        <div id="jewellery" style="display: none;">
+          <p id="diamondImageDescript1">As already mentioned, the most known use for diamonds is in jewellery.</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>Tools</strong></p>
+        <button onclick="reveal('tools')"><img src="../../../Materials/CoalVsDiamonds/Images/diamondPickaxe.jpg" alt="A Minecraft Diamond Pickaxe" width="100%"></button>
+        <div id="tools" style="display: none;">
+          <p id="diamondImageDescript2"> The main use of diamonds outside of the jewellery industry is in the production of tools - drills, blades and files. Due to the toughness and strength of diamond it is the best material to use to make heavy-duty machinery and power tools last longer without blunting. As in Minecraft, diamond would certainly make a very strong pickaxe or sword - but it would cost too much to create, so perhaps a pickaxe with a diamond dust coated tip would be a more feasible option?</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>Experimental Cancer Treatments</strong></p>
+        <button onclick="reveal('cancerTreat')"><img src="../../../Materials/CoalVsDiamonds/Images/syringe.jpg" alt="some medicinal vials and a syringe" width="100%"></button>
+        <div id="cancerTreat" style="display: none;">
+          <p id="diamondImageDescript4">Research is currently being done on the use of nano-diamonds (very, very tiny bits of diamond) in helping make cancer treatments work better in the human body.</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>Computers</strong></p>
+        <button onclick="reveal('computers')"><img src="../../../../ImageLibrary/Physics/MaterialPhysics/DiamondVsCoal/computer.jpg" alt="A desktop computer" width="100%"></button>
+        <div id="computers" style="display: none;">
+          <p id="diamondImageDescript3">Diamonds are very good at keeping electronics cool by absorbing the heat. They also cool much faster than other materials afterwards. The device that does this inside electronic systems (like computers) are called <strong>heat sinks</strong>.</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>Microscopes</strong></p>
+        <button onclick="reveal('microscopes')"><img src="../../../Materials/CoalVsDiamonds/Images/microscope.jpg" alt="close-up of the lens array on a microscope" width="100%"></button>
+        <div id="microscopes" style="display: none;">
+          <p id="diamondImageDescript5">Diamonds can make very fine, yet strong, lenses for optical equipment like microscopes and telescopes.</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>Gems</strong></p>
+        <button onclick="reveal('gems')"><img src="./Images/gemstones.jpg" alt="A selection of diamonds and gems" width="100%"></button>
+        <div id="gems" style="display: none;">
+          <p id="diamondImageDescript6">As diamonds are used to make the strongest cutting and polishing tools, they are therefore used to prepare other diamonds and gems</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>Dentistry</strong></p>
+        <button onclick="reveal('dentist')"><img src="./Images/teeth.jpg" alt="A set of false teeth" width="100%"></button>
+        <div id="dentist" style="display: none;">
+          <p id="diamondImageDescript7">Diamonds keep their strength even in the smallest of amounts. This means that most of the tiny tools used by a dentist are tipped or coated in diamond dust.</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>Sound Systems</strong></p>
+        <button onclick="reveal('speakers')"><img src="./Images/speakers.jpg" alt="a couple of stereo speakers" width="100%"></button>
+        <div id="speakers" style="display: none;">
+          <p id="diamondImageDescript8">What is the best material to have in your music speakers? Yes, diamonds are very good at producing lovely clear vibrations without breaking apart over time. The current cost of diamonds means that only the top-range of electronics include them.</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>Lasers</strong></p>
+        <button onclick="reveal('lasers')"><img src="./Images/laser.jpg" alt="a red laser beam being split through a lens" width="100%"></button>
+        <div id="lasers" style="display: none;">
+          <p id="diamondImageDescript9">The reflective nature of diamonds along with the ability to make strong thin lenses, makes it a much used material in laser-beam research.</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>Glass</strong></p>
+        <button onclick="reveal('glass')"><img title="Eric Magnan, CC BY-SA 3.0 &lt;https://creativecommons.org/licenses/by-sa/3.0&gt;, via Wikimedia Commons" src="./Images/vacuumChamber.jpg" alt="a vacuum chamber" width="100%"></button>
+          <div id="glass" style="display: none;">
+            <p id="diamondImageDescript10">By mixing diamond dust with other materials it can add additional strength. For example, diamond can be added to glass to make it extra strong for objects under a lot of pressure, like a vacuum chamber (a container from which all the air has been removed). Diamond also makes glass radiation proof, which can then be used on space craft and in hospitals.</p>
+          </div>
+      </div>
+      <div>
+        <p><strong>Skin Care</strong></p>
+        <button onclick="reveal('skinCare')"><img src="../../../../ImageLibrary/Physics/MaterialPhysics/DiamondVsCoal/skincare.jpg" alt="An icon of different skincare products" width="100%"></button>
+        <div id="skinCare" style="display: none;">
+          <p>Some skincare products contain diamond dust - including a type of spray tan famously used by Kim Kardashian for her wedding. There is no scientific evidence that diamonds have any skincare benefits.</p>
+        </div>
+      </div>
+      <div>
+        <p><strong>Watches</strong></p>
+        <button onclick="reveal('watches')"><img src="../../../Materials/CoalVsDiamonds/Images/watch.jpg" alt="A leather strapped basic analogue wristwatch" width="100%"></button>
+        <div id="watches" style="display: none;">
+          <p id="diamondImageDescript12">The time keeping mechanism in analogue watches (those with hands that travel around the face) originally included gemstones such as diamond due to the fact they were strong and didn't wear down over time. Nowadays, such watches use synthetic (man-made) sapphires or rubies for the same job.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <button type="button" class="collapsible">Click here to find out what coal and diamond have in common</button>
+  <div class="collapsibleContent">
+    <p>We have now looked at the properties of both coal and diamond along with some of their uses.</p>
+    <p class="inTextQuestion">How can these two materials possibly be related?</p>
+    <p>True, it would be hard to find two materials any more different from each other on the surface. However, if we take a deeper look into what they are made from, you might be surprised.</p>
+    <h3>Atoms</h3>
+    <p><strong>Everything</strong> is made up of really teeny tiny particles called atoms.</p>
+    <p>These are so small that even the most powerful microscopes cannot zoom in close enough for us to 'see' them. There are some impressive ones that can detect and/or map the appearance of atoms.</p>
+    <p>To give you an idea of how far you'd need to zoom in to see an atom check out this <a class="pageLink" href="https://learn.genetics.utah.edu/content/cells/scale/" target="_blank" rel="noopener noreferrer">cell size and scale animation</a>. Although aimed to show you cell size - it does go all the way down to a carbon atom.</p>
+    <p>There are many different types of atoms - these can all be seen on the Periodic Table of Elements. We shall be looking at carbon, which is highlighted on the below version of the Periodic Table.</p>
+    <img title="Family Periodic Table Drawing from https://pixy.org/1042369/" src="./Images/periodicTable.jpg" alt="A version of the Periodic Table" width="60%">
+    <p class="inTextQuestion">Why is it not called the Periodic Table of Atoms then? What is the difference between atoms and elements?</p>
+    <p>An element is a group of identical atoms which may, or may not, be joined together.</p>
+    <p>Let us now take a closer look at one of these elements - carbon.</p>
+    <h3>Carbon</h3>
+    <img class="carbonImage" src="./Images/carbonPowder.jpg" alt="A pile of carbon dust" width="20%">
+    <p>Carbon is an element made up of just one type of atom. From this image, carbon looks like a black dust. So, it should be of no surprise if we told you that coal is mostly made up of carbon. Remember; coal is not an element because it has a mixture of other different atoms in it.</p>
+    <p>The interesting thing about carbon is that the atoms can connect to each other in lots of different ways. The way in which they join can change the properties of the carbon structure.</p>
+    <img title="Rob Lavinsky, iRocks.com - CC-BY-SA-3.0, CC BY-SA 3.0 &lt;https://creativecommons.org/licenses/by-sa/3.0&gt;, via Wikimedia Commons" alt="Graphite" src="../../../../ImageLibrary/Physics/MaterialPhysics/DiamondVsCoal/graphite.jpg" width="20%">
+    <p>This is graphite. It is made of carbon atoms that form in layers. It is a silvery grey in colour and is used as the 'lead' in pencils.</p>
+    <img src="./Images/pencil.jpg" alt="the graphite of a pencil tip" width="25%">
+    <p>Can you see the similarity between this and coal? The difference is that graphite is pure carbon, whilst coal has other atoms mixed into its structure.</p>
+    <p>But what happens if the carbon is forced, by very high pressures, to take up the smallest amount of space possible? Well, instead of forming layers of atoms, it forms a solid 3D gridwork of them. Let's look at how it comes out of the ground then:</p>
+    <img title="Photograph from The New York Times" src="./Images/uncutDiamond.jpg" alt="" width="20%">
+    <p>It does look a bit like a piece of super shiny graphite, or possibly a chunk of silvery metal.</p>
+    <p class="inTextQuestion">So, what do we call this type of carbon?</p>
+    <p>The above image is of the Sewelo Diamond - one of the world's largest <em>uncut</em> diamonds.</p>
+    <p class="inTextQuestion">How is that a diamond?</p>
+    <p>Do you remember what was said earlier about diamond? They need to be processed. An uncut diamond is one straight from a mine. These are then cut and polished to make them into jewels. Below is a representation of how the Sewelo diamond will look if it is processed as a single large jewel:</p>
+    <img src="./Images/giantDiamond.jpg" alt="A giant diamond jewel" width="30%">
+    <p class="inTextQuestion">Does that mean we can turn coal into diamonds?</p>
+    <p>Yes, it is possible to turn coal into diamonds, but it wouldn't make very good diamonds as coal has other atoms than carbon in it - graphite would be a much better choice. However, the huge amounts of pressure that would be needed to do this requires very expensive specialist equipment and lots of electricity. We're talking about pressures greater than that of 17,000 elephants stacked one on top of the other (creating a tower more than six times the height of Mt. Everest).</p>
+  </div>
+  <div id="homePageButton"></div>
+  <script src="../../../../Templates/Scripts/collapsibles.js"></script>
+</body>
+</html>

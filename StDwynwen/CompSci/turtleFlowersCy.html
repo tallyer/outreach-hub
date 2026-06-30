@@ -1,0 +1,676 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Blodau Crwban</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+  <meta name="description" content="Free online educational activities and resources from Aberystwyth University">
+  <meta name="keywords" content="Aberystwyth University, Computer Science, programming, scratch, block programming, logo, Turtle, Maths, shapes, geometry, home-schooling, classroom resources, educational material, workshops, outreach, Santes Dwynwen, St. Dwynwen, Valentines, flowers, Turtle Blocks">
+  <meta name="author" content="Ms Natalie Roberts (nar25@aber.ac.uk), 'Extension for Circles 1' was provided by Dr Patricia Shaw">
+  <meta name="references" content="https://turtle.sugarlabs.org">
+
+  <!--Needs Twitter card metadata-->
+
+  <link rel="stylesheet" href="../snowTest.css">
+  <link rel="stylesheet" href="../../Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../Templates/Styles/grids.css">
+  <link rel="stylesheet" href="../loveAccordion.css"> <!--Temporary fix until adapted to collapsibles-->
+  <script src="../LoveWorkshops.js"></script>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>
+  <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <script>
+    MathJax = {
+        chtml: { displayAlign: 'left' }
+    };
+</script>
+</heading>
+<body class="valBack">
+  <div>
+    <a href="https://aber.ac.uk" target="_blank"><img class="aberLogo" src="https://outreach-hub.aber.ac.uk/Images/AberLogo.png" width="35%"></a>
+  </div>
+  <div id="snowOff">
+    <center><p><button class="snowButton" onclick="snowOff()">Diffodd y calonnau</button></p></center>
+  </div>
+  <div id="snowOn">
+    <center><p><button class="snowButton" onclick="snowOn()">Goleuo'r calonnau</button></p></center>
+  </div>
+  <div class="lang">
+    <p><a class="langTab" href="./turtleFlowers.html">English</a></p>
+  </div>
+  <!--<div class="constructionBanner">
+    <p>YN AROS AM GYFIEITHIAD - DYCHWELWCH YN FUAN</p>
+  </div>-->
+  <div class="heading">
+    <h1 class="valH1">Blodau Crwban</h1>
+    <p>Nod y gweithdy hwn yw cynllunio eich blodau eich hun gan ddefnyddio iaith raglennu wedi'i seilio ar flociau.</p>
+    <div class="sixColumnGrid">
+      <div>
+        <img width="98%" height="400rem" src="./Images/flower1.jpg" alt="Enghraifft o flodyn a dynnwyd gan ddefnyddio 'Turtle Blocks'">
+      </div>
+      <div>
+        <img width="98%" height="400rem" src="../../ImageLibrary/Seasonal/StDwynwen/TurtleFlowers/flower2.jpg" alt="Enghraifft o flodyn a dynnwyd gan ddefnyddio 'Turtle Blocks'">
+      </div>
+      <div>
+        <img width="98%" height="400rem" src="../../ImageLibrary/Seasonal/StDwynwen/TurtleFlowers/flower3.jpg" alt="Enghraifft o flodyn a dynnwyd gan ddefnyddio 'Turtle Blocks'">
+      </div>
+      <div>
+        <img width="98%" height="400rem" src="./Images/flower4.jpg" alt="Enghraifft o flodyn a dynnwyd gan ddefnyddio 'Turtle Blocks'">
+      </div>
+      <div>
+        <img width="98%" height="400rem" src="./Images/flower5.jpg" alt="Enghraifft o flodyn a dynnwyd gan ddefnyddio 'Turtle Blocks'">
+      </div>
+      <div>
+        <img width="98%" height="400rem" src="./Images/flower6.jpg" alt="Enghraifft o flodyn a dynnwyd gan ddefnyddio 'Turtle Blocks'">
+      </div>
+      
+      
+      
+      
+      
+      
+    </div>
+    <p>Cynlluniwyd y gweithdy hwn i gynnig her i bob oed sy'n dymuno dysgu mwy am raglennu.</p>
+    <p>I'ch helpu i gyrraedd y nod hwn, byddwn yn edrych ar fathemateg a chodio sy'n angenrheidiol ar gyfer tynnu llun gwahanol siapiau, gan ddatblygu'r wybodaeth fydd ei hangen ar gyfer creu petalau.</p>
+    <p>Gallwch wneud cynifer (neu gyn lleied) o'r ymarferion isod ag y dymunwch er mwyn cyrraedd y nod o ddylunio blodau.</p>
+    <p>Os bydd un cam yn peri anhawster i chi, edrychwch ar y cam nesaf - efallai bydd yn eich helpu i ddatrys y broblem.</p>
+    <p>Rydym hefyd wedi cynnwys sawl tasg estynedig ym mhob adran er mwyn herio rhaglenwyr mwy profiadol.</p>
+    <p>Ar gyfer y gweithdy hwn, byddwn yn defnyddio meddalwedd porwr, o'r enw <a href="https://turtle.sugarlabs.org" target="_blank" rel="noopener noreferrer">Turtle Blocks</a>. Mae'r feddalwedd yn rhad ac am ddim ac ni fydd angen ei lawrlwytho, ei gosod na mewngofnodi.</p>
+  </div>
+  <div class="intro2TurtleBlocks">
+    <h2 class="valH2">Beth yw 'Turtle Blocks'?</h2>
+    <p>Meddalwedd yw 'Turtle Blocks' sy'n defnyddio blociau codio sylfaenol i yrru 'crwban' o amgylch y sgrin. Trwy ddefnyddio pen ysgrifennu, gall y crwban greu siapiau a phatrymau. </p>
+    <div class="card">
+      <div class="card-header">
+        <a class="card-link" data-toggle="collapse" href="#collapseInterface">
+          Taith o amgylch y rhyngwyneb
+        </a>
+      </div>
+      <div id="collapseInterface" class="collapse">
+        <div class="card-body">
+          <p>Yma, darparwyd ciplun o'r sgrin gyntaf gydag allwedd.</p>
+          <center><p><img src="./Images/Interface.png" alt="Rhyngwyneb 'Turtle Blocks' gyda rhifau i nodi'r ardaloedd sy'n cael eu henwi yn yr allwedd. Mae rhifau 1, 2 a 3 yn gysylltiedig &acirc;'r ddewislen flociau ar ochr chwith y sgrin (mae 1 yn cyfeirio at dab y pen ysgrifennu, 2 at y tab symud ac mae 3 yn cyfeirio at y rhestr opsiynau ganlyniadol). Mae rhif 4 yn cyfeirio at y sgript ar y sgrin, a rhif 5 yw'r crwban y bydd y sgript yn ei symud. Mae rhif 6 yng nghornel dde uchaf y sgrin gyda'r rheolyddion chwarae a stopio. Mae rhif 7 wrth ymyl eiconau'r ddewislen llwyfan ar gyfer clirio'r sgrin, chwyddo ac ychwanegu gridiau. Mae rhif 8 yn y gornel dde isaf gyda rheolyddion edrychiad y blociau. Yn olaf, mae rhif 9 yn y gornel dde uchaf wrth ymyl opsiynau'r brif ddewislen ar gyfer creu prosiectau newydd, cadw, llwytho a rhannu." width="75%"></p></center>
+          <br>
+          <h3 class="valH4">Allwedd</h4>
+          <p> <ol>
+            <li>Dyma sy'n dewis y ddewislen ar gyfer rhaglennu'r blociau sy'n gysylltiedig &acirc;'r pen ysgrifennu</li>
+            <li>Newid dewislen y blociau rhaglennu i symud</li>
+            <li>Dangos y ddewislen blociau rhaglennu sydd wedi'u dewis ar hyn o bryd</li>
+            <li>Y rhaglen gychwynnol ragosodedig</li>
+            <li>Dyma'r 'Crwban' y mae'r rhaglen yn ei reoli</li>
+            <li>Dyma reolyddion chwarae a stopio'r rhaglen</li>
+            <li>Rheolyddion y llwyfan - y prif un ar gyfer y gweithdy hwn yw'r eicon yn y canol sy'n clirio ardal y llwyfan</li>
+            <li>Rheolyddion edrychiad y blociau</li>
+            <li>Y brif ddewislen sy'n cynnwys opsiynau i greu prosiect newydd, cadw prosiect a chwilio trwy'r rhaglenni sydd yno'n barod.</li>
+          </ol> </p>
+          <p>Os ydych yn ansicr ynghylch defnydd eicon neu'r blociau, gallwch hofran y llygoden uwch eu pennau i gael rhagor o wybodaeth.</p>
+          </div>
+        </div>
+      </div>
+  <div class="creatingShapes">
+    <h2 class="valH2">Tynnu gwahanol siapiau</h2>
+    <p>Er mwyn tynnu rhywbeth mor gymhleth &acirc; blodyn gan ddefnyddio'r rhaglen hon, rhaid edrych yn gyntaf ar sut i dynnu llun gwahanol siapiau.</p>
+    <div class="card">
+      <div class="card-header">
+        <a class="card-link" data-toggle="collapse" href="#collapseSquares">
+          Sgwariau
+        </a>
+      </div>
+      <div id="collapseSquares" class="collapse">
+        <div class="card-body">
+          <p><a class="valQuestion">Beth yw sgw&acirc;r?</a> - Mae sgw&acirc;r yn si&acirc;p a chanddo bedair ochr o'r un hyd a phedair cornel ongl sgw&acirc;r (90&deg;).</p>
+          <p>Pan fyddwch yn llwytho prosiect newydd ar 'Turtle Blocks', byddwch hefyd yn cael bloc codio bychan. Edrychwch arno i weld a allwch ddyfalu llun pa si&acirc;p fydd yn cael ei dynnu cyn pwyso'r botwm chwarae.</p>
+          <p>Beth am inni gael golwg fwy manwl ar y rhaglen hon:</p>
+          <div class="exampleProgram">
+            <p><a class="yellowTBlock">dechrau</a><em> - Dyma'r bloc sy'n dal y rhaglennu sy'n cychwyn wrth inni glicio ar chwarae.</em></p>
+            <p><a class="brownBlock">ailadrodd</a> <a class="redBlock">4</a><em> - Mae'r llinell hon yn dweud wrth y rhaglen am ailadrodd y blociau codio tu mewn bedair gwaith.</em> </p>
+            <p><a class="blueBlock">ymlaen</a> <a class="redBlock">100</a><em> - Gorchymyn y crwban i symud ymlaen 100 uned.</em></p>
+            <p><a class="blueBlock">i'r dde</a> <a class="redBlock">90</a><em> - Gorchymyn y crwban i symud  90&deg; i'r dde.</em></p>
+          </div>
+          <p>Felly, mae'r rhaglen gyfan yn dweud wrth y crwban am deithio ymlaen 100 uned, troi 90&deg; ac ailadrodd y weithred 3 gwaith eto - sy'n creu sgw&acirc;r.</p>
+          <h3 class="valH3">Heriau ar gyfer Sgwariau:</h3>
+          <p class="valQuestion">1. Newidiwch y rhaglen i greu sgw&acirc;r o wahanol feintiau</p>
+          <p class="valQuestion">2. Newidiwch y rhaglen er mwyn bod y crwban yng nghornel dde isaf y sgw&acirc;r (yn hytrach na'r chwith isaf fel y dangosir yn yr enghraifft uchod)</p>
+          <p class="valQuestion">3. Ychwanegwch y blociau angenrheidiol i beri i'r crwban dynnu llun y ddwy sgw&acirc;r yn heriau 1 a 2 mewn un rhaglen</p>
+          <h3 class="valH4">Heriau Estynedig ar gyfer Sgwariau:</h4>
+          <p class="valQuestion">Rhowch gynnig ar ail-greu'r lluniau isod:</p>
+          <div class="threeColumnGrid">
+            <div>
+              <img width="75%" src="./Images/sqExt1.jpg" alt="pedair sgw&acirc;r union yr un maint wedi'u cysylltu i ffurfio sgw&acirc;r fwy">
+            </div>
+            <div>
+              <img width="75%" src="./Images/sqExt2.jpg" alt="chwe gwahanol faint o sgwariau, bob un yn rhannu'r un gornel chwith ar y gwaelod">
+            </div>
+            <div>
+              <img width="75%" src="./Images/sqExt3.jpg" alt="pum gwahanol faint o sgwariau, bob un yn rhannu'r un man canol">
+            </div>
+            
+            
+            
+          </div>
+          <p>Ar gyfer o leiaf un o'r rhain; rhaid ichi ddefnyddio'r bloc 'pen i fyny' i ganiat&aacute;u symud heb dynnu llun, a'r bloc 'pen i lawr' i ddechrau tynnu llun eto.</p>
+          <p class="valQuestion">I'ch herio ymhellach, rhowch gynnig ar ail-greu'r lliwiau hefyd (defnyddiwyd y gwerthoedd lliwiau sy'n ffactorau o 10)</p>
+          <h3 class="valH3">Gwneud blodau trwy ddefnyddio sgwariau</h3>
+          <p>Mae'n bosib cynhyrchu patrymau sgwariau yn 'Turtle Blocks' sy'n ffurfio edrychiad tebyg i flodyn, fel y dangosir isod:</p>
+          <div class="fourColumnGrid">
+            <div>
+              <img width="90%" src="../../Seasonal/StDwynwen/TurtleFlowers/Images/sqFlower1.jpg" alt="pum sgw&acirc;r sy'n cylchdroi o amgylch yr un pwynt i greu cynllun tebyg i flodyn">
+            </div>
+            <div>
+              <img width="90%" src="./Images/sqFlower2.jpg" alt="deg sgw&acirc;r sy'n cylchdroi o amgylch yr un pwynt i greu cynllun tebyg i flodyn">
+            </div>
+            <div>
+              <img width="90%" src="./Images/sqFlower3.jpg" alt="ugain sgw&acirc;r sy'n cylchdroi o amgylch yr un pwynt i greu cynllun tebyg i flodyn">
+            </div>
+            <div>
+              <img width="90%" src="./Images/sqFlower4.jpg" alt="hanner cant sgw&acirc;r sy'n cylchdroi o amgylch yr un pwynt i greu cynllun tebyg i flodyn">
+            </div>
+            
+            
+            
+            
+          </div>
+        </div>
+      </div>
+    </div>
+    <br>
+    <div class="card">
+      <div class="card-header">
+        <a class="card-link" data-toggle="collapse" href="#collapsePentagon">
+          Pentagonau
+        </a>
+      </div>
+      <div id="collapsePentagon" class="collapse">
+        <div class="card-body">
+          <p>Mae sgwariau yn siapiau syml i'w cynhyrchu, ond mae'n eithaf anodd i ddylunio blodau gyda nhw. Felly, beth am inni ddechrau datblygu ein gallu i greu siapiau eraill.</p>
+          <p>Edrychwn nawr ar sut y gallwn ni newid y rhaglen i dynnu llun pentagonau rheolaidd. Bydd ganddyn nhw bum ochr o'r un hyd a phum cornel cyfatebol.</p>
+          <p><a class="valQuestion">Pa ongl sydd ei hangen ar gyfer pentagon?</a> Fe wnawn ni rannu dull y gallwn ei ddefnyddio i ganfod yr onglau sy'n creu unrhyw si&acirc;p.</p>
+          <p class="statement">I gwblhau si&acirc;p, rhaid i'r crwban deithio cyfanswm o 360&deg;</p>
+          <p>Mae hyn yn golygu mai'r ongl sydd ei hangen i dynnu llun pentagon rheolaidd yw:</p>
+          <p>\[360 &divide; 5 = 72&deg;\] a gallwn hefyd ysgrifennu hyn fel \[{360 \over 5} = 72&deg;\]</p>
+          <p>Bydd raid ichi ddechrau prosiect newydd i ddychwelyd i'r rhaglen tynnu llun sgw&acirc;r ragosodedig. Pa rifau fydd yn rhaid eu newid i beri iddi dynnu llun pentagon?</p>
+          <div class="card">
+            <div class="card-header">
+              <a class="card-link" data-toggle="collapse" href="#collapseSolution1">
+                Cliciwch yma i ddatgelu'r ateb
+              </a>
+            </div>
+            <div id="collapseSolution1" class="collapse">
+              <div class="card-body">
+                <div class="exampleProgram">
+                  <p><a class="yellowTBlock">dechrau</a></p>
+                  <p><a class="brownBlock">ailadrodd</a> <a class="redBlock">5</a><em> - Newid hwn i gyfateb i nifer yr ochrau sydd gan ein si&acirc;p.</em> </p>
+                  <p><a class="blueBlock">ymlaen</a> <a class="redBlock">100</a><em> - Rydym wedi cadw'r ochrau yr un hyd.</em></p>
+                  <p><a class="blueBlock">i'r dde</a> <a class="redBlock">72</a><em> - Dyma faint yr ongl y gwnaethom weithio allan gyda'r swm uchod.</em></p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <h3 class="valH3">Heriau ar gyfer Pentagonau:</h3>
+          <p class="valQuestion">1. Lluniwch bentagon hanner maint yr un a luniwyd yn yr ateb uchod.</p>
+          <p class="valQuestion">2. Sut byddem yn newid yr hyn rydym wedi'i wneud i greu hecsagon (si&acirc;p chwe ochr) neu octagon (si&acirc;p wyth ochr)?</p>
+          <h3 class="valH4">Heriau Estynedig ar gyfer Pentagonau:</h4>
+          <p class="valQuestion">Rhowch gynnig ar ailgynhyrchu'r pentagonau hyn:</p>
+          <div class="threeColumnGrid">
+            <div>
+              <img width="50%" src="./Images/pentExt1.jpg" alt="pedwar pentagon wedi'u trefnu i gyffwrdd wrth eu corneli gyda 'thwll' sgw&acirc;r yn y canol">
+            </div>
+            <div>
+              <img width="50%" src="./Images/pentExt2.jpg" alt="chwe phentagon wedi'u trefnu gydag un yn y canol a phob un o'r pump arall yn rhannu un ochr ohono.">
+            </div>
+            <div>
+              <img width="50%" src="./Images/pentExt3.jpg" alt="pum pentagon yn gorgyffwrdd ac yn cylchdroi o amgylch un gornel">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <br>
+    <div class="card">
+      <div class="card-header">
+        <a class="card-link" data-toggle="collapse" href="#collapseRotation">
+          Cylchdroi siapiau o amgylch pwynt
+        </a>
+      </div>
+      <div id="collapseRotation" class="collapse">
+        <div class="card-body">
+        <p>Rydym wedi darparu enghreifftiau o sgwariau a phentagonau wedi'u tynnu trwy gylchdroi ar un gornel i gynhyrchu cynllun tebyg i flodyn yn yr adrannau blaenorol. Gellir gwneud hyn eto gydag unrhyw si&acirc;p:</p>
+          <div class="fiveColumnGrid">
+            <div>
+              <img src="../../Seasonal/StDwynwen/TurtleFlowers/Images/sqFlower1.jpg" alt="pum sgw&acirc;r sy'n cylchdroi o amgylch yr un pwynt i gynhyrchu cynllun tebyg i flodyn" width="90%">
+            </div>
+            <div>
+              <img src="./Images/pentExt3.jpg" alt="pum pentagon sy'n gorgyffwrdd ac yn cylchdroi o amgylch un gornel" width="90%">
+            </div>
+            <div>
+              <img src="./Images/hexFlower.jpg" alt="pum hecsagon sy'n gorgyffwrdd ac yn cylchdroi o amgylch un gornel" width="90%">
+            </div>
+            <div>
+              <img src="./Images/septFlower.jpg" alt="pum heptagon sy'n gorgyffwrdd ac yn cylchdroi o amgylch un gornel" width="90%">
+            </div>
+            <div>
+              <img src="../../ImageLibrary/Seasonal/StDwynwen/TurtleFlowers/octFlower.jpg" alt="pum octagon sy'n gorgyffwrdd ac yn cylchdroi o amgylch un gornel" width="90%">
+            </div>
+          </div>
+          <p class="valQuestion">Sut mae creu'r patrymau cylchdro hyn?</p>
+          <p>Gadewch inni ddangos i chi. Yn gyntaf, dyma'r rhaglen ar gyfer creu patrwm cylchdro gyda sgwariau:</p>
+          <img width="25%" src="./Images/sqFlowerCode.jpg" alt="Y rhaglen flociau a ddefnyddir i gynhyrchu pum sgw&acirc;r wedi'u cysylltu ag un pwynt cylchdro gan un gornel. Y tu mewn i'r bloc dechrau, ceir bloc ailadrodd pum gwaith sy'n cynnwys gosod lliw ar hap (gwerth lleiaf 0, gwerth uchaf 100) ac a ddilynir gan orchymyn a ailadroddir 4 gwaith o ymlaen 100 uned a throi i'r dde 90&deg;, ac yna orchymyn troi i'r dde 72&deg;.">
+          <h3 class="valH3">Heriau ar gyfer Patrymau Cylchdro:</h3>
+          <p class="valQuestion">A allwch chi adnabod yr adran yn y rhaglen uchod sy'n tynnu llun sgw&acirc;r?</p>
+          <p class="valQuestion">Pa floc sy'n gorchymyn y rhaglen i greu pum sgw&acirc;r?</p>
+          <p class="valQuestion">Pam mae gwerth yr ail floc troi i'r dde wedi'i osod i 72?</p>
+          <p class="valQuestion">Pa bryd mae'r lliw yn newid yn ystod y patrwm?</p>
+          <div class="card">
+            <div class="card-header">
+              <a class="card-link" data-toggle="collapse" href="#collapseSqFlowerDescript">
+                Cliciwch yma i wirio eich atebion
+              </a>
+            </div>
+            <div id="collapseSqFlowerDescript" class="collapse">
+              <div class="card-body">
+                <div class="exampleProgram">
+                  <p><a class="yellowTBlock">dechrau</a><em> - mae'n dweud wrth y rhaglen am redeg y blociau sydd wedi'u cynnwys wrth ddechrau</em></p>
+                  <p><a class="brownBlock">ailadrodd</a><a class="redBlock">5</a><em> - mae'n gorchymyn y rhaglen i ailadrodd y blociau sydd wedi'u cynnwys 5 gwaith. Gan fod hynny'n cynnwys y cyfarwyddyd ar gyfer tynnu llun sgw&acirc;r, bydd llun 5 sgw&acirc;r yn cael eu tynnu</em></p>
+                  <p class="tab1"><a class="blueBlock">gosod lliw </a><a class="redBlock">ar hap o leiaf 0</a><em> - mae'n dweud wrth y rhaglen am newid y lliw cyn tynnu llun pob sgw&acirc;r. Yn 'Turtle blocks', mae gan liwiau werth rhifiadol rhwng 0 a 100. Mae hynny'n peri i'r rhaglen ddewis gwerth ar hap, ac o leiaf 0 ar gyfer y lliw.</em></p>
+                  <p class="tab1"><a class="greyBlock">&darr;</a><a class="redBlock">ar hap 100 ar y mwyaf</a><em> - mae'r bloc llwyd yn gweithredu fel gwahanydd i wneud y cod yn fwy taclus, ac nid yw'n effeithio ar y rhaglen. Llenwir gweddill y llinell &acirc;'r gosodiad 100 fel gwerth uchaf y lliw y bydd y detholydd ar hap yn ei ddewis.</em></p>
+                  <p class="tab1"><a class="brownBlock">ailadrodd</a><a class="redBlock">4</a><em> - dyma'r bloc ailadrodd sy'n tynnu llun un sgw&acirc;r trwy ailadrodd y cod tu mewn bedair gwaith, unwaith ar gyfer pob ochr.</em></p>
+                  <p class="tab2"><a class="blueBlock">ymlaen</a><a class="redBlock">100</a><em> - mae'n tynnu llinell syth a'i hyd yn 100 uned</em></p>
+                  <p class="tab2"><a class="blueBlock">i'r dde</a><a class="redBlock">90</a><em> - mae'n troi'r crwban 90&deg; i'r dde (90&deg; oherwydd y rheol fod yn rhaid i'r crwban deithio cyfanswm o 360&deg; er mwyn cwblhau si&acirc;p - mae pedair cornel mewn sgw&acirc;r ac felly rhaid i bob tro fod yn 360 &divide; 4 = 90&deg;)</em></p>
+                  <p class="tab1"><a class="blueBlock">i'r dde</a><a class="redBlock">72</a><em> - mae'r cyfarwyddyd hwn yn dweud wrth y crwban am droi 72&deg; arall i'r dde ar &ocirc;l pob sgw&acirc;r. Mae hyn oherwydd ein bod yn cynhyrchu cylchdro cyfan (360&deg;) o amgylch pwynt wrth dynnu llun pum sgw&acirc;r &acirc; gofod hafal rhyngddynt. 360&deg; &divide; 5 sgw&acirc;r = 72&deg; rhwng pob un.</em></p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="valQuestion">Gan ddefnyddio'r cod hwn, gwnewch y newidiadau angenrheidiol er mwyn ail-greu'r un patrwm gyda phentagonau, hecsagonau ac octagonau.</p>
+          <p class="valQuestion">Nawr, cr&euml;wch yr un patrwm cylchdro gyda 10 hecsagon</p>
+          <h3 class="valH4">Heriau Estynedig ar gyfer Patrymau Cylchdro:</h4>
+          <p class="valQuestion">Chwiliwch am y bloc rhannu rhifau a'i ddefnyddio i gynhyrchu pum heptagon (siapiau seithongl) yn gywir yn y patrwm cylchdro hwn:</p>
+          <p class="valQuestion">Ymchwiliwch i greu newidynnau ar gyfer nifer yr ochrau a nifer y siapiau er mwyn ei gwneud hi'n haws i fewnbynnu'r newidiadau</p>
+          <p class="valQuestion">Rhowch gynnig ar ail-greu'r isod: </p>
+          <div class="threeColumnGrid">
+            <div>
+              <img width="75%" src="./Images/rotFlower1.jpg" alt="Y pum sgw&acirc;r wedi'u cysylltu trwy gornel &acirc; phwynt cylchdro fel uchod, gyda throshaen o fersiwn mwy">
+            </div>
+            <div>
+              <img width="75%" src="./Images/rotFlower2.jpg" alt="Y pum sgw&acirc;r wedi'u cysylltu trwy gornel &acirc; phwynt cylchdro fel uchod, gyda throshaen o fersiwn mwy wedi'i ffurfio o hecsagonau ">
+            </div>
+            <div>
+              <img width="75%" src="./Images/rotFlower3.jpg" alt="Pum hecsagon wedi'u cysylltu &acirc;'r pwynt cylchdro, gyda throshaen o bum octagon mwy yn yr un trefniant">
+            </div>
+            
+            
+            
+          </div>
+        </div>
+      </div>
+    </div>
+    <br>
+    <div class="card">
+      <div class="card-header">
+        <a class="card-link" data-toggle="collapse" href="#collapseCircles">
+          Cylchoedd 1
+        </a>
+      </div>
+      <div id="collapseCircles" class="collapse">
+        <div class="card-body">
+          <p>A ninnau bellach wedi archwilio siapiau ag ochrau syth, beth am inni edrych ar greu cylchoedd.</p>
+          <h3 class="valH3">Heriau ar gyfer Cylchoedd:</h3>
+          <p class="valQuestion">Gan ddefnyddio'r hyn a ddysgwyd eisoes, lluniwch si&acirc;p 360-ochr rheolaidd (a elwir yn 360-gon neu yn dricosiahecsecontagon) gyda phob ochr yn 2 uned o hyd?</p>
+          <p class="valQuestion">Sut olwg fydd arno?</p>
+          <div class="card">
+            <div class="card-header">
+              <a class="card-link" data-toggle="collapse" href="#collapse360gon">
+                Cliciwch i ddatgelu si&acirc;p 360-ochr:
+              </a>
+            </div>
+            <div id="collapse360gon" class="collapse">
+              <div class="card-body">
+                <img width="30%" src="./Images/360gon.jpg" alt="360-gon rheolaidd fel y nodir uchod; oherwydd nifer yr ochrau a'i faint, ni allwn wahaniaethu rhyngddo a chylch">
+              </div>
+            </div>
+          </div>
+          <p class="valQuestion">Pam oedd yn rhaid lleihau hyd yr ochrau?</p>
+          <p class="valQuestion">A yw'r un twyll llygaid yn digwydd ar gyfer si&acirc;p 300, 250 neu 200 ochr? Mae'n bosib y bydd yn rhaid ichi ymestyn hyd yr ochrau eto er mwyn ymchwilio.</p>
+          <p class="valQuestion">Cynhyrchwch y cynllun hwn mewn lliwiau o'ch dewis:</p>
+          <img width="20%" src="./Images/circleFlower1.jpg" alt="pum 360-gon wedi'u gosod o amgylch un pwynt &acirc; gofod hafal rhyngddynt - gan ddefnyddio'r un patrwm cylchdro ag a ddangoswyd yn yr adran flaenorol">
+          <h3 class="valH4">Heriau Estynedig ar gyfer Cylchoedd 1</h4>
+          <p class="valQuestion">Ailgr&euml;wch y cynllun isod o ddeuddeg 360-gon:</p>
+          <img width="20%" src="../../Seasonal/StDwynwen/TurtleFlowers/Images/circleFlower2.jpg" alt="deuddeg 360-gon wedi'u gosod ar wah&acirc;n yn hafal o amgylch un pwynt cylchdro. Ffurfir pob cylch o enfys o liwiau - ffurfiwyd pob ochr gydag a +1 i werth y lliw, gan ailosod i sero bob tro y bydd yn mynd heibio 100.">
+          <p class="valQuestion">Gan ddefnyddio newidynnau a blociau mathemateg, rhowch gynnig ar ail-greu'r cynllun lliwiau hefyd.</p>
+        </div>
+      </div>
+    </div>
+    <br>
+    <div class="card">
+      <div class="card-header">
+        <a class="card-link" data-toggle="collapse" href="#collapseCircles2">
+          Cylchoedd 2
+        </a>
+      </div>
+      <div id="collapseCircles2" class="collapse">
+        <div class="card-body">
+          <p>Mae 'Turtle Blocks' yn cynnig ffordd symlach i dynnu llun cylch trwy ddefnyddio un bloc codio:</p>
+          <img width="25%" src="./Images/arcBlock1.jpg" alt="Rhaglen sy'n cynnwys bloc rhaglennu a'r arc wedi'i ysgrifennu ynddi. Gosodir gwerth yr ongl i 360 a'r radiws i 100 uned.">
+          <p>Mae'r rhaglen hon yn dweud wrth y crwban am dynnu llun arc sy'n teithio 360&deg; o amgylch cylch ac iddo radiws o 100 uned.</p>
+          <p>Os gwnawn ni gynyddu'r radiws, bydd y cylch yn tyfu'n fwy. Os gwnawn ni leihau'r ongl, tynnir llun llai o gylchedd y cylch.</p>
+          <h3 class="valH3">Heriau ar gyfer Cylchoedd 2:</h3>
+          <p class="valQuestion">Pam, yn eich barn chi, mae'r rhaglen yn rhedeg yn gynt na thynnu llun 360-gonau?</p>
+          <p class="valQuestion">Ailgr&euml;wch y patrwm isod (ceir pum cylch coch, deg gwyrdd a phymtheg glas):</p>
+          <img src="./Images/circleFlower3.jpg" alt="Pum cylch bychan, deg cylch canolig a phymtheg cylch mawr wedi'u gosod yn hafal o amgylch un pwynt cyswllt sy'n nodi dechrau a diwedd pob un.">
+          <h3 class="valH4">Heriau Estynedig ar gyfer Cylchoedd 2:</h4>
+          <p class="valQuestion">Rhowch gynnig ar ail-greu'r isod:</p>
+          <img width="20%" src="./Images/circleExt1.jpg" alt="pum cylch bychan, deg hecsagon a phymtheg sgw&acirc;r fawr, bob un wedi'u gosod ar wah&acirc;n mewn mannau hafal o amgylch y pwynt cyswllt (dechrau a diwedd pob si&acirc;p)">
+          <img width="20%" src="./Images/circleExt2.jpg" alt="pum cylch sy'n ffurfio cylchyn o amgylch y crwban">
+          <img width="20%" src="./Images/circleExt3.jpg" alt="Cynllun tebyg i emoji, wyneb cylchog &acirc; llygad chwith gron, arc ar gyfer y llygad dde i ddynodi wincio a hanner cylch ar gyfer gwên">
+          <p>Mae'r cyntaf o'r rhain yn ddatblygiad o'r ymarfer olaf uchod, lle mae hecsagonau wedi cymryd lle y cylchoedd gwyrdd, a sgwariau wedi cymryd lle y rhai glas.</p>
+          <p>Mae'r ail yn cynnwys defnyddio 'pen i fyny' a 'phen i lawr' i newid y man cychwyn ar gyfer pob cylch. </p>
+          <p>Mae'r trydydd yn gyfuniad o siapiau, symudiadau a defnydd o'r pen ysgrifennu - mae pob arc a ddefnyddir un ai yn 360&deg; neu 180&deg;.</p>
+        </div>
+      </div>
+    </div>
+    <br>
+    <div class="card">
+      <div class="card-header">
+        <a class="card-link" data-toggle="collapse" href="#collapsePetals">
+          Petalau
+        </a>
+      </div>
+      <div id="collapsePetals" class="collapse">
+        <div class="card-body">
+          <p>Gellir defnyddio'r bloc arc yr oeddem yn ei ddefnyddio yng Nghylchoedd 2 i dynnu llun pob math o gromlinau.</p>
+          <p>Mae hyn yn ein galluogi i ffurfio si&acirc;p petal gan ddefnyddio'r rhaglen sylfaenol hon:</p>
+          <img width="40%" src="./Images/petalCode.jpg" alt="Rhaglen ar gyfer tynnu llun petal syml. Mae'n cynnwys bloc sy'n cael ei ailadrodd ddwywaith sy'n cynnwys gorchymyn arc gydag ongl 90&deg; a radiws 100 uned a gorchymyn troi i'r dde wedi'i osod i 90&deg;">
+          <p>Gallwch newid y naill neu'r llall o werthoedd yr arc i addasu'r cromlin a maint y petal. Ond, pa bryd bynnag y byddwch yn newid yr ongl, rhaid ichi hefyd newid gwerth y gorchymyn troi i'r dde. Cyfrifir gwerth troi i'r dde gan ddefnyddio 180 &minus; ongl yr arc</p>
+          <p>Felly, os newidiwch ongl yr arc i 45&deg;, mae gwerth troi i'r dde yn newid i 180 &minus; 45 = 135&deg;.</p>
+          <h3 class="valH3">Heriau ar gyfer Petalau:</h3>
+          <p class="valQuestion">Rhowch gynnig ar dynnu llun si&acirc;p petal gydag ongl arc o 67&deg;.</p>
+          <p class="valQuestion">Cr&euml;wch y patrwm isod gyda si&acirc;p petal o'ch dewis:</p>
+          <img width="20%" src="./Images/petalFlower1.jpg" alt="chwe phetal wedi'u trefnu'n rheolaidd mewn cylchdro o'r man cychwyn ar gyfer pob un.">
+          <p class="valQuestion">Ymarferwch osod y petalau yn haenau, fel y dangosir yma:</p>
+          <img width="20%" src="./Images/petalFlower2.jpg" alt="trefniant cylchdro o bump o un math o betal yn troshaenu'r un patrwm wedi'i ffurfio o un petal ar ddeg o wahanol faint">
+          <h3 class="valH4">Heriau Estynedig ar gyfer Petalau:</h4>
+          <p class="valQuestion">Gan ddefnyddio'r bloc 'storio', cr&euml;wch newidyn ar gyfer ongl arc eich petal a fydd yn eich galluogi i newid y gwerth hwn ac addasu'r ongl troi i'r dde yn gywir ar yr un pryd.</p>
+          <p class="valQuestion">Allwch chi beri i'r siapiau petalau a ddefnyddiwyd amrywio ar hap? I wneud hyn, rhaid ichi ystyried ystod gwerthoedd ongl yr arc a'r radiws.</p>
+          <p class="valQuestion">Ceisiwch weld a allwch chi greu cynhyrchydd blodau fydd yn cynhyrchu blodyn ar hap bob tro.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="flowerChallenge">
+    <h2 class="valH2">Creu blodyn</h2>
+    <p>Hyderwn eich bod wedi manteisio ar y cyfle yn yr adrannau uchod i archwilio'r feddalwedd er mwyn eich bod yn gallu cyfuno eich holl wybodaeth i gynhyrchu amrywiaeth o flodau.</p>
+    <p>Eich tro chi nawr i arbrofi i weld pa flodau y gallwch chi eu creu a beth yw eich hoff ddull.</p>
+    <p>Ystyriwch ychwanegu cyffyrddiadau olaf fel coesynnau, dail neu beth am roi sawl blodyn mewn tusw.</p>
+    <p>Byddem yn hoffi gweld eich cynlluniau gorffenedig a'u rhannu i helpu i ysbrydoli eraill. Anfonwch eich ffeil 'Turtle Blocks' at <a href="mailto:nar25@aber.ac.uk">nar25@aber.ac.uk</a></p>
+  </div>
+  <div>
+    <br>
+    <p><center><button onclick="goBackCSCy()">Cartref</button></center></p>
+  </div>
+  <!--<div class="card">
+    <div class="card-header">
+      <a class="card-link" data-toggle="collapse" href="#collapseOne">
+        Heading
+      </a>
+    </div>
+    <div id="collapseOne" class="collapse">
+      <div class="card-body">
+      Body
+      </div>
+    </div>
+  </div>-->
+  <div id="snowfall" class="snowfall">
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+    <div class="snowflake"></div>
+  </div>
+</body>
+</html>

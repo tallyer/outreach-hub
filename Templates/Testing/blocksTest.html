@@ -1,0 +1,424 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Testing Grounds</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=yes">
+  <meta name="description" content="Testing.... 1... 2... 3... Testing">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <link rel="stylesheet" href="./testPage.css">
+  <link rel="stylesheet" href="../Styles/generic.css">
+  <link rel="stylesheet" href="../Styles/grids.css">
+  <link rel="stylesheet" href="../Styles/BlockProgramming/microBit.css">
+  <link rel="stylesheet" href="../Styles/tables.css">
+  <script src="./testPage.js"></script>
+  <script src="../Scripts/generic.js"></script>
+  
+</heading>
+<body onload="activateJS('faculty', 'testPage')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <h1>Test Page</h1>
+  
+
+ 
+<!--Test area for makecode blocks to control screen image-->
+  <div>
+    <h2>Testing Ground for New Accessible Makecode</h2>
+ </div>
+    
+  
+    
+  <div class="basicBlock">
+    <p>on start</p>
+    <div class="blockNotch">
+      <div class="basicBlock" style="padding-right: 1rem;">
+        <p>show leds &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+    <div class="fiveColumnGrid">
+        <div class="whiteBorder"><br></div>
+        <div class="whiteBorder"><br></div>
+        <div class="whiteBorder"><br></div>
+        <div class="whiteBack"></div>
+        <div class="whiteBack"></div>
+        <!---->
+        <div class="whiteBack"><br></div>
+        <div class="whiteBack"></div>
+        <div class="whiteBorder"></div>
+        <div class="whiteBorder"></div>
+        <div class="whiteBack"></div>
+        <!---->
+        <div class="whiteBack"><br></div>
+        <div class="whiteBack"></div>
+        <div class="whiteBorder"></div>
+        <div class="whiteBack"></div>
+        <div class="whiteBack"></div>
+        <!---->
+        <div class="whiteBack"><br></div>
+        <div class="whiteBorder"></div>
+        <div class="whiteBorder"></div>
+        <div class="whiteBack"></div>
+        <div class="whiteBorder"></div>
+        <!---->
+        <div class="whiteBack"><br></div>
+        <div class="whiteBorder"></div>
+        <div class="whiteBorder"></div>
+        <div class="whiteBack"></div>
+        <div class="whiteBack"></div>
+    </div>
+    <br>
+      </div>
+      <div class="variableBlock">
+        <p>set <a class="variableInsert">player2Roll &#11206; &nbsp;</a> to <a class="editValue">0</a>&nbsp;</p>
+      </div>
+      <div class="variableBlock">
+        <p>set <a class="variableInsert">player1Roll &#11206; &nbsp;</a> to <a class="editValue">0</a>&nbsp;</p>
+      </div>
+      <div class="radioBlock">
+        <p>radio set group <a class="editValue">138</a>&nbsp;</p>
+      </div>
+    </div>
+    <br>
+  </div>
+  <br>
+  <div class="inputBlock">
+    <p>on <a class="inputInsert">shake &#11206; &nbsp;</a></p>
+    <div class="blockNotch">
+      <div class="variableBlock">
+        <p>set <a class="variableInsert">player2Roll &#11206; &nbsp;</a> to <a class="mathBlock">pick random <nobr class="editValue">1</nobr> to <nobr class="editValue">6</nobr></a></p>
+      </div>
+      <div class="radioBlock">
+        <p>radio send number <a class="variable">player2Roll &#11206; &nbsp;</a>&nbsp;</p>
+      </div>
+    </div>
+    <br>
+  </div>
+  <br>
+  <div class="radioBlock">
+    <p>on radio received <a class="variable">receivedNumber</a> &nbsp;</p>
+    <div class="blockNotch">
+      <div class="variableBlock">
+        <p>set <a class="variableInsert">player1Roll &#11206; &nbsp;</a> to <a class="variable">receivedNumber</a>&nbsp;</p>
+      </div>
+    </div>
+    <br>
+  </div>
+  <br>
+  <div class="basicBlock">
+    <p>forever</p>
+    <div class="blockNotch">
+      <div class="logicBlock">
+        <p>if &nbsp; <a class="inputInsert">button <nobr class="symbol">&nbsp;A+B&nbsp;&#11206;</nobr> is pressed &nbsp;</a> then</p>
+        <div class="blockNotch">
+          <div class="logicBlock">
+            <p>if &nbsp; <a class="logicInsert"><nobr class="variable">player2Roll&nbsp;&#11206; </nobr>&nbsp;<nobr class="symbol">&nbsp;&gt;&nbsp;&#11206;</nobr>&nbsp;<nobr class="editValue">&nbsp;0&nbsp;</nobr>&nbsp;</a>&nbsp;<a class="symbol">&nbsp;and&nbsp;&#11206;</a>&nbsp;<a class="logicInsert"><nobr class="variable">player1Roll&nbsp;&#11206; </nobr>&nbsp;<nobr class="symbol">&nbsp;&gt;&nbsp;&#11206;</nobr>&nbsp;<nobr class="editValue">&nbsp;0&nbsp;</nobr>&nbsp;</a>&nbsp;then&nbsp;&nbsp;</p>
+            <div class="blockNotch">
+              <div class="basicBlock">
+                <p>show number &nbsp; <a class="mathBlock"><nobr class="variable">player2Roll&nbsp;&#11206;</nobr>&nbsp;<nobr class="symbol">&nbsp;+&nbsp;&#11206;</nobr>&nbsp;<nobr class="variable">player1Roll&nbsp;&#11206;</nobr></a>&nbsp;</p>
+              </div>
+            </div>
+            <nobr class="collapseSymbol">&nbsp;<strong>+</strong>&nbsp;</nobr>
+          </div>
+        </div>
+        <p>else if &nbsp; <a class="inputInsert">button <nobr class="symbol">&nbsp;B&nbsp;&#11206;</nobr> is pressed &nbsp;</a> then&nbsp;</p>
+        <div class="blockNotch">
+          <div class="logicBlock">
+            <p>if &nbsp; <a class="logicInsert"><nobr class="variable">player1Roll&nbsp;&#11206; </nobr>&nbsp;<nobr class="symbol">&nbsp;&gt;&nbsp;&#11206;</nobr>&nbsp;<nobr class="editValue">&nbsp;0&nbsp;</nobr>&nbsp;</a> then&nbsp;&nbsp;</p>
+            <div class="blockNotch">
+              <div class="basicBlock">
+                <p>show number &nbsp; <a class="variable">player1Roll &nbsp; &#11206;</a>&nbsp;</p>
+              </div>
+            </div>
+            <a class="collapseSymbol">&nbsp;<strong>+</strong>&nbsp;</a>
+          </div>
+        </div>
+        <p>else if &nbsp; <a class="inputInsert">logo is pressed&nbsp;&nbsp;</a> then&nbsp;&nbsp;</p>
+        <div class="blockNotch">
+          <div class="basicBlock">
+            <p>show number &nbsp; <a class="radioOuterVariable">received packet <nobr class="radioInnerVariable">signal strength&nbsp;&#11206;</nobr></a>&nbsp;</p>
+          </div>
+        </div>
+        <p>else if &nbsp;<a class="inputInsert">button <nobr class="symbol">&nbsp;A&nbsp;&#11206;</nobr> is pressed&nbsp;&nbsp;</a> then&nbsp;</p>
+        <div class="blockNotch">
+          <div class="logicBlock">
+            <p>if &nbsp; <a class="logicInsert"><nobr class="variable">player2Roll&nbsp;&#11206; </nobr>&nbsp;<nobr class="symbol">&nbsp;&gt;&nbsp;&#11206;</nobr>&nbsp;<nobr class="editValue">&nbsp;0&nbsp;</nobr>&nbsp;</a> then&nbsp;&nbsp;</p>
+            <div class="blockNotch">
+              <div class="basicBlock">
+                <p>show number &nbsp; <a class="variable">player2Roll &nbsp; &#11206;</a>&nbsp;</p>
+              </div>
+            </div>
+            <a class="collapseSymbol">&nbsp;<strong>+</strong>&nbsp;</a>
+          </div>
+        </div>
+        <p>else</p>
+        <div class="blockNotch">
+          <br>
+        </div>
+        <a class="collapseSymbol">&nbsp;<strong>+</strong>&nbsp;</a>
+      </div>
+    </div>
+    <br>
+  </div>
+
+  <br>
+  <br>
+
+  <div class="basicBlock">
+    <p>forever</p>
+    <div class="blockNotch">
+      <div class="basicBlock" style="padding-right: 1rem;">
+        <p>show leds &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+        <div class="fiveColumnGrid">
+            <div class="whiteBack"><br></div>
+            <div class="whiteBorder"><br></div>
+            <div class="whiteBorder"><br></div>
+            <div class="whiteBorder"></div>
+            <div class="whiteBorder"></div>
+            <!---->
+            <div class="whiteBack"><br></div>
+            <div class="whiteBorder"></div>
+            <div class="whiteBorder"></div>
+            <div class="whiteBorder"></div>
+            <div class="whiteBorder"></div>
+            <!---->
+            <div class="whiteBorder"><br></div>
+            <div class="whiteBorder"></div>
+            <div class="whiteBorder"></div>
+            <div class="whiteBorder"></div>
+            <div class="whiteBorder"></div>
+            <!---->
+            <div class="whiteBorder"><br></div>
+            <div class="whiteBorder"></div>
+            <div class="whiteBorder"></div>
+            <div class="whiteBorder"></div>
+            <div class="whiteBorder"></div>
+            <!---->
+            <div class="whiteBorder"><br></div>
+            <div class="whiteBorder"></div>
+            <div class="whiteBorder"></div>
+            <div class="whiteBorder"></div>
+            <div class="whiteBorder"></div>
+        </div>
+        <br>
+    </div>
+    <div class="basicBlock" style="padding-right: 1rem;">
+        <p>show leds &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+        <div class="fiveColumnGrid">
+            <div class="whiteBorder"><br></div>
+            <div class="whiteBack"><br></div>
+            <div class="whiteBack"><br></div>
+            <div class="whiteBorder"></div>
+            <div class="whiteBorder"></div>
+            <!---->
+            <div class="whiteBorder"><br></div>
+            <div class="whiteBack"></div>
+            <div class="whiteBack"></div>
+            <div class="whiteBorder"></div>
+            <div class="whiteBorder"></div>
+            <!---->
+            <div class="whiteBorder"><br></div>
+            <div class="whiteBack"></div>
+            <div class="whiteBorder"></div>
+            <div class="whiteBorder"></div>
+            <div class="whiteBorder"></div>
+            <!---->
+            <div class="whiteBack"><br></div>
+            <div class="whiteBack"></div>
+            <div class="whiteBorder"></div>
+            <div class="whiteBorder"></div>
+            <div class="whiteBorder"></div>
+            <!---->
+            <div class="whiteBorder"><br></div>
+            <div class="whiteBorder"></div>
+            <div class="whiteBorder"></div>
+            <div class="whiteBorder"></div>
+            <div class="whiteBorder"></div>
+        </div>
+        <br>
+    </div>
+    <div class="basicBlock" style="padding-right: 1rem;">
+        <p>show leds &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+        <div class="fiveColumnGrid">
+            <div class="whiteBorder"><br></div>
+            <div class="whiteBorder"><br></div>
+            <div class="whiteBorder"><br></div>
+            <div class="whiteBack"></div>
+            <div class="whiteBack"></div>
+            <!---->
+            <div class="whiteBack"><br></div>
+            <div class="whiteBack"></div>
+            <div class="whiteBorder"></div>
+            <div class="whiteBack"></div>
+            <div class="whiteBack"></div>
+            <!---->
+            <div class="whiteBorder"><br></div>
+            <div class="whiteBack"></div>
+            <div class="whiteBorder"></div>
+            <div class="whiteBack"></div>
+            <div class="whiteBorder"></div>
+            <!---->
+            <div class="whiteBorder"><br></div>
+            <div class="whiteBack"></div>
+            <div class="whiteBack"></div>
+            <div class="whiteBack"></div>
+            <div class="whiteBorder"></div>
+            <!---->
+            <div class="whiteBorder"><br></div>
+            <div class="whiteBorder"></div>
+            <div class="whiteBorder"></div>
+            <div class="whiteBorder"></div>
+            <div class="whiteBorder"></div>
+        </div>
+        <br>
+    </div>
+      <div class="basicBlock">
+        <p>clear screen</p>
+      </div>
+      <div class="basicBlock">
+        <p>show number <a class="inputVariable">sound level</a>&nbsp;</p>
+      </div>
+    </div>
+    <br>
+  </div>
+
+  <br>
+  <br>
+
+  <div class="basicBlock">
+    <p>am byth</p>
+    <div class="blockNotch">
+      <div class="logicBlock">
+        <p><a class="variable">ystod1 &#11206; &nbsp;</a> show color <a class="logicInnerVariable">red &#11206;</a> &nbsp;</p>
+      </div>
+      <div class="logicBlock">
+        <p><a class="variable">ystod2 &#11206; &nbsp;</a> show color <a class="logicInnerVariable">black &#11206;</a> &nbsp;</p>
+      </div>
+      <div class="logicBlock">
+        <p><a class="variable">ystod3 &#11206; &nbsp;</a> show color <a class="logicInnerVariable">black &#11206;</a> &nbsp;</p>
+      </div>
+      <div class="basicBlock">
+        <p>oedi (ms) <a class="editValue">10000 &#11206;</a>&nbsp;</p>
+      </div>
+      <div class="logicBlock">
+        <p><a class="variable">ystod1 &#11206; &nbsp;</a> show color <a class="logicInnerVariable">red &#11206;</a> &nbsp;</p>
+      </div>
+      <div class="logicBlock">
+        <p><a class="variable">ystod2 &#11206; &nbsp;</a> show color <a class="logicInnerVariable">yellow &#11206;</a> &nbsp;</p>
+      </div>
+      <div class="logicBlock">
+        <p><a class="variable">ystod3 &#11206; &nbsp;</a> show color <a class="logicInnerVariable">black &#11206;</a> &nbsp;</p>
+      </div>
+      <div class="basicBlock">
+        <p>oedi (ms) <a class="editValue">5000 &#11206;</a>&nbsp;</p>
+      </div>
+      <div class="logicBlock">
+        <p><a class="variable">ystod1 &#11206; &nbsp;</a> show color <a class="logicInnerVariable">black &#11206;</a> &nbsp;</p>
+      </div>
+      <div class="logicBlock">
+        <p><a class="variable">ystod2 &#11206; &nbsp;</a> show color <a class="logicInnerVariable">black &#11206;</a> &nbsp;</p>
+      </div>
+      <div class="logicBlock">
+        <p><a class="variable">ystod3 &#11206; &nbsp;</a> show color <a class="logicInnerVariable">green &#11206;</a> &nbsp;</p>
+      </div>
+      <div class="basicBlock">
+        <p>oedi (ms) <a class="editValue">10000 &#11206;</a>&nbsp;</p>
+      </div>
+      <div class="logicBlock">
+        <p><a class="variable">ystod1 &#11206; &nbsp;</a> show color <a class="logicInnerVariable">black &#11206;</a> &nbsp;</p>
+      </div>
+      <div class="logicBlock">
+        <p><a class="variable">ystod2 &#11206; &nbsp;</a> show color <a class="logicInnerVariable">yellow &#11206;</a> &nbsp;</p>
+      </div>
+      <div class="logicBlock">
+        <p><a class="variable">ystod3 &#11206; &nbsp;</a> show color <a class="logicInnerVariable">black &#11206;</a> &nbsp;</p>
+      </div>
+      <div class="basicBlock">
+        <p>oedi (ms) <a class="editValue">5000 &#11206;</a>&nbsp;</p>
+      </div>
+    </div>
+    <br>
+  </div>
+    
+  
+
+      
+    
+  <!-- Dice matrices framework
+  <div>
+    <table class="matrix">
+      <tr>
+        <th></th>
+        <th></th>
+        <th colspan="6">Player A <br><br></th>
+      </tr>
+      <tr>
+        <th></th>
+        <th class="matrixWidth"></th>
+        <th class="matrixWidth">1</th>
+        <th class="matrixWidth">2</th>
+        <th class="matrixWidth">3</th>
+        <th class="matrixWidth">4</th>
+        <th class="matrixWidth">5</th>
+        <th class="matrixWidth">6</th>
+      </tr>
+      <tr>
+        <th rowspan="6" style="transform: rotate(-90deg);">Player B <br></th>
+        <th class="matrixHeight">1</th>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <th class="matrixHeight">2</th>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <th class="matrixHeight">3</th>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <th class="matrixHeight">4</th>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <th class="matrixHeight">5</th>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <th class="matrixHeight">6</th>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+    </table>
+  </div>
+  -->
+  
+  <div id="homePageButton"></div>
+</body>
+</html>

@@ -1,0 +1,1148 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Mathemateg Tynnu Calonnau</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+  <meta name="description" content="Yn y gweithdy hwn, byddwn yn dysgu sut i dynnu llun calonnau gan ddefnyddio amryw sgiliau mathemategol mwyfwy anodd.">
+  <meta name="keywords" content="Aberystwyth University, Maths, home-schooling, classroom resources, educational material, workshops, outreach, Santes Dwynwen, St. Dwynwen, Hearts, Geometry, Shapes, Trigonometry, parametric equations, mobius strip, Valentines">
+  <meta name="author" content="Ms Natalie Roberts (nar25@aber.ac.uk)">
+  <meta name="references" content="http://www.mathematische-basteleien.de/heart.htm, https://mathscareers.org.uk/valentines-day-maths-what-is-the-equation-for-a-heart/, https://mathworld.wolfram.com/Cardioid.html, https://www.mathscareers.org.uk/valentines-maths-mobius-hearts/">
+  <link rel="stylesheet" href="../snowTest.css">
+  <script src="../LoveWorkshops.js"></script>
+  <link rel="stylesheet" href="../loveWorkshops.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>
+  <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <script>
+  MathJax = {
+    chtml: { displayAlign: 'left' }
+  };
+  </script>
+</heading>
+<body>
+  <div>
+    <img class="aberLogo" src="../../Images/AberLogo.png" width="35%">
+  </div>
+  <div id="snowOff">
+    <center><p><button class="snowButton" onclick="snowOff()">Diffodd y calonnau</button></p></center>
+  </div>
+  <div id="snowOn">
+    <center><p><button class="snowButton" onclick="snowOn()">Goleuo'r calonnau</button></p></center>
+  </div>
+  <div class="lang">
+    <p><a class="langTab" href="./drawingHearts.html">English</a></p>
+  </div>
+  <!--<div class="constructionBanner">
+    <p>YN AROS AM GYFIEITHIAD - DYCHWELWCH YN FUAN</p>
+  </div>-->
+  <div class="heading">
+    <h1>Mathemateg Tynnu Calonnau</h1>
+    <p>Yn y gweithdy hwn, byddwn yn dysgu sut i dynnu llun calonnau gan ddefnyddio amryw sgiliau mathemategol mwyfwy anodd.</p>
+    <p>Cliciwch ar deitl eich lefel ddewisiedig i ddatgelu'r heriau, a gweld pa mor bell y gallwch wthio eich hun.</p>
+  </div>
+  <div class="section1">
+    <div class="card">
+      <div class="card-header-alt">
+        <a class="card-link" data-toggle="collapse" href="#collapseOne">
+          <h2>Lefel Anhawster: Cynradd</h2>
+        </a>
+      </div>
+      <div id="collapseOne" class="collapse">
+        <div class="card-body">
+          <div class="challenge">
+            <p>Rhaid defnyddio gwahanol siapiau i bob un o'r heriau isod. Mae'r templedau ar gyfer pob un o'r rhain yn ein <a href="./Images/primaryTemplates.pdf" target="_blank" rel="noopener noreferrer">pdf Templedau Cynradd</a></p>
+            <br>
+            <h3>Her 1:</h3>
+            <p>Allwch chi greu calon gan ddefnyddio'r siapiau hyn?</p>
+            <img width="50%" src="./Images/challenge1.png" alt="Sgw&acirc;r a dau hanner cylch. Mae ochr syth pob hanner cylch yr un hyd ag un ochr y sgw&acirc;r">
+            <br>
+            <div class="card">
+              <div class="card-header">
+                <a class="card-link" data-toggle="collapse" href="#collapseHintOne">
+                  Awgrym:
+                </a>
+              </div>
+              <div id="collapseHintOne" class="collapse">
+                <div class="card-body">
+                  <p>Cylchdrowch y sgw&acirc;r i orwedd ar un pwynt fel hyn:</p>
+                  <img width="15%" src="./Images/challenge1Hint.png" alt="Y sgw&acirc;r wedi ei chylchdroi i edrych fel diemwnt">
+                </div>
+              </div>
+            </div>
+            <br>
+            <div class="card">
+              <div class="card-header">
+                <a class="card-link" data-toggle="collapse" href="#collapseAnswerOne">
+                  Ateb:
+                </a>
+              </div>
+              <div id="collapseAnswerOne" class="collapse">
+                <div class="card-body">
+                  <img width="20%" src="./Images/challenge1Ans.png" alt="Y sgw&acirc;r wedi ei chylchdroi i edrych fel diemwnt. Yna, gosodir ymylon syth y ddau hanner cylch ar hyd ddwy ochr uchaf y diemwnt. Yr effaith a gr&euml;ir yw cynllun calon sy'n hawdd i'w adnabod.">
+                </div>
+              </div>
+            </div>
+          </div>
+          <br>
+          <div class="challenge">
+            <h3>Her 2:</h3>
+            <p>Allwch chi greu calon gan ddefnyddio'r siapiau hyn?</p>
+            <img width="40%" src="./Images/challenge2.png" alt="Dau driongl ongl sgw&acirc;r unfath a dau hanner cylch unfath. Mae ymylon syth yr hanner cylchoedd yr un hyd ag ochr fyrraf y trionglau">
+            <br>
+            <br>
+            <div class="card">
+              <div class="card-header">
+                <a class="card-link" data-toggle="collapse" href="#collapseHintTwo">
+                  Awgrym:
+                </a>
+              </div>
+              <div id="collapseHintTwo" class="collapse">
+                <div class="card-body">
+                  <p>Dechreuwch trwy baru ochr syth hanner cylch ag ochr o'r un hyd ar driongl</p>
+                </div>
+              </div>
+            </div>
+            <br>
+            <div class="card">
+              <div class="card-header">
+                <a class="card-link" data-toggle="collapse" href="#collapseAnswerTwo">
+                  Ateb:
+                </a>
+              </div>
+              <div id="collapseAnswerTwo" class="collapse">
+                <div class="card-body">
+                  <img width="20%" src="./Images/challenge2Ans.png" alt="Mae ymylon syth yr hanner cylchoedd yn cael eu gosod ar ochr y triongl sy'n cyfateb iddynt o ran ei hyd. Mae'r rhain yn ffurfio llinellau crymion uchaf si&acirc;p calon a gellir paru ochrau'r triongl i ffurfio triongl isosgeles.">
+                </div>
+              </div>
+            </div>
+          </div>
+          <br>
+          <div class="challenge">
+            <h3>Her 3:</h3>
+            <p>Allwch chi greu cynllun tebyg i galon gan ddefnyddio'r siapiau hyn?</p>
+            <img width="40%" src="../../ImageLibrary/Seasonal/StDwynwen/DrawingHearts/Answers/C3.png" alt="Hanner cylch mawr a dau hanner cylch unfath llai. Mae gan yr hanner cylchoedd llai ymyl syth sydd hanner hyd yr ymyl ar yr hanner cylch mwy.">
+            <br>
+            <br>
+            <div class="card">
+              <div class="card-header">
+                <a class="card-link" data-toggle="collapse" href="#collapseHintThree">
+                  Awgrym:
+                </a>
+              </div>
+              <div id="collapseHintThree" class="collapse">
+                <div class="card-body">
+                  <p>Un ymyl syth yn unig sydd gan bob si&acirc;p yn yr her yma. Rhaid i'r ymylon syth orwedd yn erbyn ei gilydd.</p>
+                </div>
+              </div>
+            </div>
+            <br>
+            <div class="card">
+              <div class="card-header">
+                <a class="card-link" data-toggle="collapse" href="#collapseAnswerThree">
+                  Ateb:
+                </a>
+              </div>
+              <div id="collapseAnswerThree" class="collapse">
+                <div class="card-body">
+                  <img width="20%" src="./Images/challenge3Ans.png" alt="Mae'r hanner cylch mwyaf yn cynrychioli hanner isaf cylch ac mae'r ddau hanner cylch llai yn gorwedd ar y top, ac yn cwrdd hanner ffordd.">
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="challenge">
+            <h3>Gweithgaredd Plethu Calonnau</h3>
+            <p>Er mwyn ychwanegu elfen o hwyl i'r ymarfer, rydym wedi cynnwys y cyfarwyddiadau hyn ar gyfer creu eich cynlluniau calonnau plethedig eich hunain.</p>
+            <img width="25%" src="./Images/weavingTemplates.png" alt="Mae'r ddau dempled yma wedi eu ffurfio o sgw&acirc;r &acirc; hanner cylch sydd ynghlwm wrth hyd llawn un ymyl. Mae llinell ddi-dor yn dynodi'r ochr sy'n uno. Mae gwahanodau ('dashed lines') yn rhannu'r sgw&acirc;r yn 10 colofn o'r ymyl sy'n uno at ochr y sgw&acirc;r sydd gyferbyn.">
+            <p>Gallwch un ai dynnu llun eich fersiwn chi o'r siapiau hyn neu ddefnyddio ein <a href="./Images/weavingTemplates.pdf"  target="_blank" rel="noopener noreferrer">templedau printiadwy ar gyfer calonnau plethedig</a>.</p>
+            <p>Rydym yn argymell eich bod yn defnyddio cerdyn yn hytrach na phapur er mwyn osgoi rhwygo ar ddamwain.</p>
+            <p class="warning">Gan fod defnyddio siswrn yn rhan o'r gweithgaredd hwn, gwnewch yn sicr fod oedolyn cyfrifol yn eich goruchwylio.</p>
+            <p>Rhaid ichi dorri'r ddau si&acirc;p o amgylch yr amlinelliad cyfan - Peidiwch &acirc; thorri'r llinell ddi-dor sy'n mynd trwy'r siapiau.</p>
+            <p>Nawr, torrwch ar hyd bob un o'r gwahanodau hyd at y llinell ddi-dor.</p>
+            <p>Plethwch yr edefynnau gyda'i gilydd, yn ofalus, fel y dangosir yn y lluniau isod:</p>
+            <img width="25%" src="Images/weaving1.jpg" alt="templedau'r galon ar &ocirc;l i'r edefyn glas cyntaf gael ei blethu ar draws yr un coch">
+            <br>
+            <img width="25%" src="Images/weaving2.jpg" alt="templedau'r galon ar &ocirc;l i'r ail edefyn glas gael ei blethu ar draws yr un coch">
+            <p>Ar &ocirc;l ei gwblhau, fe ddylai edrych yn debyg i hyn:</p>
+            <img width="25%" src="Images/weaving3.jpg" alt="cynlllun calon blethedig wedi ei gwblhau">
+            <p>Awgrymiadau: Gallech ddefnyddio clipiau papurau i ddal yr edefynnau yn eu lle tan i chi eu cwblhau. Gallwch hefyd ddefnyddio t&acirc;p clir ar y cefn i'w ddal mewn lle.</p>
+            <p>Chwilio am ragor i'w wneud? Rhowch gynnig ar wahanol liwiau, meintiau a niferoedd edefynnau.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <br>
+  <div class="section2">
+    <div class="card">
+      <div class="card-header-alt">
+        <a class="card-link" data-toggle="collapse" href="#collapseTwo">
+          <h2>Lefel Anhawster: Uwchradd</h2>
+        </a>
+      </div>
+      <div id="collapseTwo" class="collapse">
+        <div class="card-body">
+          <p>Cynlluniwyd yr heriau hyn i brofi eich gwybodaeth am ddisgrifiadau siapiau a llinellau.</p>
+          <p>Bydd angen pensel, pren mesur, onglydd a chwmpawd tynnu llun, arnoch.</p>
+          <br>
+          <div class="challenge">
+            <h3>Her 4:</h3>
+            <p>Dilynwch y cyfarwyddiadau hyn:</p>
+            <ol>
+              <li><p>Tynnwch lun triongl isosgeles yn sefyll ar ei bwynt. Dylai fod yn 5cm o led a 7cm o uchder.</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns4S1">
+                      Ateb:
+                    </a>
+                  </div>
+                  <div id="collapseAns4S1" class="collapse">
+                    <div class="card-body">
+                      <img width="15%" src="./Images/challenge4S1Ans.png" alt="triongl &acirc; pharamedrau i gyflawni'r cam hwn">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>Enwch y pwyntiau ar y llinell lorweddol yn A (ar y chwith) a B (ar y dde), a'r pwynt ar ei waelod yw C</p></li>
+              <li><p>O bwynt A, tynnwch linell 5cm berpendicwlar i linell AC tuag at i fyny.</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseHint4S3">
+                      Awgrym:
+                    </a>
+                  </div>
+                  <div id="collapseHint4S3" class="collapse">
+                    <div class="card-body">
+                      <p class="question">Beth yw ystyr <b>perpendicwlar</b>?</p>
+                      <p>Er mwyn bod yn berpendicwlar i linell, rhaid bod ar onglau sgw&acirc;r (90&deg;) iddi</p>
+                    </div>
+                  </div>
+                </div>
+                <br>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns4S3">
+                      Ateb:
+                    </a>
+                  </div>
+                  <div id="collapseAns4S3" class="collapse">
+                    <div class="card-body">
+                      <img width="15%" src="../../Seasonal/StDwynwen/DrawingHearts/Images/C4S3Ans.png" alt="llinell a ychwanegwyd at y triongl blaenorol o bwynt A, ar ongl 90&deg; i'r llinell AC.">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>O bwynt B, tynnwch linell berpendicwlar i linell BC, mae'n croesi'r llinell a dynnwyd yn y cam blaenorol ar bwynt D</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns4S4">
+                      Ateb:
+                    </a>
+                  </div>
+                  <div id="collapseAns4S4" class="collapse">
+                    <div class="card-body">
+                      <img width="15%" src="./Images/challenge4S4Ans.png" alt="Y triongl a ffurfiwyd trwy ychwanegu pwynt D">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>Gan ddefnyddio cwmpawd, tynnwch lun arc, gyda'r cloc, o bwynt A i D</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseHint4S5">
+                      Awgrym:
+                    </a>
+                  </div>
+                  <div id="collapseHint4S5" class="collapse">
+                    <div class="card-body">
+                      <p class="question">Beth yw <b>arc</b>?</p>
+                      <p>Rhan o gylchedd (ymyl) cylch yw arc.</p>
+                      <p class="question">Sut mae gosod y cwmpawd ar gyfer yr arc hwn?</p>
+                      <p>Dylai pigyn y cwmpawd fod yng nghanol y cylch, a fydd yng nghanol llinell AD.</p>
+                      <p>Dylid agor y cwmpawd er mwyn i'r pensel ddechrau ar bwynt A.</p>
+                    </div>
+                  </div>
+                </div>
+                <br>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns4S5">
+                      Ateb:
+                    </a>
+                  </div>
+                  <div id="collapseAns4S5" class="collapse">
+                    <div class="card-body">
+                      <img width="15%" src="./Images/challenge4S5Ans.png" alt="Ychwanegu arc hanner cylchol sy'n uno pwyntiau A a D">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>Gan ddefnyddio cwmpawd, tynnwch lun arc, yn groes i'r cloc, o bwynt B i D</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns4S6">
+                      Ateb:
+                    </a>
+                  </div>
+                  <div id="collapseAns4S6" class="collapse">
+                    <div class="card-body">
+                      <img width="15%" src="./Images/challenge4S6Ans.png" alt="Ychwanegu ail arc hanner cylchol sy'n uno pwyntiau B a D">
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ol>
+          </div>
+          <div class="challenge">
+            <h3>Her 5:</h3>
+            <p>Dilynwch y cyfarwyddiadau hyn:</p>
+            <ol>
+              <li><p>Tynnwch linell lorweddol 5cm</p></li>
+              <li><p>Marciwch un pwynt terfyn yn A a'r pwynt arall yn B</p></li>
+              <li><p>Gan ddefnyddio pwynt A fel y canol, tynnwch lun cylch gyda radiws o 2.5cm</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseHint5S3">
+                      Awgrym:
+                    </a>
+                  </div>
+                  <div id="collapseHint5S3" class="collapse">
+                    <div class="card-body">
+                      <p class="question">Beth yw <b>radiws</b> cylch?</p>
+                      <p>Y radiws yw'r pellter rhwng canol y cylch ac unrhyw bwynt ar yr arc/cylchedd.</p>
+                      <img width="30%" src="../../ImageLibrary/Seasonal/StDwynwen/DrawingHearts/Images/radius.png" alt="Tri chylch, a chanddynt linell bob un sy'n uno'r canol &acirc; gwahanol rannau o arc/cylchedd y cylch">
+                    </div>
+                  </div>
+                </div>
+                <br>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns5S3">
+                      Ateb:
+                    </a>
+                  </div>
+                  <div id="collapseAns5S3" class="collapse">
+                    <div class="card-body">
+                      <img width="15%" src="./Images/challenge5S3Ans.png" alt="Cylch &acirc; radiws o 2.5cm a llinell lorweddol 5cm o'i ganol ac allan i'r dde.">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>Gan ddefnyddio pwynt B fel y canol, tynnwch lun cylch &acirc; diamedr o 5cm</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseHint5S4">
+                      Awgrym:
+                    </a>
+                  </div>
+                  <div id="collapseHint5S4" class="collapse">
+                    <div class="card-body">
+                      <p class="question">Beth yw <b>diamedr</b> cylch?</p>
+                      <p>Y diamedr yw'r pellter rhwng pwyntiau cyferbyn ar arc/cylchedd cylch.</p>
+                      <img width="30%" src="./Images/diameter.png" alt="Tri chylch, a chanddynt linell bob un sy'n uno dau wahanol bwynt cyferbyn ar eu harcau/cylcheddau">
+                    </div>
+                  </div>
+                </div>
+                <br>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns5S4">
+                      Ateb:
+                    </a>
+                  </div>
+                  <div id="collapseAns5S4" class="collapse">
+                    <div class="card-body">
+                      <img width="15%" src="./Images/challenge5S4Ans.png" alt="Dau gylch unfath a'u canol ym mhob pen i linell lorweddol, ac yn cyffwrdd yng nghanol y llinell.">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>Yn y man lle mae'r ddau gylch yn cwrdd, tynnwch linell syth tuag at i lawr 7cm. Diwedd y llinell yw pwynt C</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns5S5">
+                      Ateb:
+                    </a>
+                  </div>
+                  <div id="collapseAns5S5" class="collapse">
+                    <div class="card-body">
+                      <img width="15%" src="../../ImageLibrary/Seasonal/StDwynwen/DrawingHearts/Answers/C5Step5.png" alt="Dau gylch unfath a'u canol ym mhob pen i linell lorweddol, ac yn cyffwrdd yng nghanol y llinell. Mae llinell 7cm ychwanegol yn mynd tuag at i lawr yn fertigol o ganol llinell AB (lle mae'r cylchoedd yn cwrdd)">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>Tynnwch lun y llinell dangiad ar gyfer pob cylch a fydd yn cysylltu &acirc; phwynt C</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseHint5S6">
+                      Awgrym:
+                    </a>
+                  </div>
+                  <div id="collapseHint5S6" class="collapse">
+                    <div class="card-body">
+                      <p class="question">Beth yw llinell <b>dangiad</b>?</p>
+                      <p>Tangiad cylch yw unrhyw linell syth sy'n cyffwrdd ymyl cylch heb basio trwy arc y cylch.</p>
+                      <img width="30%" src="./Images/tangent.png" alt="Tri chylch, a chanddynt linell syth bob un sy'n cyffwrdd &acirc; man gwahanol ar arc/cylchedd y cylch">
+                    </div>
+                  </div>
+                </div>
+                <br>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns5S6">
+                      Ateb:
+                    </a>
+                  </div>
+                  <div id="collapseAns5S6" class="collapse">
+                    <div class="card-body">
+                      <img width="15%" src="../../Seasonal/StDwynwen/DrawingHearts/Images/C5S6Answer.png" alt="Dau gylch unfath, a'u canol ym mhob pen i linell orweddol, ac yn cyffwrdd yng nghanol y llinell. Mae llinell 7cm yn mynd tuag at i lawr yn fertigol o ganol llinell AB (lle mae'r cylchoedd yn cwrdd). Ychwanegwyd dwy linell arall o bwynt C, un ar gyfer pob un o'r cylchoedd ac yn cysylltu ar dangiad">
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ol>
+          </div>
+          <div class="challenge">
+            <h3>Her 6:</h3>
+            <p>Dilynwch y cyfarwyddiadau hyn:</p>
+            <ol>
+              <li><p>Tynnwch lun sgw&acirc;r a chanddi arwynebedd 36cm<sup>2</sup></p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseHint6S1">
+                      Awgrym:
+                    </a>
+                  </div>
+                  <div id="collapseHint6S1" class="collapse">
+                    <div class="card-body">
+                      <p class="question">Sut mae gweithio allan hyd yr ochrau?</p>
+                      <p>Arwynebedd unrhyw sgw&acirc;r neu betrayal = lled &times; uchder.</p>
+                      <p>Yr un lled ac uchder sydd i sgw&acirc;r</p>
+                      <img width="30%" src="./Images/area.png" alt="Tair sgw&acirc;r, mae ochrau'r gyntaf 1cm o hyd ac mae ganddi felly arwynebedd o 1cm sgw&acirc;r, mae ochrau'r ail yn 2cm ac mae ganddi felly arwynebedd o 2 &times; 2 = 4 cm sgw&acirc;r, ac mae ochrau'r drydedd yn 3cm ac arwynebedd = 3 &times; 3 = 9 cm sgw&acirc;r ">
+                    </div>
+                  </div>
+                </div>
+                <br>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns6S1">
+                      Ateb:
+                    </a>
+                  </div>
+                  <div id="collapseAns6S1" class="collapse">
+                    <div class="card-body">
+                      <img width="15%" src="../../Seasonal/StDwynwen/DrawingHearts/Images/C6S1Answer.png" alt="Sgw&acirc;r a chanddi ochrau 6cm o hyd">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>Labelwch y corneli yn A, B, C a D, i gyfeiriad y cloc, gydag A ar y chwith uchaf.</p></li>
+              <li><p>Tynnwch lun cylch a chanddo ddiamedr 6cm, a phwynt A yw'r canol</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseHint6S3">
+                      Awgrym:
+                    </a>
+                  </div>
+                  <div id="collapseHint6S3" class="collapse">
+                    <div class="card-body">
+                      <p class="question">Beth yw <b>diamedr</b> cylch?</p>
+                      <p>Diamedr yw'r pellter rhwng pwyntiau cyferbyn ar arc/cylchedd cylch.</p>
+                      <img width="30%" src="./Images/diameter.png" alt="Tri chylch, a chanddynt linell bob un sy'n cyffwrdd &acirc; dau wahanol bwynt cyferbyn ar eu harcau/cylcheddau">
+                    </div>
+                  </div>
+                </div>
+                <br>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns6S3">
+                      Ateb:
+                    </a>
+                  </div>
+                  <div id="collapseAns6S3" class="collapse">
+                    <div class="card-body">
+                      <img width="15%" src="./Images/challenge6S3Ans.png" alt="Sgw&acirc;r a chylch o led hafal yn gorgyffwrdd, &acirc; chanol y cylch ar gornel chwith uchaf y sgw&acirc;r">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>Ailadroddwch y cam diwethaf gan ddefnyddio pwyntiau B, C a D fel y canol</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns6S4">
+                      Ateb:
+                    </a>
+                  </div>
+                  <div id="collapseAns6S4" class="collapse">
+                    <div class="card-body">
+                      <img width="15%" src="./Images/challenge6S4Ans.png" alt="Sgw&acirc;r a phedwar cylch o led hafal yn gorgyffwrdd, &acirc; chanol pob cylch ar un o gorneli'r sgw&acirc;r">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>Gan ddefnyddio pen/pensel coch, lliwich y cylchoedd sy'n amgylchynu pwyntiau A a B</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns6S5">
+                      Ateb:
+                    </a>
+                  </div>
+                  <div id="collapseAns6S5" class="collapse">
+                    <div class="card-body">
+                      <img width="15%" src="./Images/challenge6S5Ans.png" alt="Siapiau a chynllun y cam blaenorol, gyda'r ddau gylch uchaf wedi eu huwcholeuo">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>Gyda'r un pen/pensel coch, lliwiwch y si&acirc;p a ffurfiwyd y tu mewn i'r sgw&acirc;r gan arcau'r pedwar cylch</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns6S6">
+                      Ateb:
+                    </a>
+                  </div>
+                  <div id="collapseAns6S6" class="collapse">
+                    <div class="card-body">
+                      <img width="15%" src="https://outreach-hub.aber.ac.uk/Maths/Seasonal/DrawingHearts/Answers/C6Step6.png" alt="Yr un siapiau a chynllun &acirc;'r cam blaenorol, gyda'r si&acirc;p a ffurfir y tu mewn i'r sgw&acirc;r gan arcau'r pedwar gwahanol gylch hefyd yn cael ei uwcholeuo - mae'r ardaloedd a uwcholeuir nawr yn dangos amrywiad ar gynllun calon">
+                      <p>Er mwyn helpu i ddangos cynllun terfynol calon, rydym wedi dileu amlinelliad y siapiau yn y fersiwn isod:</p>
+                      <img width="15%" src="./Images/challenge6Ans.png" alt="Y cynllun uchod ond gydag amlinelliad y sgw&acirc;r a'r ddau gynllun isaf wedi eu dileu, gan adael si&acirc;p calon yn unig">
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ol>
+          </div>
+          <br>
+          <br>
+          <b><p>Ar gyfer y detholiad nesaf o heriau, bydd angen defnyddio siswrn, glud a th&acirc;p.</p></b>
+          <div class="challenge">
+            <h3>Her 7:</h3>
+            <ol>
+              <li><p>Estynnwch ddarn A4 o bapur neu gerdyn.</p></li>
+              <li><p>Torrwch stribed 2cm o led.</p></li>
+              <li><p>Defnyddiwch y stribed hwn o bapur (sydd &acirc; dwy ochr), a cheisiwch greu si&acirc;p unochrog.</p></li>
+            </ol>
+            <p>Ni fydd yn rhaid i chi ddefnyddio siswrn, ond bydd angen t&acirc;p arnoch.</p>
+            <div class="card">
+              <div class="card-header">
+                <a class="card-link" data-toggle="collapse" href="#collapseHint7">
+                  Awgrym:
+                </a>
+              </div>
+              <div id="collapseHint7" class="collapse">
+                <div class="card-body">
+                  <p class="question">Onid yw'n amhosib? Bydd dwy ochr i'r papur o hyd.</p>
+                  <p>Mae'n bosib. Ceir 'tro' annisgwyl i'r her wrth dapio'r ddau ben at ei gilydd.</p>
+                </div>
+              </div>
+            </div>
+            <br>
+            <div class="card">
+              <div class="card-header">
+                <a class="card-link" data-toggle="collapse" href="#collapseAns7">
+                  Ateb:
+                </a>
+              </div>
+              <div id="collapseAns7" class="collapse">
+                <div class="card-body">
+                  <p>Er mwyn creu si&acirc;p unochrog, tapiwch y papur mewn dolen trwy ei droi unwaith yn unig. I'w brofi, mynnwch ben neu bensel a thynnwch linell ar hyd canol y stribed - dylai uno heb gael ei dynnu o'r papur, gan brofi ei fod yn unochrog.</p>
+                  <img width="20%" src="./Images/challenge7Ans.jpg" alt="Stribed o gerdyn a'i ddau ben wedi eu tapio gyda'i gilydd er mwyn ffurfio dolen ac ynddi un troad">
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="challenge">
+            <h3>Her 8:</h3>
+            <p>Gelwir y si&acirc;p unochrog hwn yn Stribed M&ocirc;bius.</p>
+            <ol>
+              <li><p>Un ai cr&euml;wch Stribed M&ocirc;bius neu ddefnyddio'r un o her 7, tynnwch linell i lawr y canol.</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseHint8S1">
+                      Datgelwch y Llun
+                    </a>
+                  </div>
+                  <div id="collapseHint8S1" class="collapse">
+                    <div class="card-body">
+                      <img width="20%" src="./Images/challenge7Ans.jpg" alt="Stribed o gerdyn &acirc;'i ddau ben wedi eu tapio gyda'i gilydd i ffurfio dolen ac ynddi un troad. Marciwyd llinell ar hyd canol y stribed.">
+                    </div>
+                  </div>
+                </div>
+
+              </li>
+              <li><p>Pa si&acirc;p/siapiau fyddai'n cael eu creu pe bawn ni'n torri ar hyd y llinell hon? Ystyriwch, ond peidiwch &acirc; gwneud hyn eto.</p></li>
+              <li><p>Meddyliwch am (neu hyd yn oed arbrofwch gyda) beth fyddai'n digwydd pe baech yn torri dolen syml (heb droadau) o bapur ar hyd y llinell yn y canol.</p></li>
+              <li><p>Gadewch inni ganfod yr ateb. Torrwch eich Stribed M&ocirc;bius ar hyd y llinell yn y canol.</p></li>
+              <li><p>Pa si&acirc;p/siapiau sydd gennych? Sawl ochr?</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns8S5">
+                      Ateb:
+                    </a>
+                  </div>
+                  <div id="collapseAns8S5" class="collapse">
+                    <div class="card-body">
+                      <p>Mae gennym bellach ddolen ddwyochrog (ymyl tu mewn a thu allan) ac ynddi <b>bedwar</b> troad!</p>
+                      <img width="20%" src="./Images/challenge8S5Ans.jpg" alt="Dolen fwy &acirc; 4 troad">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>Sawl troad sydd yn y si&acirc;p/siapiau? Gallwch wirio hyn trwy dorri trwy'r stribed a chyfrif sawl gwaith y mae'n rhaid i chi droi'r papur i'w ddatod.</p></li>
+            </ol>
+          </div>
+          <div class="challenge">
+            <h3>Her 9:</h3>
+            <ol>
+              <li><p>Mynnwch ddau stribed newydd o gerdyn neu bapur o'r un maint a'u gludo gyda'i gilydd ar ffurf croes.</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseHint9S1">
+                      Datgelwch y Llun
+                    </a>
+                  </div>
+                  <div id="collapseHint9S1" class="collapse">
+                    <div class="card-body">
+                      <img width="20%" src="../../ImageLibrary/Maths/FunMaths/Mobius/cross.jpg" alt="Dau stribed o gerdyn wedi eu gludo yn y canol i ffurfio croes">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>Tapiwch un o'r stribedi hyn yn ddolen syml, a'r llall yn Stribed M&ocirc;bius.</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseHint9S2">
+                      Datgelwch y Llun
+                    </a>
+                  </div>
+                  <div id="collapseHint9S2" class="collapse">
+                    <div class="card-body">
+                      <img width="20%" src="./Images/challenge9S2.jpg" alt="Dolen syml o gerdyn du wedi ei chlymu ar ongl sgw&acirc;r i Stribed M&ocirc;bius.">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>Torrwch ar hyd llinell ganolog y ddau, ond nid ar hyd y darn sy'n uno'r ddau.</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseHint9S3">
+                      Datgelwch y Llun
+                    </a>
+                  </div>
+                  <div id="collapseHint9S3" class="collapse">
+                    <div class="card-body">
+                      <img width="20%" src="./Images/challenge9S3.jpg" alt="Dolen syml o gerdyn du wedi ei chlymu ar ongl sgw&acirc;r i Stribed M&ocirc;bius. Torrwyd y ddau ar hyd llinellau canol y stribedi oddi amgylch y mannau lle maen nhw'n wedi eu clymu at ei gilydd.">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>Cyn inni gwblhau'r toriadau ar draws yr ardal sydd wedi ei gludo, meddyliwch am ba si&acirc;p/siapiau y bydd gwneud hyn yn eu creu.</p>
+                <p>Gwyddom o'r her flaenorol beth ddigwyddodd gyda Stribed M&ocirc;bius yn unig, a gwyddom y bydd torri un ddolen syml ar hyd y llinell yn y canol yn creu dwy ddolen.</p></li>
+              <li><p>Pan rydych yn barod i gadarnhau eich rhagfynegiadau/meddyliau, cwblhewch y toriadau trwy'r ardal olaf - bydd yn rhaid ichi eu dal yn eu lle rhwng y ddau doriad.</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns9S5">
+                      Ateb:
+                    </a>
+                  </div>
+                  <div id="collapseAns9S5" class="collapse">
+                    <div class="card-body">
+                      <p>Mae gennym sgw&acirc;r!</p>
+                      <img width="20%" src="../../Seasonal/StDwynwen/DrawingHearts/Images/C9S5Answer.jpg" alt="Ffr&acirc;m sgw&acirc;r o stribedi cerdyn">
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ol>
+            <p>Ai dyma beth roeddech chi'n ei ddisgwyl?</p>
+          </div>
+          <div class="challenge">
+            <h3>Her 10:</h3>
+            <ol>
+              <li><p>Gyda dau stribed newydd o bapur/cerdyn, gludwch nhw gyda'i gilydd ar yr un ffurf croes ag yng ngham 1 her 9</p></li>
+              <li><p>Y tro hwn, byddwn yn tapio'r ddau fel Stribedi M&ocirc;bius gyda throadau dirgroes. Mae hynny'n golygu y bydd y naill yn cael ei droi gyda'r cloc cyn ei dapio, a'r llall i gyfeiriad gwrthglocwedd.</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseHint10S2">
+                      Datgelwch y Llun
+                    </a>
+                  </div>
+                  <div id="collapseHint10S2" class="collapse">
+                    <div class="card-body">
+                      <img width="20%" src="./Images/challenge10S2.jpg" alt="Dau Stribed M&ocirc;bius o'r un hyd yn union a chyfeiriadau troi dirgroes wedi eu clymu ar onglau sgw&acirc;r i'w gilydd">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>Torrwch ar hyd llinellau canol pob stribed, hyd at ochrau'r ardal sy'n eu huno, ond nid trwy'r ardal honno</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseHint10S3">
+                      Datgelwch y Llun
+                    </a>
+                  </div>
+                  <div id="collapseHint10S3" class="collapse">
+                    <div class="card-body">
+                      <img width="20%" src="./Images/challenge10S3.jpg" alt="Dau Stribed M&ocirc;bius o'r un hyd yn union a chyfeiriadau troi dirgroes wedi eu clymu ar onglau sgw&acirc;r i'w gilydd. Torrwyd y ddau ar hyd llinellau canol y stribedi, hyd at ochrau'r ardal sy'n eu huno, ond nid trwy'r ardal honno.">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>Cyn inni gwblhau'r toriadau canolog ar hyd yr ardal sy'n eu huno, beth am inni ystyried beth allai ddigwydd y tro hwn.</p></li>
+              <li><p>Pan rydych yn barod, cwblhewch y toriadau i weld pa mor gywir yw eich rhagfynegiadau.</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns10S5">
+                      Ateb:
+                    </a>
+                  </div>
+                  <div id="collapseAns10S5" class="collapse">
+                    <div class="card-body">
+                      <p>Mae gennym bellach ddwy galon wedi eu cyd-gloi.</p>
+                      <img width="20%" src="./Images/challenge10Ans.jpg" alt="Dau si&acirc;p calon wedi eu cyd-gloi">
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ol>
+            <p>Awgrym: Os oes gennych ddau si&acirc;p ar wah&acirc;n ar yr adeg yma, mae'n golygu eich bod wedi troi'r ddau Stribed M&ocirc;bius i'r un cyfeiriad, ac nid i gyfeiriadau gwahanol (fel y gofynnwyd ichi ei wneud yng ngham 2).</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <br>
+  <div class="section3">
+    <div class="card">
+      <div class="card-header-alt">
+        <a class="card-link" data-toggle="collapse" href="#collapseFour">
+          <h2>Lefel Anhawster: Safon Uwch</h2>
+        </a>
+      </div>
+      <div id="collapseFour" class="collapse">
+        <div class="card-body">
+          <div class="challenge">
+            <h3>Her 11:</h3>
+            <p>Dilynwch y cyfarwyddiadau isod:</p>
+            <ol>
+              <li><p>Tynnwch lun graff  \[f(x) = \sin(x)\] ar gyfer \[0 < x <{\pi \over 2}\]</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns11S1">
+                      Ateb:
+                    </a>
+                  </div>
+                  <div id="collapseAns11S1" class="collapse">
+                    <div class="card-body">
+                      <img width="50%" src="../../ImageLibrary/Seasonal/StDwynwen/DrawingHearts/Answers/C11Step1.jpg" alt="Y graff ar gyfer yr hafaliad uchod.">
+                      <p class="imgRef">Cynhyrchwyd y graff gan ddefnyddio offeryn datrys problemau sydd ar gael ar <a href="https://www.mathway.com/Trigonometry">Mathway.com</a></p>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>Cylchdrowch y cromlin a gynhyrchwyd -90&deg;</p></li>
+              <li><p>Tynnwch lun adlewyrchiad y cromlin hwn, yn cyffwrdd yn y gwaelod</p></li>
+              <li><p>Tynnwch linell lorweddol ar hyd y top i ffurfio triongl a chanddo ddau gromlin ac un ochr syth.</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns11S4">
+                      Ateb:
+                    </a>
+                  </div>
+                  <div id="collapseAns11S4" class="collapse">
+                    <div class="card-body">
+                      <img width="15%" src="./Images/challenge11S4Ans.png" alt="Triongl a ffurfiwyd o'r llinell graff uchod, ei hadlewyrchiad a llinell lorweddol">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>Marciwch ben chwith y llinell orweddol hon yn bwynt A, y pen dde yn bwynt B a'r pwynt canol yn C</p></li>
+              <li><p>Tynnwch lun arc 180&deg; sy'n uno pwynt A a phwynt C mewn cyfeiriad clocwedd, ac ailadroddwch hyn i uno pwynt C a phwynt B</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns11S6">
+                      Ateb:
+                    </a>
+                  </div>
+                  <div id="collapseAns11S6" class="collapse">
+                    <div class="card-body">
+                      <img width="15%" src="./Images/challenge11S6Ans.png" alt="A combination of the above to form a shape recognisable as a heart symbol">
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ol>
+          </div>
+          <div class="challenge">
+            <h3>Her 12:</h3>
+            <p>Dilynwch y cyfarwyddiadau isod:</p>
+            <ol>
+              <li><p>Tynnwch lun graff \[f(x) = \sin(x)\] ar gyfer \[-{\pi \over 2} < x < {\pi \over 2}\]</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns12S1">
+                      Ateb:
+                    </a>
+                  </div>
+                  <div id="collapseAns12S1" class="collapse">
+                    <div class="card-body">
+                      <img width="50%" src="./Images/challenge12S1Ans.jpg" alt="Y graff ar gyfer yr hafaliad uchod.">
+                      <p class="imgRef">Cynhyrchwyd y graff gan ddefnyddio offeryn datrys problemau sydd ar gael ar <a href="https://www.mathway.com/Trigonometry">Mathway.com</a></p>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><p>Cylchdrowch y cromlin a gynhyrchwyd -90&deg;</p></li>
+              <li><p>Tynnwch lun adlewyrchiad y cromlin hwn, yn cyffwrdd yn y gwaelod</p></li>
+              <li><p>Tynnwch linell lorweddol ar hyd y top i ffurfio triongl a chanddo ddau gromlin ac un ochr syth.</p></li>
+              <li><p>Marciwch ben chwith y llinell orweddol hon yn bwynt A, y pen dde yn bwynt B a'r pwynt canol yn C</p></li>
+              <li><p>Tynnwch lun arc 180&deg; sy'n uno pwynt A a phwynt C mewn cyfeiriad clocwedd, ac ailadroddwch hyn i uno pwynt C a phwynt B</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns12S6">
+                      Ateb:
+                    </a>
+                  </div>
+                  <div id="collapseAns12S6" class="collapse">
+                    <div class="card-body">
+                      <img width="15%" src="./Images/challenge12S6Ans.png" alt="Cyfuniad o'r uchod i ffurfio si&acirc;p y gellir ei adnabod fel symbol calon">
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ol>
+          </div>
+          <div class="challenge">
+            <h3>Her 13:</h3>
+            <p>Dilynwch y cyfarwyddiadau isod:</p>
+            <ol>
+              <li><p>Tynnwch lun graff gan ddefnyddio'r hafaliadau parametrig  \[x = \alpha \cos t (1 - \cos t)\] a \[y = \alpha \sin t (1 - \cos t)\]</p></li>
+              <li><p>Chylchdrowch y cromlin a gynhyrchwyd o -90&deg;</p>
+                <div class="card">
+                  <div class="card-header">
+                    <a class="card-link" data-toggle="collapse" href="#collapseAns13S2">
+                      Ateb:
+                    </a>
+                  </div>
+                  <div id="collapseAns13S2" class="collapse">
+                    <div class="card-body">
+                      <img width="50%" src="../../ImageLibrary/Seasonal/StDwynwen/DrawingHearts/Answers/C13Step2.jpg" alt="Cardioid - neu gynrycholiad crwm iawn o galon.">
+                      <p class="imgRef">Cynhyrchwyd y graff hwn ar <a href="https://www.desmos.com/calculator/">Gyfrifiannell Desmos.com</a> ddefnyddio'r hafaliad polar ar gyfer y cromlin hwn</p>
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ol>
+            <p>Gelwir y si&acirc;p hwn yn gardioid (daw cardio o'r Groeg ar gyfer 'y galon'). Mae'n fwy crwm na'r cynlluniau arferol sydd gennym ar gyfer calon.</p>
+            <p>Gellir creu cardioidau yn naturiol, er enghraifft trwy adlewyrchiad golau mewn cylch.</p>
+            <p>Y cardioid hefyd yw prif ffigwr y set Mandelbrot.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <br>
+  <div class="card">
+  <div class="card-header-alt">
+  <a class="card-link" data-toggle="collapse" href="#collapseExt">
+  <h2>Gweithgaredd Estynedig</h2>
+</a>
+</div>
+<div id="collapseExt" class="collapse">
+<div class="card-body">
+  <p>Mae gweithdy arall ar thema ramantus ar lein o'r enw <a href="../CompSci/turtleFlowers.html">Blodau Crwban</a>. Nod y gweithdy hwn yw tynnu llun blodau trwy ddilyn cyfarwyddiadau rhaglennu.</p>
+  <p>Ceisiwch ddefnyddio'r un rhaglen i ailgynhyrchu'n gywir yr holl gynlluniau calon rydych wedi eu creu yma.</p>
+</div>
+</div>
+</div>
+<br>
+<div class="card">
+<div class="card-header-alt">
+<a class="card-link" data-toggle="collapse" href="#collapseResources">
+  <h2>Adnoddau Ychwanegol</h2>
+</a>
+</div>
+<div id="collapseResources" class="collapse">
+<div class="card-body">
+  <p>Os oes gennych ddiddordeb mewn dysgu mwy am y fathemateg y tu &ocirc;l i'r calonnau, edrychwch ar y gwefannau canlynol:</p>
+  <ul>
+    <li><p><a href="http://www.mathematische-basteleien.de/heart.htm">Heart Curve</a></p></li>
+    <li><p><a href="https://mathscareers.org.uk/valentines-day-maths-what-is-the-equation-for-a-heart/">Valentine's Day Maths: What is the equation for a heart?</a></p></li>
+    <li><p><a href="https://mathworld.wolfram.com/Cardioid.html">Cardioid</a></p></li>
+    <li><p><a href="https://www.mathscareers.org.uk/valentines-maths-mobius-hearts/">Valentine's Day Maths - Linked M&ouml;bius Hearts</a></p></li>
+  </ul>
+</div>
+</div>
+</div>
+  <!--<div class="card">
+  <div class="card-header">
+  <a class="card-link" data-toggle="collapse" href="#collapseOne">
+  Heading
+</a>
+</div>
+<div id="collapseOne" class="collapse">
+<div class="card-body">
+Body
+</div>
+</div>
+</div>-->
+
+<div>
+  <br>
+  <p><center><button onclick="goBackMathsCy()">Cartref</button></center></p>
+</div>
+<div id="snowfall" class="snowfall">
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+</div>
+</body>
+</html>

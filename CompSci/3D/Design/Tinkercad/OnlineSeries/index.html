@@ -1,0 +1,1211 @@
+<!doctype html>
+<html>
+<heading>
+  <title>3D Design</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
+
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/generic.css">
+  <script src="https://outreach-hub.aber.ac.uk/Templates/Scripts/genericV2.js"></script>
+  
+  <!--Original content written to use collapsibles - continue updating to use genericV2.js-->
+
+</heading>
+<body onload="activateJS('compSci', 'underDev')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div id="mainBody"></div>
+
+  <div id="cymraeg" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" href="./index.html?cy=0">English</a></p>
+    </div>
+    <!--Welsh content here-->
+  </div>
+  <div id="english" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" href="./index.html?cy=1">Cymraeg</a></p>
+    </div>
+    <div class="heading">
+      <h1>Online 3D Design Series</h1>
+      <p>We have adapted the material created from our Robotics Club curriculum for anyone to work through at home or in school.</p>
+      <p>Each of the below sessions include a video lesson from one of our staff and a set of exercises to assess your understanding. As this page is for independent learners, answers are included.</p>
+      <p>Please select a session heading to get started.</p>
+    </div>
+    <button class="collapsible" onclick="reveal('session1')">Session One: Introduction to 3D Design in Tinkercad</button>
+    <div id="session1" style="display: none;">
+      <div class="video">
+        <h3>Video Lesson</h3>
+        <!--Need to create a video lesson to go with this-->
+        <p><strong>Coming Soon.</strong></p>
+      </div>
+      <h3>Using Tinkercad:</h3>
+      <p><a class="brandedLink" href="https://www.tinkercad.com/" target="_blank" rel="noopener nofollower">Tinkercad</a> is a free in-browser software we can use to create 3D designs. It also has classroom options for teachers - see our <a class="brandedLink" href="../../../Educators/Physics/tinkercadCircuits.html" target="_blank">Educators Guide to Tinkercad</a>.</p>
+      <p>To use the software, you will need to create an account or log-in with accepted alternatives (Google, Microsoft, Apple, or Facebook).</p>
+      <p>Once logged in, select designs from the left-hand menu. Click on new and select 3D design to create a new file. Alternatively, you can scroll down your designs page to find previous 3D models you've created. Tinkercad autosaves your work after every change.</p>
+      <h3>Exercises</h3>
+      <p>We have created three levels (bronze, silver, and gold) of challenge for learners to start investigating and creating models in <a href="https://www.tinkercad.com/" target="_blank">Tinkercad</a>.</p>
+      <p>All learners should start with the bronze level and work their way up as far as they can.</p>
+      <p>Click on each challenge heading to expand.</p>
+    <button type="button" class="collapsibleH4" onclick="reveal('s1b')">Bronze Level</button>
+    <div id="s1b" style="display: none;">
+      <br>
+      <div class="bronzeLevel">
+        <p>The aim of this set of exercises is to produce a model of a pencil.</p>
+        <ol>
+          <li>
+            Move a cylinder and a cone from the Basic Shapes menu onto the workplane.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer" onclick="reveal('s1b1h')">Hints</button>
+            <div id="s1b1h" style="display: none;">
+              <br>
+              <ul>
+                <li>Hold down the left mouse button on the shape you want from the menu and drag it onto the workplane.</li>
+                <br>
+                <li>Hover your mouse cursor over a shape to identify it.</li>
+              </ul>
+              <p>If you are still stuck, use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                <img src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Answers/S1B1.png" alt="The Tinkercad Workplane with an orange cylinder and a purple cone next to each other.">
+                <br>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Position the cone on top of the cylinder, making sure it is central.
+            <p><em>You may need to move your camera view as well as the shapes.</em></p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <div class="threeColumnGrid">
+                <div>
+                  <button type="button" class="revealButton" onclick="reveal('cameraControls')">Reminder: Camera Controls</button>
+                </div>
+                <div>
+                  <button type="button" class="revealButton" onclick="reveal('movingObjects')">Reminder: Moving Objects</button>
+                </div>
+                <div>
+                  <button type="button" class="revealButton" onclick="reveal('positioningTools')">Reminder: Positioning Objects</button>
+                </div>
+              </div>
+              
+              <div id="cameraControls" style="display: none;">
+                <br>
+                <div class="warningBack">
+                  <p><a class="yellowFont">Moving the Workplane:</a> There are a number of different commands for camera positioning on the workplane. See the below list for reminders.</p>
+                  <ul>
+                    <li>
+                      <strong>Right Mouse Button:</strong> Holding this down whilst dragging the mouse moves the camera angle. Alternatively, you can drag whilst holding CTRL + Left Mouse Button.
+                    </li>
+                    <br>
+                    <li>
+                      <strong>Mouse Scroll Wheel:</strong> This will zoom your camera in and out.
+                    </li>
+                    <br>
+                    <li>
+                      <strong>Positioning Icon:</strong> This icon can be found in the top left of your workplane and looks something like this:
+                      <br>
+                      <br>
+                      <img src="./Images/Positioning-Icon.png" alt="A cube design with each side labelled for its position. In this case, the cube is positioned on a slight spin towards the left from the front face.">
+                      <p>This icon allow us to left click and drag it, re-positioning the whole workplane to match.</p>
+                    </li>
+                  </ul>
+                  <p>We would recommend using an external mouse for this software due to the complexity of the controls.</p>
+                </div>
+              </div>
+              <div id="movingObjects" style="display: none;">
+                <br>
+                <div class="warningBack">
+                  <p><a class="yellowFont">Moving Objects on the Workplane:</a> When you click on an object on the Workplane, it highlights a number of controls for that shape.</p>
+                  <div class="twoColumnGrid">
+                    <div>
+                      <p><strong>Not selected:</strong></p>
+                      <img width="25%" src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/Interface/non-selected-shape.png" alt="">
+                    </div>
+                    <div>
+                      <p><strong>Selected:</strong></p>
+                      <img width="25%" src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/Interface/selected-shape.png" alt="">
+                    </div>
+                  </div>
+                  <p>The squares that appear on a selected shape allow us to change the size of the object in different directions.</p>
+                  <p>The black triangle above the shape allows us to raise or lower the whole shape by left clicking and dragging it up or down.</p>
+                  <p>The curved arrows displayed above the shape allow us to rotate it on the Workplane.</p>
+                </div>
+              </div>
+              <div id="positioningTools" style="display: none;">
+                <br>
+                <div class="warningBack">
+                  <p><a class="yellowFont">Positioning objects together:</a> There are a number of different tools you could use to position shapes together.</p>
+                  <ol>
+                    <li>By hand: You can adjust the camera angle to keep making manual corrections to a shapes position. Arrow keys make smaller adjustments in directions.</li>
+                    <br>
+                    <li>Using the Ruler Tool: This can be activated using the R key (whilst having at least one shape selected). You can then click it onto your Workplane and use it to measure the position of an object.</li>
+                    <br>
+                    <li>Using Align: You can select the objects you want to position together by left clicking and dragging a box around them. When you release the mouse button, the shapes inside the box will all be selected. Then you can press the L key to activate the Align tool. Click on the black circles to reposition your objects together. Hovering over any of the black circles will show you a preview of what will happen.</li>
+                  </ol>
+                </div>
+              </div>
+              <br>
+              <ul>
+                <li>The default height of the cylinder is 20mm. This means you will need to raise the cone up the same distance.</li>
+                <br>
+                <li>Once at the correct height, you can position the cone on top of the cylinder. Remember, there are tools that can help with this (ruler and/or align).</li>
+              </ul>
+              <p>If you are still stuck, use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                <img src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Answers/S1B2.png" alt="The Tinkercad Workplane showing a cone positioned centrally on top of a cylinder.">
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Rotate your model 90&deg; to lay on its side and lower it back onto the Workplane.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Remember, you can select both shapes by holding down the left mouse button whilst dragging a box around them.</li>
+                <br>
+                <li>You could rotate the shapes separately, but that will then mean repositioning them toegther.</li>
+                <br>
+                <li>You will need to lower the model back down to the Workplane surface.</li>
+              </ul>
+              <p>If you are still stuck, use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                <img src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Answers/S1B3.png" alt="The cylinder and cone are now on there side and resting on the surface of the Workplane.">
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            At the moment, our 'pencil' looks very stubby. To correct this, increase the length of the cylinder to 100mm.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Make sure you only have the cylinder selected when you change the length. Otherwise, your cone will also be lengthened.</li>
+                <br>
+                <li>There are two ways to change the length of the cylinder:
+                  <br>
+                  <br>
+                  <ol>
+                    <li>You can click and drag one of the white squares until you have the right length, but this risks accidentally changing the width too.</li>
+                    <br>
+                    <li>You can click on a white box to load up the measurements and then click in the correct measurement box where you can type in the value.</li>
+                  </ol>
+                </li>
+              </ul>
+              <p>If you are still stuck, use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                <img src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Answers/S1B4.png" alt="The cylinder is now 100mm long whilst the cone remains the same size.">
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Now we want to merge our two shapes together to make a single pencil shape.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>You will need to have both shapes selected.</li>
+                <br>
+                <li>There is a merge button on the top tool bar, or you can press CTRL + G.</li>
+                <br>
+                <li>You will know it's worked when the whole model turns the same colour.</li>
+              </ul>
+              <p>If you are still stuck, use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                <img src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Answers/S1B5.png" alt="The two shapes merged together to form a single orange pencil shape.">
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            If we take a closer look at where the shapes join, we can see that they do not meet smoothly. This is due to the default settings of the original shapes. We need to undo the merging and then make sure both the shapes have the same number of sides (22) before merging them again.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>To undo our merging we can either use the undo arrow on the top tool bar, or press CTRL + Z. Both of these options will undo the previous action. Alternatively, you can select your pencil shape and use the Ungroup button on the toolbar (or use the keyboard shortcut which is CTRL + SHIFT + G).</li>
+                <br>
+                <li>When you select a shape a menu box appears on the left of the Workplane. This has an option for number of sides.</li>
+                <br>
+                <li>If you cannot see the number of sides in the menu box, you still have both shapes selected.</li>
+                <br>
+                <li>To change the number of sides, you can either use the slider or select the value and type the value you want.</li>
+                <br>
+                <li>Once you have set both shapes to 22 sides, merge them together again.</li>
+              </ul>
+              <p>If you are still stuck, use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                <img src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Answers/S1B6.png" alt="The two shapes merged together to form a smoother orange pencil shape.">
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Silver Level</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="silverLevel">
+        <p>Before beginning this section, you will need to create a new design. The models created in Tinkercad autosave. To exit a file and return to your homepage, click on the Tinkercad logo in the top left.</p>
+        <p>These exercises will involve recreating several different combinations of shapes. They all use the default size of the shapes from the menu.</p>
+        <ol>
+          <li>
+            Can you use the two shapes shown on the left of the below image to create the shape on the right?
+            <br>
+            <br>
+            <img alt="A red cube and an orange cylinder to create a red cube with a cylindrical hole through it" src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Images/Shape-Equation-1.png" width="50%">
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <center><button type="button" class="revealButton" onclick="reveal('shapedHoles')">Reminder: Making Shaped Holes</button></center>
+              <br>
+              <div id="shapedHoles" style="display: none;">
+                <div class="warningBack">
+                  <p><a class="yellowFont">Solids and Holes:</a> The menu box that appears when you select a shape on your Workplane, includes an option to have it as a solid or a hole. Most shapes in the menu are set to solid by default, but you can click on the Hole option to change it.</p>
+                  <img width="10%" src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/Interface/shape-settings-menu.png" alt="A screenshot of the menu opened when a shape is selected - in this case the shape is a box.">
+                  <p>You will need to merge a hole shape with a solid to see the effect.</p>
+                  <div class="twoColumnGrid">
+                    <div>
+                      <p><strong>Before merging:</strong></p>
+                      <img width="40%" src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Images/Unmerged-Hollow.png" alt="A hollow sphere position on top of a solid 'round roof' shape.">
+                    </div>
+                    <div>
+                      <p><strong>After merging:</strong></p>
+                      <img width="40%" src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Images/Merged-Hollow.png" alt="The Round roof shape now has a rounded hollow cut out of the dome.">
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <ul>
+                <li>You will need to rotate either the cylinder or the finished shape.</li>
+                <br>
+                <li>The cylinder will need to be made into a hole.</li>
+                <br>
+                <li>Remember to merge.</li>
+              </ul>
+              <p>If you are still stuck, use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                <ol>
+                  <li>Make the cylinder hollow.</li>
+                  <br>
+                  <li>Position the cylinder centrally in the box.</li>
+                  <br>
+                  <li>Merge the shapes.</li>
+                  <br>
+                  <li>Rotate the new shape.</li>
+                </ol>
+                <img width="40%" src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Answers/S1S1.png" alt="Each stage labelled and demonstrated using a red cube and a hollow cylinder.">
+                <br>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Can you use the two shapes shown on the left of the below image to create the shape on the right?
+            <br>
+            <br>
+            <img alt="A green roof (triangular prism) and a red cube to create a yellow cube with a triangular notch through the top surface" src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Images/Shape-Equation-2.png" width="50%">
+            <p><em>Tip: To match the result exactly, you will need to change the colour of the final shape.</em></p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>The triangular prism (labeeled as 'roof' in the Tinkercad menu) is the shape that needs to be made a hole.</li>
+                <br>
+                <li>Clicking on the solid option in a shape's menu. allows you to select a colour for the final shape.</li>
+              </ul>
+              <p>If you are still stuck, use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                <ol>
+                  <li>Rotate the triangular prism 180&deg;</li>
+                  <br>
+                  <li>Make it hollow/a hole.</li>
+                  <br>
+                  <li>Position this on top of the cube</li>
+                  <br>
+                  <li>Merge the shapes together and change the colour to yellow</li>
+                </ol>
+                <br>
+                <img width="40%" src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Answers/S1-Silver-2.png" alt="Each stage labelled and demonstrated using a red cube and a hollow triangular prism.">
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Can you use the two shapes shown on the left of the below image to create the shape on the right?
+            <br>
+            <br>
+            <img alt="A yellow 5 sided star prism and a blue embossed 5 pointed star to create a mauve five pointed star prism with the embossed star alligned and cut out of the surface" src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Images/Shape-Equation-3.png" width="50%">
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>To avoid alignment issues, create the shape before flipping over.</li>
+              </ul>
+              <p>If you are still stuck, use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                <ol>
+                  <li>Make the blue star into a hole.</li>
+                  <br>
+                  <li>Place the yellow star shape over the top.</li>
+                  <br>
+                  <li>Merge the stars together and change the colour to pale pink.</li>
+                  <br>
+                  <li>Flip the model over.</li>
+                </ol>
+                <br>
+                <img width="40%" src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Answers/S1-Silver-3.png" alt="Each stage labelled and demonstrated in Tinkercad.">
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Using two shapes from the basic shapes menu in Tinkercad, recreate this model:
+            <br>
+            <br>
+            <img width="20%" alt="A red heart connected to a cone base" src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Images/Shape-4.png">
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>This model requires the heart and cone shapes.</li>
+                <br>
+                <li>Using the ruler or align tools will make it easier to position the shapes correctly.</li>
+              </ul>
+              <p>If you are still stuck, use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                <ol>
+                  <li>Rotate the heart shape to a vertical position.</li>
+                  <br>
+                  <li>Position a cone centrally to the heart shape.</li>
+                  <br>
+                  <li>Merge the shapes together and set the colour to red.</li>
+                </ol>
+                <br>
+                <img width="40%" src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Answers/S1-Silver-4.png" alt="Each stage labelled and demonstrated in Tinkercad.">
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Using two shapes from the basic shapes menu in Tinkercad, recreate this model:
+            <br>
+            <br>
+            <img alt="A hollow sphere inside a hollow cube" src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Images/Shape-5.png" width="20%">
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>You will need to merge a solid cube/box with a sphere shaped hole first.</li>
+                <br>
+                <li>Merged shapes can also be changed to a hole.</li>
+                <br>
+                <li>To test your success, merging the completed shape with an aligned solid cube will produce a solid sphere.</li>
+              </ul>
+              <p>If you are still stuck, use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                <ol>
+                  <li>Create a hollow sphere.</li>
+                  <br>
+                  <li>Position a solid cube centrally over the sphere.</li>
+                  <br>
+                  <li>Merge the shapes together.</li>
+                  <br>
+                  <li>Make your model into a hole.</li>
+                </ol>
+                <br>
+                <img width="40%" src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Answers/S1-Silver-5.png" alt="Each stage labelled and demonstrated in Tinkercad.">
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Using two shapes from the basic shapes menu in Tinkercad, recreate this model:
+            <br>
+            <br>
+            <img alt="A green hexagonal prism with circular bumps on three adjacent sides" src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Images/Shape-6.png" width="20%">
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Only three of the hexagonal sides have domes present - so, look for a shape in the menu that is only halve a sphere.</li>
+                <br>
+                <li>The alignment is slightly different as the two shapes are not centrally positioned against each other.</li>
+              </ul>
+              <p>If you are still stuck, use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                <ol>
+                  <li>Rotate the half-sphere shape to positon it with the dome facing to the left.</li>
+                  <br>
+                  <li>Place a polygon (hexagonal prism) so the centre of the half-sphere's flat side aligns with the centre point of the polygon.</li>
+                  <br>
+                  <li>Merge the shapes together and change the colour to pale green.</li>
+                </ol>
+                <br>
+                <img width="40%" src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Answers/S1-Silver-6.png" alt="Each stage labelled and demonstrated in Tinkercad.">
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Using two shapes from the basic shapes menu in Tinkercad, recreate this model:
+            <br>
+            <br>
+            <img alt="a pale blue cylinder with a curve-based ring cut from one of the circular surfaces" src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Images/Shape-7.png" width="20%">
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>You will need a cylinder and a torus from the shapes menu.</li>
+                <br>
+                <li>The shapes are centrally aligned at different heights.</li>
+                <br>
+                <li>Make sure the torus is at a height where the join is smooth but still produces an indent.</li>
+              </ul>
+              <p>If you are still stuck, use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                <ol>
+                  <li>Create a cylinder with a torus positioned with less than half of it overlapping.</li>
+                  <br>
+                  <li>Make the torus shape into a hole.</li>
+                  <br>
+                  <li>Merge the shapes together and change the colour of the model to pale blue.</li>
+                </ol>
+                <br>
+                <img width="40%" src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Answers/S1-Silver-7.png" alt="Each stage labelled and demonstrated in Tinkercad.">
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Using two shapes from the basic shapes menu in Tinkercad, recreate this model:
+            <br>
+            <br>
+            <img alt="A white curved cube hollowed out with circular openings on each of its sides" src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Images/Shape-8.png" width="25%">
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>There is a dice shape available at the bottom of the basic shapes menu in Tinkercad.</li>
+              </ul>
+              <p>If you are still stuck, use the answer button below.</p>
+              <button type="button" class="collapsibleAnswer">Answer</button>
+              <div class="collapsibleContent">
+                <br>
+                <ol>
+                  <li>Create a sphere shaped hole.</li>
+                  <br>
+                  <li>Position a dice centrally over the sphere.</li>
+                  <br>
+                  <li>Merge the shapes together and lower onto the Workplane.</li>
+                </ol>
+                <br>
+                <img width="40%" src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Answers/S1-Silver-8.png" alt="Each stage labelled and demonstrated in Tinkercad.">
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Gold Level</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="goldLevel">
+        <p>In a new Tinkercad file, follow the below steps to create a model space rocket, or create your own.</p>
+        <ol>
+          <li>
+            Add a cyclinder to the Workplane and set the number of sides to 24.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Answer</button>
+            <div class="collapsibleContent">
+              <br>
+              <img src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Answers/S1-Gold-1.png" alt="The Tinkercad Workplane displaying the shapes as described in the text."> 
+            </div>
+          </li>
+          <br>
+          <li>
+            Place a paraboloid centrally on top of the cylinder.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Answer</button>
+            <div class="collapsibleContent">
+              <br>
+              <img src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Answers/S1-Gold-2.png" alt="The Tinkercad Workplane displaying the shapes as described in the text.">
+            </div>            
+          </li>
+          <br>
+          <li>
+            Create a separate cone shape with a top radius of 3mm, base radius of 5mm, and a height of 10mm
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Answer</button>
+            <div class="collapsibleContent">
+              <br>
+              <img src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Answers/S1-Gold-3.png" alt="The Tinkercad Workplane displaying the shapes as described in the text.">
+            </div> 
+          </li>
+          <br>
+          <li>
+            You will need two more of these cone shapes. Then, arrange the three 'thrusters' tightly together in a trianglular arrangement, before placing the model from step 2 centrally on top of them.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Answer</button>
+            <div class="collapsibleContent">
+              <br>
+              <img src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Answers/S1-Gold-4.png" alt="The Tinkercad Workplane displaying the shapes as described in the text.">
+            </div> 
+          </li>
+          <br>
+          <li>
+            Increase the height of the cylinder to 40mm and raise the paraboloid to sit back on top again.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Answer</button>
+            <div class="collapsibleContent">
+              <br>
+              <img src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Answers/S1-Gold-5.png" alt="The Tinkercad Workplane displaying the shapes as described in the text.">
+            </div> 
+          </li>
+          <br>
+          <li>
+            Merge the cylinder and parboloid into a single shape.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Answer</button>
+            <div class="collapsibleContent">
+              <br>
+              <img src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Answers/S1-Gold-6.png" alt="The Tinkercad Workplane displaying the shapes as described in the text.">
+            </div> 
+          </li>
+          <br>
+          <li>
+            Increse the height of our newly merged shape to 80mm.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Answer</button>
+            <div class="collapsibleContent">
+              <br>
+              <img src="./Images/S1-Gold-7.png" alt="The Tinkercad Workplane displaying the shapes as described in the text.">
+            </div> 
+          </li>
+          <br>
+          <li>
+            Create a separate paraboloid shape with a length of 60mm, height of 60mm, and a width/depth of 6mm.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Answer</button>
+            <div class="collapsibleContent">
+              <br>
+              <img src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Answers/S1-Gold-8.png" alt="The Tinkercad Workplane displaying the shapes as described in the text.">
+            </div> 
+          </li>
+          <br>
+          <li>
+            Position this new shape inside the rocket so its central base point is the same as the base central point of the cylinder.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Answer</button>
+            <div class="collapsibleContent">
+              <br>
+              <img src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Answers/S1-Gold-9.png" alt="The Tinkercad Workplane displaying the shapes as described in the text.">
+            </div> 
+          </li>
+          <br>
+          <li>
+            Create a seperate cylinder hole shape which has a radius of 5mm and a height of 3mm.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Answer</button>
+            <div class="collapsibleContent">
+              <br>
+              <img src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Answers/S1-Gold-10.png" alt="The Tinkercad Workplane displaying the shapes as described in the text.">
+            </div> 
+          </li>
+          <br>
+          <li>
+            Create a seperate tube shape with a radius of 6mm, a wall thickness of 1mm, 64 sides, bevel set to 5 and bevel segments set to 10. 
+            <p><em>Tip: This can all be set in the tube settings menu.</em></p>
+            <button type="button" class="collapsibleAnswer">Answer</button>
+            <div class="collapsibleContent">
+              <br>
+              <img src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Answers/S1-Gold-11.png" alt="The Tinkercad Workplane displaying the shapes as described in the text.">
+            </div> 
+          </li>
+          <br>
+          <li>
+            Place the hole made in step 10 inside this tube with their bases at the same level.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Answer</button>
+            <div class="collapsibleContent">
+              <br>
+              <img src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Answers/S1-Gold-12.png" alt="The Tinkercad Workplane displaying the shapes as described in the text.">
+            </div> 
+          </li>
+          <br>
+          <li>
+            Flip the cylinder hole and tube together to stand on edge (90&deg;). Create two more copies and have them placed directly above the original, in a column, with a 2mm gap between each one.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Answer</button>
+            <div class="collapsibleContent">
+              <br>
+              <img src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Answers/S1-Gold-13.png" alt="The Tinkercad Workplane displaying the shapes as described in the text.">
+            </div> 
+          </li>
+          <br>
+          <li>
+            Position these 'portholes' on the front of your rocket model, 10mm up the cylinder.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Answer</button>
+            <div class="collapsibleContent">
+              <br>
+              <img src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Answers/S1-Gold-14.png" alt="The Tinkercad Workplane displaying the shapes as described in the text.">
+            </div> 
+          </li>
+          <br>
+          <li>
+            Once you are happy with the positioning of the 'portholes' on the front of your rocket (having no gaps between the tubes and the cylinder), merge them with the main body of the rocket.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Answer</button>
+            <div class="collapsibleContent">
+              <br>
+              <img src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Answers/S1-Gold-15.png" alt="The Tinkercad Workplane displaying the shapes as described in the text.">
+            </div> 
+          </li>
+          <br>
+          <li>
+            You now have a model rocket! Feel free to make your own changes to the model and/or decorate it.
+            <p><em>Tip: Check out the 'Structures and Scenery' menu of shapes (click on the drop-down labelled 'Basic Shapes' at the top of the menu panel).</em></p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </div>
+  <br>
+  <br>
+  <button type="button" class="collapsible">Session Two: Designing Hollow Containers</button>
+  <div class="collapsibleContent">
+    <h3>Video Lesson</h3>
+    <!--Needs a completely new video tuned towards the online topic-->
+    <p><strong>Coming Soon</strong></p>
+    <h3>Exercises</h3>
+    <p>We have designed some exercises to practice making different types of hollow casings.</p>
+    <p>All learners should start with the bronze level and work their way up as far as they can.</p>
+    <p>Click on each challenge heading to expand.</p>
+    <button type="button" class="collapsibleH4">Bronze Level</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="bronzeLevel">
+        <br>
+        <ol>
+          <li>In a new Tinkercad 3d design file, create a solid box with a length of 6cm, width of 5cm, and a height of 2cm.</li>
+          <br>
+          <li>Using a box shaped hole, convert this to a open-topped tray with a wall thickness of 2mm and a base thickness of 10mm.</li>
+          <br>
+          <li>Create a new box shaped hole which is 35mm long, 10mm wide, and 10mm tall</li>
+          <br>
+          <li>Position this hollow inside the tray along one of the longer edges and merge it to reduce the tray's base thickness in this section to 2mm.</li>
+          <br>
+          <li>Select the Electronics shape menu and add a Micro:Bit to your workplane.</li>
+          <br>
+          <li>
+            Hopefully, you can now see that the Micro:Bit will fit into our tray and lay flat once the back sockets and button have been alligned with the dip in the tray's base. Set the Micro:Bit centrally in your tray, 5mm above the workplane.
+            <p><em>Tip: By temporarily making the whole tray hollow, you can examine the positioning of the Micro:Bit within the tray more easily.</em></p>
+          </li>
+          <br>
+          <li>
+            There is a problem with this design. The Micro:Bit fits nicely in this tray but we cannot connect power or a data cable to it as the sockets are blocked. We need to change the dimension of the sockets box shaped hole to cut through the tray wall and provide access.
+          </li>
+          <br>
+          <li>
+            The Micro:Bit can now be programmed and powered whilst sat in its tray. However, what if we need to connect additional components to the pins using crocodile clips? We need to make access holes large enough for the clips (7mm wide, 9mm tall, and 8.5mm deep).
+           <p><em>Tip: Line up the centre point of the clip holes to the centre height of the Micro:Bit.</em></p>
+          </li>
+          <br>
+          <li>
+            Finally, to hole the Micro:Bit in place inside the tray, we will need 3mm deep screw holes (diameter of 2mm) in the tray's base, lined up with the pin 0 and GND pin holes.
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Silver Level</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="silverLevel">
+        <br>
+        <ol>
+          <li>In a new Tinkercad 3d design file, create an open-topped tray which is 8cm long, 6cm wide and 2cm high on the outside, with 2mm thick walls and base.</li>
+          <br>
+          <li>We are now going to create a new shape that can be used to curve the corners of our case. For this, you will need a 2cm x 2cm x 2cm solid box< and a 64 sided cylinder hole with a height and radius of 2cm.</li>
+          <br>
+          <li>
+            Line up the centre of the cylinder hole with one corner of the box and merge the shapes. This should produce a curved edge diagonally across the box corners.
+            <p><em>Tip: You may wish to save this new shape as it may prove useful in any future designs that require corner curving.</em></p>
+          </li>
+          <br>
+          <li>
+            Make this new shape into a hole and reduce its length and width to 2mm, leaving the height at 2cm. Duplicate it three times (so you have four in total).
+          </li>
+          <br>
+          <li>
+            Line up these new templates with the outside corners of your tray to cut them into rounded corners.
+          </li>
+          <br>
+          <li>
+            Now, select an Arduino from the electronics shape menu. Centre it inside the tray, resting on the base.
+          </li>
+          <br>
+          <li>
+            The Arduino has four screw holes. Design some hollow pillars that align with these, raising the whole controller 3mm off the bottom of the casing.
+          </li>
+          <br>
+          <li>
+            Make access points in the case for the power and programming cable connections
+            <!--Image of an Arduino board with labels may help here-->
+          </li>
+          <br>
+          <li>
+            Now design a lid that fits the case but still provides access for all wiring to reach the pins.
+            <!--Image of an Arduino board with labels may help here-->
+            <!--Suggest different solutions-->
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Gold Level</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="goldLevel">
+        <br>
+        <ol>
+          <li>
+            In a new Tinkercad 3d design file, create a half sphere with a radius of 35mm and rotate it 180&deg; to stand on its dome.
+          </li>
+          <br>
+          <li>
+            Use a box hole to remove the bottom 5mm of the half sphere - giving it a flat base.
+          </li>
+          <br>
+          <li>
+            Now hollow out the half sphere to give it 2mm thick walls.
+          </li>
+          <br>
+          <li>
+            Duplicate this shape.
+          </li>
+          <br>
+          <li>
+            On one half sphere, reduce the top 2mm of the wall to a thickness of 1mm.
+          </li>
+          <br>
+          <li>
+            On the other half sphere, remove the outer 1mm of the top 2mm of the wall. 
+          </li>
+          <br>
+          <li>
+            Using a Micro:Bit from the electronics shape menu, design a rectangular slot that will fit into the base of one half sphere to hold it upright.
+          </li>
+          <br>
+          <li>
+            The other half sphere will be the lid. This needs rotating 180&deg; to fit on top. 
+          </li>
+          <br>
+          <li>
+            You have now successfully designed a sperical case to hold and protect your Micro:Bit when it's not in use.
+          </li>
+        </ol>
+      
+      </div>
+    </div>
+    <button type="button" class="collapsibleH4">Extensions</button>
+    <div class="collapsibleContent">
+      <br>
+      <p><strong>COMING SOON</strong></p>
+    </div>
+     <!--ARC Version
+  <button type="button" class="collapsible">Session Two: Designing a Vehicle</button>
+  <div class="collapsibleContent">
+    <h3>Video Lesson</h3>
+    <p><strong>Coming Soon</strong></p>
+    <h3>Exercises</h3>
+    <p>We have created three levels (bronze, silver, and gold) of challenge for learners to start designing their own self-driving vehicles using <a href="https://www.tinkercad.com/" target="_blank">Tinkercad</a>.</p>
+    <p>All learners should start with the bronze level and work their way up as far as they can.</p>
+    <p>Click on each challenge heading to expand.</p>
+    <button type="button" class="collapsibleH4">Bronze Level</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="bronzeLevel">
+        <br>
+        <ol>
+          <li>
+            Produce your basic vehicle shape. Remember, to make sure it is large enough to hold an Arduino and an ultrasonic sensor.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <p>Here are some starting ideas from the above video. Clicking on an image will take you to that design on Tinkercad where you can copy and tinker it - adding it to your account.</p>
+              <div class="threeColumnGrid">
+                <div>
+                  <a href="https://www.tinkercad.com/things/6dWtAF6RXa6-basic-truck-model?sharecode=IRsBOizJWo0K4FvKGY1yRcalG7S9DIxdCMtis3NlpXs" target="_blank" rel="nofollower"><img src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Images/Basic-Truck-Model.png" alt="A six-wheel truck made up of basic shapes in Tinkercad"></a>
+                </div>
+                <div>
+                  <a href="https://www.tinkercad.com/things/lIR3nSZwuOy-basic-bike-model?sharecode=OlTlVNu4pm9le24w8qxA4c1nca3YOyX-CETg5sHDxcM" target="_blank" rel="nofollower"><img src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Images/Basic-Bike-Model.png" alt="A two-wheel bike made up of basic shapes in Tinkercad"></a>
+                </div>
+                <div>
+                  <a href="https://www.tinkercad.com/things/5zhzItD2IX2-basic-tank-model?sharecode=9mI-BGfG-Aei2FCx_nobW16DL3Zn1G8jGiZM-QaQ5aY" target="_blank" rel="nofollower"><img src="../../../ImageLibrary/CompSci/3dDesign/Tinkercad/3dDesignSeries/Beginners/Images/Basic-Tank-Model.png" alt="A tank made up of basic shapes in Tinkercad"></a>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+    <button type="button" class="collapsibleH4">Silver Level</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="silverLevel">
+        <br>
+        <ol>
+          <li>
+            Attach an ultrasonic sensor to your vehicle.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>You can change your shapes menu by clicking on the list title ('Basic Shapes') below the Workplane and Ruler tools on the right-hand panel.</li>
+                <br>
+                <li>THe ultrasonic sensor can be found in the electronics menu.</li>
+                <br>
+                <li>This sensor needs to be facing forwards have a clear view - can have nothing in front of it.</li>
+                <br>
+                <li>Do not worry about wires or how the sensor is attached at this point. We shall cover this in our Advanced 3d Design Series - coming soon.</li>
+                <!--Need to update above sentence once advanced series done-->
+              <!--</ul>
+            </div>
+          </li>
+          <br>
+          <li>
+            Add the Arduino to your model, making sure we can see the power and download sockets.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>This is also found in the electronics menu.</li>
+                <br>
+                <li>At this stage, do not worry about having the Arduino inside solid blocks. We shall be looking at how to fix this in the next session.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+    <button type="button" class="collapsibleH4">Gold Level</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="goldLevel">
+        <br>
+        <ol>
+          <li>
+            Can you make your vehicle more sleek and streamlined using curves and/or slopes?
+            <p><em>Tip: Once you've created a shape or template, save it.</em></p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>The shapes menu includes a 'Your Creations' option. Select the model/shape you wish to save and click on 'Create Shape'. Give it a name and then save. Now, that model/shape is available to use at any time and in any of your designs.</li>
+                <br>
+                <li>Consider creating a template that will curve sharp edges.</li>
+              </ul>
+              <!--STIlL TO WRITE-->
+            <!--</div>
+          </li>
+          <br>
+          <li>
+            Create a logo for your vehicle.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>You can use the text shape to create a written logo.</li>
+                <br>
+                <li>Alternatively, you could use the scribble shape to create your own design.</li>
+              </ul>
+            </div>
+          </li>
+          <br>
+          <li>
+            Use cylinders, set as holes, to create wheel arches.
+            <p><em>Tip: Pay attention to the order of merging/grouping objects in your model.</em></p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>If you have already merged the wheels into your model, you will need to un-group them first. Otherwise, the cylinder holes will remove them as well as a section of the vehicle's body.</li>
+                <br>
+                <li>Remember, you can use the align and/or ruler tools to assist with positioning of objects with each other.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+    <button type="button" class="collapsibleH4">Extensions</button>
+    <div class="collapsibleContent">
+      <br>
+      <ol>
+        <li>Have a look at the other shape menus to produce a background or scenary for your design.</li>
+      </ol>
+    </div>
+  </div>-->
+  <br>
+  <br>
+  <button type="button" class="collapsible">Session Three: Robot Vehicles</button>
+  <div class="collapsibleContent">
+    <h3>Video Lesson</h3>
+    <!--Will need a new video to match below content-->
+    <p><strong>Coming Soon</strong></p>
+    <h3>Exercises</h3>
+    <p>We have designed some exercises to help learners design their own robot vehicles.</p>
+    <p>All learners should start with the bronze level and work their way up as far as they can.</p>
+    <p>Click on each challenge heading to expand.</p>
+    <button type="button" class="collapsibleH4">Bronze Level</button>
+    <div class="collapsibleContent">
+      <div class="bronzeLevel">
+
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Silver Level</button>
+    <div class="collapsibleContent">
+      <div class="silverLevel">
+
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Gold Level</button>
+    <div class="collapsibleContent">
+      <div class="goldLevel">
+
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Extensions</button>
+    <div class="collapsibleContent">
+      
+    </div>
+    <br>
+    <br>
+    <!--Complex models involving electronics-->
+    <!--Bronze: Basic vehicle chasis to hold 4 hobby motors and an arduino (perhaps in a container like that designed for silver in session 2?)-->
+    <!--Silver: Creating brackets to connect an ultrsonic sensor to a servo-->
+    <!--Gold: Combining bronze and silver stages and adding additional components to create a vehicle-->
+    <!--Extensions: Creating a shell for your new robot-->
+  </div>
+  
+  <!--ARC Version:-->
+  <!--<button type="button" class="collapsible">Session Three: Creating Shells/Casings</button>
+  <div class="">
+    <h3>Video Lesson</h3>    
+    <p><strong>Coming Soon</strong></p>
+    <h3>Exercises</h3>
+    <p>We have created three levels (bronze, silver, and gold) of challenge for learners to continue designing their own self-driving vehicles using <a href="https://www.tinkercad.com/" target="_blank">Tinkercad</a>.</p>
+    <p>All learners should start with the bronze level and work their way up as far as they can.</p>
+    <p>Click on each challenge heading to expand.</p>
+    <button type="button" class="collapsibleH4">Bronze Level</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="bronzeLevel">
+        <br>
+        <ol>
+          <li>
+            We have created a <a href="https://www.tinkercad.com/things/2eQBmoKOkOd-elegoo-robot-car-with-component-labels?sharecode=lRqf0VqV2U9vamc8Z4BAiUQ9AC3CDBHIfmgNN4P4XBU" target="_blank">Tinkercad model of a robot vehicle</a> for this exercise. This is a scale model of the Elegoo Smart Robot Car Kit (V3.0).
+            <p>Can you create a shell/casing for this robot that will protect the main circuitry?</p>
+            <p><em>Tip: You will need to make sure the user still has access to the download and power ports on the Arduino as well as the power switch on the battery pack.</em></p>
+            <button type="button" class="collapsibleAnswer">Hints</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Keep the wheels free to turn.</li>
+                <br>
+                <li>The Ultrasonic sensor and the line-follow sensors (see the model labels to identify) need to be kept clear.</li>
+                <br>
+                <li>There are hinges available in one of the shape menus, which may help with designs.</li>
+                <br>
+                <li>Hollow each shape used to create your casing before merging with others.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Silver Level</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="silverLevel">
+        <p>Return to your own vehicle design for this.</p>
+        <ol>
+          <li>
+            Hollow out any areas of your model that contain components.
+          </li>
+          <br>
+          <li>
+            If the Arduino is not already protected inside the vehicle, add a protective case over the Arduino.
+          </li>
+          <br>
+          <li>
+            Make sure you have access to the download cable socket of the Arduino.
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Gold Level</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="goldLevel">
+        <br>
+        <ol>
+          <li>
+            To complete your self-driving vehicle, add the following components (this may require some re-design and additional hollowing).
+            <br>
+            <br>
+            <ul>
+              <li>A battery box (suggested dimensions: 3.5cm x 8.5cm x 2cm).</li>
+              <br>
+              <li>3 x IR-TCRT5000 sensors positioned next to each other - these are line following sensors.</li>
+              <br>
+              <li>Motor Driver</li>
+              <br>
+              <li>Printed Circuit board to represent a break-out board for the components.</li>
+              <br>
+              <li>At least 2 motors for the wheels.</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Extensions</button>
+    <div class="collapsibleContent">
+      <br>
+      <ol>
+        <li>
+          Consider adding these additional components:
+          <br>
+          <br>
+          <ul>
+            <li>LDR/Photoresistor</li>
+            <br>
+            <li>LEDs</li>
+            <br>
+            <li>LCD Display</li>
+            <br>
+            <li>A Micro-Servo attached to the ultrasonic sensor to allow it to turn.</li>
+            <br>
+            <li>Accelerometer</li>
+          </ul>
+        </li>
+      </ol>
+    </div>
+  </div>-->
+  </div>
+
+  
+  <div id="homePageButton"></div>
+</body>
+</html>
+

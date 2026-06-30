@@ -1,0 +1,244 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Maths Challenge 5</title>
+  <link rel="stylesheet" href="../PuzzleSetFour/pack4Style.css">
+  <link rel="stylesheet" href="../../../Templates/Styles/generic.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>
+  <script src="../packTemplateJava.js"></script>
+  <script src="../../../Templates/Scripts/generic.js"></script>
+</heading>
+<body onload="activateJS('maths', 'done')">
+  <div id="aberLogoHeader"></div>
+  <div class="lang">
+    <p><a class="langTab" href="./pack5Cy.html">Cymraeg</a></p>
+  </div>
+  <div id="banner"></div>
+  <div class="header">
+    <h1>Maths Challenge 5</h1>
+  </div>
+  <br>
+      <div class="card">
+        <div class="card-header">
+          <a class="card-link" data-toggle="collapse" href="#collapseOne">
+            <h2>1: Riddle <a class="descript">Basic Operations</a></h2>
+          </a>
+        </div>
+        <div id="collapseOne" class="collapse">
+          <div class="card-body">
+            I am a two digit number. I am equal to the sum of my digits multiplied by six. What number am I?
+            <p> <button onclick="showHint1()">Hints:</button> </p>
+            <div id="hint1">
+              <!--enter hint here-->
+              Write out the 6 times table until you find the answer that meets the criteria
+            </div>
+            <p> <button onclick="showAnswer1()">Answer:</button> </p>
+            <div id="answer1">
+              <!--enter answer here-->
+              54 (5 + 4 = 9, 9 x 6 =54)
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <a class="collapsed card-link" data-toggle="collapse" href="#collapseTwo">
+          <h2>2: Inflation <a class="descript">Percentages</a></h2>
+        </a>
+        </div>
+        <div id="collapseTwo" class="collapse">
+          <div class="card-body">
+            <p>Prices went up by 2% in 2003, 3% in 2004 and 2.5% in 2005.</p>
+            <p>If an item cost &pound;32 at the start of 2003 what would it cost at the end of 2005?</p>
+            <p class="imgRef">From "Foundation GCSE Mathematics For WJEC: Homework Book"</p>
+            <p> <button onclick="showHint2()">Hints:</button> </p>
+            <div id="hint2">
+              <!--enter hint here-->
+              Remember: The total from which you are calculating the percentage will change after each year.
+            </div>
+            <p> <button onclick="showAnswer2()">Answer:</button> </p>
+            <div id="answer2">
+              <!--enter answer here-->
+              <p>Start with &pound;32</p>
+              <p>In 2003 the price goes up to:
+                <br>
+                32 + (32 &divide; 100 x 2) = &pound;32.64
+              </p>
+              <p>In 2004 the price goes up to:
+                <br>
+                32.64 + (32.64 &divide; 100 x 3) =&pound;33.62 (nearest penny)
+              </p>
+              <p>In 2005 the price goes up to:
+                <br>
+                33.62 + (33.62 &divide; 100 x 2.5) = &pound;34.46 (nearest penny)
+              </p>
+
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <a class="collapsed card-link" data-toggle="collapse" href="#collapseThree">
+            <h2>3: Number Search<a class="descript">Fun for all Ages</a></h2>
+          </a>
+        </div>
+        <div id="collapseThree" class="collapse">
+          <div class="card-body">
+            <center>
+              <img src="./Images/numberSearchGrid.png" alt="A number search grid" width="75%">
+              <br>
+              <a class="accessLink" href="../../../ImageLibrary/Maths/PuzzlePacks/Five/Accessibility/Answer3.xlsx">Excel version of number search for screen readers</a>
+            <p><em>Find the below numbers in the grid.
+              <br>The numbers can be in any direction: backwards, forwards, up, down, or diagonally.</em></p>
+            <table class="searchClues" alt="Numbers to search for in above grid">
+              <tr>
+                <td>128036</td>
+                <td>438795</td>
+                <td>638358</td>
+              </tr>
+              <tr>
+                <td>132798</td>
+                <td>456405</td>
+                <td>658582</td>
+              </tr>
+              <tr>
+                <td>170596</td>
+                <td>466855</td>
+                <td>689972</td>
+              </tr>
+              <tr>
+                <td>247495</td>
+                <td>473829</td>
+                <td>782657</td>
+              </tr>
+              <tr>
+                <td>257669</td>
+                <td>488671</td>
+                <td>826867</td>
+              </tr>
+              <tr>
+                <td>274797</td>
+                <td>489151</td>
+                <td>855033</td>
+              </tr>
+              <tr>
+                <td>376203</td>
+                <td>524548</td>
+                <td>865664</td>
+              </tr>
+              <tr>
+                <td>389980</td>
+                <td>606563</td>
+                <td>868369</td>
+              </tr>
+              <tr>
+                <td>400950</td>
+                <td>608607</td>
+                <td>954445</td>
+              </tr>
+              <tr>
+                <td>414663</td>
+                <td>626528</td>
+                <td>989895</td>
+              </tr>
+            </table>
+            <p><a class="pageLink" href="../../../ResourceLibrary/Maths/PuzzlePacks/PP5-Number-Search.pdf">Pdf Version Available</a></p></center>
+            <p class="imgRef">From www.puzzles-to-print.com</p>
+            <!--<p> <button onclick="showHint3()">Hints:</button> </p>
+            <div id="hint3">-->
+              <!--enter hint here-->
+            </div>
+            <p> <button onclick="showAnswer3()">Answer:</button> </p>
+            <div id="answer3">
+              <!--enter answer here-->
+              <img src="./Images/numberSearchAnswer.jpg" alt="solution" width="30%">
+              <br>
+              <a class="accessLink" href="../Accessibility/PP5.3Answer.xlsx">Excel version of the number-search answers for screen readers</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <a class="card-link" data-toggle="collapse" href="#collapseFour">
+            <h2>4: Time Keeping<a class="descript">Probability</a> </h2>
+          </a>
+        </div>
+        <div id="collapseFour" class="collapse">
+          <div class="card-body">
+            <p>Dafydd is late 60% of the time when it is raining and 30% of the time when it is dry. it rains on 25% of days.</p>
+            <p>Find the probability that:</p>
+            <ol type="a">
+              <li>It is raining and he is late</li>
+              <li>He is late</li>
+            </ol>
+            <p class="imgRef">Adapted from "Higher GCSE Maths" by Michael White</p>
+            <p> <button onclick="showHint4()">Hints:</button> </p>
+            <div id="hint4">
+              <!--enter hint here-->
+              Consider using a probability tree to help with this. More information on probability tree diagrams can be found at the <a href="https://www.mathsisfun.com/data/probability-tree-diagrams.html">Maths is Fun website</a>.
+            </div>
+            <p> <button onclick="showAnswer4()">Answer:</button> </p>
+            <div id="answer4">
+              <!--enter answer here-->
+              <p>The resultant probability tree:</p>
+              <img src="./Images/probTree.jpg" alt="probability tree" width="40%">
+              <ol type="a">
+                <li>Raining and late
+                  <br>
+                  probability = 0.25 x 0.6 = 0.15 or 15%
+                  </li>
+                  <br>
+                  <li>Late
+                  <br>
+                  probability = (0.25 x 0.6) + (0.75 x 0.3) = 0.375 or 37.5%
+                  </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <a class="card-link" data-toggle="collapse" href="#collapseFive">
+            <h2>5: Battle Scars<a class="descript">Combinatorics</a></h2>
+          </a>
+        </div>
+        <div id="collapseFive" class="collapse">
+          <div class="card-body">
+            <p>A group of fifty soldiers suffered the following injuries in battle:</p>
+            <ul>
+              <li>36 lost an eye,</li>
+              <li>35 lost an ear,</li>
+              <li>40 lost a leg</li>
+              <li>42 lost an arm</li>
+            </ul>
+            <p><em>What is the minimum number of soldiers to suffer all four injuries?</em></p>
+            <p class="imgRef">Adapted from: "Einstein's Riddle" by Jeremy Stangroom</p>
+            <p> <button onclick="showHint5()">Hints:</button> </p>
+            <div id="hint5">
+              <!--enter hint here-->
+              Consider the total number of injuries compared to the total number of soldiers.
+            </div>
+            <p> <button onclick="showAnswer5()">Answer:</button> </p>
+            <div id="answer5">
+              <!--enter answer here-->
+              <p>Total number of injuries = 36 + 35 + 40 + 42 = 153
+              <br>
+              Total number of soldiers = 50
+              <br>
+              150 &divide 50 = 3 with a remainder of 3.
+              <br>
+              Therefore, a minimum of three soldiers had all four injuries.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+  <div id="homePageButton"></div>
+</body>
+</html>

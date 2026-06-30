@@ -1,0 +1,4324 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Arduino C</title>
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
+  <!--Other groups including Google+-->
+  <meta itemprop='url' content=''/>
+  <meta itemprop="name" content="">
+  <meta itemprop='description' content='' />
+  <meta itemprop='image' content='' />
+
+  <link rel="stylesheet" href="../../../Templates/Styles/banners.css">
+  <link rel="stylesheet" href="../../../Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../../Templates/Styles/grids.css">
+  <script src="../../../Templates/Scripts/generic.js"></script>
+  <!--Collapsibles.js is activated at the bottom of the body of this html-->
+
+</heading>
+<body>
+  <div>
+    <a href="https://aber.ac.uk" target="_blank"><img class="aberLogo" src="https://outreach-hub.aber.ac.uk/Images/AberLogo.png" width="35%"></a>
+  </div>  
+  <div class="lang">
+    <p><a class="langTab" href="./Intro2ArduinoC.html">English</a></p>
+  </div>
+  <!--<div class="constructionBanner">
+    <p>YN AROS AM GYFIEITHIAD - DYCHWELWCH YN FUAN</p>
+  </div>-->
+  <div class="heading">
+    <h1>Cyflwyniad i Raglennu yn Arduino C</h1>
+    <p>Rydym wedi addasu'r deunydd a gr&euml;wyd ar gyfer ein Clwb Roboteg i unrhyw un allu ei ddefnyddio gartref neu yn yr ysgol.</p>
+    <p>Mae pob un o'r sesiynau isod yn cynnwys gwers fideo gan un o'n staff a set o ymarferion er mwyn asesu eich dealltwriaeth. Gan fod y dudalen hon ar gyfer dysgwyr annibynnol, mae'r atebion wedi'u cynnwys.</p>
+    <p>Rydym yn argymell bod dysgwyr yn ymweld &acirc;'n <a href="../../BBCMicroBit/microBitSeriesCy.html" target="_blank" rel="noopener nofollower">Cyfres Micro:Bit Ar-lein</a> yn gyntaf i gael cyflwyniad i raglennu, a'n <a href="../../../Engineering/Tinkercad/electronicsSeriesCy.html" target="_blank" rel="nofollower noopener">Cyfres Electroneg Ar-lein</a> i ddeall mwy am y caledwedd a'r feddalwedd a ddefnyddir.</p>
+    <p>Dewiswch bennawd sesiwn i ddechrau arni.</p>
+  </div>
+  <button type="button" class="collapsible">Sesiwn Un: Cyflwyno Arduino C</button>
+  <div class="collapsibleContent">
+    <h3>Gwers Fideo (yn Saesneg)</h3>
+    <center><iframe width="560" height="315" src="https://www.youtube.com/embed/K-Y_922bMfY?si=0xPM34S_-sSqLOCK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>   
+    <h3>Ymarferion:</h3>
+    <p>Bydd angen i chi gop&iuml;o ein <a href="https://www.tinkercad.com/things/fXWQzMDntsn-simulated-valiant-robot-circuit?sharecode=2BpuVKhSY6yTjOF7_MV1WQ508QMcEZc0rm2J1cde0eY" target="_blank" rel="nofollower noopener">'Valiant' Robot Tinkercad circuit</a> i'ch cyfrif Tinkercad ar gyfer yr ymarferion hyn</p> 
+    <p>I gael eich atgoffa o sut i fewngofnodi a defnyddio Tinkercad, gweler Sesiwn Un o'n <a href="../../../Engineering/Tinkercad/electronicsSeriesCy.html" target="_blank" rel="nofollower noopener">Cyfres Electroneg Ar-lein</a></p>
+    <p>Mae'r heriau hyn yn golygu dechrau rhaglennu robot 'Valiant'.</p>
+    <p>Dylai pob dysgwr ddechrau ar lefel efydd a gweithio eu ffordd i fyny cyn belled ag y bo modd.</p>
+    <p>Cliciwch ar bennawd pob her i'w ehangu.</p>
+    <button type="button" class="collapsibleH4">Lefel Efydd</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="bronzeLevel">
+        <br>
+        <div class="warningBack">
+          <p><a class="yellowFont">Pwysig:</a> Gwnewch yn si&wcirc;r bod panel cod ar Tinkercad wedi'i osod i Text, fel y dangosir yma:</p>
+          <img src="../../../ImageLibrary/Programming/Tinkercad/Arduino/Tinkercad-Text-Code-Panel.png" alt="Sgrinlun o banel cod Tinkercad gyda'r bocs cwymp chwith ar y brig yn dangos 'Text'." width="30%">
+          <p>Y rhaglen a ddarperir yw rhaglen Arduino ddiofyn Tinkercad sy'n goleuo LED yr Arduino ac yn ei ddifodd.</p>
+          <p>Dil&euml;wch gynnwys y <code>void setup()</code> a'r <code>void loop()</code> fel bod eich cod cychwyn yn edrych fel hyn:</p>
+          <div class="codingBox">
+            <pre>
+              <code>
+    <a class="brownFont">//C++ code
+    //</a>
+    <a class="purpleFont">void</a> setup ()
+    {
+      
+    }
+
+    <a class="purpleFont">void</a> loop ()
+    {
+
+    }
+              </code>
+            </pre>
+          </div>
+        </div>
+        <ol>
+          <li>
+            Diffiniwch pin 13 (lle mae'r LED wedi'i gysylltu) fel pin allbwn yn y <code>void setup()</code> (ar ddechrau).
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Wrth ddefnyddio rhaglennu bloc, mae llawer o'r gosodiad wedi ei gynnwys yn awtomatig ar ein cyfer. Nawr mae'n rhaid i ni ysgrifennu hwn ein hunain.</li>
+                <br>
+                <li>Rydym yn defnyddio <code>pinMode()</code> i ganfod pin sy'n cael ei ddefnyddio a gweld a yw'n INPUT neu'n OUTPUT.</li>
+                <br>
+                <li>
+                  Y tu mewn i gromfachau <code>pinMode()</code> mae angen i ni ychwanegu rhif y pin a'i fod yn OUTPUT.
+                </li>
+                <br>
+                <li>
+                  Peidiwch ag anghofio'r hanner colon (;) ar ddiwedd y cyfarwyddyd.
+                </li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+    <a class="brownFont">//C++ code
+    //</a>
+    <a class="purpleFont">void</a> setup ()
+    {
+      pinMode(13, OUTPUT);
+    }
+
+    <a class="purpleFont">void</a> loop ()
+    {
+
+    }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Y tu mewn i'r <code>void loop()</code> (dolen am byth) ysgrifennwch y cod i oleuo'r LED hwn a'i ddiffodd.
+            <p><em>Awgrym: Bydd angen i chi ychwanegu <code>delay()</code> o 100ms rhwng newidiadau golau er mwyn eu gweld yn yr efelychydd.</em></p>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Rydym yn defnyddio'r LED fel allbwn digidol (golau ymlaen neu'n diffodd) ar gyfer yr ymarfer hwn.</li>
+                <br>
+                <li>Defnyddiwch gyfarwyddiadau <code>digitalWrite()</code> i ddweud wrth gydran ddigidol am droi ymlaen neu ddiffodd.</li>
+                <br>
+                <li>Y tu mewn i gromfachau'r gorchymyn <code>digitalWrite()</code> mae angen i ni gynnwys y pin rydym ni'n ei newid ac yna HIGH neu LOW.</li>
+                <br>
+                <li>Cofiwch, wrth godio, rydym ni'n defnyddio HIGH i roi rhywbeth i fynd LOW i'w ddiffodd.</li>
+                <br>
+                <li>Mae'r cyfarwyddyd <code>delay()</code> yn gwneud i'r rhaglen aros am y cyfnod o amser a nodir y tu mewn i'r cromfachau - wedi'i fesur mewn milieiliadau.</li>
+                <br>
+                <li>Cofiwch, mae'r <code>void loop()</code> yn gweithio'r un fath &acirc; dolen am byth.</li>
+                <br>
+                <li>Mae angen i bob cyfarwyddyd/llinell orchymyn ddod i ben gyda hanner colon (;) neu ni fydd y rhaglen yn gweithio.</li>
+                <br>
+                <li>
+                  Gallwch ddefnyddio'r efelychydd i wneud yn si&wcirc;r bod eich cod yn gweithio - dylai'r LED glas yn y gylched fflachio ymlaen ac i ffwrdd yn gyflym.
+                  </li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+    <a class="brownFont">//C++ code
+    //</a>
+    <a class="purpleFont">void</a> setup ()
+    {
+      pinMode(13, OUTPUT);
+    }
+
+    <a class="purpleFont">void</a> loop ()
+    {
+      digitalWrite(13, HIGH);
+      delay(100);
+      digitalWrite(13, LOW);
+      delay(100);
+    }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Lefel Arian</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="silverLevel">
+        <br>
+        <ol>
+          <li>
+            Ysgrifennwch y cyfarwyddyd sydd ei angen i roi gwybod i'n rhaglen fod gennym ni LDR/Photoresistor wedi'i gysylltu &acirc; phin A0.
+            <p><em>Awgrym: Mae'r LDR/Photoresistor yn ddyfais mewnbwn analog.</em></p>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Mae angen iddo fynd i mewn i'r <code>void setup()</code>.</li>
+                <br>
+                <li>Mae'n defnyddio'r gorchymyn <code>pinMode()</code> fel yr eglurir yn yr ymarferion Lefel Efydd.</li>
+                <br>
+                <li>Yn yr achos hwn, y wybodaeth allweddol sydd ei hangen yw bod y gydran yn defnyddio pin A0 a'i bod yn INPUT.</li>
+                <br>
+                <li>Does dim angen i'r gosodiad wybod a yw cydran yn ddigidol neu'n analog - bydd y wybodaeth hon yn ddefnyddiol ar &ocirc;l i ni ddechrau rhaglennu'r gwrthydd golau-ddibynnol (LDR)/'Photoresistor'.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+    <a class="brownFont">//C++ code
+    //</a>
+    <a class="purpleFont">void</a> setup ()
+    {
+      pinMode(13, OUTPUT);
+      pinMode(A0, INPUT);
+    }
+
+    <a class="purpleFont">void</a> loop ()
+    {
+      digitalWrite(13, HIGH);
+      delay(100);
+      digitalWrite(13, LOW);
+      delay(100);
+    }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Yn yr un modd &acirc;'n pinnau, i ddefnyddio'r monitor cyfresol yn ein rhaglen, mae angen i ni ei gynnwys yn y gosodiad.
+            <p><em>Awgrym: Dangoswyd sut mae sefydlu'r monitor cyfresol yn y wers fideo.</em></p>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Bydd angen i chi ddefnyddio cyfarwyddyd <code>Serial.begin()</code> () y tu mewn i'r <code>void setup()</code>.</li>
+                <br>
+                <li>Y cyflymder cyfathrebu yw'r gwerth y tu mewn i'r cromfachau ar gyfer y gorchymyn cyfresol - rydym yn argymell eich bod yn defnyddio 9600 fel gwerth diofyn.</li>
+                <br>
+                <li>Sylwer bod y cyfarwyddyd hwn ychydig yn wahanol gan ei fod yn dechrau gyda phriflythyren.</li>
+                <br>
+                <li>Nid yw hyn yn agor y monitor cyfresol yn awtomatig i chi, ond mae'n rhoi gwybod i'r rhaglen y byddwn yn ei ddefnyddio.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+    <a class="brownFont">//C++ code
+    //</a>
+    <a class="purpleFont">void</a> setup ()
+    {
+      pinMode(13, OUTPUT);
+      pinMode(A0, INPUT);
+      Serial.begin(9600);
+    }
+
+    <a class="purpleFont">void</a> loop ()
+    {
+      digitalWrite(13, HIGH);
+      delay(100);
+      digitalWrite(13, LOW);
+      delay(100);
+    }                  
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Creu newidyn o'r enw 'ldrValue' i storio gwerth y darlleniad LDR a'i osod i 0 wrth ddechrau.
+            <p><em>Awgrym: Mae'r gwerthoedd hyn yn gyfanrifau (rhifau cyfan). Mae hyn yn golygu bod angen i ni ddweud wrth y rhaglen fod hwn yn newidyn gyda math <code>int</code>.</em></p>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <div class="warningBack">
+                <p><a class="yellowFont">Pwysig:</a> Mae'r lle y caiff newidyn ei greu yn y rhaglen yn penderfynu ble gellir ei ddefnyddio.</p>
+                <p>Ar gyfer y pwnc hwn, byddwn yn defnyddio <em>Newidynnau Drwy'r Cyfan</em>. Mae'r rhain yn newidynnau rydyn ni'n eu diffinio ar ddechrau rhaglen, <strong>cyn</strong> y  <code>void setup()</code> hyd yn oed. Mae hyn yn golygu y gallwn wedyn eu defnyddio mewn unrhyw ran a phob rhan o'r rhaglen.</p>
+                <p>Pe byddech chi'n creu newidyn y tu mewn i ddolen/swyddogaeth, dim ond y tu mewn i'r un ddolen/swyddogaeth honno y byddai'n hygyrch ac nid yn unrhyw ran arall o'r rhaglen. Byddai hyn yn cael ei alw'n <em>Newidyn Lleol</em>. Cofiwch, mae hyn yn golygu y bydd y newidyn yn cael ei ail-greu bob tro y bydd y ddolen/swyddogaeth y mae wedi ei osod ynddi yn rhedeg.</p>
+              </div>
+              <br>
+              <ul>
+                <li>Mae rhai ieithoedd rhaglennu, fel Arduino C, angen i ni ddweud wrtho pa fath o newidyn ydyw. Dim ond wrth greu'r newidyn y mae angen i chi gynnwys math y newidyn, nid wrth ei ddefnyddio.</li>
+                <br>
+                <li>Mae hwn yn newidyn drwy'r cyfan ac felly mae angen ei greu ar ddechrau'r rhaglen.</li>
+                <br>
+                <li>Cyflwynwyd yr arfer da o osod newidynnau i 0 trwy gydol ein pynciau Micro:Bit ac Electroneg i'ch helpu i gofio gwneud hynny mewn ieithoedd seiliedig ar destun.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+    <a class="brownFont">//C++ code
+    //</a>
+    <a class="purpleFont">int</a> ldrValue = 0;
+
+    <a class="purpleFont">void</a> setup ()
+    {
+      pinMode(13, OUTPUT);
+      pinMode(A0, INPUT);
+      Serial.begin(9600);
+    }
+
+    <a class="purpleFont">void</a> loop ()
+    {
+      digitalWrite(13, HIGH);
+      delay(100);
+      digitalWrite(13, LOW);
+      delay(100);
+    }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Y tu mewn i'r <code>void loop()</code>, gwnewch yn si&wcirc;r bod eich newidyn gwrthydd golau-ddibynnol newydd (LDR) yn cyfateb i ddarlleniad y synhwyrydd LDR. Yna bydd y rhaglen yn argraffu gwerth y newidyn hwn i'r monitor cyfresol.
+            <p><em>Awgrym: Mae'r LDR yn fewnbwn analog ac mae wedi'i gysylltu &acirc; phin A0.</em></p>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Mae rhaglenni Arduino yn 'darllen' mewnbynnau ac yn 'ysgrifennu' allbynnau.</li>
+                <br>
+                <li>Defnyddiwch gyfarwyddyd <code>analogRead()</code> gyda'r pin a nodir tu mewn i'w gromfachau.</li>
+                <br>
+                <li>Mae gorchymyn <code>Serial.print()</code> yn dweud wrth y rhaglen am argraffu beth bynnag sydd o fewn ei gromfachau ar linell newydd y monitor cyfresol.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+    <a class="brownFont">//C++ code
+    //</a>
+    <a class="purpleFont">int</a> ldrValue = 0;
+
+    <a class="purpleFont">void</a> setup ()
+    {
+      pinMode(13, OUTPUT);
+      pinMode(A0, INPUT);
+      Serial.begin(9600);
+    }
+
+    <a class="purpleFont">void</a> loop ()
+    {
+      digitalWrite(13, HIGH);
+      delay(100);
+      digitalWrite(13, LOW);
+      delay(100);
+      ldrValue = analogRead(A0);
+      Serial.println(ldrValue);
+    }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Lefel Aur</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="goldLevel">
+        <p>Mae dadfygiwr wedi ei adeiladu i mewn i olygydd cod Tinkercad. Mae hyn yn rhoi gwybod i ni pan fydd gwall yn y cod a'r math o wall. Mae'n rhedeg bob tro y byddwn yn dechrau'r efelychiad. Yn yr ymarfer hwn byddwn yn cyflwyno gwallau i'n rhaglen er mwyn ein helpu i'w cyfateb i'r negeseuon gwall.</p>
+        <p>Newidiwch eich <code>void setup()</code> i gyd-fynd &acirc; phob un o'r enghreifftiau isod er mwyn gweld y neges gwall a gynhyrchir.</p>
+        <p><em>Awgrym: gall y rhifau ar ddechrau'r negeseuon gwall fod yn wahanol gan eu bod yn cyfeirio at rifau llinell yn y cod sy'n dibynnu ar eich bylchiad.</em></p>
+        <div class="threeColumnGridNotCentered">
+          <div>
+            <p>1. Colli '}':</p>
+            <div class="codingBox">
+              <pre>
+                <code>
+    <a class="purpleFont">void</a> setup ()
+    {
+      pinMode(13, OUTPUT);
+      pinMode(A0, INPUT);
+      Serial.begin(9600);
+    
+    
+    <a class="purpleFont">void</a> loop ()</code></pre>
+            </div>
+          </div>
+          <div>
+            <p>2. Colli '{':</p>
+            <div class="codingBox">
+              <pre>
+                <code>
+    <a class="purpleFont">void</a> setup ()
+    
+      pinMode(13, OUTPUT);
+      pinMode(A0, INPUT);
+      Serial.begin(9600);
+    }
+               </code>
+              </pre>
+            </div>
+          </div>
+          <div>
+            <p>3. Colli ';':</p>
+            <div class="codingBox">
+              <pre>
+                <code>
+    <a class="purpleFont">void</a> setup ()
+    {
+      pinMode(13, OUTPUT);
+      pinMode(A0, INPUT)
+      Serial.begin(9600);
+    }
+               </code>
+              </pre>
+            </div>
+          </div>
+          <div>
+            <p>4. Colli '()':</p>
+            <div class="codingBox">
+              <pre>
+                <code>
+    <a class="purpleFont">void</a> setup 
+    {
+      pinMode(13, OUTPUT);
+      pinMode(A0, INPUT);
+      Serial.begin(9600);
+    }
+               </code>
+              </pre>
+            </div>
+          </div>
+          <div>
+            <p>5. Camgymeriad Sillafu:</p>
+            <div class="codingBox">
+              <pre>
+                <code>
+    <a class="purpleFont">void</a> setup ()
+    {
+      pinMoed(13, OUTPUT);
+      pinMode(A0, INPUT);
+      Serial.begin(9600);
+    }
+               </code>
+              </pre>
+            </div>
+          </div>
+          <div>
+            <p>6. Colli ',':</p>
+            <div class="codingBox">
+              <pre>
+                <code>
+    <a class="purpleFont">void</a> setup ()
+    {
+      pinMode(13 OUTPUT);
+      pinMode(A0, INPUT);
+      Serial.begin(9600);
+    }
+               </code>
+              </pre>
+            </div>
+          </div>
+        </div>
+        <br>
+            <button type="button" class="collapsibleAnswer">Atebion</button>
+            <div class="collapsibleContent">
+              <br>
+              <ol>
+                <li>
+                  <div class="errorBox">
+                    <pre><code>
+    In function 'void setup()':
+    13:1: error: a function-definition is not allowed here before '{' token   
+    20:1: error: expected '}' at end of input
+                    </code></pre>
+                  </div>
+                </li>
+                <br>
+                <li>
+                  <div class="errorBox">
+                    <pre><code>
+    7:3: error: expected initializer before 'pinMode'
+    8:10: error: expected constructor, destructor, or type conversion before '(' token    
+    9:3: error: 'Serial' does not name a type
+    10:1: error: expected declaration before '}' token
+                    </code></pre>
+                  </div>
+                </li>
+                <br>
+                <li>
+                  <div class="errorBox">
+                    <pre><code>
+      In function 'void setup()':
+    9:3: error: expected ';' before 'Serial'    
+                    </code></pre>
+                  </div>
+                </li>
+                <br>
+                <li>
+                  <div class="errorBox">
+                    <pre><code>
+    5:6: error: variable or field 'setup' declared void
+    7:22: error: expected '}' before ';' token
+    8:10: error: expected constructor, destructor, or type conversion before '(' token    
+    9:3: error: 'Serial' does not name a type
+    10:1: error: expected declaration before '}' token
+                    </code></pre>
+                  </div>
+                </li>
+                <br>
+                <li>
+                  <div class="errorBox">
+                    <pre><code>
+      In function 'void setup()':
+    7:3: error: 'pinMoed' was not declared in this scope    
+    7:3: note: suggested alternative: 'pinMode'
+                    </code></pre>
+                  </div>
+                </li>
+                <br>
+                <li>
+                  <div class="errorBox">
+                    <pre><code>
+    1:0:
+      In function 'void setup()':
+    44:16: error: expected ')' before numeric constant
+
+
+    7:14: note: in expansion of macro 'OUTPUT'
+    7:20: error: too few arguments to function 'void pinMode(uint8_t, uint8_t)'    
+    1:0:
+    134:6: note: declared here
+                    </code></pre>
+                  </div>
+                </li>
+              </ol> 
+            </div>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Estyniadau</button>
+    <div class="collapsibleContent">
+      <br>
+      <ul>
+        <li>
+          Mae bob amser yn arfer da creu newidynnau er mwyn storio unrhyw rifau fydd yn cael eu hailadrodd. Ailedrychwch ar eich rhaglen uchod ac yn lle pinnau 13 ac A0 rhowch newidynnau o'r enw 'blueLED' ac 'ldrPin'. Mae hyn yn golygu, os caiff y gylched ei newid am unrhyw reswm a bod y cysylltiad pin yn dod yn rhywbeth arall, dim ond unwaith y mae'n rhaid i chi newid y gwerth wrth greu'r newidyn.
+        </li>
+        <br>
+        <li>
+          Edrychwch ar y rhaglenni Arduino a gr&euml;wyd gennych yn y pwnc blaenorol (<a href="../../../Engineering/Tinkercad/electronicsSeriesCy.html" target="_blank" rel="nofollower noopener">Electroneg</a>) gyda'r golygydd cod wedi'i osod i blocks + text. Nawr, rhowch gynnig ar newid eich rhaglen fel bod y bwlb LED yn goleuo dim ond pan fydd y lefel golau yn is na 350.
+        </li>
+      </ul>
+    </div>
+  </div>
+  <br>
+  <button type="button" class="collapsible">Sesiwn Dau: Os-Datganiadau a Servos</button>
+  <div class="collapsibleContent">
+    <h3>Gwers Fideo (yn Saesneg)</h3>
+    <center><iframe width="560" height="315" src="https://www.youtube.com/embed/yLuoZdH7i70?si=8ITPD7dEUv2oMJSq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
+    <h3>Ymarferion:</h3>
+    <p>Mae'r ymarferion hyn yn parhau i ddefnyddio'r rhaglen a ddatblygwyd yn Sesiwn Un.</p> 
+    <p>Dylai pob dysgwr ddechrau ar lefel efydd a gweithio eu ffordd i fyny cyn belled ag y bo modd.</p>
+    <p>Cliciwch ar bennawd pob her i'w ehangu.</p>
+    <button type="button" class="collapsibleH4">Lefel Efydd</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="bronzeLevel">
+        <br>
+        <ol>
+          <li>
+            Ar gyfer yr ymarfer hwn, byddwn yn newid yr hyn y mae'r bwlb LED yn ei wneud felly mae angen i ni gael gwared &acirc;'r cyfarwyddiadau sy'n gwneud iddo fflachio.
+            <p><em>Awgrym: Gan ein bod yn dal i ddefnyddio'r LED, peidiwch &acirc; thynnu gosodiad <code>pinMode</code>.</em></p>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Dim ond y llinellau a gr&euml;wyd yng ngham 2 Lefel Efydd yn Sesiwn Un y mae angen eu dileu.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="brownFont">//C++ code
+  //</a>
+  <a class="purpleFont">int</a> ldrValue = 0;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(13, OUTPUT);
+    pinMode(A0, INPUT);
+    Serial.begin(9600);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrValue = analogRead(A0);
+    Serial.println(ldrValue);
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Cr&euml;wch newidyn math cyfanrif newydd o'r enw blueLED a'i osod i 13 (rhif y pin y mae wedi'i gysylltu iddo).
+            <p><em>Awgrym: Os gwnaethoch chi gwblhau'r ymarfer estyniad cyntaf yn llwyddiannus yn Sesiwn Un, cewch hepgor y cam hwn.</em></p>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Mae hwn yn newidyn drwy'r cyfan felly mae angen ei sefydlu ar ddechrau'r rhaglen <strong>cyn</strong> y <code>void setup()</code>.</li>
+                <br>
+                <li>Sicrhewch fod y newidyn newydd hwn yn hafal i 13.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="brownFont">//C++ code
+  //</a>
+  <a class="purpleFont">int</a> blueLED = 13;
+  <a class="purpleFont">int</a> ldrValue = 0;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(13, OUTPUT);
+    pinMode(A0, INPUT);
+    Serial.begin(9600);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrValue = analogRead(A0);
+    Serial.println(ldrValue);
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Cr&euml;wch newidyn math cyfanrif newydd o'r enw LDR a gosodwch hwn i A0. 
+            <p><em>Awgrym: Er ei bod yn ymddangos bod A0 yn gymysgedd o nodau a llythrennau, mae'n rhif pin ac felly caiff ei gydnabod fel cyfanrif.</em></p>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Mae hwn yn newidyn drwy'r cyfan felly mae angen ei sefydlu ar ddechrau'r rhaglen <strong>cyn</strong> y <code>void setup()</code>.</li>
+                <br>
+                <li>Sicrhewch fod y newidyn newydd hwn yn hafal i A0.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+  <a class="purpleFont">int</a> ldr = A0;
+  <a class="purpleFont">int</a> blueLED = 13;
+  <a class="purpleFont">int</a> ldrValue = 0;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(13, OUTPUT);
+    pinMode(A0, INPUT);
+    Serial.begin(9600);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrValue = analogRead(A0);
+    Serial.println(ldrValue);
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Nawr, rhowch y newidyn cywir ym mhob lleoliad lle caiff y pinnau eu cofnodi fel rhifau (13 ac A0) yn y rhaglen. Mae hyn yn golygu, os newidir y pin y mae cydran wedi'i chysylltu iddo, dim ond mewn un lle y mae angen addasu'r cod - sef y lle caiff y newidyn ei greu.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Bydd angen galw newidyn 'blueLED' unwaith yn y <code>void setup()</code>.</li>
+                <br>
+                <li>Mae angen galw newidyn LDR unwaith yn y <code>void setup()</code> ac unwaith yn y <code>void loop()</code>.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+  <a class="purpleFont">int</a> ldr = A0;
+  <a class="purpleFont">int</a> blueLED = 13;
+  <a class="purpleFont">int</a> ldrValue = 0;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(blueLED, OUTPUT);
+    pinMode(ldr, INPUT);
+    Serial.begin(9600);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrValue = analogRead(ldr);
+    Serial.println(ldrValue);
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Ychwanegwch ddatganiad-os i'ch <code>void loop()</code> sy'n rhoi'r bwlb LED ymlaen pan fydd y darlleniad LDR yn llai na 160.
+            <p><em>Awgrym: Os aethoch chi i'r afael &acirc;'r ymarferion estyniad yn Sesiwn Un, dim ond yr amod ar gyfer y datganiad-os mae angen i chi ei newid.</em></p>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Cofiwch ddefnyddio ein newidynnau newydd wrth alw'r pinnau.</li>
+                <br>
+                <li>Bydd angen arall-datganiad i ddiffodd yr LED pan fydd y cyflwr yn ffug.</li>
+                <br>
+                <li>Sicrhewch fod eich cyfarwyddiadau o fewn cromfachau cyrliog {} y datganiad.</li>
+                <br>
+                <li>Rydym yn defnyddio'r LED fel allbwn digidol. Mae hyn yn golygu y bydd angen i ni ddefnyddio gorchmynion <code>digitalWrite</code> gyda gwerthoedd HIGH a LOW.</li>
+                <br>
+                <li>Peidiwch ag anghofio rhedeg yr efelychiad er mwyn profi eich rhaglen.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+  <a class="purpleFont">int</a> ldr = A0;
+  <a class="purpleFont">int</a> blueLED = 13;
+  <a class="purpleFont">int</a> ldrValue = 0;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(blueLED, OUTPUT);
+    pinMode(ldr, INPUT);
+    Serial.begin(9600);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrValue = analogRead(ldr);
+    Serial.println(ldrValue);
+    <a class="purpleFont">if</a> (ldrValue < 160)
+    {
+      digitalWrite(blueLED, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(blueLED, LOW);
+    }
+  } 
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Lefel Arian</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="silverLevel">
+        <br>
+        <ol>
+          <li>Rydyn ni nawr am ddechrau rhaglennu ein servo. I wneud hyn, mae angen i ni ddweud wrth y rhaglen am ddefnyddio llyfrgell servo - yn debyg i'r cam o ychwanegu'r estyniad servo i ddewislen bloc y Micro:Bit.
+          <p><em>Awgrym: Enw'r llyfrgell/estyniad yw <code>Servo.h</code></em></p>
+          <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Rydym yn defnyddio'r gorchymyn <code>#include</code> i ychwanegu llyfrgell/estyniad.</li>
+                <br>
+                <li>Mae enw'r llyfrgell/estyniad yn cael ei roi o fewn cromfachau onglog < >.</li>
+                <br>
+                <li>I gael mynediad i'r llyfrgell/estyniad trwy gydol ein rhaglen (drwy'r cyfan), mae angen i ni wneud hyn <strong>cyn</strong> ein <code>void setup()</code>.</li>
+                <br>
+                <li>Nid oes gan gyfarwyddyd <code>#include</code> hanner colon (;) ar y diwedd.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+
+  <a class="grayFont">#include &lt;Servo.h&gt;</a>
+
+  <a class="purpleFont">int</a> ldr = A0;
+  <a class="purpleFont">int</a> blueLED = 13;
+  <a class="purpleFont">int</a> ldrValue = 0;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(blueLED, OUTPUT);
+    pinMode(ldr, INPUT);
+    Serial.begin(9600);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrValue = analogRead(ldr);
+    Serial.println(ldrValue);
+    <a class="purpleFont">if</a> (ldrValue < 160)
+    {
+      digitalWrite(blueLED, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(blueLED, LOW);
+    }
+  } 
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Ychwanegwch servo i'ch rhaglen o'r enw myServo gan ddefnyddio'r gorchmynion llyfrgell newydd.
+            <p><em>Awgrym:  Gall llyfrgelloedd ychwanegol fod &acirc; gwahanol ffyrdd o gynhyrchu newidynnau. Yn yr achos hwn, defnyddiwn y gorchymyn <code>Servo variableName;</code></em> i ychwanegu servo.</p>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Mae hwn yn newidyn drwy'r cyfan y mae angen ei osod ar ddechrau'r rhaglen.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+
+  <a class="grayFont">#include &lt;Servo.h&gt;</a>
+  Servo myServo;
+
+  <a class="purpleFont">int</a> ldr = A0;
+  <a class="purpleFont">int</a> blueLED = 13;
+  <a class="purpleFont">int</a> ldrValue = 0;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(blueLED, OUTPUT);
+    pinMode(ldr, INPUT);
+    Serial.begin(9600);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrValue = analogRead(ldr);
+    Serial.println(ldrValue);
+    <a class="purpleFont">if</a> (ldrValue < 160)
+    {
+      digitalWrite(blueLED, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(blueLED, LOW);
+    }
+  } 
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Cr&euml;wch newidyn math cyfanrif drwy'r cyfan newydd o'r enw servoPin a'i osod i 12. Defnyddiwch y newidyn newydd hwn yn y <code>void setup()</code> i ddweud wrth y rhaglen pa bin mae <code>myServo</code> wedi'i gysylltu iddo.
+            <p><em>Awgrym: Mae'r gorchymyn llyfrgell Servo ar gyfer adnabod pinnau yn wahanol eto. Bydd angen i chi ddefnyddio strwythur gorchymyn<code>servoName.attach(pin);</code></em></p>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Gosodwch y newidyn servoPin newydd yn yr un ffordd ag y gwnaethom ar gyfer newidynnau LDR a blueLED.</li>
+                <br>
+                <li>Gan ddefnyddio strwythur gorchymyn <code>servoName.attach(pin);</code>  rhowch myServo yn lle servoName a servoPin yn lle'r pin.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+
+  <a class="grayFont">#include &lt;Servo.h&gt;</a>
+  Servo myServo;
+
+  <a class="purpleFont">int</a> servoPin = 12;
+  <a class="purpleFont">int</a> ldr = A0;
+  <a class="purpleFont">int</a> blueLED = 13;
+  <a class="purpleFont">int</a> ldrValue = 0;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(blueLED, OUTPUT);
+    pinMode(ldr, INPUT);
+    Serial.begin(9600);
+    myServo.attach(servoPin);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrValue = analogRead(ldr);
+    Serial.println(ldrValue);
+    <a class="purpleFont">if</a> (ldrValue < 160)
+    {
+      digitalWrite(blueLED, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(blueLED, LOW);
+    }
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Y tu mewn i'r <code>void loop()</code>, ysgrifennwch raglen gan ddefnyddio cyfarwyddiadau <code>myServo.write(angle);</code> i wneud i'r servo symud rhwng onglau 0&deg;, 90&deg;, 180&deg;, and  back to 90&deg;. Cynhwyswch un eiliad o saib ar &ocirc;l pob symudiad.
+            <p><em>Awgrym: Mae cyfarwyddyd <code>delay();</code> yn defnyddio milieiliadau ar gyfer y gwerth y tu mewn i'r cromfachau. 1000 milieiliadau = 1 eiliad.</em></p>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Mae'r oedi 1000ms yn angenrheidiol i roi amser i'r servo gwblhau symudiad cyn dechrau'r nesaf.</li>
+                <br>
+                <li>Does dim angen symbol &deg; ar werth yr ongl yn y gorchymyn.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+
+  <a class="grayFont">#include &lt;Servo.h&gt;</a>
+  Servo myServo;
+
+  <a class="purpleFont">int</a> servoPin = 12;
+  <a class="purpleFont">int</a> ldr = A0;
+  <a class="purpleFont">int</a> blueLED = 13;
+  <a class="purpleFont">int</a> ldrValue = 0;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(blueLED, OUTPUT);
+    pinMode(ldr, INPUT);
+    Serial.begin(9600);
+    myServo.attach(servoPin);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrValue = analogRead(ldr);
+    Serial.println(ldrValue);
+    <a class="purpleFont">if</a> (ldrValue < 160)
+    {
+      digitalWrite(blueLED, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(blueLED, LOW);
+    }
+    myServo.write(0);
+    delay(1000);
+    myServo.write(90);
+    delay(1000);
+    myServo.write(180);
+    delay(1000);
+    myServo.write(90);
+    delay(1000);
+  }
+                      
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Lefel Aur</button>
+    <div class="collapsibleContent">
+    <br>
+    <div class="goldLevel">
+      <br>
+      <ol>
+        <li>
+          Cr&euml;wch newidyn drwy'r cyfan newydd o'r enw piezo neu piezoPin i storio gwerth y pin ar gyfer y swnyn piezo.
+          <p><em>Awgrym: Bydd angen i chi edrych ar y gylched i wybod pa bin yw hwn.</em></p>
+          <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Cofiwch, ystyrir bod pob pin rhaglenadwy, gan gynnwys y rhai sydd &acirc;'r llythyren A yn eu henwau, yn rhifau/cyfanrifau</li>
+                <br>
+                <li>Y pin rhaglenadwy ar gyfer y swnyn piezo yw'r un sydd wedi ei gysylltu i'w derfynell bositif.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+
+  <a class="grayFont">#include &lt;Servo.h&gt;</a>
+  Servo myServo;
+
+  <a class="purpleFont">int</a> piezo = A3;
+  <a class="purpleFont">int</a> servoPin = 12;
+  <a class="purpleFont">int</a> ldr = A0;
+  <a class="purpleFont">int</a> blueLED = 13;
+  <a class="purpleFont">int</a> ldrValue = 0;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(blueLED, OUTPUT);
+    pinMode(ldr, INPUT);
+    Serial.begin(9600);
+    myServo.attach(servoPin);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrValue = analogRead(ldr);
+    Serial.println(ldrValue);
+    <a class="purpleFont">if</a> (ldrValue < 160)
+    {
+      digitalWrite(blueLED, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(blueLED, LOW);
+    }
+    myServo.write(0);
+    delay(1000);
+    myServo.write(90);
+    delay(1000);
+    myServo.write(180);
+    delay(1000);
+    myServo.write(90);
+    delay(1000);
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+        </li>
+        <br>
+        <li>
+          Gan ddefnyddio ein newidyn piezo newydd, sefydlwch y <code>pinMode()</code> ar gyfer y swnyn y tu mewn i'r <code>void setup()</code>.
+          <p><em>Awgrym: Bydd angen i chi ystyried a yw'r swnyn yn fewnbwn neu'n allbwn.</em></p>
+          <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Mae'r piezo buzzer yn ddyfais allbwn analog.</li>
+                <br>
+                <li>Rhowch sylw i ba ddisgrifiadau y mae angen eu hysgrifennu mewn priflythrennau.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+
+  <a class="grayFont">#include &lt;Servo.h&gt;</a>
+  Servo myServo;
+
+  <a class="purpleFont">int</a> piezo = A3;
+  <a class="purpleFont">int</a> servoPin = 12;
+  <a class="purpleFont">int</a> ldr = A0;
+  <a class="purpleFont">int</a> blueLED = 13;
+  <a class="purpleFont">int</a> ldrValue = 0;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(blueLED, OUTPUT);
+    pinMode(ldr, INPUT);
+    Serial.begin(9600);
+    myServo.attach(servoPin);
+    pinMode(piezo, OUTPUT);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrValue = analogRead(ldr);
+    Serial.println(ldrValue);
+    <a class="purpleFont">if</a> (ldrValue < 160)
+    {
+      digitalWrite(blueLED, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(blueLED, LOW);
+    }
+    myServo.write(0);
+    delay(1000);
+    myServo.write(90);
+    delay(1000);
+    myServo.write(180);
+    delay(1000);
+    myServo.write(90);
+    delay(1000);
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li> 
+          <br>
+          <li>
+            Rhaglennwch eich swnyn i seinio am 0.5 eiliad yn &ocirc;l y darlleniad LDR. Yr amodau yw:
+            <p>
+              <ul>
+                <li>Os yw lefel y golau yn llai na 60, chwarae amledd t&ocirc;n 65.</li>
+                <li>Arall, os yw lefel y golau yn llai na 100, chwarae amledd t&ocirc;n 82.</li>
+                <li>Arall, os yw lefel y golau yn llai na 160, chwarae amledd t&ocirc;n 98.</li>
+                <li>Arall, os yw lefel y golau yn llai na 220, chwarae amledd t&ocirc;n 131.</li>
+                <li>Arall, os yw lefel y golau yn llai na 280, chwarae amledd t&ocirc;n 165.</li>
+                <li>Arall, os yw lefel y golau yn llai na 340, chwarae amledd t&ocirc;n 196.</li>
+                <li>Arall, os yw lefel y golau yn llai na 400, chwarae amledd t&ocirc;n 262.</li>
+                <li>Arall, os yw lefel y golau yn llai na 460, chwarae amledd t&ocirc;n 330.</li>
+                <li>Arall, os yw lefel y golau yn llai na 520, chwarae amledd t&ocirc;n 392.</li>
+                <li>Arall, chwarae amledd t&ocirc;n 523.</li>
+              </ul>
+              <br>
+              <em>Awgrym: Rhowch sylw i ddechrau pob amod i gael cliw ynghylch pa ddatganiadau sydd eu hangen ar gyfer pob un.</em>
+            </p>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Bydd angen i chi greu os-datganiad, 8 arall-os datganiad ac arall-datganiad. Dylai'r rhain fod yn yr adran <code>void loop()</code> eich rhaglen.</li>
+                <br>
+                <li>Bydd rhaglenni'n mynd i lawr yr holl opsiynau nes bod un yn wir. Yna bydd yn perfformio'r camau cod a rhoi'r gorau i fynd i lawr y rhestr. Golyga hyn mai dim ond y lefel golau uchaf mae angen i ni ei ysgrifennu ym mhob datganiad.</li>
+                <br>
+                <li>Dylid ysgrifennu'r cyfarwyddyd: <code>tone(pin, frequency, duration);</code></li>
+                <br>
+                <li>Mae gennym newidyn i'w ddefnyddio ar gyfer y pin, darperir yr amleddau, ac mae'r hyd yn cael ei fesur mewn milieiliadau (felly 0.5 eiliad = 500 milieiliad).</li>
+                <br>
+                <li>Pan fyddwch chi'n profi'r rhaglen, bydd saib rhwng pob t&ocirc;n gaiff ei chwarae wrth i'r cyfarwyddiadau eraill gael eu cwblhau yn y <code>void loop()</code>.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+
+  <a class="grayFont">#include &lt;Servo.h&gt;</a>
+  Servo myServo;
+
+  <a class="purpleFont">int</a> piezo = A3;
+  <a class="purpleFont">int</a> servoPin = 12;
+  <a class="purpleFont">int</a> ldr = A0;
+  <a class="purpleFont">int</a> blueLED = 13;
+  <a class="purpleFont">int</a> ldrValue = 0;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(blueLED, OUTPUT);
+    pinMode(ldr, INPUT);
+    Serial.begin(9600);
+    myServo.attach(servoPin);
+    pinMode(piezo, OUTPUT);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrValue = analogRead(ldr);
+    Serial.println(ldrValue);
+    <a class="purpleFont">if</a> (ldrValue < 160)
+    {
+      digitalWrite(blueLED, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(blueLED, LOW);
+    }
+    myServo.write(0);
+    delay(1000);
+    myServo.write(90);
+    delay(1000);
+    myServo.write(180);
+    delay(1000);
+    myServo.write(90);
+    delay(1000);
+    <a class="purpleFont">if</a> (ldrValue < 60)
+    {
+      tone(piezo, 65, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 100)
+    {
+      tone(piezo, 82, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 160)
+    {
+      tone(piezo, 98, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 220)
+    {
+      tone(piezo, 131, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 280)
+    {
+      tone(piezo, 165, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 340)
+    {
+      tone(piezo, 196, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 400)
+    {
+      tone(piezo, 262, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 460)
+    {
+      tone(piezo, 330, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 520)
+    {
+      tone(piezo, 392, 500);
+    }
+    <a class="purpleFont">else</a> 
+    {
+      tone(piezo, 523, 500);
+    }
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Estyniadau</button>
+    <div class="collapsibleContent">
+      <p>Ar gyfer yr ymarferion hyn byddem yn argymell eich bod yn defnyddio copi o'ch rhaglen rhag ofn i bethau fynd o chwith.</p>
+      <div class="warningBack">
+        <p><a class="yellowFont">Mapio:</a> Fel gyda'r codio bloc blaenorol yn Makecode a Tinkercad, mae'n bosib mapio amrediad o werthoedd o fewnbynnau i allbynnau yn lle cael os-datganiadau mor hir.</p>
+        <p>Ar gyfer hyn mae angen i ni greu gwerth i gynnal y mapio:</p>
+        <code>int mappedVariable = map(inputValue, inputMin, inputMax, outputMin, outputMax);</code>
+        <p>Er enghraifft, os hoffem fapio amrediad potensiomedr (mewnbwn analog) i LED (allbwn analog), i wneud yr LED yn fwy disglair wrth i werth y potensiomedr gynyddu, mae angen y wybodaeth ganlynol arnom:</p>
+        <p>
+          <ul>
+            <li>inputValue: Dyma werth presennol y potensiomedr.</li>
+            <li>inputMin: Gwerth lleiaf posib y potensiomedr (0).</li>
+            <li>inputMax: Gwerth mwyaf posib y potensiomedr (1023).</li>
+            <li>outputMin: Gwerth lleiaf posib yr LED (0).</li>
+            <li>outputMax: Gwerth mwyaf posib yr LED (255).</li>
+          </ul>
+        </p>
+        <p>Byddai'r rhaglen yn edrych rhywbeth fel hyn:</p>
+        <div class="codingBox">
+          <pre>
+            <code>
+  <a class="purpleFont">int</a> potPin = A4;
+  <a class="purpleFont">int</a> ledPin = 9;
+  <a class="purpleFont">int</a> potValue = 0;
+  <a class="purpleFont">int</a> potMapLED = 0;
+
+  <a class="purpleFont">void</a> setup()
+  {
+    pinMode(potPin, INPUT);
+    pinMode(ledPin, OUTPUT);
+  }
+
+  <a class="purpleFont">void</a> loop()
+  {
+    potValue = analogRead(potPin);
+    potMapLED = map(potValue, 0, 1023, 0, 255);
+    analogWrite(ledPin, potMapLED);
+  }
+            </code>
+          </pre>
+        </div>
+
+      </div>
+      <ol>
+        <li>
+          Yn eich rhaglen, mapiwch amrediad y mewnbwn LDR i ongl y Servo.
+          <p><em>Awgrym: Amrediad LDR yn yr efelychydd Tinkercad yw 6 i 679. Caiff ongl y servo fod yn unrhyw beth rhwng 0 a 180.</em></p>
+        </li>
+        <br>
+        <li>
+          Nawr ceisiwch fapio'r LDR i'r swnyn piezo.
+          <p><em>Ystod amlder y swnyn yw 31 i 4978.</em></p>
+        </li>
+      </ol>
+    </div>
+  </div>
+  <br>
+  <button type="button" class="collapsible">Sesiwn Tri: Swyddogaethau a Moduron</button>
+  <div class="collapsibleContent">
+    <h3>Gwers Fideo (yn Saesneg)</h3>
+    <center><iframe width="560" height="315" src="https://www.youtube.com/embed/V_5M3FJ69r4?si=VnIRnp30QLoIkUYI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
+    <h3>Ymarferion:</h3>
+    <p>Byddwn yn parhau &acirc;'r rhaglen a gynhyrchwyd yn Sesiwn Dau.</p>
+    <p>Dylai pob dysgwr ddechrau ar lefel efydd a gweithio eu ffordd i fyny cyn belled ag y bo modd.</p>
+    <p>Cliciwch ar bennawd pob her i'w ehangu.</p>
+    <button type="button" class="collapsibleH4">Lefel Efydd</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="bronzeLevel">
+        <p>Bydd yr ymarferion hyn yn dangos i chi sut i sefydlu swyddogaethau modur ar gyfer y robot hwn.</p>
+        <ol>
+          <li>
+            Ychwanegwch 4 newidyn math cyfanrif newydd ar ddechrau eich rhaglen ar gyfer y canlynol:
+            <p>
+              Newidyn o'r enw leftForwardPin sydd wedi'i osod i 10,
+              <br>
+              Newidyn o'r enw leftReversePin sydd wedi'i osod i 11,
+              <br>
+              Newidyn o'r enw rightForwardPin sydd wedi'i osod i 9,
+              <br>
+              Newidyn o'r enw rightReversePin sydd wedi'i osod i 6.
+              <br>
+            </p>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Mae angen i'r rhain fynd cyn y <code>void setup()</code> er mwyn i ni gael eu defnyddio drwy'r cyfan.</li>
+                <br>
+                <li>Os nad ydych yn si&wcirc;r, edrychwch ar y newidynnau math cyfanrif blaenorol sydd wedi eu hysgrifennu yn eich rhaglen yn barod.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <p>Dangosir y rhan o'r rhaglen a newidiwyd isod. Bydd y rhaglen lawn yn cael ei hychwanegu ar ddiwedd pob lefel.</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+
+  <a class="grayFont">#include &lt;Servo.h&gt;</a>
+  Servo myServo;
+
+  <a class="purpleFont">int</a> leftForwardPin = 10;
+  <a class="purpleFont">int</a> leftReversePin = 11;
+  <a class="purpleFont">int</a> rightForwardPin = 9;
+  <a class="purpleFont">int</a> rightReversePin = 6;
+  <a class="purpleFont">int</a> piezo = A3;
+  <a class="purpleFont">int</a> servoPin = 12;
+  <a class="purpleFont">int</a> ldr = A0;
+  <a class="purpleFont">int</a> blueLED = 13;
+  <a class="purpleFont">int</a> ldrValue = 0;
+
+  <a class="purpleFont">void</a> setup ()
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Nawr mae angen i ni osod y modd pin ar gyfer pob un o'r rhain, gan ddefnyddio ein newidynnau newydd.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Mae moduron yn ddyfeisiau allbwn.</li>
+                <br>
+                <li>Er enghraifft: <code>pinMode(leftForwardPin, OUTPUT);</code></li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <p>Dangosir y rhan o'r rhaglen a newidiwyd isod. Bydd y rhaglen lawn yn cael ei hychwanegu ar ddiwedd pob lefel.</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(leftForwardPin, OUTPUT);
+    pinMode(leftReversePin, OUTPUT);
+    pinMode(rightForwardPin, OUTPUT);
+    pinMode(rightReversePin, OUTPUT);
+    pinMode(blueLED, OUTPUT);
+    pinMode(ldr, INPUT);
+    Serial.begin(9600);
+    myServo.attach(servoPin);
+    pinMode(piezo, OUTPUT);
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Nawr mae angen i ni greu ein swyddogaethau ein hunain ar gyfer gwahanol gyfeiriadau'r robot (ymlaen, yn &ocirc;l, i'r chwith, i'r dde, a stopio).
+            <p><em>Awgrym: Mae'r moduron a ddefnyddir yn y gylched hon yn ddyfeisiau digidol.</em></p>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>
+                  Byddem yn awgrymu gosod y swyddogaethau newydd hyn ar &ocirc;l eich newidynnau drwy'r cyfan ond cyn y  <code>void setup()</code>. Bydd hyn yn lleihau'r risg o gymysgu'r swyddogaethau newydd hyn yn ddamweiniol o fewn y rhaglen bresennol.
+                </li>
+                <br>
+                <li>
+                  Mae swyddogaeth newydd yn dechrau gyda <code>void functionName() { }</code> gyda'r cyfarwyddiadau y tu mewn i'r cromfachau cyrliog. 
+                </li>
+                <br>
+                <li>
+                  Ysgrifennir enwau swyddogaethau mewn testun camel (dechrau gyda llythyren fach, dim bylchau, a phob gair newydd yn dechrau gyda phriflythyren).
+                </li>
+                <br>
+                <li>
+                  Y tu mewn i bob swyddogaeth bydd angen i chi gynnwys y gorchmynion <code>digitalWrite();</code> ar gyfer pob newidyn modur.
+                </li>
+                <br>
+                <li>
+                  Gan fod y rhain yn ddyfeisiau digidol, bydd angen i ni eu gosod i HIGH neu LOW.
+                </li>
+                <br>
+                <li>
+                  Y tu mewn i'r cromfachau <code>digitalWrite();</code> bydd angen i chi gynnwys y newidyn a nodi a yw'n HIGH neu'n LOW.
+                </li>
+                <br>
+                <li>
+                  Er mwyn i'r robot droi i'r chwith, mae angen i'r olwyn dde fynd ymlaen a'r olwyn chwith yn &ocirc;l. Ac i'r gwrthwyneb er mwyn i'r robot droi i'r dde.
+                </li>
+                <br>
+                <li>
+                  Er enghraifft, bydd swyddogaeth ymlaen yn edrych fel hyn:
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  <a class="purpleFont">void</a> forward()
+  {
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+  }
+                      </code>
+                    </pre>
+                  </div>
+                </li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <p>Dangosir y rhan o'r rhaglen a newidiwyd isod. Bydd y rhaglen lawn yn cael ei hychwanegu ar ddiwedd pob lefel.</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="purpleFont">int</a> ldrValue = 0;
+
+  <a class="purpleFont">void</a> robotForward()
+  {
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+  }
+
+  <a class="purpleFont">void</a> robotReverse()
+  {
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, HIGH);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, HIGH);
+  }
+
+  <a class="purpleFont">void</a> robotLeft()
+  {
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, HIGH);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+  }
+
+  <a class="purpleFont">void</a> robotRight()
+  {
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, HIGH);
+  }
+
+  <a class="purpleFont">void</a> robotStop()
+  {
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, LOW);
+  }
+
+  <a class="purpleFont">void</a> setup ()
+                      </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Dechreuwch yr efelychiad i sicrhau nad oes gwallau yn eich cod. Ni fydd y moduron yn gwneud unrhyw beth eto, gan nad ydym wedi galw unrhyw un o'n swyddogaethau newydd.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Ateb Rhaglen Llawn</button>
+            <div class="collapsibleContent">
+              <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+
+  <a class="grayFont">#include &lt;Servo.h&gt;</a>
+  Servo myServo;
+
+  <a class="purpleFont">int</a> leftForwardPin = 10;
+  <a class="purpleFont">int</a> leftReversePin = 11;
+  <a class="purpleFont">int</a> rightForwardPin = 9;
+  <a class="purpleFont">int</a> rightReversePin = 6;
+  <a class="purpleFont">int</a> piezo = A3;
+  <a class="purpleFont">int</a> servoPin = 12;
+  <a class="purpleFont">int</a> ldr = A0;
+  <a class="purpleFont">int</a> blueLED = 13;
+  <a class="purpleFont">int</a> ldrValue = 0;
+
+  <a class="purpleFont">void</a> robotForward()
+  {
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+  }
+
+  <a class="purpleFont">void</a> robotReverse()
+  {
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, HIGH);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, HIGH);
+  }
+
+  <a class="purpleFont">void</a> robotLeft()
+  {
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, HIGH);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+  }
+
+  <a class="purpleFont">void</a> robotRight()
+  {
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, HIGH);
+  }
+
+  <a class="purpleFont">void</a> robotStop()
+  {
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, LOW);
+  }
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(leftForwardPin, OUTPUT);
+    pinMode(leftReversePin, OUTPUT);
+    pinMode(rightForwardPin, OUTPUT);
+    pinMode(rightReversePin, OUTPUT);
+    pinMode(blueLED, OUTPUT);
+    pinMode(ldr, INPUT);
+    Serial.begin(9600);
+    myServo.attach(servoPin);
+    pinMode(piezo, OUTPUT);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrValue = analogRead(ldr);
+    Serial.println(ldrValue);
+    <a class="purpleFont">if</a> (ldrValue < 160)
+    {
+      digitalWrite(blueLED, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(blueLED, LOW);
+    }
+    myServo.write(0);
+    delay(1000);
+    myServo.write(90);
+    delay(1000);
+    myServo.write(180);
+    delay(1000);
+    myServo.write(90);
+    delay(1000);
+    <a class="purpleFont">if</a> (ldrValue < 60)
+    {
+      tone(piezo, 65, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 100)
+    {
+      tone(piezo, 82, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 160)
+    {
+      tone(piezo, 98, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 220)
+    {
+      tone(piezo, 131, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 280)
+    {
+      tone(piezo, 165, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 340)
+    {
+      tone(piezo, 196, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 400)
+    {
+      tone(piezo, 262, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 460)
+    {
+      tone(piezo, 330, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 520)
+    {
+      tone(piezo, 392, 500);
+    }
+    <a class="purpleFont">else</a> 
+    {
+      tone(piezo, 523, 500);
+    }
+  }
+
+                    </code>
+                  </pre>
+                </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Lefel Arian</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="silverLevel">
+        <br>
+        <ol>
+          <li>
+            Nawr rydym ni'n mynd i ychwanegu rhaglen at y <code>void loop()</code> sy'n galw ein swyddogaethau newydd pan fydd eu hangen. Rydym am i'n robot wneud y canlynol cyn symud ei servo:
+            <br>
+            <ol>
+              <li>
+                Symud ymlaen am un eiliad.
+              </li>
+              <li>
+                Stopio am hanner eiliad.
+              </li>
+              <li>
+                Troi i'r chwith am hanner eiliad.
+              </li>
+              <li>
+                Troi i'r dde am eiliad.
+              </li>
+              <li>
+                Troi i'r chwith am hanner eiliad.
+              </li>
+              <li>
+                Stopio am hanner eiliad.
+              </li>
+              <li>
+                Symud yn &ocirc;l am 1 eiliad.
+              </li>
+              <li>
+                Stopio am un eiliad.
+              </li>
+            </ol>
+            <p><em>Awgrym: Defnyddiwch y cyfarwyddyd <code>delay();</code> ar gyfer yr amseroedd.</em></p>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>
+                  I alw swyddogaeth defnyddiwch gyfarwyddyd <code>functionName();</code> gan ddisodli enw'r swyddogaeth i gyd-fynd &acirc;'r un rydych chi'n ei galw.
+                </li>
+                <br>
+                <li>
+                  Mesurir saib mewn milieiladau - mae 1000 o'r rhain mewn eiliad.
+                </li>
+                <br>
+                <li>
+                  Yn ein rhaglen ateb, defnyddiwyd yr enwau swyddogaethau <code>robotForward()</code>, <code>robotReverse()</code>, <code>robotLeft()</code>, <code>robotRight()</code>, a <code>robotStop()</code>. Felly, gan ddefnyddio enwau'r swyddogaethau hyn, pe baem am i'r robot symud ymlaen am 5 eiliad ac yna stopio am 2 eiliad cyn symud yn &ocirc;l am 5 eiliad, byddem yn ysgrifennu:
+                 <br>
+                 <div class="codingBox">
+                  <pre>
+                    <code>
+  robotForward();
+  delay(5000);
+  robotStop();
+  delay(2000);
+  robotReverse();
+  delay(5000);
+  robotStop();
+                    </code>
+                  </pre>
+                </div>
+                </li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <p>Dangosir y rhan o'r rhaglen a newidiwyd isod. Bydd y rhaglen lawn yn cael ei hychwanegu ar ddiwedd pob lefel.</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrValue = analogRead(ldr);
+    Serial.println(ldrValue);
+    <a class="purpleFont">if</a> (ldrValue < 160)
+    {
+      digitalWrite(blueLED, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(blueLED, LOW);
+    }
+
+    robotForward();
+    delay(1000);
+    robotStop();
+    delay(500);
+    robotLeft();
+    delay(500);
+    robotRight();
+    delay(1000);
+    robotLeft();
+    delay(500);
+    robotStop();
+    delay(500);
+    robotReverse();
+    delay(1000);
+    robotStop();
+    delay(1000);
+
+    myServo.write(0);
+    delay(1000);
+    myServo.write(90);
+    delay(1000);
+    myServo.write(180);
+    delay(1000);
+    myServo.write(90);
+    delay(1000);
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Dechreuwch yr efelychiad i sicrhau nad oes bygiau ac i sicrhau bod y moduron yn gweithio.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Ateb Rhaglen Llawn</button>
+            <div class="collapsibleContent">
+              <br>
+              <div class="codingBox">
+                <pre>
+                  <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+
+  <a class="grayFont">#include &lt;Servo.h&gt;</a>
+  Servo myServo;
+
+  <a class="purpleFont">int</a> leftForwardPin = 10;
+  <a class="purpleFont">int</a> leftReversePin = 11;
+  <a class="purpleFont">int</a> rightForwardPin = 9;
+  <a class="purpleFont">int</a> rightReversePin = 6;
+  <a class="purpleFont">int</a> piezo = A3;
+  <a class="purpleFont">int</a> servoPin = 12;
+  <a class="purpleFont">int</a> ldr = A0;
+  <a class="purpleFont">int</a> blueLED = 13;
+  <a class="purpleFont">int</a> ldrValue = 0;
+
+  <a class="purpleFont">void</a> robotForward()
+  {
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+  }
+
+  <a class="purpleFont">void</a> robotReverse()
+  {
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, HIGH);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, HIGH);
+  }
+
+  <a class="purpleFont">void</a> robotLeft()
+  {
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, HIGH);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+  }
+
+  <a class="purpleFont">void</a> robotRight()
+  {
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, HIGH);
+  }
+
+  <a class="purpleFont">void</a> robotStop()
+  {
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, LOW);
+  }
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(leftForwardPin, OUTPUT);
+    pinMode(leftReversePin, OUTPUT);
+    pinMode(rightForwardPin, OUTPUT);
+    pinMode(rightReversePin, OUTPUT);
+    pinMode(blueLED, OUTPUT);
+    pinMode(ldr, INPUT);
+    Serial.begin(9600);
+    myServo.attach(servoPin);
+    pinMode(piezo, OUTPUT);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrValue = analogRead(ldr);
+    Serial.println(ldrValue);
+    <a class="purpleFont">if</a> (ldrValue < 160)
+    {
+      digitalWrite(blueLED, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(blueLED, LOW);
+    }
+
+    robotForward();
+    delay(1000);
+    robotStop();
+    delay(500);
+    robotLeft();
+    delay(500);
+    robotRight();
+    delay(1000);
+    robotLeft();
+    delay(500);
+    robotStop();
+    delay(500);
+    robotReverse();
+    delay(1000);
+    robotStop();
+    delay(1000);
+
+    myServo.write(0);
+    delay(1000);
+    myServo.write(90);
+    delay(1000);
+    myServo.write(180);
+    delay(1000);
+    myServo.write(90);
+    delay(1000);
+    <a class="purpleFont">if</a> (ldrValue < 60)
+    {
+      tone(piezo, 65, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 100)
+    {
+      tone(piezo, 82, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 160)
+    {
+      tone(piezo, 98, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 220)
+    {
+      tone(piezo, 131, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 280)
+    {
+      tone(piezo, 165, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 340)
+    {
+      tone(piezo, 196, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 400)
+    {
+      tone(piezo, 262, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 460)
+    {
+      tone(piezo, 330, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 520)
+    {
+      tone(piezo, 392, 500);
+    }
+    <a class="purpleFont">else</a> 
+    {
+      tone(piezo, 523, 500);
+    }
+  }
+                  </code>
+                </pre>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Lefel Aur</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="goldLevel">
+        <p>Rydym ni nawr yn mynd i sefydlu a rhaglennu'r synhwyrydd uwchsain.</p>
+        <ol>
+          <li>
+            Cr&euml;wch newidynnau math cyfanrif a gosodwch y dulliau pin ar gyfer y canlynol:
+            <br>
+            <ul>
+              <br>
+              <li>Newidyn o'r enw ultrasonicTrigger - wedi'i gysylltu &acirc; phin 7 - allbwn.</li>
+              <br>
+              <li>Newidyn o'r enw ultrasonicEcho - wedi'i gysylltu &acirc; phin 8 - mewnbwn.</li>
+            </ul>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Gosodwch y newidynnau cyfanrif newydd i werth y pin.</li>
+                <br>
+                <li>Defnyddiwch y newidyn yn y moddau pin, yn hytrach na rhif y pin.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <p>Dangosir y rhannau o'r rhaglen a newidiwyd isod. Bydd y rhaglen lawn yn cael ei hychwanegu ar ddiwedd pob lefel.</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="purpleFont">int</a> ultrasonicTrigger = 7;
+  <a class="purpleFont">int</a> ultrasonicEcho = 8;
+  <a class="purpleFont">int</a> leftForwardPin = 10;
+  <a class="purpleFont">int</a> leftReversePin = 11;
+  <a class="purpleFont">int</a> rightForwardPin = 9;
+  <a class="purpleFont">int</a> rightReversePin = 6;
+  <a class="purpleFont">int</a> piezo = A3;
+  <a class="purpleFont">int</a> servoPin = 12;
+  <a class="purpleFont">int</a> ldr = A0;
+  <a class="purpleFont">int</a> blueLED = 13;
+  <a class="purpleFont">int</a> ldrValue = 0;
+                    </code>
+                  </pre>
+                </div>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(ultrasonicTrigger, OUTPUT);
+    pinMode(ultrasonicEcho, INPUT);
+    pinMode(leftForwardPin, OUTPUT);
+    pinMode(leftReversePin, OUTPUT);
+    pinMode(rightForwardPin, OUTPUT);
+    pinMode(rightReversePin, OUTPUT);
+    pinMode(blueLED, OUTPUT);
+    pinMode(ldr, INPUT);
+    Serial.begin(9600);
+    myServo.attach(servoPin);
+    pinMode(piezo, OUTPUT);
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <div class="warningBack">
+            <p><a class="yellowFont">Pwysig:</a> Mae gan y synhwyrydd uwchsain broses osod gymhleth nad oes angen i chi boeni am ei dysgu ar hyn o bryd. Yn lle hynny, gofynnwn i chi gop&iuml;o'r swyddogaeth gyfrifo isod yn ofalus i'ch rhaglen yn union ar &ocirc;l eich swyddogaethau modur ond cyn y <code>void setup();</code>.</p>
+            <div class="codingBox">
+              <pre>
+                <code>
+  <a class="purpleFont">int</a> readUltrasonic() 
+  {
+    digitalWrite(ultrasonicTrigger,LOW); <a class="brownFont">// Clear the signal</a>
+    delayMicroseconds(2);
+    digitalWrite(ultrasonicTrigger, HIGH); <a class="brownFont">// Send out new signal</a>
+    delayMicroseconds(10);
+    digitalWrite(ultrasonicTrigger,LOW); <a class="brownFont">// Stop sending signal</a>
+
+    <a class="purpleFont">unsigned long</a> duration = pulseIn(ultrasonicEcho, HIGH);
+    <a class="purpleFont">int</a> distance = duration /2 /29;
+    Serial.print(distance);
+    Serial.print("cm");
+    <a class="purpleFont">return</a> distance;
+  }
+                </code>
+              </pre>
+            </div>
+            <p>Mae'r swyddogaeth hon yn rhoi'r pellter i wrthrych mae'n ei synhwyro mewn centimetrau. Gallwn nawr ei alw yn ein rhaglen i helpu gyda gweddill yr ymarfer hwn.</p>
+            <p>Sylwer os gwelwch yn dda: Os ydych chi'n defnyddio enwau newidyn gwahanol i'r rhai a ddarperir yng ngham 1, ni fydd hyn yn gweithio.</p>
+          </div>
+          <br>
+          <li>
+            Cr&euml;wch newidynnau cyfanrif drwy'r cyfan newydd o'r enw 'left','front', a 'right'. Gosodwch pob un i 0. Ateb
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Ateb</button>
+            <div class="collapsibleContent">
+              <p>Dangosir y rhan o'r rhaglen a newidiwyd isod. Bydd y rhaglen lawn yn cael ei hychwanegu ar ddiwedd pob lefel.</p>
+              <div class="codingBox">
+                <pre>
+                  <code>
+  <a class="purpleFont">int</a> left = 0;
+  <a class="purpleFont">int</a> front = 0;
+  <a class="purpleFont">int</a> right = 0;
+  <a class="purpleFont">int</a> ultrasonicTrigger = 7;
+  <a class="purpleFont">int</a> ultrasonicEcho = 8;
+  <a class="purpleFont">int</a> leftForwardPin = 10;
+  <a class="purpleFont">int</a> leftReversePin = 11;
+  <a class="purpleFont">int</a> rightForwardPin = 9;
+  <a class="purpleFont">int</a> rightReversePin = 6;
+  <a class="purpleFont">int</a> piezo = A3;
+  <a class="purpleFont">int</a> servoPin = 12;
+  <a class="purpleFont">int</a> ldr = A0;
+  <a class="purpleFont">int</a> blueLED = 13;
+  <a class="purpleFont">int</a> ldrValue = 0;
+                  </code>
+                </pre>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Mae ein rhaglen eisoes yn cynnwys symudiadau servo fel y dangosir isod.              
+            <div class="codingBox">
+              <pre>
+                <code>
+  myServo.write(0);
+  delay(1000);
+  myServo.write(90);
+  delay(1000);
+  myServo.write(180);
+  delay(1000);
+  myServo.write(90);
+  delay(1000);
+                </code>
+              </pre>
+            </div>
+            Rydym ni nawr eisiau cymryd darlleniadau uwchsonig o bob cyfeiriad. Felly, ar &ocirc;l symud i 0&deg;, mewnosodwch linell sy'n gosod ein newidyn 'left' newydd i alw ein swyddogaeth <code>readUltrasonic()</code>. Yna, ar &ocirc;l iddo symud i 90&deg;, gosodwch y newidyn 'front' i alw'r un swyddogaeth. Ailadroddwch eto am 180&deg; gyda newidyn 'right'. Nid oes angen darllen y pedwerydd symudiad gan ein bod eisoes wedi cymryd hwnnw.
+            <p><em>Awgrym: Cofiwch, pwrpas y seibiau yw rhoi amser i'r servos orffen eu symudiadau felly dylid cymryd y darlleniadau ar &ocirc;l y saib ond cyn y symudiad nesaf.</em></p>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Dyma sut i ychwanegu'r darlleniad chwith fel enghraifft:
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  myServo.write(0);
+  delay(1000);
+  left = readUltrasonic();
+  myServo.write(90);
+  delay(1000);
+  myServo.write(180);
+  delay(1000);
+  myServo.write(90);
+  delay(1000);
+                      </code>
+                    </pre>
+                  </div> 
+                </li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <p>Dangosir y rhan o'r rhaglen a newidiwyd isod. Bydd y rhaglen lawn yn cael ei hychwanegu ar ddiwedd pob lefel.</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  myServo.write(0);
+  delay(1000);
+  left = readUltrasonic();
+  myServo.write(90);
+  delay(1000);
+  front = readUltrasonic();
+  myServo.write(180);
+  delay(1000);
+  right = readUltrasonic();
+  myServo.write(90);
+  delay(1000);
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Rydym eisoes wedi rhaglennu llwybr symud i'r robot. Nawr, mae angen i ni sicrhau bod hyn yn ddiogel i'r robot ac na fydd yn taro i mewn i unrhyw beth. Gan mai dim ond mynd yn &ocirc;l ac ymlaen gyda rhywfaint o droi yw'r llwybr presennol, dim ond gwneud yn si&wcirc;r nad oes unrhyw beth o'i flaen sydd angen. Newidiwch eich rhaglen i stopio os yw darlleniad y synhwyrydd blaen yn llai na metr.
+            <p><em>Awgrym: Mae swyddogaeth </em><code>readUltrasonic()</code><em> yn rhoi pellter mewn centimedrau.</em></p>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Mae hyn yn gofyn am ddatganiad-os ar gyfer pan fo'r tu <code>front < 100</code>.</li>
+                <br>
+                <li>Bydd angen i ni roi ein cyfarwyddiadau modur blaenorol mewn arall-datganiad.</li>
+                <br>
+                <li>Cofiwch, i roi'r gorau i symud, mae gennym swyddogaeth stopio a wnaed yn gynharach.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <p>Dangosir y rhan o'r rhaglen a newidiwyd isod. Bydd y rhaglen lawn yn cael ei hychwanegu ar ddiwedd pob lefel.</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="purpleFont">if</a> (front < 100)
+  {
+    robotStop();
+  }
+  <a class="purpleFont">else</a>
+  {
+    robotForward();
+    delay(1000);
+    robotStop();
+    delay(500);
+    robotLeft();
+    delay(500);
+    robotRight();
+    delay(1000);
+    robotLeft();
+    delay(500);
+    robotStop();
+    delay(500);
+    robotReverse();
+    delay(1000);
+    robotStop();
+    delay(1000);
+  }                  
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Yn eich <code>void loop()</code>, cr&euml;wch set o gyfarwyddiadau a fydd yn argraffu i'r monitor cyfresol p'un ai'r ochr dde ynteu'r chwith sydd fwyaf diogel i deithio iddi.
+            <p><em>Awgrym: Bydd hyn yn gofyn am os-ddatganiad, arall-os datganiad, ac arall-datganiad. Defnyddir y datganiad arall i dangos pan fo'r ddau fesuriad yr un peth.</em></p>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Os dde > chwith, rydym am i'r monitor cyfresol ddangos y gair right, gan mai dyma'r cyfeiriad mwyaf diogel.</li>
+                <br>
+                <li>Arall os chwith>dde, rydym am i'r monitor cyfresol ddangos y gair left.</li>
+                <br>
+                <li>Arall, rydym am i'r monitor cyfresol ddangos yr ymadrodd 'no problem'.</li>
+                <br>
+                <li>Cofiwch, wrth argraffu geiriau i'r monitor cyfresol, rydym yn defnyddio dyfynodau dwbl:  <code>Serial.println("gair");</code></li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <p>Dangosir y rhan o'r rhaglen a newidiwyd isod. Bydd y rhaglen lawn yn cael ei hychwanegu ar ddiwedd pob lefel.</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  myServo.write(0);
+  delay(1000);
+  left = readUltrasonic();
+  myServo.write(90);
+  delay(1000);
+  front = readUltrasonic();
+  myServo.write(180);
+  delay(1000);
+  right = readUltrasonic();
+  myServo.write(90);
+  delay(1000);
+
+  <a class="purpleFont">if</a> (right > left)
+  {
+    Serial.println("right");
+  }
+  <a class="purpleFont">else if</a> (left > right)
+  {
+    Serial.println("left");
+  }
+  <a class="purpleFont">else</a>
+  {
+    Serial.println("no problem");
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div> 
+          </li>
+          <br>
+          <li>
+            Gobeithio eich bod wedi bod yn gwirio eich cod ar &ocirc;l pob cam. Os ddim, dechreuwch yr efelychiad er mwyn sicrhau nad oes bygiau ac i brofi'ch rhaglen.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Cwblhewch y Rhaglen</button>
+            <div class="collapsibleContent">
+              <br>
+              <div class="codingBox">
+                <pre>
+                  <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+
+  <a class="grayFont">#include &lt;Servo.h&gt;</a>
+  Servo myServo;
+
+  <a class="purpleFont">int</a> left = 0;
+  <a class="purpleFont">int</a> front = 0;
+  <a class="purpleFont">int</a> right = 0;
+  <a class="purpleFont">int</a> ultrasonicTrigger = 7;
+  <a class="purpleFont">int</a> ultrasonicEcho = 8;
+  <a class="purpleFont">int</a> leftForwardPin = 10;
+  <a class="purpleFont">int</a> leftReversePin = 11;
+  <a class="purpleFont">int</a> rightForwardPin = 9;
+  <a class="purpleFont">int</a> rightReversePin = 6;
+  <a class="purpleFont">int</a> piezo = A3;
+  <a class="purpleFont">int</a> servoPin = 12;
+  <a class="purpleFont">int</a> ldr = A0;
+  <a class="purpleFont">int</a> blueLED = 13;
+  <a class="purpleFont">int</a> ldrValue = 0;
+
+  <a class="purpleFont">void</a> robotForward()
+  {
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+  }
+
+  <a class="purpleFont">void</a> robotReverse()
+  {
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, HIGH);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, HIGH);
+  }
+
+  <a class="purpleFont">void</a> robotLeft()
+  {
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, HIGH);
+    digitalWrite(rightForwardPin, HIGH);
+    digitalWrite(rightReversePin, LOW);
+  }
+
+  <a class="purpleFont">void</a> robotRight()
+  {
+    digitalWrite(leftForwardPin, HIGH);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, HIGH);
+  }
+
+  <a class="purpleFont">void</a> robotStop()
+  {
+    digitalWrite(leftForwardPin, LOW);
+    digitalWrite(leftReversePin, LOW);
+    digitalWrite(rightForwardPin, LOW);
+    digitalWrite(rightReversePin, LOW);
+  }
+
+  <a class="purpleFont">int</a> readUltrasonic() 
+  {
+    digitalWrite(ultrasonicTrigger,LOW); <a class="brownFont">// Clear the signal</a>
+    delayMicroseconds(2);
+    digitalWrite(ultrasonicTrigger, HIGH); <a class="brownFont">// Send out new signal</a>
+    delayMicroseconds(10);
+    digitalWrite(ultrasonicTrigger,LOW); <a class="brownFont">// Stop sending signal</a>
+
+    <a class="purpleFont">unsigned long</a> duration = pulseIn(ultrasonicEcho, HIGH);
+    <a class="purpleFont">int</a> distance = duration /2 /29;
+    Serial.print(distance);
+    Serial.print("cm");
+    <a class="purpleFont">return</a> distance;
+  }
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(ultrasonicTrigger, OUTPUT);
+    pinMode(ultrasonicEcho, INPUT);
+    pinMode(leftForwardPin, OUTPUT);
+    pinMode(leftReversePin, OUTPUT);
+    pinMode(rightForwardPin, OUTPUT);
+    pinMode(rightReversePin, OUTPUT);
+    pinMode(blueLED, OUTPUT);
+    pinMode(ldr, INPUT);
+    Serial.begin(9600);
+    myServo.attach(servoPin);
+    pinMode(piezo, OUTPUT);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrValue = analogRead(ldr);
+    Serial.println(ldrValue);
+    <a class="purpleFont">if</a> (ldrValue < 160)
+    {
+      digitalWrite(blueLED, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(blueLED, LOW);
+    }
+
+    <a class="purpleFont">if</a> (front < 100)
+    {
+      robotStop();
+    }
+    <a class="purpleFont">else</a>
+    {
+      robotForward();
+      delay(1000);
+      robotStop();
+      delay(500);
+      robotLeft();
+      delay(500);
+      robotRight();
+      delay(1000);
+      robotLeft();
+      delay(500);
+      robotStop();
+      delay(500);
+      robotReverse();
+      delay(1000);
+      robotStop();
+      delay(1000);
+    }   
+
+    myServo.write(0);
+    delay(1000);
+    left = readUltrasonic();
+    myServo.write(90);
+    delay(1000);
+    front = readUltrasonic();
+    myServo.write(180);
+    delay(1000);
+    right = readUltrasonic();
+    myServo.write(90);
+    delay(1000);
+
+    <a class="purpleFont">if</a> (right > left)
+    {
+      Serial.println("right");
+    }
+    <a class="purpleFont">else if</a> (left > right)
+    {
+      Serial.println("left");
+    }
+    <a class="purpleFont">else</a>
+    {
+      Serial.println("no problem");
+    }
+
+    <a class="purpleFont">if</a> (ldrValue < 60)
+    {
+      tone(piezo, 65, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 100)
+    {
+      tone(piezo, 82, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 160)
+    {
+      tone(piezo, 98, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 220)
+    {
+      tone(piezo, 131, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 280)
+    {
+      tone(piezo, 165, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 340)
+    {
+      tone(piezo, 196, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 400)
+    {
+      tone(piezo, 262, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 460)
+    {
+      tone(piezo, 330, 500);
+    }
+    <a class="purpleFont">else if</a> (ldrValue < 520)
+    {
+      tone(piezo, 392, 500);
+    }
+    <a class="purpleFont">else</a> 
+    {
+      tone(piezo, 523, 500);
+    }
+  }                  
+                  </code>
+                </pre>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Estyniadau</button>
+    <div class="collapsibleContent">
+      <p>I gael her ychwanegol rhowch gynnig ar y canlynol mewn copi o'ch rhaglen.</p>
+      <p>Dil&euml;wch y symudiadau presennol o'ch <code>void loop()</code> () ac ysgrifennwch raglen newydd sydd yn golygu bod y robot yn defnyddio ei servos a'i ddarlleniadau uwchsonig cyn penderfynu pa ffordd i symud. Cofiwch, mae ein symudiadau chwith a dde yn cynnwys troi yn y fan a'r lle, mae'n rhaid i chi wedyn yrru ymlaen er mwyn mynd y ffordd honno.</p>
+    </div>
+  </div>
+  <br>
+  <button type="button" class="collapsible">Sesiwn Pedwar: Adolygu</button>
+  <div class="collapsibleContent">
+    <h3>Video Lesson</h3>
+    <center><iframe width="560" height="315" src="https://www.youtube.com/embed/-ukmqEoHEdU?si=byVYIadFCLd8I1zD" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
+    <h3>Ymarferion:</h3>
+    <p>Y sesiwn hon, byddwn yn defnyddio cylched Tinkercad wahanol i adolygu popeth a drafodwyd ar y pwnc hwn.</p>
+    <p>Bydd angen i chi gop&iuml;o ein <a href="https://www.tinkercad.com/things/g6LOpFIMNes-sensor-board-my-name?sharecode=Fd2KD51D1p6ZqM79NoxGKysKzf8lEivgwAIQvW3tovo" target="_blank" rel="noopener nofollower">cylched Bwrdd Synhwyrydd</a> i'w defnyddio ar gyfer yr ymarferion hyn.</p>
+    <p>Mae sawl synwyrydd ac LED wedi'u gosod ar y bwrdd synhwyrydd hwn a bydd modd inni gop&iuml;o cyfres o wahanol ddyfeisiau yn y cartref.</p>
+    <p>Dylai pob dysgwr ddechrau ar lefel efydd a gweithio eu ffordd i fyny cyn belled ag y bo modd.</p>
+    <p>Cliciwch ar bennawd pob her i'w ehangu.</p>
+    <button type="button" class="collapsibleH4">Lefel Efydd</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="bronzeLevel">
+        <p>Yn yr adran hon, byddwn yn creu rhaglen sy'n defnyddio'r LDR / gwrthydd golau ddibynol i reoli disgleirdeb y bwlb LED coch.</p>
+        <ol>
+          <li>
+            Crewch newidynnau cyfanrifol ar gyfer y pinnau LDR ac LED coch.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Gallwch ddefnyddio'r gylched i benderfynu i ba binnau rhaglenadwy mae'r cydrannau wedi eu cysylltu.</li>
+                <br>
+                <li>Cofiwch, mae pob enw pin yn cael ei ystyried yn rif cyfan (cyfanrifau), hyd yn oed y rhai sy'n cynnwys y llythyren A.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="brownFont">//C++ code
+  //</a>
+
+  <a class="purpleFont">int</a> ldrPin = A5;
+  <a class="purpleFont">int</a> redLEDPin = 3;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+
+  }
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Gosodwch y <code>pinMode();</code> ar gyfer y ddwy gydran yma.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+             <div class="collapsibleContent">
+               <br>
+               <ul>
+                 <li>Mae cyfarwyddyd y <code>pinMode();</code> yn gofyn eich bod yn dweud gwerth y pin wrtho (o fewn y cromfachau) ac a yw'n fewnbwn ynteu'n allbwn.</li>
+                 <br>
+                 <li>Cofiwch, mae mewnbwn ac allbwn yn cael eu hysgrifennu mewn priflythrennau bloc.</li>
+                 <br>
+                 <li>Yn hytrach nag ysgrifennu rhif y pin, defnyddiwch y newidyn a gr&euml;wyd yn y cam blaenorol.</li>
+                 <br>
+                 <li>Mae synwyryddion sy'n casglu gwybodaeth yn ddyfeisiau mewnbwn.</li>
+                 <br>
+                 <li>Mae'r cydrannau rydym yn eu rheoli gyda'r rhaglen yn allbynnau.</li>
+               </ul>
+               <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+               <button type="button" class="collapsibleAnswer">Ateb</button>
+               <div class="collapsibleContent">
+                 <br>
+                 <div class="codingBox">
+                   <pre>
+                     <code>
+  <a class="brownFont">//C++ code
+  //</a>
+
+  <a class="purpleFont">int</a> ldrPin = A5;
+  <a class="purpleFont">int</a> redLEDPin = 3;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(ldrPin, INPUT);
+    pinMode(redLEDPin, OUTPUT);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+
+  }
+                     </code>
+                   </pre>
+                 </div>
+               </div>
+             </div>
+          </li>
+          <br>
+          <li>
+            Yn y <code>void loop()</code> ysgrifennwch raglen i storio gwerth yr LDR mewn newidyn.
+            <p><em>Awgrym: Bydd angen i chi greu newidyn cyfanrifol newydd ar gyfer hyn.</em></p>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+             <div class="collapsibleContent">
+               <br>
+               <ul>
+                 <li>Dyma lle mae dewis enwau ar gyfer newidynnau yn bwysig. Mae angen i chi allu dweud pa newidyn yw'r gwerth pin a pha un yw'r darlleniad. Yn enwedig gan fod eich rhaglen yn gofyn am y ddau.</li>
+                 <br>
+                 <li>Sicrhewch fod y newidyn newydd hwn ar gael drwy'r cyfan ac wedi'i osod i sero yn y lle cyntaf.</li>
+                 <br>
+                 <li>Cofiwch, mewnbwn analog yw'r ddyfais LDR.</li>
+                 <br>
+                 <li>Rydym yn 'darllen' mewnbynnau ac yn 'ysgrifennu' allbynnau.</li>
+               </ul>
+               <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+               <button type="button" class="collapsibleAnswer">Ateb</button>
+               <div class="collapsibleContent">
+                 <br>
+                 <div class="codingBox">
+                   <pre>
+                     <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+
+  <a class="purpleFont">int</a> ldrPin = A5;
+  <a class="purpleFont">int</a> redLEDPin = 3;
+  <a class="purpleFont">int</a> ldrReading = 0;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(ldrPin, INPUT);
+    pinMode(redLEDPin, OUTPUT);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrReading = analogRead(ldrPin);
+  }                       
+                     </code>
+                   </pre>
+                 </div>
+               </div>
+             </div>
+          </li>
+          <br>
+          <li>
+            Argraffwch y gwerth hwn yn y monitor cyfresol.
+            <p><em>Awgrym: Peidiwch ag anghofio cynnwys y cyfarwyddiadau gosod angenrheidiol i ddefnyddio'r monitor cyfresol.</em></p>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+             <div class="collapsibleContent">
+               <br>
+               <ul>
+                 <li>Yn y swyddogaeth <code>void setup()</code> bydd angen i chi ychwanegu'r cyfarwyddyd <code>Serial.begin(9600);</code> fel bod y rhaglen yn gwybod i ddefnyddio'r monitor cyfresol.</li>
+                 <br>
+                 <li>Y tu mewn i'r <code>void loop()</code> bydd angen i chi ysgrifennu gwerth y newidyn i'r monitor cyfresol.</li>
+               </ul>
+               <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+               <button type="button" class="collapsibleAnswer">Ateb</button>
+               <div class="collapsibleContent">
+                 <br>
+                 <div class="codingBox">
+                   <pre>
+                     <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+
+  <a class="purpleFont">int</a> ldrPin = A5;
+  <a class="purpleFont">int</a> redLEDPin = 3;
+  <a class="purpleFont">int</a> ldrReading = 0;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(ldrPin, INPUT);
+    pinMode(redLEDPin, OUTPUT);
+    Serial.begin(9600);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrReading = analogRead(ldrPin);
+    Serial.println(ldrReading);
+  }                       
+                     </code>
+                    </pre>
+                 </div>
+               </div>
+             </div>
+          </li>
+          <br>
+          <li>
+            Defnyddiwch yr efelychydd i ddod o hyd i werthoedd lleiaf ac uchaf yr LDR.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+              <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Os nad yw'r cod yn gweithio, gwiriwch ef yn erbyn yr ateb ar gyfer yr adran uchod. Y gwall mwyaf cyffredin yw cynnwys gormod neu dim digon o hanner colon.</li>
+                <br>
+                <li>Cofiwch, gallwch newid gwerthoedd yr LDR yn yr efelychydd trwy ei ddewis ac yna addasu'r llithrydd sy'n ymddangos.</li>
+                <br>
+                <li>Bydd angen i'r monitor cyfresol fod ar agor ar waelod ffenestr eich cod er mwyn i chi weld y gwerthoedd.</li>
+              </ul>              
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+               <button type="button" class="collapsibleAnswer">Ateb</button>
+               <div class="collapsibleContent">
+                 <p>Amrediad yr LDR yn efelychydd Tinkercad yw 6 i 679.</p>                 
+               </div>
+             </div>
+          </li>
+          <br>
+          <li>
+            Mapiwch ddarlleniad yr LDR i amrediad yr LED coch (0 - 255) a storiwch y gwerth mewn newidyn cyfanrifol newydd.
+            <br>
+            <br>
+            <div class="warningBack">
+              <p><a class="yellowFont">Mapio:</a> Fel gyda'r codio bloc blaenorol yn Makecode a Tinkercad, mae'n bosib mapio amrediad o werthoedd o fewnbynnau i allbynnau yn lle cael os-ddatganiadau mor hir.</p>
+              <p>Ar gyfer hyn mae angen i ni greu gwerth i gynnal y mapio:</p>
+              <code>int mappedVariable = map(inputValue, inputMin, inputMax, outputMin, outputMax);</code>
+              <p>Er enghraifft, os hoffem fapio amrediad potensiomedr (mewnbwn analog) i LED (allbwn analog), i wneud yr LED yn fwy disglair wrth i werth y potentiometer gynyddu, mae angen y wybodaeth ganlynol arnom:</p>
+              <p>
+                <ul>
+                  <li>inputValue: Dyma werth presennol y potensiomedr.</li>
+                  <li>inputMin: Gwerth lleiaf posib y potensiomedr (0).</li>
+                  <li>inputMax: Gwerth mwyaf posib y potensiomedr (1023).</li>
+                  <li>outputMin: Gwerth lleiaf posib yr LED (0).</li>
+                  <li>outputMax: Gwerth mwyaf posib yr LED (255).</li>
+                </ul>
+              </p>
+              <p>Byddai'r rhaglen yn edrych rhywbeth fel hyn:</p>
+              <div class="codingBox">
+                <pre>
+                  <code>
+  <a class="purpleFont">int</a> potPin = A4;
+  <a class="purpleFont">int</a> ledPin = 9;
+  <a class="purpleFont">int</a> potValue = 0;
+  <a class="purpleFont">int</a> potMapLED = 0;
+
+  <a class="purpleFont">void</a> setup()
+  {
+    pinMode(potPin, INPUT);
+    pinMode(ledPin, OUTPUT);
+  }
+
+  <a class="purpleFont">void</a> loop()
+  {
+    potValue = analogRead(potPin);
+    potMapLED = map(potValue, 0, 1023, 0, 255);
+    analogWrite(ledPin, potMapLED);
+  }
+                  </code>
+                </pre>
+              </div>      
+            </div>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+             <div class="collapsibleContent">
+               <br>
+               <ul>
+                <li>Crewch newidyn cyfanrifol trwy'r cyfan a'i osod i sero. Dyma lle byddwn wedyn yn storio gwerth yr LDR wedi'i fapio o fewn ein rhaglen.</li>
+                <br>
+                <li>Gan edrych ar strwythur y <code>map(inputValue, inputMin, inputMax, outputMin, outputMax)</code>; Rydym ni'n gwybod mai'r inputValue yw ein darlleniad o gam 4, yr inputMin yw 6 fel y darganfuwyd yng ngham 5, ac o'r un cam rydym hefyd yn gwybod mai 679 yw'r inputMax. Y bwlb LED yw'r allbwn, sydd ag amrediad o 0 - 255 bob amser.</li>
+                <br>
+                <li>Gosodwch eich newidyn newydd ar gyfer y gwerth wedi'i fapio i gyd-fynd &acirc;'r swyddogaeth fapio tu mewn i'r <code>void loop()</code>.</li>
+               </ul>
+               <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+               <button type="button" class="collapsibleAnswer">Ateb</button>
+               <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+ <a class="brownFont">//C++ code</a>
+ <a class="brownFont">//</a>
+
+ <a class="purpleFont">int</a> ldrPin = A5;
+ <a class="purpleFont">int</a> redLEDPin = 3;
+ <a class="purpleFont">int</a> ldrReading = 0;
+ <a class="purpleFont">int</a> ldrMapValue = 0;
+
+ <a class="purpleFont">void</a> setup ()
+ {
+   pinMode(ldrPin, INPUT);
+   pinMode(redLEDPin, OUTPUT);
+   Serial.begin(9600);
+ }
+
+ <a class="purpleFont">void</a> loop ()
+ {
+   ldrReading = analogRead(ldrPin);
+   Serial.println(ldrReading);
+   ldrMapValue = map(ldrReading, 6, 679, 0, 255);
+ }                       
+                    </code>
+                   </pre>
+                </div>
+               </div>
+             </div>
+          </li>
+          
+          <br>
+          <li>
+            Defnyddiwch y gwerth mapio hwn i osod disgleirdeb yr LED coch.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+             <div class="collapsibleContent">
+               <br>
+               <ul>
+                 <li>Gan ein bod yn addasu disgleirdeb yr LED, rydym yn ei ddefnyddio fel dyfais allbwn analog.</li>
+                 <br>
+                 <li>Cofiwch ein bod yn 'darllen' mewnbynnau ac yn 'ysgrifennu' allbynnau.</li>
+               </ul>
+               <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+               <button type="button" class="collapsibleAnswer">Ateb</button>
+               <div class="collapsibleContent">
+                 <br>
+                 <div class="codingBox">
+                   <pre>
+                    <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+
+  <a class="purpleFont">int</a> ldrPin = A5;
+  <a class="purpleFont">int</a> redLEDPin = 3;
+  <a class="purpleFont">int</a> ldrReading = 0;
+  <a class="purpleFont">int</a> ldrMapValue = 0;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(ldrPin, INPUT);
+    pinMode(redLEDPin, OUTPUT);
+    Serial.begin(9600);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrReading = analogRead(ldrPin);
+    Serial.println(ldrReading);
+    ldrMapValue = map(ldrReading, 6, 679, 0, 255);
+    analogWrite(redLEDPin, ldrMapValue);
+  }                       
+                    </code>
+                   </pre>
+                 </div>
+               </div>
+             </div>
+          </li>
+          <br>
+          <li>
+            Pe byddai hyn yn rhan o gylched cartref i roi goleuadau ymlaen a'u diffodd, byddai gennym ni broblem. Ar hyn o bryd mae'r LED ar ei fwyaf disglair pan fydd y lefel y golau ar ei uchaf. Byddai angen iddo fod y ffordd groes. Allwch chi feddwl sut i'w osod fel bod yr LED yn dod yn fwy disglair wrth i lefel y golau ostwng?
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+             <div class="collapsibleContent">
+               <br>
+               <ul>
+                 <li>Does dim angen i ni ychwanegu unrhyw linellau cod newydd, dim ond newid yr hyn sydd gennym ar hyn o bryd.</li>
+                 <br>
+                 <li>Trwy newid amrediad yr LED coch yn y swyddogaeth mapio o 0 - 255 i 255 - 0, gallwn wrth-droi'r rhaglen.</li>
+               </ul>
+               <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+               <button type="button" class="collapsibleAnswer">Ateb</button>
+               <div class="collapsibleContent">
+                 <br>
+                 <div class="codingBox">
+                   <pre>
+                     <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+
+  <a class="purpleFont">int</a> ldrPin = A5;
+  <a class="purpleFont">int</a> redLEDPin = 3;
+  <a class="purpleFont">int</a> ldrReading = 0;
+  <a class="purpleFont">int</a> ldrMapValue = 0;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(ldrPin, INPUT);
+    pinMode(redLEDPin, OUTPUT);
+    Serial.begin(9600);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrReading = analogRead(ldrPin);
+    Serial.println(ldrReading);
+    ldrMapValue = map(ldrReading, 6, 679, 255, 0);
+    analogWrite(redLEDPin, ldrMapValue);
+  }   
+                     </code>
+                   </pre>
+                 </div>
+               </div>
+             </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Lefel Arian</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="silverLevel">
+        <p>Parhewch i ddefnyddio'r rhaglen a ddatblygwyd yn y lefel efydd.</p>
+        <p>Yn y set hon o ymarferion, byddwn yn creu efelychiad o system wresogi cartref. Ar gyfer hyn, bydd angen i ni ddefnyddio'r synhwyrydd tymheredd i gasglu darlleniadau, y potensiomedr i ddewis ein lefel wresogi, a'r bylbiau LED glas a gwyrdd i ddangos pan fo'n rhy oer, ar y tymheredd cywir, ac yn rhy boeth.</p>
+        <ol>
+          <li>
+            Gan ein bod yn ychwanegu cydrannau newydd i'n rhaglen, mae angen i ni greu newidynnau i storio eu gwerthoedd pin.
+            <p><em>Awgrym: Mae pedair elfen newydd yn cael eu hychwanegu; y synhwyrydd tymheredd, y potensiomedr, yr LED glas, a'r LED gwyrdd.</em></p>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+             <div class="collapsibleContent">
+               <br>
+               <ul>
+                 <li>Dewiswch enwau newidynnau addas.</li>
+                 <br>
+                 <li>Mae'r rhain i gyd yn newidynnau cyfanrifol.</li>
+                 <br>
+                 <li>Edrychwch ar y ffordd mae'r cydrannau wedi eu gwifrio yn y gylched a ddarperir er mwyn penderfynu pa bin rhaglenadwy mae bob un yn ei ddefnyddio.</li>
+               </ul>
+               <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+               <button type="button" class="collapsibleAnswer">Ateb</button>
+               <div class="collapsibleContent">
+                <p>Dangosir y rhan o'r rhaglen a newidiwyd isod. Bydd y rhaglen lawn yn cael ei hychwanegu ar ddiwedd y lefel.</p>
+                 <div class="codingBox">
+                   <pre>
+                     <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+
+  <a class="purpleFont">int</a> ldrPin = A5;
+  <a class="purpleFont">int</a> redLEDPin = 3;
+  <a class="purpleFont">int</a> ldrReading = 0;
+  <a class="purpleFont">int</a> ldrMapValue = 0;
+  <a class="purpleFont">int</a> tempPin = A4;
+  <a class="purpleFont">int</a> potPin = A3;
+  <a class="purpleFont">int</a> greenLEDPin = 5;
+  <a class="purpleFont">int</a> blueLEDPin = 6;
+
+                     </code>
+                   </pre>
+                 </div>
+               </div>
+             </div>
+          </li>
+          <br>
+          <li>
+            Nawr cwblhewch y cyfarwyddiadau <code>void setup()</code> angenrheidiol ar gyfer y cydrannau hyn.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+             <div class="collapsibleContent">
+               <br>
+               <ul>
+                 <li>Mae hyn yn golygu creu'r <code>pinMode()</code> ar gyfer pob cydran.</li>
+                 <br>
+                 <li>Mae dau o'r rhain yn fewnbynnau.</li>
+                 <br>
+                 <li>Defnyddiwch eich newidynnau gwerth pin yn lle'r rhifau pin.</li>
+               </ul>
+               <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+               <button type="button" class="collapsibleAnswer">Ateb</button>
+               <div class="collapsibleContent">
+                <p>Dangosir y rhan o'r rhaglen a newidiwyd isod. Bydd y rhaglen lawn yn cael ei hychwanegu ar ddiwedd y lefel.</p>                
+                 <div class="codingBox">
+                   <pre>
+                     <code>
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(ldrPin, INPUT);
+    pinMode(redLEDPin, OUTPUT);
+    Serial.begin(9600);
+    pinMode(tempPin, INPUT);
+    pinMode(potPin, INPUT);
+    pinMode(greenLEDPin, OUTPUT);
+    pinMode(blueLEDPin, OUTPUT);
+  }
+                     </code>
+                   </pre>
+                 </div>
+               </div>
+             </div>
+          </li>
+          <br>
+          <li>
+            Argraffwch ddarlleniad y synhwyrydd tymheredd i'r monitor cyfresol a dewch o hyd i'w amrediad o werthoedd.
+            <p><em>Awgrym: Bydd angen newidyn newydd arnoch i gadw'r gwerth hwn.</em></p>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+             <div class="collapsibleContent">
+               <br>
+               <ul>
+                 <li>Rydym eisoes wedi sefydlu'r monitor cyfresol i'w ddefnyddio yn yr ymarferion Lefel Efydd.</li>
+                 <br>
+                 <li>Mae'r newidyn newydd yn newidyn cyfanrifol drwy'r cyfan a fydd yn storio darlleniad y synhwyrydd tymheredd.</li>
+                 <br>
+                 <li>Mae'r synhwyrydd tymheredd yn ddyfais mewnbwn analog.</li>
+                 <br>
+                 <li>Defnyddiwch y gorchymyn <code>Serial.println()</code> yn eich <code>void loop()</code> i argraffu gwerth eich newidyn newydd.</li>
+                 <br>
+                 <li>Cofiwch, rydych chi eisoes yn argraffu gwerth yr LDR, felly byddwch yn cael 2 werth yn y monitor cyfresol bob tro mae'r <code>void loop()</code> yn rhedeg.</li>
+               </ul>
+               <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+               <button type="button" class="collapsibleAnswer">Ateb</button>
+               <div class="collapsibleContent">
+                <p>Dangosir y rhan o'r rhaglen a newidiwyd isod. Bydd y rhaglen lawn yn cael ei hychwanegu ar ddiwedd y lefel.</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+ <a class="brownFont">//C++ code</a>
+ <a class="brownFont">//</a>
+
+ <a class="purpleFont">int</a> ldrPin = A5;
+ <a class="purpleFont">int</a> redLEDPin = 3;
+ <a class="purpleFont">int</a> ldrReading = 0;
+ <a class="purpleFont">int</a> ldrMapValue = 0;
+ <a class="purpleFont">int</a> tempPin = A4;
+ <a class="purpleFont">int</a> potPin = A3;
+ <a class="purpleFont">int</a> greenLEDPin = 5;
+ <a class="purpleFont">int</a> blueLEDPin = 6;
+ <a class="purpleFont">int</a> tempReading = 0;
+
+                    </code>
+                  </pre>
+                </div>
+                <br>
+                 <div class="codingBox">
+                   <pre>
+                     <code>
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrReading = analogRead(ldrPin);
+    Serial.println(ldrReading);
+    ldrMapValue = map(ldrReading, 6, 679, 255, 0);
+    analogWrite(redLEDPin, ldrMapValue);
+    tempReading = analogRead(tempPin);
+    Serial.println(tempReading);
+  } 
+                     </code>
+                   </pre>
+                 </div>
+                 <p>Amrediad y synhwyrydd tymheredd yn yr efelychydd hwn yw 20 - 358.</p>
+               </div>
+             </div>
+          </li>
+          <br>
+          <li>
+            Nid oes gan y gwerthoedd rydym yn eu casglu ar hyn o bryd o'r synhwyrydd tymheredd lawer o ystyr ar eu ffurf bresennol. Mapiwch werth y tymheredd ar amrediad o -40 &deg;C i 125 &deg; C, bydd y rhaglen yn gwneud y trosiad mathemategol i fesuriad y byddwn yn ei adnabod.
+            <p><em>Awgrym: Bydd angen newidyn newydd arnoch er mwyn cadw gwerth y tymheredd wedi'i drosi.</em></p>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+             <div class="collapsibleContent">
+               <br>
+               <ul>
+                  <li>Cr&euml;wch newidyn cyfanrifol drwy'r cyfan i storio'r gwerth hwn a gosodwch ef i sero i ddechrau.</li>
+                  <br>
+                  <li>Wrth fapio gwerthoedd, gallwn eu mapio i set newydd o werthoedd yn hytrach nag i amrediad allbwn</li>
+                  <br>
+                  <li>Newidiwch y gwerth outputMin yn y swyddogaeth mapio i -40, a'r gwerth outputMax i 125.</li>
+                  <br>
+                  <li>Defnyddiwch y gwerthoedd amrediad o gam 3 fel gwerthoedd inputMin a inputMax.</li>
+               </ul>
+               <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+               <button type="button" class="collapsibleAnswer">Ateb</button>
+               <div class="collapsibleContent">
+                <p>Dangosir y rhannau o'r rhaglen a newidiwyd isod. Bydd y rhaglen lawn yn cael ei hychwanegu ar ddiwedd y lefel.</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+ <a class="brownFont">//C++ code</a>
+ <a class="brownFont">//</a>
+
+ <a class="purpleFont">int</a> ldrPin = A5;
+ <a class="purpleFont">int</a> redLEDPin = 3;
+ <a class="purpleFont">int</a> ldrReading = 0;
+ <a class="purpleFont">int</a> ldrMapValue = 0;
+ <a class="purpleFont">int</a> tempPin = A4;
+ <a class="purpleFont">int</a> potPin = A3;
+ <a class="purpleFont">int</a> greenLEDPin = 5;
+ <a class="purpleFont">int</a> blueLEDPin = 6;
+ <a class="purpleFont">int</a> tempReading = 0;
+ <a class="purpleFont">int</a> tempDegreesC = 0;
+
+                    </code>
+                  </pre>
+                </div>
+                <br>
+                 <div class="codingBox">
+                   <pre>
+                     <code>
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrReading = analogRead(ldrPin);
+    Serial.println(ldrReading);
+    ldrMapValue = map(ldrReading, 6, 679, 255, 0);
+    analogWrite(redLEDPin, ldrMapValue);
+    tempReading = analogRead(tempPin);
+    Serial.println(tempReading);
+    tempDegreesC = map(tempReading, 20, 358, -40, 125);
+  } 
+                     </code>
+                   </pre>
+                 </div>
+               </div>
+             </div>
+          </li>
+          <br>
+          <li>
+            Os yw'r tymheredd yn uwch na 20 &deg;C, rydym ni eisiau i'r LED gwyrdd oleuo. Fodd bynnag, os yw'r tymheredd yn mynd yn rhy uchel (dros 50 &deg;C), rydym am i'r LED gwyrdd fflachio ymlaen ac i ffwrdd bob 250ms fel rhybudd.
+            <p><em>Awgrym: Peidiwch ag anghofio diffodd yr LED pan fydd y tymheredd yn gostwng yn &ocirc;l.</em></p>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+             <div class="collapsibleContent">
+               <br>
+               <ul>
+                 <li>Gan mai dim ond rhoi'r LED gwyrdd ymlaen ac i ffwrdd yw'r dasg, gallwn ddefnyddio'r gorchymyn <code>digitalWrite()</code>, gyda'r cyfarwyddiadau HIGH a LOW.</li>
+                 <br>
+                 <li>Bydd angen i chi feddwl am drefn eich os- ac arall-ddatganiadau. Bydd y rhaglen yn rhedeg yr un cyntaf sy'n wir. Felly, os edrychwch i ddechrau a yw'r tymheredd dros 20&deg;C, bydd hyn yn wir pan fydd dros 50&deg;C hefyd ac ni fydd y rhaglen golau rhybudd yn gweithio.</li>
+                 <br>
+                 <li>Cofiwch, mae angen i'r cyfarwyddiadau a gynhwysir yn y datganiadau hyn fod o fewn y cromfachau cyrliog, {}. Nid yw'r datganiadau eu hunain angen hanneri colon, dim ond y cyfarwyddiadau oddi mewn iddynt.</li>
+                 <br>
+                 <li>Rydym yn defnyddio'r gwerthoedd tymheredd sydd newydd eu mapio mewn &deg;C ar gyfer yr amodau datganiad.</li>
+                 <br>
+                 <li>Ar gyfer y golau sy'n fflachio, bydd angen i chi gynnwys cyfarwyddiadau <code>delay()</code>.</li>
+               </ul>
+               <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+               <button type="button" class="collapsibleAnswer">Ateb</button>
+               <div class="collapsibleContent">
+                <p>Dangosir y rhan o'r rhaglen a newidiwyd isod. Bydd y rhaglen lawn yn cael ei hychwanegu ar ddiwedd y lefel.</p>
+                 <div class="codingBox">
+                   <pre>
+                     <code>
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrReading = analogRead(ldrPin);
+    Serial.println(ldrReading);
+    ldrMapValue = map(ldrReading, 6, 679, 255, 0);
+    analogWrite(redLEDPin, ldrMapValue);
+    tempReading = analogRead(tempPin);
+    Serial.println(tempReading);
+    tempDegreesC = map(tempReading, 20, 358, -40, 125);
+    <a class="purpleFont">if</a> (tempDegreesC > 50)
+    {
+      digitalWrite(greenLEDPin, HIGH);
+      delay(250);
+      digitalWrite(greenLEDPin, LOW);
+      delay(250);
+    }
+    <a class="purpleFont">else if</a> (tempDegreesC > 20)
+    {
+      digitalWrite(greenLEDPin, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(greenLEDPin, LOW);
+    }
+  } 
+                     </code>
+                   </pre>
+                 </div>
+               </div>
+             </div>
+          </li>
+          <br>
+          <li>
+            Mae angen i ni ychwanegu'r potensiomedr i'n rhaglen fel deial rheoli tymheredd. Mae hyn yn golygu bod angen ei fapio ar amrediad mwy addas o werthoedd, yn yr achos hwn 5&deg;C i 35&deg;C.
+            <p><em>Awgrym: Mae hyn yn golygu defnyddio'r un dull ag a ddefnyddiwyd i drosi darlleniadau'r tymheredd.</em></p>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+             <div class="collapsibleContent">
+               <br>
+               <ul>
+                 <li>Cr&euml;wch newidynnau cyfanrifol drwy'r cyfan ar gyfer darlleniad eich potensiomedr a'r gwerth potensiomedr sydd wedi'i fapio a gosodwch y newidynnau i sero.</li>
+                 <br>
+                 <li>Os nad ydych yn gwybod amrediad y potensiomedr, bydd angen i chi ddefnyddio'r monitor cyfresol i'ch helpu i ddod o hyd iddo.</li>
+                 <br>
+                 <li>I brofi eich mapio, defnyddiwch y monitor cyfresol. Efallai y bydd angen i chi ddechrau argraffu gwybodaeth ychwanegol i wahanu'r gwahanol werthoedd sy'n cael eu cynhyrchu ar hyn o bryd. Ar gyfer hyn gallwch ddefnyddio <code>Serial.print("")</code> a fydd yn argraffu beth bynnag sydd wedi'i deipio rhwng y dyfynodau o fewn y cromfachau.</li>
+                 <br>
+                 <li>Ychwanegwch oediad o un eiliad ar ddiwedd eich <code>void loop()</code> i roi cyfle i chi ddarllen y monitor cyfresol cyn i'r rhaglen ailadrodd.</li>
+               </ul>
+               <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+               <button type="button" class="collapsibleAnswer">Ateb</button>
+               <div class="collapsibleContent">
+                <p>Dangosir y rhannau o'r rhaglen a newidiwyd isod. Bydd y rhaglen lawn yn cael ei hychwanegu ar ddiwedd y lefel.</p>
+                 <div class="codingBox">
+                   <pre>
+                     <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+  
+  <a class="purpleFont">int</a> ldrPin = A5;
+  <a class="purpleFont">int</a> redLEDPin = 3;
+  <a class="purpleFont">int</a> ldrReading = 0;
+  <a class="purpleFont">int</a> ldrMapValue = 0;
+  <a class="purpleFont">int</a> tempPin = A4;
+  <a class="purpleFont">int</a> potPin = A3;
+  <a class="purpleFont">int</a> greenLEDPin = 5;
+  <a class="purpleFont">int</a> blueLEDPin = 6;
+  <a class="purpleFont">int</a> tempReading = 0;
+  <a class="purpleFont">int</a> tempDegreesC = 0;
+  <a class="purpleFont">int</a> potReading = 0;
+  <a class="purpleFont">int</a> potDegreesC = 0;
+                     </code>
+                   </pre>
+                 </div>
+                 <br>
+                 <div class="codingBox">
+                  <pre>
+                    <code>
+ <a class="purpleFont">void</a> loop ()
+ {
+   ldrReading = analogRead(ldrPin);
+   Serial.println(ldrReading);
+   ldrMapValue = map(ldrReading, 6, 679, 255, 0);
+   analogWrite(redLEDPin, ldrMapValue);
+   tempReading = analogRead(tempPin);
+   Serial.println(tempReading);
+   tempDegreesC = map(tempReading, 20, 358, -40, 125);
+   <a class="purpleFont">if</a> (tempDegreesC > 50)
+   {
+     digitalWrite(greenLEDPin, HIGH);
+     delay(250);
+     digitalWrite(greenLEDPin, LOW);
+     delay(250);
+   }
+   <a class="purpleFont">else if</a> (tempDegreesC > 20)
+   {
+     digitalWrite(greenLEDPin, HIGH);
+   }
+   <a class="purpleFont">else</a>
+   {
+     digitalWrite(greenLEDPin, LOW);
+   }
+   potReading = analogRead(potPin);
+   Serial.println("Potentiometer reading: ");
+   Serial.println(potReading);
+   potDegreesC = map(potReading, 0, 1023, 5, 35);
+   Serial.println("Potentiometer in degrees: ");
+   Serial.println(potDegreesC);
+   delay(1000);
+ } 
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Nawr rhowch y bwlb LED glas ymlaen pan fydd y tymheredd yn is na'r hyn a osodwyd ar y potensiomedr.
+            <p><em>Awgrym: Dychmygwch fod hyn yn rhoi'r gwres ymlaen ar yr un pryd.</em></p>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+             <div class="collapsibleContent">
+               <br>
+               <ul>
+                 <li>Bydd angen i chi gymharu'r gwerthoedd wedi'u mapio ar gyfer y synhwyrydd tymheredd a'r potensiomedr o fewn os-ddatganiad ar gyfer hyn.</li>
+                 <br>
+                 <li>Cofiwch gynnwys arall-ddatganiad i ddiffodd yr LED eto pan gyrhaeddir y tymheredd.</li>
+                 <br>
+                 <li>Gallwch gael gwared ag unrhyw oedi a ychwanegwyd i'ch helpu i ddarllen y monitor cyfresol yn y cam blaenorol.</li>
+               </ul>
+               <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+               <button type="button" class="collapsibleAnswer">Ateb</button>
+               <div class="collapsibleContent">
+                <p>Dangosir y rhan o'r rhaglen a newidiwyd isod. Bydd y rhaglen lawn yn cael ei hychwanegu ar ddiwedd y lefel.</p>
+                 <div class="codingBox">
+                   <pre>
+                     <code>
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrReading = analogRead(ldrPin);
+    Serial.println(ldrReading);
+    ldrMapValue = map(ldrReading, 6, 679, 255, 0);
+    analogWrite(redLEDPin, ldrMapValue);
+    tempReading = analogRead(tempPin);
+    Serial.println(tempReading);
+    tempDegreesC = map(tempReading, 20, 358, -40, 125);
+    <a class="purpleFont">if</a> (tempDegreesC > 50)
+    {
+      digitalWrite(greenLEDPin, HIGH);
+      delay(250);
+      digitalWrite(greenLEDPin, LOW);
+      delay(250);
+    }
+    <a class="purpleFont">else if</a> (tempDegreesC > 20)
+    {
+      digitalWrite(greenLEDPin, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(greenLEDPin, LOW);
+    }
+    potReading = analogRead(potPin);
+    Serial.println("Potentiometer reading: ");
+    Serial.println(potReading);
+    potDegreesC = map(potReading, 0, 1023, 5, 35);
+    Serial.println("Potentiometer in degrees: ");
+    Serial.println(potDegreesC);
+    <a class="purpleFont">if</a> (tempDegreesC < potDegreesC)
+    {
+      digitalWrite(blueLEDPin, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(blueLEDPin, LOW);
+    }
+  } 
+                     </code>
+                   </pre>
+                 </div>
+               </div>
+             </div>
+          </li>
+          <br>
+          <li>
+            Rhedwch yr efelychiad rhag ofn bod chwilod ac i brofi bod eich system wresogi yn gweithio yn &ocirc;l y disgwyl.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Ateb Rhaglen Llawn</button>
+            <div class="collapsibleContent">
+              <br>
+              <div class="codingBox">
+                <pre>
+                  <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+  
+  <a class="purpleFont">int</a> ldrPin = A5;
+  <a class="purpleFont">int</a> redLEDPin = 3;
+  <a class="purpleFont">int</a> ldrReading = 0;
+  <a class="purpleFont">int</a> ldrMapValue = 0;
+  <a class="purpleFont">int</a> tempPin = A4;
+  <a class="purpleFont">int</a> potPin = A3;
+  <a class="purpleFont">int</a> greenLEDPin = 5;
+  <a class="purpleFont">int</a> blueLEDPin = 6;
+  <a class="purpleFont">int</a> tempReading = 0;
+  <a class="purpleFont">int</a> tempDegreesC = 0;
+  <a class="purpleFont">int</a> potReading = 0;
+  <a class="purpleFont">int</a> potDegreesC = 0;
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(ldrPin, INPUT);
+    pinMode(redLEDPin, OUTPUT);
+    Serial.begin(9600);
+    pinMode(tempPin, INPUT);
+    pinMode(potPin, INPUT);
+    pinMode(greenLEDPin, OUTPUT);
+    pinMode(blueLEDPin, OUTPUT);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrReading = analogRead(ldrPin);
+    Serial.println(ldrReading);
+    ldrMapValue = map(ldrReading, 6, 679, 255, 0);
+    analogWrite(redLEDPin, ldrMapValue);
+    tempReading = analogRead(tempPin);
+    Serial.println(tempReading);
+    tempDegreesC = map(tempReading, 20, 358, -40, 125);
+    <a class="purpleFont">if</a> (tempDegreesC > 50)
+    {
+      digitalWrite(greenLEDPin, HIGH);
+      delay(250);
+      digitalWrite(greenLEDPin, LOW);
+      delay(250);
+    }
+    <a class="purpleFont">else if</a> (tempDegreesC > 20)
+    {
+      digitalWrite(greenLEDPin, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(greenLEDPin, LOW);
+    }
+    potReading = analogRead(potPin);
+    Serial.println("Potentiometer reading: ");
+    Serial.println(potReading);
+    potDegreesC = map(potReading, 0, 1023, 5, 35);
+    Serial.println("Potentiometer in degrees: ");
+    Serial.println(potDegreesC);
+    <a class="purpleFont">if</a> (tempDegreesC < potDegreesC)
+    {
+      digitalWrite(blueLEDPin, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(blueLEDPin, LOW);
+    }
+  } 
+                  </code>
+                </pre>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+    <br>
+    <br>
+    <button type="button" class="collapsibleH4">Lefel Aur</button>
+    <div class="collapsibleContent">
+      <br>
+      <div class="goldLevel">
+        <p>Gan barhau &acirc;'n rhaglen, byddwn nawr yn rhaglennu system diogelwch cartref gyda rhai o'r cydrannau eraill.</p>
+        <ol>          
+          <li>
+            Cr&euml;wch newidynnau cyfanrifol drwy'r cyfan i storio gwerthoedd y PIR (synhwyrydd symudiad) a phin y bwlb golau ffilament. Yna defnyddiwch y rhain i sefydlu modd y pinnau ar gyfer y ddwy gydran.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+             <div class="collapsibleContent">
+               <br>
+               <ul>
+                 <li>Mae'r PIR yn ddyfais fewnbwn digidol sy'n canfod symudiad.</li>
+                 <br>
+                 <li>Ar gyfer yr ymarfer hwn, mae'r bwlb golau ffilament yn allbwn digidol.</li>
+               </ul>
+               <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+               <button type="button" class="collapsibleAnswer">Ateb</button>
+               <div class="collapsibleContent">
+                 <p>Dangosir y rhan o'r rhaglen a newidiwyd isod. Bydd y rhaglen lawn yn cael ei hychwanegu ar ddiwedd y lefel.</p>
+                 <div class="codingBox">
+                   <pre>
+                     <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+  
+  <a class="purpleFont">int</a> ldrPin = A5;
+  <a class="purpleFont">int</a> redLEDPin = 3;
+  <a class="purpleFont">int</a> ldrReading = 0;
+  <a class="purpleFont">int</a> ldrMapValue = 0;
+  <a class="purpleFont">int</a> tempPin = A4;
+  <a class="purpleFont">int</a> potPin = A3;
+  <a class="purpleFont">int</a> greenLEDPin = 5;
+  <a class="purpleFont">int</a> blueLEDPin = 6;
+  <a class="purpleFont">int</a> tempReading = 0;
+  <a class="purpleFont">int</a> tempDegreesC = 0;
+  <a class="purpleFont">int</a> potReading = 0;
+  <a class="purpleFont">int</a> potDegreesC = 0;
+  <a class="purpleFont">int</a> pirPin = 4;
+  <a class="purpleFont">int</a> bulbPin = 12;
+                     </code>
+                   </pre>
+                 </div>
+                 <br>
+                 <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(ldrPin, INPUT);
+    pinMode(redLEDPin, OUTPUT);
+    Serial.begin(9600);
+    pinMode(tempPin, INPUT);
+    pinMode(potPin, INPUT);
+    pinMode(greenLEDPin, OUTPUT);
+    pinMode(blueLEDPin, OUTPUT);
+    pinMode(pirPin, INPUT);
+    pinMode(bulbPin, OUTPUT);
+  }
+                    </code>
+                  </pre>
+                 </div>
+               </div>
+             </div>    
+          </li>
+          <br>          
+          <div class="warningBack">
+            <p><a class="yellowFont">Math Newidyn Newydd:</a> Mae'r synhwyrydd PIR yn ddyfais fewnbwn digidol sy'n dangos TRUE pan fydd yn canfod symudiad, a FALSE pan nad yw'n canfod symudiad. Pan fydd newidyn yn wir neu'n anwir, fe'i gelwir yn newidyn math <strong>Boole</strong>.</p>
+            <p>Felly, wrth greu newidyn i storio gwerth mewnbwn digidol, rydym yn defnyddio <code>bool</code> yn hytrach nag <code>int</code>.</p>
+          </div>
+          <br>
+          <li>
+            Cr&euml;wch newidyn math Boole drwy'r cyfan a'i osod i 0. Yna, yn y <code>void loop()</code> gosodwch y newidyn newydd hwn i ddarllen mewnbwn digidol y PIR.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+             <div class="collapsibleContent">
+               <br>
+               <ul>
+                 <li>Defnyddiwch y math newydd hwn o newidyn yn yr un ffordd ag y byddech chi'n defnyddio unrhyw un arall.</li>
+                 <br>
+                 <li>Bydd angen i chi ddefnyddio'r cyfarwyddyd <code>digitalRead()</code>.</li>
+               </ul>
+               <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+               <button type="button" class="collapsibleAnswer">Ateb</button>
+               <div class="collapsibleContent">
+                <p>Dangosir y rhan o'r rhaglen a newidiwyd isod. Bydd y rhaglen lawn yn cael ei hychwanegu ar ddiwedd y lefel.</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+ <a class="brownFont">//C++ code</a>
+ <a class="brownFont">//</a>
+ 
+ <a class="purpleFont">int</a> ldrPin = A5;
+ <a class="purpleFont">int</a> redLEDPin = 3;
+ <a class="purpleFont">int</a> ldrReading = 0;
+ <a class="purpleFont">int</a> ldrMapValue = 0;
+ <a class="purpleFont">int</a> tempPin = A4;
+ <a class="purpleFont">int</a> potPin = A3;
+ <a class="purpleFont">int</a> greenLEDPin = 5;
+ <a class="purpleFont">int</a> blueLEDPin = 6;
+ <a class="purpleFont">int</a> tempReading = 0;
+ <a class="purpleFont">int</a> tempDegreesC = 0;
+ <a class="purpleFont">int</a> potReading = 0;
+ <a class="purpleFont">int</a> potDegreesC = 0;
+ <a class="purpleFont">int</a> pirPin = 4;
+ <a class="purpleFont">int</a> bulbPin = 12;
+ <a class="purpleFont">bool</a> pirReading = 0;
+                    </code>
+                  </pre>
+                </div>
+                <br>
+                 <div class="codingBox">
+                   <pre>
+                     <code>
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrReading = analogRead(ldrPin);
+    Serial.println(ldrReading);
+    ldrMapValue = map(ldrReading, 6, 679, 255, 0);
+    analogWrite(redLEDPin, ldrMapValue);
+    tempReading = analogRead(tempPin);
+    Serial.println(tempReading);
+    tempDegreesC = map(tempReading, 20, 358, -40, 125);
+    <a class="purpleFont">if</a> (tempDegreesC > 50)
+    {
+      digitalWrite(greenLEDPin, HIGH);
+      delay(250);
+      digitalWrite(greenLEDPin, LOW);
+      delay(250);
+    }
+    <a class="purpleFont">else if</a> (tempDegreesC > 20)
+    {
+      digitalWrite(greenLEDPin, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(greenLEDPin, LOW);
+    }
+    potReading = analogRead(potPin);
+    Serial.println("Potentiometer reading: ");
+    Serial.println(potReading);
+    potDegreesC = map(potReading, 0, 1023, 5, 35);
+    Serial.println("Potentiometer in degrees: ");
+    Serial.println(potDegreesC);
+    <a class="purpleFont">if</a> (tempDegreesC < potDegreesC)
+    {
+      digitalWrite(blueLEDPin, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(blueLEDPin, LOW);
+    }
+    pirReading = digitalRead(pirPin);
+  } 
+                     </code>
+                   </pre>
+                 </div>
+               </div>
+             </div>
+          </li>
+          <br>
+          <li>
+            Nawr rydym ni eisiau i'r bwlb golau ffilament ddod ymlaen am 5 eiliad pan fydd y PIR yn canfod symudiad.
+            <br>
+            <div class="warningBack">
+              <p><a class="yellowFont">Amodau Boole:</a> Mae amodau os-ddatganiad (neu arall os ddatganiad), yn rhai Boole - maent naill ai'n wir neu'n anwir. Os yn wir, mae'r rhaglen yn rhedeg ei chynnwys. Os nad yw'n wir (gau) mae'n neidio i'r adran nesaf.</p>
+              <p>Mae hyn yn golygu, pan fyddwn ni'n creu os-ddatganiad i wirio a yw newidyn Boole yn wir, gallwn ddefnyddio <code>if (booleanVariable)</code> am fod yr amod eisoes yn gwirio i weld a yw'n wir.</p>
+              <p>Er enghraifft: Beth am ddweud fod gennym ni newidyn Boole o'r enw 'active' sy'n dweud wrth y rhaglen am raglennu i oleuo bwlb LED wedi'i gysylltu i bin 3 pan fydd 'active' yn wir. Dyma'r rhaglen ganlyniadol:</p>
+              <div class="codingBox">
+                <pre>
+                  <code>
+  <a class="purpleFont">bool</a> active = 0;
+
+  <a class="purpleFont">void</a> setup() 
+  {
+    pinMode(3, OUTPUT);
+  }
+
+  <a class="purpleFont">void</a> loop()
+  {
+    active = FALSE;
+    <a class="purpleFont">if</a> (active)
+    {
+      digitalWrite(3, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(3, LOW);
+    }
+  }
+                  </code>
+                </pre>
+              </div>
+              <p>Mae'r rhaglen hon yn gwirio i weld a yw gwerth Boole 'active' yn wir, ac nid yw'n wir, felly ni fydd y bwlb yn goleuo.</p>
+              <p>Os oeddech chi am newid y rhaglen i wneud y gwrthwyneb, gan oleuo'r LED pan fydd 'active' yn anwir, mae gennych ddau opsiwn. Gallech addasu'r cyfarwyddiadau yn y rhaglen flaenorol, fel hyn:</p>
+              <div class="codingBox">
+                <pre>
+                  <code>
+  <a class="purpleFont">if</a> (active)
+  {
+    digitalWrite(3, LOW);
+  }
+  <a class="purpleFont">else</a>
+  {
+    digitalWrite(3, HIGH);
+  }  
+                  </code>
+                </pre>
+              </div>
+              <p>Fel arall, gallech fod wedi newid y cyflwr i 'false' gan ddefnyddio ebychnod (!) cyn enw'r newidyn, fel hyn:</p>
+              <div class="codingBox">
+                <pre>
+                  <code>
+  <a class="purpleFont">if</a> (!active)
+  {
+    digitalWrite(3, HIGH);
+  }
+  <a class="purpleFont">else</a>
+  {
+    digitalWrite(3, LOW);
+  }
+                  </code>
+                </pre>
+              </div>
+              <p>Os ydych chi'n ysgrifennu <code>if(boolVariable = TRUE)</code> or <code>if(boolVariable = FALSE)</code>, bydd yn dal i weithio. Fodd bynnag, mae'n dangos nad yw'r rhaglennydd yn deall yn llwyr sut mae os-ddatganiadau'n gweithio.</p>
+            </div>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+             <div class="collapsibleContent">
+               <br>
+               <ul>
+                 <li>Bydd angen i chi ddiffodd y golau eto ar &ocirc;l y 5 eiliad.</li>
+                 <br>
+                 <li>Mae defnyddio gorchymyn oedi a diffodd yn yr os-ddatganiad yn golygu nad oes angen arall-ddatganiad arnom.                     </li>
+               </ul>
+               <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+               <button type="button" class="collapsibleAnswer">Ateb</button>
+               <div class="collapsibleContent">
+                <p>Dangosir y rhan o'r rhaglen a newidiwyd isod. Bydd y rhaglen lawn yn cael ei hychwanegu ar ddiwedd y lefel.</p>
+                 <div class="codingBox">
+                   <pre>
+                     <code>
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrReading = analogRead(ldrPin);
+    Serial.println(ldrReading);
+    ldrMapValue = map(ldrReading, 6, 679, 255, 0);
+    analogWrite(redLEDPin, ldrMapValue);
+    tempReading = analogRead(tempPin);
+    Serial.println(tempReading);
+    tempDegreesC = map(tempReading, 20, 358, -40, 125);
+    <a class="purpleFont">if</a> (tempDegreesC > 50)
+    {
+      digitalWrite(greenLEDPin, HIGH);
+      delay(250);
+      digitalWrite(greenLEDPin, LOW);
+      delay(250);
+    }
+    <a class="purpleFont">else if</a> (tempDegreesC > 20)
+    {
+      digitalWrite(greenLEDPin, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(greenLEDPin, LOW);
+    }
+    potReading = analogRead(potPin);
+    Serial.println("Potentiometer reading: ");
+    Serial.println(potReading);
+    potDegreesC = map(potReading, 0, 1023, 5, 35);
+    Serial.println("Potentiometer in degrees: ");
+    Serial.println(potDegreesC);
+    <a class="purpleFont">if</a> (tempDegreesC < potDegreesC)
+    {
+      digitalWrite(blueLEDPin, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(blueLEDPin, LOW);
+    }
+    pirReading = digitalRead(pirPin);
+    <a class="purpleFont">if</a> (pirReading)
+    {
+      digitalWrite(bulbPin, HIGH);
+      delay(5000);
+      digitalWrite(bulbPin, LOW);
+    }
+  } 
+                     </code>
+                   </pre>
+                 </div>
+               </div>
+             </div>
+          </li>
+          <p>Erbyn hyn mae gennych olau diogelwch sy'n gweithio pan fydd rhywbeth yn symud gerllaw.</p>
+          <li>
+            Cr&euml;wch fwy o newidynnau i storio'r gwerthoedd pin ar gyfer y synhwyrydd grym, yr LED CGG, y synhwyrydd uwchsain a'r synhwyrydd gogwydd.
+            <p><em>Awgrym: Mae angen mwy nag un newidyn ar rai o'r cydrannau hyn.</em></p>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+               <br>
+               <ul>
+                 <li>Bydd yr LED CGG angen tri newidyn gwahanol ar gyfer y pinnau coch, gwyrdd a glas.</li>
+                 <br>
+                 <li>Mae'r synhwyrydd uwchsain angen dau newidyn. Un ar gyfer y pin sbardun, a'r llall ar gyfer y pin eco.</li>
+               </ul>
+               <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <p>Dyma enghraifft o'r cod newydd y mae angen ei ychwanegu. Cofiwch, gallai eich enw defnyddiwr amrywio. Mae'r rhaglen gyfan ar gael ar ddiwedd y lefel hon.</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="purpleFont">int</a> forcePin = A1;
+  <a class="purpleFont">int</a> rgbRedLEDPin = 9;
+  <a class="purpleFont">int</a> rgbGreenLEDPin = 10;
+  <a class="purpleFont">int</a> rgbBlueLEDPin = 11;
+  <a class="purpleFont">int</a> tiltPin = 2;
+  <a class="purpleFont">int</a> ultraTrigPin = 7;
+  <a class="purpleFont">int</a> ultraEchoPin = 8;
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Nawr cr&euml;wch y moddau pin yn y <code>void setup()</code> ar gyfer y cydrannau newydd hyn.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Mae'r synhwyrydd grym yn ddyfais mewnbwn analog.</li>
+                <br>
+                <li>Mae'r LED CGG yn allbwn.</li>
+                <br>
+                <li>Mae'r synhwyrydd gogwydd yn fewnbwn digidol.</li>
+                <br>
+                <li>Mae'r pin sbardun ar y synhwyrydd uwchsain yn allbwn, ac mae'r pin eco yn fewnbwn.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <p>Dyma enghraifft o'r cod newydd y mae angen ei ychwanegu. Cofiwch, gallai eich enw defnyddiwr amrywio. Mae'r rhaglen gyfan ar gael ar ddiwedd y lefel hon.</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  pinMode(forcePin, INPUT);
+  pinMode(rgbRedLEDPin, OUTPUT);
+  pinMode(rgbGreenLEDPin, OUTPUT);
+  pinMode(rgbBlueLEDPin, OUTPUT);
+  pinMode(tiltPin, INPUT);
+  pinMode(ultraTrigPin, OUTPUT);
+  pinMode(ultraEchoPin, INPUT);
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Gan ein bod yn defnyddio'r synhwyrydd uwchsain, mae angen i ni ychwanegu'r swyddogaeth isod at y rhaglen, fel y gwnaethom ar gyfer ymarferion Lefel Aur Sesiwn Tri. Mae'r swyddogaeth hon yn cynhyrchu gwerth cyfanrif ar gyfer pellter (mewn cm) y gwrthrych o'r synhwyrydd uwchsain.
+            <br>
+            <br>
+            <div class="codingBox">
+              <pre>
+                <code>
+  <a class="purpleFont">int</a> readUltrasonic() 
+  {
+    digitalWrite(ultrasonicTrigger,LOW); <a class="brownFont">// Clear the signal</a>
+    delayMicroseconds(2);
+    digitalWrite(ultrasonicTrigger, HIGH); <a class="brownFont">// Send out new signal</a>
+    delayMicroseconds(10);
+    digitalWrite(ultrasonicTrigger,LOW); <a class="brownFont">// Stop sending signal</a>
+
+    <a class="purpleFont">unsigned long</a> duration = pulseIn(ultrasonicEcho, HIGH);
+    <a class="purpleFont">int</a> distance = duration /2 /29;
+    Serial.print(distance);
+    Serial.print("cm");
+    <a class="purpleFont">return</a> distance;
+  }
+                </code>
+              </pre>
+            </div>
+            <p>Bydd angen i chi newid y newidynnau o <code>ultrasonicTrigger</code> ac <code>ultrasonicEcho</code> yn y cod hwn i gyd-fynd ag enwau'r newidynnau a gr&euml;wyd gennych ar gyfer pinnau sbardun ac eco'r synhwyrydd uwchsain.</p>  
+            <p><em>Awgrym: Gan fod hon yn swyddogaeth, rhaid ei chynnwys yn eich cod ar &ocirc;l y newidynnau, ond cyn yr adran <code>void setup()</code>.</em></p>
+            <button type="button" class="collapsibleAnswer">Ateb</button>
+            <div class="collapsibleContent">
+              <p>Rydym wedi ailysgrifennu'r cod a ddarparwyd i gyd-fynd ag enwau'r newidynnau yn ein rhaglen ateb.</p>
+              <div class="codingBox">
+                <pre>
+                  <code>
+  <a class="purpleFont">int</a> readUltrasonic() 
+  {
+    digitalWrite(ultraTrigPin,LOW); <a class="brownFont">// Clear the signal</a>
+    delayMicroseconds(2);
+    digitalWrite(ultraTrigPin, HIGH); <a class="brownFont">// Send out new signal</a>
+    delayMicroseconds(10);
+    digitalWrite(ultraTrigPin,LOW); <a class="brownFont">// Stop sending signal</a>
+
+    <a class="purpleFont">unsigned long</a> duration = pulseIn(ultraEchoPin, HIGH);
+    <a class="purpleFont">int</a> distance = duration /2 /29;
+    Serial.print(distance);
+    Serial.print("cm");
+    <a class="purpleFont">return</a> distance;
+  }
+                  </code>
+                </pre>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Cr&euml;wch swyddogaeth newydd y byddwn yn ei defnyddio i gynnwys rhaglen system larwm.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Ateb</button>
+            <div class="collapsibleContent">
+              <p>Rydym wedi ailysgrifennu'r cod a ddarparwyd i gyd-fynd ag enwau'r newidynnau yn ein rhaglen ateb.</p>
+              <div class="codingBox">
+                <pre>
+                  <code>
+  <a class="purpleFont">void</a> alarmSystem()
+  {
+
+  }
+                  </code>
+                </pre>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Y tu mewn i'n swyddogaeth system larwm rydym am ysgrifennu rhaglen sy'n cynyddu disgleirdeb y pin coch ar yr LED CGG wrth i ddarlleniad y synhwyrydd grym gynyddu.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Bydd angen i chi greu newidyn i storio darlleniad eich synhwyrydd grym ac un arall ar gyfer y gwerth wedi'i fapio.</li>
+                <br>
+                <li>Yn eich <code>void loop()</code>, defnyddiwch y monitor cyfresol i gyfrifo'r amrediad ar gyfer y synhwyrydd grym. Cofiwch, mae llawer o werthoedd eisoes yn cael eu hargraffu, felly dylech gynnwys testun. Efallai y bydd angen i chi hefyd ychwanegu oediad er mwyn arafu allbrintiau'r monitor cyfresol.</li>
+                <br>
+                <li>Pan fyddwch wedi cael amrediad y synhwyrydd grym, gallwch ei fapio ar bin coch yr LED CGG.</li>
+                <br>
+                <li>I brofi eich rhaglen, bydd angen i chi enwi swyddogaeth y system larwm tu mewn i'r <code>void loop()</code>.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <p>Dyma enghraifft o osod y newidynnau angenrheidiol i'r diben hwn:</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="purpleFont">int</a> forceReading = 0;
+  <a class="purpleFont">int</a> forceMapRed = 0;
+                    </code>
+                  </pre>
+                </div>
+                <p>Dyma'r cod sydd ei angen er mwyn dod o hyd i amrediad y synhwyrydd grym. Mae angen dileu hwn ar &ocirc;l iddo gael ei ddefnyddio.</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  forceReading = analogRead(forcePin);
+  Serial.println("Force Reading: ");
+  Serial.println(forceReading);
+  delay(1000);
+  alarmSystem(); <a class="brownFont">//to test our new function's program.</a>
+                    </code>
+                  </pre>
+                </div>
+                <p>Dyma'r cod ar gyfer ein swyddogaeth system larwm:</p>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  forceReading = analogRead(forcePin);
+  forceMapRed = map (forceReading, 0, 466, 0, 255);
+  analogWrite(rgbRedLEDPin, forceMapRed);
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </div>
+          </li>
+          <br>
+          <li>
+            Gan barhau &acirc;'r rhaglen o fewn swyddogaeth y system larwm, ychwanegwch gyfarwyddiadau i olau glas yr LED CGG gynyddu wrth i wrthrych symud yn agosach at y synhwyrydd uwchsain.
+            <br>
+            <br>
+            <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+            <div class="collapsibleContent">
+              <br>
+              <ul>
+                <li>Nid oes angen i chi greu newidyn ar gyfer y darlleniad uwchsain gan fod gennym swyddogaeth ar gyfer hynny eisoes.</li>
+                <br>
+                <li>Dilynwch yr un camau ag a ddilynwyd er mwyn mapio'r synhwyrydd grym.</li>
+                <br>
+                <li>Cofiwch, trwy osod amrediad LED y ffordd groes (255 - 0) mewn mapiad, rydym yn cael golau mwy disglair ar gyfer gwerthoedd is.</li>
+              </ul>
+              <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+              <button type="button" class="collapsibleAnswer">Ateb</button>
+              <div class="collapsibleContent">
+                <br>
+                  <p>Dyma enghraifft o osod y newidynnau angenrheidiol i'r diben hwn:</p>
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  <a class="purpleFont">int</a> ultraMapBlue = 0;
+                      </code>
+                    </pre>
+                  </div>
+                  <p>Dyma'r cod sydd ei angen er mwyn dod o hyd i amrediad y synhwyrydd grym. Mae angen dileu hwn ar &ocirc;l iddo gael ei ddefnyddio.</p>
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  Serial.println("Ultrasonic Distance:");
+  Serial.println(readUltrasonic());
+  delay(1000);
+  alarmSystem(); <a class="brownFont">//to test our new function's program.</a>
+                      </code>
+                    </pre>
+                  </div>
+                  <p>Dyma'r cod ar gyfer ein swyddogaeth system larwm:</p>
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  ultraMapBlue = map (readUltrasonic(), 2, 331, 255, 0);
+  analogWrite(rgbBlueLEDPin, ultraMapBlue);
+                      </code>
+                    </pre>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <br>
+            <li>
+              Yn ein swyddogaeth system larwm mae angen i ni nawr ychwanegu cyfarwyddiadau sy'n gwneud i'r golau gwyrdd yn yr LED CGG oleuo os yw'r synhwyrydd gogwydd yn cael darlleniad cadarnhaol (ar ogwydd).
+              <br>
+              <br>
+              <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+              <div class="collapsibleContent">
+                <br>
+                <ul>
+                  <li>Rydym yn defnyddio'r synhwyrydd gogwydd fel mewnbwn digidol fel y PIR. Mae hyn yn golygu y bydd arnoch chi angen newidyn Boole i storio'r darlleniad.</li>
+                  <br>
+                  <li>Nid oes angen mapio hyn gan ein bod yn defnyddio darllen ac ysgrifennu digidol yma.</li>
+                  <br>
+                  <li>Gwnewch yn si&wcirc;r bod y golau yn diffodd pan nad yw'r amod yn cael ei fodloni.</li>
+                </ul>
+                <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+                <button type="button" class="collapsibleAnswer">Ateb</button>
+                <div class="collapsibleContent">
+                  <p>Bydd angen i chi ychwanegu newidyn newydd ar gyfer darlleniad y synhwyrydd gogwydd.</p>
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  <a class="purpleFont">bool</a> tiltReading = 0;
+                      </code>
+                    </pre>
+                  </div>
+                  <p>Y rhaglen y bydd angen i chi ei hychwanegu at eich swyddogaeth system larwm. Gall enwau'r newidynnau fod yn wahanol i'ch rhai chi.</p>
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  tiltReading = digitalRead(tiltPin);
+  <a class="purpleFont">if</a> (tiltReading)
+  {
+    digitalWrite(rgbGreenLEDPin, HIGH);
+  }
+  <a class="purpleFont">else</a>
+  {
+    digitalWrite(rgbGreenLEDPin, LOW);
+  }
+                      </code>
+                    </pre>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <br>
+            <li>
+              Ar hyn o bryd, os bydd mwy nag un synhwyrydd ein system larwm yn cael ei sbarduno, cawn liw cymysg o'r LED CGG. Yn lle hynny, rydym am i'r rhaglen fflachio pob lliw un ar &ocirc;l y llall. Bydd modd i'r defnyddiwr felly weld yn glir pa synwyryddion sy'n cael eu sbarduno.
+              <br>
+              <br>
+              <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+              <div class="collapsibleContent">
+                <br>
+                <ul>
+                  <li>Mae angen i ni ychwanegu cyfnodau o oedi rhwng pob synhwyrydd gwahanol - dylai 250ms fod yn ddigon.</li>
+                  <br>
+                  <li>Hefyd, mae angen i ni osod y pinnau yn &ocirc;l i sero cyn y synhwyrydd nesaf.</li>
+                </ul>
+                <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+                <button type="button" class="collapsibleAnswer">Ateb</button>
+                <div class="collapsibleContent">
+                  <p>Dylai'r swyddogaeth system larwm edrych fel hyn bellach:</p>
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  <a class="purpleFont">void</a> alarmSystem()
+  {
+    forceReading = analogRead(forcePin);
+    forceMapRed = map (forceReading, 0, 466, 0, 255);
+    analogWrite(rgbRedLEDPin, forceMapRed);
+    delay(250);
+    analogWrite(rgbRedLEDPin, 0);
+    ultraMapBlue = map (readUltrasonic(), 2, 331, 255, 0);
+    analogWrite(rgbBlueLEDPin, ultraMapBlue);
+    delay(250);
+    analogWrite(rgbBlueLEDPin, 0);
+    tiltReading = digitalRead(tiltPin);
+    <a class="purpleFont">if</a> (tiltReading)
+    {
+      digitalWrite(rgbGreenLEDPin, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(rgbGreenLEDPin, LOW);
+    }
+    delay(250);
+    digitalWrite(rgbGreenLEDPin, LOW);
+  }
+                      </code>
+                    </pre>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <br>
+            <li>
+              Er ein bod wedi bod yn enwi swyddogaeth y system larwm o fewn ein <code>void loop()</code> yn ystod y profion, nid ydym wedi penderfynu eto beth ddylid ei galw. Cr&euml;wch newidyn math Boole newydd o'r enw 'activate '. Byddwn yn defnyddio hwn i ddweud wrth y rhaglen bod angen i'r system larwm redeg os yw 'activate' wedi'i osod i TRUE.
+              <br>
+              <br>
+              <button type="button" class="collapsibleAnswer">Awgrymiadau</button>
+              <div class="collapsibleContent">
+                <br>
+                <ul>
+                  <li>Nid oes gennym ddyfais fewnbwn ffisegol i'w darllen ar gyfer y newidyn hwn. Yn lle hynny, bydd angen i ni osod y newidyn i 1 (TRUE) neu 0 (FALSE) y tu mewn i'r <code>void loop()</code> er mwyn profi.</li>
+                  <br>
+                  <li>Cofiwch, mae hwn yn amod Boole ar gyfer yr os-ddatganiad.</li>
+                </ul>
+                <p>Os ydych chi'n dal yn sownd, defnyddiwch y botwm ateb isod.</p>
+                <button type="button" class="collapsibleAnswer">Ateb</button>
+                <div class="collapsibleContent">
+                  <p>Dyma'r rhannau cod y mae angen ichi eu hychwanegu at eich rhaglen. Cofiwch, gall enwau'r newidyn a'r swyddogaeth fod yn wahanol i'ch rhai chi.</p>
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  <a class="purpleFont">bool</a> activate = 0;
+                      </code>
+                    </pre>
+                  </div>
+                  <br>
+                  <div class="codingBox">
+                    <pre>
+                      <code>
+  activate = 1;                      
+  <a class="purpleFont">if</a> (activate)
+  {
+    alarmSystem();
+  }
+                      </code>
+                    </pre>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <br>
+            <li>
+              Gobeithio eich bod wedi bod yn profi'ch rhaglen yn gyson trwy gydol yr ymarferion hyn. Os ddim, gallai fod yn anodd dadfygio mor hwyr yn y broses.
+              <br>
+              <br>
+              <button type="button" class="collapsibleAnswer">Ateb Rhaglen Llawn</button>
+              <div class="collapsibleContent">
+                <br>
+                <div class="codingBox">
+                  <pre>
+                    <code>
+  <a class="brownFont">//C++ code</a>
+  <a class="brownFont">//</a>
+  
+  <a class="purpleFont">int</a> ldrPin = A5;
+  <a class="purpleFont">int</a> redLEDPin = 3;
+  <a class="purpleFont">int</a> ldrReading = 0;
+  <a class="purpleFont">int</a> ldrMapValue = 0;
+  <a class="purpleFont">int</a> tempPin = A4;
+  <a class="purpleFont">int</a> potPin = A3;
+  <a class="purpleFont">int</a> greenLEDPin = 5;
+  <a class="purpleFont">int</a> blueLEDPin = 6;
+  <a class="purpleFont">int</a> tempReading = 0;
+  <a class="purpleFont">int</a> tempDegreesC = 0;
+  <a class="purpleFont">int</a> potReading = 0;
+  <a class="purpleFont">int</a> potDegreesC = 0;
+  <a class="purpleFont">int</a> pirPin = 4;
+  <a class="purpleFont">int</a> bulbPin = 12;  
+  <a class="purpleFont">bool</a> pirReading = 0;
+  <a class="purpleFont">int</a> forcePin = A1;
+  <a class="purpleFont">int</a> rgbRedLEDPin = 9;
+  <a class="purpleFont">int</a> rgbGreenLEDPin = 10;
+  <a class="purpleFont">int</a> rgbBlueLEDPin = 11;
+  <a class="purpleFont">int</a> tiltPin = 2;
+  <a class="purpleFont">int</a> ultraTrigPin = 7;
+  <a class="purpleFont">int</a> ultraEchoPin = 8;
+  <a class="purpleFont">int</a> forceReading = 0;
+  <a class="purpleFont">int</a> forceMapRed = 0;
+  <a class="purpleFont">int</a> ultraMapBlue = 0;
+  <a class="purpleFont">bool</a> tiltReading = 0;
+  <a class="purpleFont">bool</a> activate = 0;
+
+  <a class="purpleFont">int</a> readUltrasonic() 
+  {
+    digitalWrite(ultraTrigPin,LOW); <a class="brownFont">// Clear the signal</a>
+    delayMicroseconds(2);
+    digitalWrite(ultraTrigPin, HIGH); <a class="brownFont">// Send out new signal</a>
+    delayMicroseconds(10);
+    digitalWrite(ultraTrigPin,LOW); <a class="brownFont">// Stop sending signal</a>
+
+    <a class="purpleFont">unsigned long</a> duration = pulseIn(ultraEchoPin, HIGH);
+    <a class="purpleFont">int</a> distance = duration /2 /29;
+    Serial.print(distance);
+    Serial.print("cm");
+    <a class="purpleFont">return</a> distance;
+  }
+
+  <a class="purpleFont">void</a> alarmSystem()
+  {
+    forceReading = analogRead(forcePin);
+    forceMapRed = map (forceReading, 0, 466, 0, 255);
+    analogWrite(rgbRedLEDPin, forceMapRed);
+    delay(250);
+    analogWrite(rgbRedLEDPin, 0);
+    ultraMapBlue = map (readUltrasonic(), 2, 331, 255, 0);
+    analogWrite(rgbBlueLEDPin, ultraMapBlue);
+    delay(250);
+    analogWrite(rgbBlueLEDPin, 0);
+    tiltReading = digitalRead(tiltPin);
+    <a class="purpleFont">if</a> (tiltReading)
+    {
+      digitalWrite(rgbGreenLEDPin, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(rgbGreenLEDPin, LOW);
+    }
+    delay(250);
+    digitalWrite(rgbGreenLEDPin, LOW);
+  }
+
+  <a class="purpleFont">void</a> setup ()
+  {
+    pinMode(ldrPin, INPUT);
+    pinMode(redLEDPin, OUTPUT);
+    Serial.begin(9600);
+    pinMode(tempPin, INPUT);
+    pinMode(potPin, INPUT);
+    pinMode(greenLEDPin, OUTPUT);
+    pinMode(blueLEDPin, OUTPUT);
+    pinMode(pirPin, INPUT);
+    pinMode(bulbPin, OUTPUT);
+    pinMode(forcePin, INPUT);
+    pinMode(rgbRedLEDPin, OUTPUT);
+    pinMode(rgbGreenLEDPin, OUTPUT);
+    pinMode(rgbBlueLEDPin, OUTPUT);
+    pinMode(tiltPin, INPUT);
+    pinMode(ultraTrigPin, OUTPUT);
+    pinMode(ultraEchoPin, INPUT);
+  }
+
+  <a class="purpleFont">void</a> loop ()
+  {
+    ldrReading = analogRead(ldrPin);
+    Serial.println(ldrReading);
+    ldrMapValue = map(ldrReading, 6, 679, 255, 0);
+    analogWrite(redLEDPin, ldrMapValue);
+    tempReading = analogRead(tempPin);
+    Serial.println(tempReading);
+    tempDegreesC = map(tempReading, 20, 358, -40, 125);
+    <a class="purpleFont">if</a> (tempDegreesC > 50)
+    {
+      digitalWrite(greenLEDPin, HIGH);
+      delay(250);
+      digitalWrite(greenLEDPin, LOW);
+      delay(250);
+    }
+    <a class="purpleFont">else if</a> (tempDegreesC > 20)
+    {
+      digitalWrite(greenLEDPin, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(greenLEDPin, LOW);
+    }
+    potReading = analogRead(potPin);
+    Serial.println("Potentiometer reading: ");
+    Serial.println(potReading);
+    potDegreesC = map(potReading, 0, 1023, 5, 35);
+    Serial.println("Potentiometer in degrees: ");
+    Serial.println(potDegreesC);
+    <a class="purpleFont">if</a> (tempDegreesC < potDegreesC)
+    {
+      digitalWrite(blueLEDPin, HIGH);
+    }
+    <a class="purpleFont">else</a>
+    {
+      digitalWrite(blueLEDPin, LOW);
+    }
+    pirReading = digitalRead(pirPin);
+    <a class="purpleFont">if</a> (pirReading)
+    {
+      digitalWrite(bulbPin, HIGH);
+      delay(5000);
+      digitalWrite(bulbPin, LOW);
+    }
+    activate = 1;                      
+    <a class="purpleFont">if</a> (activate)
+    {
+      alarmSystem();
+    }
+  } 
+                    </code>
+                  </pre>
+                </div>
+              </div>
+            </li>
+          </ol>
+        </div>
+        
+      </div>
+      <br>
+        <br>
+        <button type="button" class="collapsibleH4">Estyniadau</button>
+        <div class="collapsibleContent">
+          <p>Os hoffech chi barhau i weithio gyda'r gylched a'r rhaglen hon, dyma rai syniadau ychwanegol i chi.</p>
+          <ul>
+            <li>
+              Ychwanegwch fotwm i'ch cylched sy'n troi'r system larwm ymlaen ac yn ei diffodd, yn hytrach na gosod y statws yn y cod.
+            </li>
+            <br>
+            <li>
+              Ychwanegwch swnyn i'r gylched a'i raglennu i weithio fel larwm clywadwy ochr yn ochr &acirc; fflachio'r LED CGG.
+            </li>
+            <br>
+            <li>
+              Mae'r cylched a ddarperir yn cynnwys synhwyrydd lleithder pridd nad yw'n cael ei ddefnyddio yn yr ymarferion. Mae hwn yn cael ei ddefnyddio i fesur a oes angen dyfrio planhigion. Sicrhewch fod y system naill ai'n rhybuddio'r defnyddiwr bod y pridd yn sych yn y monitor cyfresol neu cysylltwch ef i servo/golau/swnyn newydd sy'n cael ei sbarduno.
+            </li>
+          </ul>
+          
+        </div>
+    </div>
+  <div>
+    <br>
+    <p><center><button class="homeButton" onclick="location.href='https://fbaps-outreach-hub.dcs.aber.ac.uk/CompSci/homePage.html'">Computer Science Outreach</button></center></p>
+  </div>
+  <script src="../../../Templates/Scripts/collapsibles.js"></script>
+</body>
+</html>

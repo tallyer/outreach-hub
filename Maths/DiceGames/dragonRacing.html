@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Dragon Racing</title>
+    <!--Metadata needed-->
+    <link rel="stylesheet" href="../../Templates/Styles/generic.css">
+    <link rel="stylesheet" href="../../Templates/Styles/tables.css">
+    <script src="../../Templates/Scripts/generic.js"></script>
+    <!--Add collapsibles to bottom of <body>-->
+  </head>
+  <body onload="activateJS('maths', 'complete')">
+    <div id="aberLogoHeader"></div>
+    <div class="lang">
+      <p><a class="langTab" href="./dragonRacingCy.html">Cymraeg</a></p>
+    </div>
+    <div id="banner"></div>
+    <div>
+      <h1>Dragon Racing Dice Game</h1>
+      <p>In this exercise we will create a racing dice game and then look at the maths behind what is happening. It's like a maths experiment you can do at home or school.</p>
+      <center> <img src="./Images/dragonRace.png" alt="Images of home-made dragon racing game covered below" width="30%"> </center>
+      <br>
+      <h2>What you need to get started</h2>
+      <br>
+      <p>For this game you will need 2 six-sided dice (either borrowed from a boardgame or printed using this <a href="./Images/diceTemplate.png" target="_blank" rel="noopener noreferrer">dice template</a>), some paper and a pencil</p>
+      <br>
+      <h2>How to play the game</h2>
+      <br>
+      <p>Imagine you have a straight line race between twelve dragons (each numbered between 1 and 12). The track is 100m long and the first one across the finish line wins. The catch is that each numbered dragon can only move 10 metres when their number is rolled on the dice. For example, if you roll a three and a four then dragon number 7 gets to move 10 metres whilst all the other dragons stay still.</p>
+      <p>Which dragon do you think would win? Let's give it a go. To keep track of the dragons' movement you will need a table of results. You can have a go at designing one yourself or you could print/copy this <a href="./Pdfs/blankResultsTable.pdf" target="_blank">blank table of results pdf</a> <!--Replace with table on webpage and have pdf version available as printer friendly-->(for screen-readers, here is the <a href="./Accessibility/resultsTable.xlsx">blank table of results in Excel format</a>) to use (feel free to change the dragon names if you wish). Each time a dragon moves you tick the next box for it, so if the dragon has a tick in the 10 metre box and it's number is rolled again then tick the 20 metres box, keep playing until a dragon has all the boxes ticked - that one is the winner.</p>
+      <center><video width="30%" controls>
+        <source src="./Videos/basicDragonRacing.mp4" alt="This video demonstrates how to fill in the results table by rolling the dice and marking the next empty row for that numbered racer until one runs out of boxes in it's row - that one is the winner" type="video/mp4">
+      </video></center>
+      <br>
+      <p>Was the winner the dragon you thought would win? To make this a better experiment we need to repeat the test. Play the game five more times to see what happens. Don't forget to record those results.</p>
+      <br>
+      <p>If you are feeling really creative, you could always print off this <a href="../../ResourceLibrary/Maths/DiceGames/12Dragons.pdf" target="_blank" rel="noopener noreferrer">dragon template</a> or draw your own to create dragon cut-outs that you can design a track for to play with family or friends. Don't forget to put numbers on them, and perhaps names too.</p>
+      <!--Look to re-do video with more 'professional' version of game-->
+      <center><video width="30%" controls>
+        <source src="./Videos/creativeDragonRacing.mp4" alt="Demonstrating how to play this game with the race-track and card dragons. Instead of the table, move the dragons forward one square each time their number is rolled until one reaches the finish line and wins " type="video/mp4"
+      </video></center>
+      <br>
+      <h2>Looking at your results</h2>
+      <br>
+      <p>So why do certain dragons win more often than others? To understand what is happening we can draw another type of table - called a matrix, to show all the different possible dice roll totals.</p>
+      <center>
+        <table class="matrix">
+          <tr>
+            <th></th>
+            <th></th>
+            <th colspan="6">Dice 1<br><br></th>
+          </tr>
+          <tr>
+            <th></th>
+            <th class="matrixWidth"></th>
+            <th class="matrixWidth">1</th>
+            <th class="matrixWidth">2</th>
+            <th class="matrixWidth">3</th>
+            <th class="matrixWidth">4</th>
+            <th class="matrixWidth">5</th>
+            <th class="matrixWidth">6</th>
+          </tr>
+          <tr>
+            <th rowspan="6" style="transform: rotate(-90deg);">Dice 2</th>
+            <th class="matrixHeight">1</th>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <th class="matrixHeight">2</th>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <th class="matrixHeight">3</th>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <th class="matrixHeight">4</th>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <th class="matrixHeight">5</th>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <th class="matrixHeight">6</th>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+        </table>
+      </center>
+      <p>But how do we fill this in? To complete this matrix we fill in each empty box with the total of the column value plus the row value. I have filled in a version for you with the sums needed for each box:</p>
+      <center>
+        <table class="matrix">
+          <tr>
+            <th></th>
+            <th></th>
+            <th colspan="6">Dice 1<br><br></th>
+          </tr>
+          <tr>
+            <th></th>
+            <th class="matrixWidth"></th>
+            <th class="matrixWidth">1</th>
+            <th class="matrixWidth">2</th>
+            <th class="matrixWidth">3</th>
+            <th class="matrixWidth">4</th>
+            <th class="matrixWidth">5</th>
+            <th class="matrixWidth">6</th>
+          </tr>
+          <tr>
+            <th rowspan="6" style="transform: rotate(-90deg);">Dice 2</th>
+            <th class="matrixHeight">1</th>
+            <td>1+1</td>
+            <td>1+2</td>
+            <td>1+3</td>
+            <td>1+4</td>
+            <td>1+5</td>
+            <td>1+6</td>
+          </tr>
+          <tr>
+            <th class="matrixHeight">2</th>
+            <td>2+1</td>
+            <td>2+2</td>
+            <td>2+3</td>
+            <td>2+4</td>
+            <td>2+5</td>
+            <td>2+6</td>
+          </tr>
+          <tr>
+            <th class="matrixHeight">3</th>
+            <td>3+1</td>
+            <td>3+2</td>
+            <td>3+3</td>
+            <td>3+4</td>
+            <td>3+5</td>
+            <td>3+6</td>
+          </tr>
+          <tr>
+            <th class="matrixHeight">4</th>
+            <td>4+1</td>
+            <td>4+2</td>
+            <td>4+3</td>
+            <td>4+4</td>
+            <td>4+5</td>
+            <td>4+6</td>
+          </tr>
+          <tr>
+            <th class="matrixHeight">5</th>
+            <td>5+1</td>
+            <td>5+2</td>
+            <td>5+3</td>
+            <td>5+4</td>
+            <td>5+5</td>
+            <td>5+6</td>
+          </tr>
+          <tr>
+            <th class="matrixHeight">6</th>
+            <td>6+1</td>
+            <td>6+2</td>
+            <td>6+3</td>
+            <td>6+4</td>
+            <td>6+5</td>
+            <td>6+6</td>
+          </tr>
+        </table>
+      </center>
+      <!--Replace below with collapsible answer box and a table instead of pdf and xlsx-->
+      <p>If you are still unsure how to fill in this matrix then here is a copy of the <a href="./Pdfs/2d6MatrixAnswers.pdf" target="_blank" rel="noopener noreferrer">completed matrix in pdf format</a> (for screen-readers, here is the <a href="./Accessibility/completed2d6Matrix.xlsx">completed matrix in Excel format</a>)</p>
+      <br>
+      <p>Looking at this matrix we can see all the possible results of rolling 2 six-sided dice. Which number appears the most? Is this the same number that won the most number of your races? Why did dragon number 1 never move?</p>
+      <br>
+      <h2>Extension Activities</h2>
+      <p>What would happen if you used 3 four-sided dice instead? To investigate this you will first need a <a href="./Images/4SidedDice.jpg" target="_blank" rel="noopener noreferrer">four-sided dice template</a>, unless you happen to own a set of them. Can you show us the maths of what's happening? You will not be able to use a single matrix to show the possible results, so how could you? Just to let you know, there are 64 different combinations of numbers when using 3 four-sided dice.</p>
+      <p>Why would we not see the same effect if we used a 12-sided dice instead?</p>
+    </div>
+    <div id="homePageButton"></div>
+  </body>
+</html>

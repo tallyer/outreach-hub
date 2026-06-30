@@ -1,0 +1,15 @@
+.recipe {
+    background-image: url("https://outreach-hub.aber.ac.uk/Seasonal/Xmas/Advent/EdibleMaths/Images/RecipeBack.png");
+    border-radius: 1rem;
+    padding: 2rem;
+    margin-left: 1rem;
+    margin-right: 1rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: inline-block;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.recipeHeader {
+    font-size: larger;
+    font-weight: bolder;
+}

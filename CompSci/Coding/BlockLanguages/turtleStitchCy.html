@@ -1,0 +1,846 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Gweithdy TurtleStitch</title>
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/generic.css">
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/banners.css">
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/tiles.css">  
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/grids.css">
+  <link rel="stylesheet" href="./blocks.css">
+  <script src="https://outreach-hub.aber.ac.uk/Templates/Scripts/generic.js"></script>
+  <!--collapsibles.js activated at bottom of page-->
+</heading>
+<body onload="activateJS('compSciCy', 'done')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div class="lang">
+    <p><a class="langTab" href="./turtleStitch.html">English</a></p>
+  </div>
+  <div class="heading">
+    <h1>Gweithdy TurtleStitch</h1>
+    
+    <p>Arweiniad i ddylunio clytiau wedi'u brodio, gan ddefnyddio meddalwedd TurtleStitch.</p>
+    
+    
+  </div>
+  <div id="current">
+    <h2>Cyflwyniad</h2>
+    <p>Gall dysgwyr naill ai glicio ar y botwm 'dechrau arni' i weithio drwy'r adnodd yn y drefn a argymhellir gennym, neu ddewis adran i neidio iddi o'r mynegai.</p>
+    <div class="fiveColumnGrid">
+        <div></div>
+        <div><button onclick="contentSelection('software', 'current')" class="revealButton">Dechrau Arni</button></div>
+        <div></div>
+        <button onclick="contentSelection('index', 'current')" class="revealButton">Mynegai</button> 
+        <div></div>   
+    </div>
+  </div>
+  <div id="index" style="display: none;">
+    <h2>Mynegai</h2>
+    <div class="threeColumnGrid">
+      <div> <a class="brandedLink" onclick="contentSelection('software', 'current')">Dechrau arni</a><br><br> </div>
+      <div> <a class="brandedLink" onclick="contentSelection('square', 'current')">Creu sgw&acirc;r</a><br><br> </div>
+      <div> <a class="brandedLink" onclick="contentSelection('reset', 'current')">Clirio'r llun</a><br><br> </div>
+      <div> <a class="brandedLink" onclick="contentSelection('basicShapes', 'current')">Siapiau rheolaidd</a><br><br> </div>
+      <div> <a class="brandedLink" onclick="contentSelection('arcs', 'current')">Cylchoedd ac Arcau</a><br><br> </div>
+      <div> <a class="brandedLink" onclick="contentSelection('text', 'current')">Ychwanegu testun</a><br><br> </div>
+      <div> <a class="brandedLink" onclick="contentSelection('stitches', 'current')">Mathau o Bwythau</a><br><br> </div>
+      <div> <a class="brandedLink" onclick="contentSelection('colours', 'current')">Newid lliwiau</a><br><br> </div>
+      <div> <a class="brandedLink" onclick="contentSelection('hearts', 'current')">Tynnu llun calonnau</a><br><br> </div>
+      <div> <a class="brandedLink" onclick="contentSelection('rotational', 'current')">Patrymau Cylchdroi</a><br><br> </div>
+      <div> <a class="brandedLink" onclick="contentSelection('variables', 'current')">Defnyddio Newidynnau</a><br><br> </div>
+      <div> <a class="brandedLink" onclick="contentSelection('flowers', 'current')">Tynnu llun Blodau</a><br><br> </div>
+      <div> <a class="brandedLink" onclick="contentSelection('multi', 'current')">Tynnu llun mwy nag un si&acirc;p</a><br><br> </div>
+      <div> <a class="brandedLink" onclick="contentSelection('functions', 'current')">Creu blociau</a><br><br> </div>
+      <div><a class="brandedLink" onclick="contentSelection('sewing', 'current')">Gwn&iuml;o eich dyluniad</a><br><br></div>
+      <div><a class="brandedLink" onclick="contentSelection('examples', 'current')">Dyluniadau Enghreifftiol</a><br><br></div>
+    </div>
+  </div>
+  <div id="software" style="display: none;">
+    <h2>Dechrau arni</h2>
+    <p>Ar gyfer y gweithgaredd hwn, byddwn yn defnyddio meddalwedd ar-lein o'r enw <a class="brandedLink" href="https://turtlestitch.org/run" target="_blank">TurtleStitch</a>. Nid oes angen i chi fewngofnodi, creu cyfrif na gosod unrhyw feddalwedd.</p>
+    <h3>Y feddalwedd</h3>
+    <p>Dyma'r sgrin fel y bydd yn ymddangos pan fyddwch yn llwytho <a class="brandedLink" href="https://turtlestitch.org/run" target="_blank">TurtleStitch</a> am y tro cyntaf::</p>
+    <img src="../../../ImageLibrary/CompSci/Programming/TurtleStitch/TurtleStitch-Interface.png" alt="Sgrinlun o feddalwedd TurtleStitch mewn porwr.">
+    <p>Mae dewislen o flociau cyfarwyddiadau i'w gweld ar y chwith, gyda gwahanol gategor&iuml;au i ddewis o'u plith - 'Motion', 'Sensing', 'Pen', 'Embroidery', 'Control', 'Operators', 'Variables', 'Colors' ac 'Other'.</p>
+    <p>Mae grid ar y dde, gydag eicon m&ocirc;r-grwban yn y canol. Dyma lle gallwn redeg ein rhaglen i gynhyrchu llun. Mae rhai eiconau lliw uwchben y grid: y faner werdd a fydd yn dechrau'r rhaglen, symbol melyn i oedi'r efelychiad, ac octagon coch i'w stopio. Mae rhai opsiynau gweld ac allforio dan y grid.</p>
+    <p>Yr ardal wag fawr ynghanol y sgrin yw'r man lle byddwn yn creu ein rhaglenni, drwy lusgo'r blociau cyfarwyddiadau o'r chwith i mewn iddo.</p>
+    <div class="fiveColumnGrid">
+        <div></div>
+        <div></div>
+        <div><button onclick="contentSelection('index', 'current')" class="revealButton">Mynegai</button></div>
+        <div><button onclick="contentSelection('square', 'current')" class="revealButton">Nesaf</button></div>
+    </div>
+  </div>
+  <div id="square" style="display: none;">
+    <h2>Creu sgw&acirc;r</h2>
+    <p>Gadewch i ni gymryd y cam cyntaf tuag at ddod yn gyfarwydd &acirc;'r feddalwedd hon, drwy ystyried sut mae tynnu llun sgw&acirc;r.</p>
+    <ol>
+      <li>
+        Dewiswch y categori 'Control' ar frig y ddewislen o flociau, a llusgwch y bloc 'when <a style="color: green;">&#9873;</a> clicked' i mewn i'r ardal raglennu.
+      </li>
+      <br>
+      <li>
+        O'r un rhestr o flociau, llusgwch y cyfarwyddyd 'repeat 10' i mewn i ardal y rhaglen a chysylltwch ef &acirc;'r bloc blaenorol.
+      </li>
+      <br>
+      <li>
+        Y tu mewn i'r cyfarwyddyd ailadrodd, dewiswch y rhif 10 drwy ddefnyddio'r botwm chwith ar y llygoden i glicio arno. Newidiwch y rhif i 4 - gan mai dyna yw nifer yr ochrau a'r corneli sydd gan sgw&acirc;r.
+      </li>
+      <br>
+      <li>
+        Yn awr, newidiwch yn &ocirc;l i'r categori o flociau o'r enw 'Motion'. Cliciwch a llusgwch y cyfarwyddyd 'move 10 steps' er mwyn ei roi yn y bloc ailadrodd agored.
+      </li>
+      <br>
+      <li>
+        O'r un ddewislen, dewiswch 'turn &#8635; 15 degrees' a llusgwch ef fel ei fod yn cysylltu dan y bloc symud, y tu mewn i'r cyfarwyddyd ailadrodd.
+      </li>
+      <br>
+      <li>
+        Yn olaf, newidiwch yr ongl droi y tu mewn i'n rhaglen i 90&deg;.
+      </li>
+    </ol>
+    <p>Dylai eich rhaglen edrych yn debyg i hyn:</p>
+    <div class="fiveColumnGrid">
+      <div class="controlBlock">
+        when <a style="color: green;">&#9873;</a> clicked
+        <br>
+        <br>
+        repeat <a class="valueBox">4</a>
+        <div class="blockNotch">
+          <div class="motionBlock">
+            move <a class="valueBox">10</a> steps
+          </div>
+          <div class="motionBlock">
+            turn &#8635; <a class="valueBox">90</a> degrees
+          </div>
+        </div>
+        <br>
+      </div>
+    </div>
+    <!--Add a link to further explanation here of what each line of the code is doing.-->
+    <p>Yn awr, gallwn redeg y rhaglen drwy glicio ar eicon y faner werdd uwchben y man lle mae'r efelychiad.</p>
+    <p>Bydd y m&ocirc;r-grwban yn symud, a bydd llun sgw&acirc;r bach iawn yn cael ei dynnu ar y grid. Os edrychwch chi ar y wybodaeth sydd dan yr efelychiad, fe welwch chi faint o bwythau sydd eu hangen ar gyfer y sgw&acirc;r hwn a pha mor fawr ydyw (4 pwyth a 0.2 x 0.2 cm).</p>
+    <p>I gynhyrchu sgw&acirc;r mwy o faint, bydd angen i ni newid y rhif yn y gorchymyn 'move 10 steps' i rif uwch (1 cam = 0.02 cm, felly 50 cam = 1 cm).</p>
+    <div class="fiveColumnGrid">
+      <div></div>
+      <div><button class="revealButton" onclick="contentSelection('software','current')">Yn &ocirc;l</button></div>
+      <div><button class="revealButton" onclick="contentSelection('index','current')">Mynegai</button></div>
+      <div><button class="revealButton" onclick="contentSelection('reset','current')">Nesaf</button></div>
+      <div></div>
+    </div>
+  </div>
+  <div id="reset" style="display: none;">
+    <h2>Clirio'r llun</h2>
+    <p>Wrth i ni roi prawf ar ein rhaglenni a'u gwirio yn yr efelychydd, mae'n bosibl y byddwch wedi sylwi na chaiff y lluniadau blaenorol eu dileu.</p>
+    <p>I ddileu ymdrechion/lluniau cynharach, bydd angen i ni ychwanegu cyfarwyddiadau clirio ac ailosod yn ein rhaglen.</p>
+    <p>Dilynwch y camau isod i greu rhaglen ar wah&acirc;n y gallwn ei chychwyn drwy bwyso'r bylchwr. Fel arall, gallwch roi'r un dilyniant o gyfarwyddiadau (neu ddefnyddio'r bloc ailosod) ar ddechrau eich rhaglen 'when <a style="color: green;">&#9873;</a> clicked'.</p>
+    <ol>
+      <li>
+        Mae bloc 'when space key pressed' ar gael yn y ddewislen o flociau o'r enw 'Control'. Cliciwch a llusgwch y bloc hwnnw i mewn i fan yn yr ardal raglennu - bydd yn cael ei ddefnyddio i ddechrau set newydd o gyfarwyddiadau.
+      </li>
+      <br>
+      <li>
+        Ewch yn &ocirc;l i'r categori 'Motion'. Dewch &acirc;'r cyfarwyddyd 'go to x: 0 y:0' allan ohono a chysylltwch ef &acirc;'r bloc 'when space key pressed'.
+      </li>
+      <br>
+      <li>
+        Nesaf, cysylltwch floc 'point in direction 90' dano.
+      </li>
+      <br>
+      <li>
+        Wrth ddewis y categori 'Pen', fe welwch chi gyfarwyddyd 'clear' y gallwch ei ychwanegu at ddiwedd y rhaglen hon.
+      </li>
+    </ol>
+    <p>Dylai'r rhaglen newydd hon edrych yn debyg i hyn:</p>
+    <div class="fiveColumnGrid">
+      <div>
+        <div class="controlBlock">when space key pressed</div>
+        <div class="motionBlock">go to x: <a class="valueBox">0</a> y: <a class="valueBox">0</a></div>
+        <div class="motionBlock">point in direction <a class="valueBox">90</a></div>
+        <div class="penBlock">clear</div>
+      </div>
+    </div>
+    <!--Add link to further explanations-->
+    <p>Yn awr, gallwn glirio ein holl luniadau blaenorol o'r sgrin drwy bwyso'r bylchwr ar ein bysellfwrdd.</p>
+    <div class="fiveColumnGrid">
+      <div></div>
+      <div><button class="revealButton" onclick="contentSelection('square','current')">Yn &ocirc;l</button></div>
+      <div><button class="revealButton" onclick="contentSelection('index','current')">Mynegai</button></div>
+      <div><button class="revealButton" onclick="contentSelection('basicShapes','current')">Nesaf</button></div>
+      <div></div>
+    </div>
+  </div>
+  <div id="basicShapes" style="display: none;">
+    <h2>Tynnu llun siapiau rheolaidd eraill</h2>
+    <p>Gallwn newid y rhaglen a gr&euml;wyd gennym ar gyfer tynnu llun sgw&acirc;r i gynhyrchu unrhyw bolygon rheolaidd.</p>
+    <p>Dyma rai enghreifftiau:</p>
+    <div class="fiveColumnGrid">
+      <div>
+        <center><p><strong>Triongl</strong></p></center>
+        <div class="controlBlock">
+          repeat <a class="valueBox">3</a>
+          <div class="blockNotch">
+            <div class="motionBlock">move <a class="valueBox">50</a> steps</div>
+            <div class="motionBlock">turn &#8635; <a class="valueBox">120</a> degrees</div>
+          </div>
+          <br>            
+        </div>
+      </div>
+      <div>
+        <p><strong>Pentagon</strong></p>
+        <div class="controlBlock">
+          repeat <a class="valueBox">5</a>
+          <div class="blockNotch">
+            <div class="motionBlock">move <a class="valueBox">50</a> steps</div>
+            <div class="motionBlock">turn &#8635; <a class="valueBox">72</a> degrees</div>
+          </div>
+          <br>            
+        </div>
+      </div>
+      <div>
+        <p><strong>Hecsagon</strong></p>
+        <div class="controlBlock">
+          repeat <a class="valueBox">6</a>
+          <div class="blockNotch">
+            <div class="motionBlock">move <a class="valueBox">50</a> steps</div>
+            <div class="motionBlock">turn &#8635; <a class="valueBox">60</a> degrees</div>
+          </div>
+          <br>            
+        </div>
+      </div>
+      <div>
+        <p><strong>Octagon</strong></p>
+        <div class="controlBlock">
+          repeat <a class="valueBox">8</a>
+          <div class="blockNotch">
+            <div class="motionBlock">move <a class="valueBox">50</a> steps</div>
+            <div class="motionBlock">turn &#8635; <a class="valueBox">45</a> degrees</div>
+          </div>
+          <br>            
+        </div>
+      </div>
+      <div>
+        <p><strong>Decagon</strong></p>
+        <div class="controlBlock">
+          repeat <a class="valueBox">10</a>
+          <div class="blockNotch">
+            <div class="motionBlock">move <a class="valueBox">50</a> steps</div>
+            <div class="motionBlock">turn &#8635; <a class="valueBox">36</a> degrees</div>
+          </div>
+          <br>            
+        </div>
+      </div>
+    </div>
+    <!--Add link to explain mathematics and program-->
+    <br>
+    <br>
+    <div class="fiveColumnGrid">
+      <div></div>
+      <div><button class="revealButton" onclick="contentSelection('reset','current')">Yn &ocirc;l</button></div>
+      <div><button class="revealButton" onclick="contentSelection('index','current')">Mynegai</button></div>
+      <div><button class="revealButton" onclick="contentSelection('arcs','current')">Nesaf</button></div>
+      <div></div>
+    </div>
+  </div>
+  <div id="arcs" style="display: none;">
+    <h2>Cylchoedd ac Arcau</h2>
+    <p>Gallem fabwysiadu'r rhaglen a ddefnyddiwyd ar gyfer y polygonau rheolaidd (siapiau y mae hyd eu hochrau'n gyfartal) i greu effaith cylch:</p>
+    <div class="fiveColumnGrid">
+      <div>
+        <div class="controlBlock">
+          repeat <a class="valueBox">360</a>
+          <div class="blockNotch">
+            <div class="motionBlock">move <a class="valueBox">1</a> steps</div>
+            <div class="motionBlock">turn &#8635; <a class="valueBox">1</a> degrees</div>
+          </div>
+          <br>
+        </div>
+      </div>
+    </div>
+    <p>Fodd bynnag, mae'n broses arafach a fydd yn gofyn am fwy o bwythau nag sydd eu hangen mewn gwirionedd i greu cylch. Yn lle hynny, mae'r ddewislen 'Motion' yn cynnwys bloc y gallwn ei ddefnyddio i dynnu llun cylch, sy'n golygu ei fod yn si&acirc;p symlach i'w greu na'r polygonau yr ydym wedi'u hystyried yn barod.</p>
+    <p>Dyma enghraifft o raglen y bwriedir iddi dynnu llun cylch pan gychwynnir yr efelychiad.</p>
+    <div class="fourColumnGrid">
+      <div>
+        <div class="controlBlock">when <a style="color: green;">&#9873;</a> clicked</div>
+        <div class="motionBlock">arc &#8635; radius: <a class="valueBox">50</a> degrees: <a class="valueBox">360</a></div>
+      </div>
+    </div>
+    <p>Gallwch addasu maint y cylch drwy newid y radiws (y rhif cyntaf) yn y bloc arcau.</p>
+    <p>Bydd lleihau'r rhif ar gyfer graddau (degrees) yn y cyfarwyddyd hwn yn arwain at linell grom nad yw'n uno i greu cylch.</p>
+    
+    <div class="fiveColumnGrid">
+      <div></div>
+      <div><button class="revealButton" onclick="contentSelection('basicShapes','current')">Yn &ocirc;l</button></div>
+      <div><button class="revealButton" onclick="contentSelection('index','current')">Mynegai</button></div>
+      <div><button class="revealButton" onclick="contentSelection('text','current')">Nesaf</button></div>
+      <div></div>
+    </div>
+  </div>
+  <div id="text" style="display: none;">
+    <h2>Ychwanegu testun</h2>
+    <p>Mae'r feddalwedd hon yn rhoi i ddylunwyr floc sy'n ein galluogi i gynnwys testun yn ein dyluniadau.</p>
+    <p>Mae'r bloc hwnnw i'w weld yn y categori 'Motion':</p>
+    <div class="fourColumnGrid">
+      <div>
+        <div class="motionBlock">draw text <a style="background-color: white; color: black;">hello</a> with size <a class="valueBox">21</a></div>
+      </div>
+    </div>
+    <p>Gallwn newid y gair a'i faint yn y bloc hwn.</p>
+    <p><strong>PWYSIG:</strong> Bydd newid maint y p&igrave;n yn effeithio ar yr hyn a welwch yn yr efelychydd, ond ni fydd yn cael ei adlewyrchu wrth drosglwyddo dyluniad i beiriant brodio. Mae rhagor o wybodaeth i'w chael yn y pwnc nesaf.</p>
+    <div class="fiveColumnGrid">
+      <div></div>
+      <div><button class="revealButton" onclick="contentSelection('arcs','current')">Yn &ocirc;l</button></div>
+      <div><button class="revealButton" onclick="contentSelection('index','current')">Mynegai</button></div>
+      <div><button class="revealButton" onclick="contentSelection('stitches','current')">Nesaf</button></div>
+      <div></div>
+    </div>
+  </div>
+  <div id="stitches" style="display: none;">
+    <h2>Mathau o Bwythau </h2>
+    <p>Hyd yn hyn, rydym wedi bod yn defnyddio TurtleStitch i dynnu lluniau yn yr efelychydd. Mae'n ffordd wych o ddod yn gyfarwydd &acirc; sut mae creu gwahanol ddyluniadau, ond ni fyddant o reidrwydd yn cael eu trosglwyddo'n llwyddiannus i beiriant brodio.</p>
+    <p>Er enghraifft, gallwn ddefnyddio'r bloc tynnu llun testun i greu gair yn yr efelychydd, ond heb unrhyw gyfarwyddiadau eraill mae'n bosibl y bydd peiriant brodio yn methu &acirc; chop&iuml;o'r llythrennau yn llwyddiannus.</p>
+    <div class="fourColumnGrid">
+      <div>
+        <p style="text-align: left;"><strong>Y Rhaglen:</strong></p>
+        <div class="controlBlock">when <a style="color: green;">&#9873;</a> clicked</div>
+        <div class="motionBlock">draw text <a style="background-color: white; color: black;">ABER</a> with size <a class="valueBox">75</a></div>
+      </div> 
+      <div>
+        <img width="90%" src="../../../ImageLibrary/CompSci/Programming/TurtleStitch/simulator-Aber.png" alt="">
+      </div>     
+    </div>
+    <p><strong>Y Canlyniad:</strong></p>
+    <img width="25%" src="../../../ImageLibrary/CompSci/Programming/TurtleStitch/default-Aber.jpg" alt="Llun o'r brodwaith lle mae'r peiriant wedi methu &acirc; gwn&iuml;o dim byd ond rhannau crwm y llythrennau B ac R.">
+    <p>Pam y digwyddodd hynny?</p>
+    <p>Wrth ddylunio unrhyw beth ar gyfrifiadur, mae angen i ni ystyried sut y bydd yn cael ei ddefnyddio. Yn yr achos hwn, rydym yn gobeithio atgynhyrchu ein dyluniadau ar ffurf brodwaith. Felly, mae angen i ni gynnwys cyfarwyddiadau perthnasol yn ein rhaglen.</p>
+    <p>Y tu mewn i'r ddewislen o flociau o'r enw 'Embroidery', fe welwch chi ddetholiad o wahanol fathau o bwythau. Drwy osod unrhyw un o'r rhain ar ddechrau ein rhaglen, byddwn yn rhoi'r arweiniad angenrheidiol i wneud i hyn weithio. Gweler yr enghreifftiau o godau isod, a'r brodwaith a gr&euml;wyd o ganlyniad iddynt.</p>
+    <div class="twoColumnGrid">
+      <div style="border: solid black 2px;">
+        <br>
+        <div>
+          <div class="controlBlock">when <a style="color: green;">&#9873;</a> clicked</div>
+          <div class="embroideryBlock">running stitch by <a class="valueBox">10</a> steps</div>
+          <div class="motionBlock">draw text <a style="background-color: white; color: black;">ABER</a> with size <a class="valueBox">75</a></div>
+        </div>
+        <br>
+        <br>
+        <div>
+          <img width="50%" src="../../../ImageLibrary/CompSci/Programming/TurtleStitch/Aber-running-stitch.jpg" alt="">
+        </div>
+      </div>
+      <div style="border: solid black 2px;">
+        <br>
+        <div>
+          <div class="controlBlock">when <a style="color: green;">&#9873;</a> clicked</div>
+          <div class="embroideryBlock">triple run by <a class="valueBox">10</a></div>
+          <div class="motionBlock">draw text <a style="background-color: white; color: black;">ABER</a> with size <a class="valueBox">75</a></div>
+        </div>
+        <br>
+        <br>
+        <div>
+          <img width="50%" src="../../../ImageLibrary/CompSci/Programming/TurtleStitch/Aber-triple-run.jpg" alt="">
+        </div>
+      </div>
+      <div style="border: solid black 2px;">
+        <br>
+        <div>
+          <div class="controlBlock">when <a style="color: green;">&#9873;</a> clicked</div>
+          <div class="embroideryBlock">cross stitch in <a class="valueBox">5</a> by <a class="valueBox">5</a> center <a style="background-color: green;">&#10003;</a></div>
+          <div class="motionBlock">draw text <a style="background-color: white; color: black;">ABER</a> with size <a class="valueBox">75</a></div>
+        </div>
+        <br>
+        <br>
+        <div>
+          <img width="50%" src="../../../ImageLibrary/CompSci/Programming/TurtleStitch/Aber-cross-stitch.jpg" alt="">
+        </div>
+      </div>
+      <div style="border: solid black 2px;">
+        <br>
+        <div>
+          <div class="controlBlock">when <a style="color: green;">&#9873;</a> clicked</div>
+          <div class="embroideryBlock">zigzag with density <a class="valueBox">5</a> width <a class="valueBox">10</a> center <a style="background-color: green;">&#10003;</a></div>
+          <div class="motionBlock">draw text <a style="background-color: white; color: black;">ABER</a> with size <a class="valueBox">75</a></div>
+        </div>
+        <br>
+        <br>
+        <div>
+          <img width="50%" src="../../../ImageLibrary/CompSci/Programming/TurtleStitch/Aber-zigzag.jpg" alt="">
+        </div>
+      </div>
+      <div style="border: solid black 2px;">
+        <br>
+        <div>
+          <div class="controlBlock">when <a style="color: green;">&#9873;</a> clicked</div>
+          <div class="embroideryBlock">tatami stitch width <a class="valueBox">10</a> interval <a class="valueBox">40</a> center <a style="background-color: green;">&#10003;</a></div>
+          <div class="motionBlock">draw text <a style="background-color: white; color: black;">ABER</a> with size <a class="valueBox">75</a></div>
+        </div>
+        <br>
+        <br>
+        <div>
+          <img width="50%" src="../../../ImageLibrary/CompSci/Programming/TurtleStitch/Aber-tatami.jpg" alt="">
+        </div>
+      </div>
+      <div style="border: solid black 2px;">
+        <br>
+        <div>
+          <div class="controlBlock">when <a style="color: green;">&#9873;</a> clicked</div>
+          <div class="embroideryBlock">satin stitch with width <a class="valueBox">10</a> center <a style="background-color: green;">&#10003;</a></div>
+          <div class="motionBlock">draw text <a style="background-color: white; color: black;">ABER</a> with size <a class="valueBox">75</a></div>
+        </div>
+        <br>
+        <br>
+        <div>
+          <img width="50%" src="../../../ImageLibrary/CompSci/Programming/TurtleStitch/Aber-satin-stitch.jpg" alt="">
+        </div>
+      </div>
+    </div>
+    <br>
+    <p>Gallwch ddefnyddio un math o bwyth a gosodiadau ar gyfer y dyluniad cyfan neu raglennu fel bod gwahanol rannau o'r dyluniad yn cael eu pwytho'n wahanol.</p>
+    <p>Bydd y rhaglen ailosod y gwnaethom ei hargymell mewn adran flaenorol yn rhoi cyfle i chi arbrofi &acirc;'r holl wahanol fathau o bwythau a'r gosodiadau sydd y tu mewn i bob un ohonynt.</p>
+    <div class="fiveColumnGrid">
+      <div></div>
+      <div><button class="revealButton" onclick="contentSelection('text','current')">Yn &ocirc;l</button></div>
+      <div><button class="revealButton" onclick="contentSelection('index','current')">Mynegai</button></div>
+      <div><button class="revealButton" onclick="contentSelection('colours','current')">Nesaf</button></div>
+      <div></div>
+    </div>
+  </div>
+  <div id="colours" style="display: none;">
+    <h2>Newid lliwiau </h2>
+    <p>Mae categori o flociau o'r enw 'Colors' ar gael i ni ei ddefnyddio yn ein dyluniadau.</p>
+    <p>Cofiwch mai'r unig beth y bydd y rhain yn ei wneud yw gosod y lliwiau fel y maent i'w gweld yn ein hefelychydd. Ni fydd peiriant brodio'n gallu deall pa liw yw'r edau a bydd yn gwn&iuml;o &acirc; pha bynnag liw a ddarparwyd iddo.</p>
+    <p>Bydd newid lliw mewn rhaglen yn gwneud i'r peiriant oedi'n syth er mwyn rhoi cyfle i'r defnyddiwr newid yr edau.</p>
+    <div class="fiveColumnGrid">
+      <div></div>
+      <div><button class="revealButton" onclick="contentSelection('stitches','current')">Yn &ocirc;l</button></div>
+      <div><button class="revealButton" onclick="contentSelection('index','current')">Mynegai</button></div>
+      <div><button class="revealButton" onclick="contentSelection('hearts','current')">Nesaf</button></div>
+      <div></div>
+    </div>
+  </div>
+  <div id="hearts" style="display: none;">
+    <h2>Tynnu llun calonnau</h2>
+    <p>Yn awr, gallwn ysgrifennu patrwm brodio llawn i gynhyrchu calon &acirc;'r blociau y rhoddwyd sylw iddynt mor belled.</p>
+    <p>Isod, ceir rhaglen enghreifftiol sy'n defnyddio pwyth satin i gynhyrchu dyluniad syml si&acirc;p calon. Mae croeso i chi ddefnyddio a/neu addasu'r dyluniad yn eich rhaglenni eich hun.</p>
+    <div class="threeColumnGrid">
+      <div>
+        <div class="controlBlock">when <a style="color: green;">&#9873;</a> clicked</div>
+        <div class="embroideryBlock">satin stitch with width <a class="valueBox">10</a> center <a style="background-color: green;">&#10003;</a></div>
+        <div class="colorBlock">set color to <a style="background-color: red; color: red;">00</a></div>
+        <div class="controlBlock">
+          repeat <a class="valueBox">2</a>
+          <br>
+          <div class="blockNotch">
+            <div class="motionBlock">point in direction <a class="valueBox">0</a></div>
+            <div class="motionBlock">arc &#8635; radius: <a class="valueBox">25</a> degrees: <a class="valueBox">180</a></div>
+          </div>
+          <br>
+        </div>
+        <div class="motionBlock">go to x: <a class="valueBox">50</a> y: <a class="valueBox">-75</a></div>
+        <div class="motionBlock">go to x: <a class="valueBox">0</a> y: <a class="valueBox">0</a></div>
+      </div>
+      <div>
+        <img width="75%" src="../../../ImageLibrary/CompSci/Programming/TurtleStitch/heart.png" alt="">
+      </div>
+    </div>
+    <p></p>
+    <div class="fiveColumnGrid">
+      <div></div>
+      <div><button class="revealButton" onclick="contentSelection('colours','current')">Yn &ocirc;l</button></div>
+      <div><button class="revealButton" onclick="contentSelection('index','current')">Mynegai</button></div>
+      <div><button class="revealButton" onclick="contentSelection('rotational','current')">Nesaf</button></div>
+      <div></div>
+    </div>
+  </div>
+  <div id="rotational" style="display: none;">
+    <h2>Patrymau Cylchdroi</h2>
+    <p>Gallwn gymryd y siapiau y rhoddwyd sylw iddynt yn barod a chreu patrymau diddorol drwy eu cylchdroi.</p>
+    <p>Dyma rai patrymau enghreifftiol:</p>
+    <div class="threeColumnGrid">
+      <div>
+        <p><strong>Sgwariau</strong></p>
+        <img width="75%" src="../../../ImageLibrary/CompSci/Programming/TurtleStitch/square-rotational.png" alt="20 o sgwariau o wahanol liwiau yn creu patrwm cylchdroi yn y canol.">
+      </div>
+      <div>
+        <p><strong>Hecsagonau</strong></p>
+        <img width="75%" src="../../../ImageLibrary/CompSci/Programming/TurtleStitch/hexagon-rotational.png" alt="20 o hecsagonau o wahanol liwiau yn creu patrwm cylchdroi yn y canol.">
+      </div>
+      <div>
+        <p><strong>Cylchoedd</strong></p>
+        <img width="75%" src="../../../ImageLibrary/CompSci/Programming/TurtleStitch/circle-rotational.png" alt="20 o gylchoedd o wahanol liwiau yn creu patrwm cylchdroi yn y canol.">
+      </div>
+    </div>
+    <p>Gadewch i ni ystyried sut mae creu patrymau o'r fath. Ar gyfer y broses hon, byddwn yn cynhyrchu patrwm cylchdroi sy'n cynnwys 6 phentagon o gwmpas canolbwynt.</p>
+    <ol>
+      <li>Bydd angen i ni ddewis math o bwyth. Ar gyfer y math hwn o batrwm, byddem yn argymell eich bod yn defnyddio'r pwyth rhedeg.</li>
+      <li>Cr&euml;wch floc 'repeat 6' ar gyfer cyfanswm y pentagonau yr ydym am eu creu.</li>
+      <li>Yn awr, ychwanegwch y cyfarwyddiadau ar gyfer sut mae tynnu llun pentagon - gweler yr adran ynghylch polygonau rheolaidd i'ch atgoffa.</li>
+      <li>Yn olaf, dan y cyfarwyddiadau ar gyfer tynnu llun pentagon ond heb fynd allan o'r bloc 'repeat 6', ychwanegwch orchymyn i'r m&ocirc;r-grwban droi 60&deg;. Mae'r gorchymyn hwnnw'n dweud wrth y m&ocirc;r-grwban pa ffordd y dylai wynebu cyn dechrau ar y pentagon nesaf (360&deg; &divide; 6).</li>
+    </ol>
+    <button class="revealButton" onclick="contentSelection('answer1', 'hiddenAnswer1')">Dangos y Rhaglen </button>
+    <div id="hiddenAnswer1"></div>
+    <div id="answer1" style="display: none;">
+      <br>
+      <div class="threeColumnGrid">
+        <div>
+          <div class="controlBlock">when <a style="color: green;">&#9873;</a> clicked</div>
+          <div class="embroideryBlock">running stitch by <a class="valueBox">10</a> steps</div>
+          <div class="controlBlock">
+            repeat <a class="valueBox">6</a>
+            <div class="blockNotch">
+              <div class="controlBlock">
+                repeat <a class="valueBox">5</a>
+                <div class="blockNotch">
+                  <div class="motionBlock">move <a class="valueBox">50</a> steps</div>
+                  <div class="motionBlock">turn &#8635; <a class="valueBox">72</a> degrees</div>
+                </div>
+                <br>
+              </div>
+              <div class="motionBlock">turn &#8635; <a class="valueBox">60</a> degrees</div>
+            </div>
+            <br>
+          </div>
+        </div>
+        <div>
+          <img src="../../../ImageLibrary/CompSci/Programming/TurtleStitch/pentagon-rotational.png" alt="6 phentagon mewn patrwm cylchdroi o gwmpas canolbwynt.">
+        </div>
+      </div>
+      <br>
+    </div>
+    <p>Gallwch newid y rhaglen hon i ddefnyddio siapiau eraill neu i newid nifer y siapiau sy'n bresennol.</p>
+    <p>Fel y mae'r rhaglenni ar hyn o bryd, rhaid i ni wneud y fathemateg er mwyn cyfrifo'r onglau troi. Mae yna ffordd o gael y rhaglen i wneud hynny ar ein rhan. Mae rhagor o wybodaeth i'w chael yn y pwnc nesaf.</p>
+    <p><strong>PWYSIG:</strong> Po fwyaf o siapiau y byddwch yn eu cynnwys yn y patrwm hwn, y mwyaf o bwythau y bydd y peiriant brodio'n eu cychwyn o'r un man. Os byddwch yn cynnwys gormod o bwythau, bydd rhybudd yn ymddangos dan yr efelychydd - nid yw'n syniad da parhau i wn&iuml;o tra bydd y rhybudd hwn yn berthnasol.</p>
+    <div class="fiveColumnGrid">
+      <div></div>
+      <div><button class="revealButton" onclick="contentSelection('hearts','current')">Yn &ocirc;l</button></div>
+      <div><button class="revealButton" onclick="contentSelection('index','current')">Mynegai</button></div>
+      <div><button class="revealButton" onclick="contentSelection('variables','current')">Nesaf</button></div>
+      <div></div>
+    </div>
+  </div>
+  <div id="variables" style="display: none;">
+    <h2>Defnyddio Newidynnau</h2>
+    <p>Caiff newidynnau eu defnyddio wrth raglennu i storio gwerthoedd, sy'n ei gwneud yn bosibl i ni eu defnyddio drwy gydol y rhaglen, neu i'w cynnwys mewn cyfrifiadau mathemategol. Y brif fantais yw bod y defnyddiwr yn gallu eu newid ar ddechrau'r rhaglen heb orfod poeni am ddod o hyd i'r holl adegau y c&acirc;nt eu hailadrodd neu'u defnyddio.</p>
+    <p>Gallwn greu ac enwi ein newidynnau ein hunain drwy agor y ddewislen 'Variables' a chlicio ar 'Make a variable'. Yna, bydd blwch testun yn cael ei lanlwytho lle gallwch enwi eich newidyn. Bydd hynny'n creu bloc newydd &acirc;'r enw hwn yn y ddewislen er mwyn i ni allu clicio arno a'i lusgo i ddisodli rhifau sydd y tu mewn i flociau eraill.</p>
+    <p><strong>PWYSIG:</strong> Ni ddylai enwau newidynnau fyth ddechrau &acirc; phriflythyren na chynnwys bylchau.</p>
+    <p>Gan ddefnyddio un newidyn yn unig (o'r enw shapeSides), gallwn ysgrifennu rhaglen lle gallwn dynnu llun unrhyw bolygon rheolaidd drwy newid un gwerth:</p>
+    <div class="twoColumnGrid">
+      <div>
+        <div class="controlBlock">when <a style="color: green;">&#9873;</a> clicked</div>
+        <div class="embroideryBlock">running stitch by <a class="valueBox">10</a> steps</div>
+        <div class="variableBlock">set <a style="background-color: chocolate;">shapeSides</a> to <a style="background-color: white; color: black;">4</a></div>
+        <div class="controlBlock">
+          repeat <a class="valueBoxVariable">shapeSides</a>
+          <div class="blockNotch">
+            <div class="motionBlock">move <a class="valueBox">50</a> steps</div>
+            <div class="motionBlock">turn &#8635; <nobr class="valueBoxOperator"><a class="valueBox">360</a> / <a class="valueBoxVariable">shapeSides</a></nobr> degrees</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p>Mae'r rhaglen hon hefyd yn cynnwys bloc gwyrdd newydd:</p>
+    <div class="sixColumnGrid">
+      <div>
+        <div class="valueBoxOperator">
+          <a class="valueBox" style="color: white;">0000</a> / <a class="valueBox" style="color: white;">0000</a>
+        </div>
+      </div>
+    </div>
+    <p>Mae hwn i'w weld yn y ddewislen 'Operators' ynghyd &acirc; chyfarwyddiadau eraill sy'n ymwneud &acirc; chyfrifiadau a rhesymeg.</p>
+    <p>Yn ogystal &acirc; lleihau'r angen i'r defnyddiwr gyfrifo onglau ar gyfer unrhyw si&acirc;p penodol, mae'r rhaglen hon hefyd yn ein galluogi i gynhyrchu siapiau'n fwy cywir, megis yr heptagon (si&acirc;p &acirc; 7 ochr) nad ydym wedi rhoi sylw iddo gan nad yw'r onglau angenrheidiol yn rhifau cyfan.</p>
+    <p>Mae hefyd yn bosibl defnyddio'r newidyn newydd hwn gydag un arall i greu rhaglen gylchdroi lle mae'r defnyddiwr yn pennu nifer yr ochrau sydd gan si&acirc;p a sawl gwaith y maent am iddo gael ei gynhyrchu. Yna, bydd y rhaglen yn gwneud y gweddill. Mae croeso i chi roi cynnig arni neu glicio ar y botwm isod i weld/cop&iuml;o'r rhaglen.</p>
+    <button class="revealButton" onclick="contentSelection('answer2', 'hiddenAnswer2')">Fersiwn cylchdroi:</button>
+    <div id="hiddenAnswer2"></div>
+    <div id="answer2" style="display: none;">
+      <br>
+      <div class="twoColumnGrid">
+        <div>
+          <div class="controlBlock">when <a style="color: green;">&#9873;</a> clicked</div>
+          <div class="embroideryBlock">running stitch by <a class="valueBox">10</a> steps</div>
+          <div class="variableBlock">set <a style="background-color: chocolate;">shapeSides</a> to <a style="background-color: white; color: black;">7</a></div>
+          <div class="variableBlock">set <a style="background-color: chocolate;">shapeRepeats</a> to <a style="background-color: white; color: black;">5</a></div>
+          <div class="controlBlock">
+            repeat <a class="valueBoxVariable">shapeRepeats</a>
+            <div class="blockNotch">
+              <div class="controlBlock">
+                repeat <a class="valueBoxVariable">shapeSides</a>
+                <div class="blockNotch">
+                  <div class="motionBlock">move <a class="valueBox">50</a> steps</div>
+                  <div class="motionBlock">turn &#8635; <nobr class="valueBoxOperator"><a class="valueBox">360</a> / <a class="valueBoxVariable">shapeSides</a></nobr> degrees</div>
+                </div>
+                <br>
+              </div>
+              <div class="motionBlock">turn &#8635; <nobr class="valueBoxOperator"><a class="valueBox">360</a> / <a class="valueBoxVariable">shapeRepeats</a></nobr> degrees</div>
+            </div>
+            <br>
+          </div>
+        </div>
+      </div>
+      <br>
+    </div>
+    <br>
+    <div class="fiveColumnGrid">
+      <div></div>
+      <div><button class="revealButton" onclick="contentSelection('rotational','current')">Yn &ocirc;l</button></div>
+      <div><button class="revealButton" onclick="contentSelection('index','current')">Mynegai</button></div>
+      <div><button class="revealButton" onclick="contentSelection('flowers','current')">Nesaf</button></div>
+      <div></div>
+    </div>
+  </div>
+  <div id="flowers" style="display: none;">
+    <h2>Tynnu llun Blodau</h2>
+    <p>Os hoffech greu dyluniadau o flodau, bydd angen i ni gyfuno popeth yr ydym wedi'i ddysgu ar draws y pynciau mor belled.</p>
+    <p>Yn gyntaf, gadewch i ni ystyried si&acirc;p petal. Gellir creu'r si&acirc;p hwn &acirc; dwy linell grom neu ddau arc crwm sy'n adlewyrchu ei gilydd.</p>
+    <p>Gallwn atgynhyrchu hwn yn TurtleStitch drwy ddefnyddio'r adran isod o god y tu mewn i'ch rhaglen.</p>
+    <div class="threeColumnGrid">
+      <div>
+        <div class="controlBlock">
+          repeat <a class="valueBox">2</a>
+          <div class="blockNotch">
+            <div class="motionBlock">arc &#8635; radius: <a class="valueBox">50</a> degrees:<a class="valueBox">90</a></div>
+            <div class="motionBlock">turn &#8635; <a class="valueBox">90</a> degrees</div>
+          </div>
+        </div>        
+      </div>
+    </div>
+    <p>Gallech ddefnyddio hwn i ddisodli'r cod tynnu llun si&acirc;p sydd yn ein rhaglen ar gyfer patrwm cylchdroi. Os ydych wedi cynnwys newidynnau, fel y dangoswyd yn yr adran flaenorol, gallwch ddileu'r blociau 'shapeSides'.</p>
+    <div class="fiveColumnGrid">
+      <div></div>
+      <div><button class="revealButton" onclick="contentSelection('variables','current')">Yn &ocirc;l</button></div>
+      <div><button class="revealButton" onclick="contentSelection('index','current')">Mynegai</button></div>
+      <div><button class="revealButton" onclick="contentSelection('multi','current')">Nesaf</button></div>
+      <div></div>
+    </div>
+  </div>
+  <div id="multi" style="display: none;">
+    <h2>Tynnu llun mwy nag un si&acirc;p </h2>
+    <p>Mor belled, rydym wedi bod yn canolbwyntio ar ddyluniadau a lunnir o un man cychwyn. Mae'r adran hon yn ystyried sut mae newid y man cychwyn ar gyfer si&acirc;p neu destun.</p>
+    <p>Caiff lleoliad y m&ocirc;r-grwban ei bennu gan ddefnyddio ei gyfesurynnau. Y man cychwyn diofyn yw (0,0) neu x: 0, y: 0. Yr x yw'r lleoliad ar hyd llinellau llorweddol yr efelychydd, a'r y yw'r lleoliad ar y llinellau fertigol.</p>
+    <p>Rydym wedi defnyddio'r bloc symud 'go to x: 0 y:0' yn ein cod dileu ac ar gyfer tynnu llun calon. Fodd bynnag, yn y ddau achos mae'r m&ocirc;r-grwban yn tynnu llinell wrth iddo deithio i'r lleoliad newydd. Yn y ddewislen 'Pen', ceir blociau o'r enw 'pen up' a 'pen down'. Mae 'pen up' yn atal y p&igrave;n rhag tynnu llinell nes ein bod yn defnyddio'r cyfarwyddyd 'pen down' i'w ostwng unwaith eto. Mae hynny'n ein galluogi i symud y m&ocirc;r-grwban heb ychwanegu llinellau nad ydym am eu cael yn ein dyluniad.</p>
+    <p><strong>Enghraifft:</strong></p>
+    <div class="threeColumnGrid">
+      <div>
+        <div class="controlBlock">when <a style="color: green;">&#9873;</a> clicked</div>
+        <div class="embroideryBlock">satin stitch with width <a class="valueBox">10</a> center <a style="background-color: green;">&#10003;</a></div>
+        <div class="motionBlock">draw text <a style="background-color: white; color: black;">ABER</a> with size <a class="valueBox">72</a></div>
+        <div class="penBlock">pen up</div>
+        <div class="motionBlock">go to x: <a class="valueBox">75</a> y: <a class="valueBox">200</a></div>
+        <div class="penBlock">pen down</div>
+        <div class="controlBlock">
+          repeat <a class="valueBox">2</a>
+          <div class="blockNotch">
+            <div class="motionBlock">point in direction <a class="valueBox">0</a></div>
+            <div class="motionBlock">arc &#8635; radius: <a class="valueBox">25</a> degrees:<a class="valueBox">180</a></div>
+          </div>
+          <br>
+        </div>
+        <div class="motionBlock">go to x: <a class="valueBox">125</a> y: <a class="valueBox">100</a></div>
+        <div class="motionBlock">go to x: <a class="valueBox">75</a> y: <a class="valueBox">200</a></div>
+      </div>
+      <div>
+        <img width="90%" src="../../../ImageLibrary/CompSci/Programming/TurtleStitch/heart-Aber-design.png" alt="Dyluniad &acirc; llun calon wedi'i dynnu uwchben y gair 'ABER'">
+      </div>
+    </div>
+    <p>Mae'r llinell doredig goch ar yr efelychiad yn dangos llwybrau'r nodwydd pan nad yw yn y defnydd.</p>
+    <p><strong>PWYSIG:</strong> Pan fydd y ffeil yn cael ei llwytho ar y peiriant brodio, bydd yn canoli'r dyluniad cyfan yn awtomatig ar eich clwt o ddefnydd.</p>
+    <div class="fiveColumnGrid">
+      <div></div>
+      <div><button class="revealButton" onclick="contentSelection('flowers','current')">Yn &ocirc;l</button></div>
+      <div><button class="revealButton" onclick="contentSelection('index','current')">Mynegai</button></div>
+      <div><button class="revealButton" onclick="contentSelection('functions','current')">Nesaf</button></div>
+      <div></div>
+    </div>
+  </div> 
+  <div id="functions" style="display: none;">
+    <h2>Creu eich blociau (swyddogaethau) eich hun</h2>
+    <p>Wrth i chi roi gwahanol rannau eich dyluniad at ei gilydd, mae'n bosibl y bydd eich rhaglen yn mynd yn hir iawn ac yn anodd ei dilyn. Gallwn ei rhannu gan ddefnyddio swyddogaethau. Set o gyfarwyddiadau yw'r rhain, a gedwir dan un enw y gellir ei ddefnyddio yn eu lle y tu mewn i'r prif raglen.</p>
+    <p>Wrth i ni ddefnyddio TurtleStitch, gallwn gop&iuml;o'r offeryn rhaglennu hwn drwy greu bloc newydd - opsiwn sydd ar gael ar waelod y ddewislen o flociau.</p>
+    <p>Pan fyddwch yn dewis yr opsiwn hwn, gofynnir i chi am enw i'w roi iddo. Yna, bydd ffenestr yn agor a fydd yn eich galluogi i glicio ar flociau a'u llusgo i mewn i greu'r cyfarwyddiadau ar gyfer eich bloc newydd. Yn awr, bob tro y byddwch yn defnyddio/galw'r bloc newydd hwn, bydd yn rhedeg y cyfarwyddiadau hyn.</p>
+    <p>Gadewch i ni ddangos i chi. Isod, ceir rhaglen sy'n tynnu llun tair seren sydd yr union yr un fath &acirc;'i gilydd ond mewn lleoliadau gwahanol.</p>
+    <div class="fourColumnGrid">
+      <div>
+        <div class="controlBlock">when <a style="color: green;">&#9873;</a> clicked</div>
+        <div class="controlBlock">
+          repeat <a class="valueBox">5</a>
+          <div class="blockNotch">
+            <div class="motionBlock">move <a class="valueBox">100</a> steps</div>
+            <div class="motionBlock">turn &#8635; <a class="valueBox">144</a> degrees</div>
+          </div>
+          <br>
+        </div>
+        <div class="penBlock">pen up</div>
+        <div class="motionBlock">point in direction <a class="valueBox">90</a></div>
+        <div class="motionBlock">move <a class="valueBox">150</a> steps</div>
+        <div class="penBlock">pen down</div>
+        <div class="controlBlock">
+          repeat <a class="valueBox">5</a>
+          <div class="blockNotch">
+            <div class="motionBlock">move <a class="valueBox">100</a> steps</div>
+            <div class="motionBlock">turn &#8635; <a class="valueBox">144</a> degrees</div>
+          </div>
+          <br>
+        </div>
+        <div class="penBlock">pen up</div>
+        <div class="motionBlock">point in direction <a class="valueBox">90</a></div>
+        <div class="motionBlock">go to x: <a class="valueBox">75</a> y: <a class="valueBox">100</a> </div>
+        <div class="penBlock">pen down</div>
+        <div class="controlBlock">
+          repeat <a class="valueBox">5</a>
+          <div class="blockNotch">
+            <div class="motionBlock">move <a class="valueBox">100</a> steps</div>
+            <div class="motionBlock">turn &#8635; <a class="valueBox">144</a> degrees</div>
+          </div>
+          <br>
+        </div>
+      </div>
+    </div>
+    <p>Mae'n hir ac mae'n ailadroddus. Yn lle hynny, gallwn gadw'r rhaglen tynnu llun seren y tu mewn i floc newydd:</p>
+    <div class="fourColumnGrid">
+      <div>
+        <div class="controlBlock">
+          <nobr class="motionBlock" style="padding-left: 2%; padding-right: 2%;"><a style="color: black;">+</a>star<a style="color: black;">+</a></nobr>
+        </div>
+        <div class="controlBlock">
+          repeat <a class="valueBox">5</a>
+          <div class="blockNotch">
+            <div class="motionBlock">move <a class="valueBox">100</a> steps</div>
+            <div class="motionBlock">turn &#8635; <a class="valueBox">144</a> degrees</div>
+          </div>
+          <br>
+        </div>
+      </div>
+    </div>
+    <p>Yn awr, gallwn ddefnyddio ein bloc newydd ar gyfer seren yn ein rhaglen:</p>
+    <div class="fourColumnGrid">
+      <div>
+        <div class="controlBlock">when <a style="color: green;">&#9873;</a> clicked</div>
+        <div class="motionBlock">star</div>
+        <div class="penBlock">pen up</div>
+        <div class="motionBlock">point in direction <a class="valueBox">90</a></div>
+        <div class="motionBlock">move <a class="valueBox">150</a> steps</div>
+        <div class="penBlock">pen down</div>
+        <div class="motionBlock">star</div>
+        <div class="penBlock">pen up</div>
+        <div class="motionBlock">point in direction <a class="valueBox">90</a></div>
+        <div class="motionBlock">go to x: <a class="valueBox">75</a> y: <a class="valueBox">100</a> </div>
+        <div class="penBlock">pen down</div>
+        <div class="motionBlock">star</div>
+      </div>
+    </div>
+    <p>Gallwch hefyd ychwanegu <em>paramedr</em> at eich bloc newydd. Gallai fod yn flwch rhif sy'n galluogi'r defnyddiwr i newid maint y si&acirc;p bob tro y mae'n tynnu ei lun. I ychwanegu'r blwch rhif hwn at eich bloc, ewch i 'Block Editor', cliciwch ar y symbol plws sydd i'r dde o deitl eich bloc a dewiswch rif i'w roi yn y blwch.</p>
+    <button class="revealButton" onclick="contentSelection('functionEG', 'showFunctionEG')">Dangos enghraifft &acirc; <em>pharamedr</em></button>
+    <div id="showFunctionEG"></div>
+    <div id="functionEG" style="display: none;">
+      <div class="fourColumnGrid">
+        <div>
+          <p><strong>Fel y mae i'w weld yn 'Block Editor':</strong></p>
+          <div class="controlBlock">
+            <nobr class="motionBlock" style="padding-left: 2%; padding-right: 2%;"><a style="color: black;">+</a>star<a style="color: black;">+</a><a class="valueBoxVariable">size</a><a style="color: black;">+</a></nobr>
+          </div>
+          <div class="controlBlock">
+            repeat <a class="valueBox">5</a>
+            <div class="blockNotch">
+              <div class="motionBlock">move <a class="valueBoxVariable">size</a> steps</div>
+            <div class="motionBlock">turn &#8635; <a class="valueBox">144</a> degrees</div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <p><strong>Yn y brif raglen:</strong></p>
+          <div class="controlBlock">when <a style="color: green;">&#9873;</a> clicked</div>
+          <div class="motionBlock">star <a class="valueBox">100</a></div>
+          <div class="penBlock">pen up</div>
+          <div class="motionBlock">point in direction <a class="valueBox">90</a></div>
+          <div class="motionBlock">move <a class="valueBox">150</a> steps</div>
+          <div class="motionBlock">star <a class="valueBox">150</a></div>
+        </div>
+        <div>
+          <p><strong>Y canlyniad:</strong></p>
+          <img width="100%" src="../../../ImageLibrary/CompSci/Programming/TurtleStitch/two-stars-function.png" alt="">
+        </div>
+      </div>
+      
+      <p><strong>PWYSIG:</strong> I ddefnyddio'r newidyn newydd a gr&euml;wyd yn y bloc teitl, cliciwch arno a llusgwch ef oddi yno i leoliadau eraill y caiff ei ddefnyddio ynddynt. <strong>Peidiwch</strong> &acirc; chreu newidyn arall sydd &acirc;'r un enw yn y ddewislen.</p>
+    </div>  
+    <div class="fiveColumnGrid">
+      <div></div>
+      <div><button class="revealButton" onclick="contentSelection('multi','current')">Yn &ocirc;l</button></div>
+      <div><button class="revealButton" onclick="contentSelection('index','current')">Mynegai</button></div>
+      <div><button class="revealButton" onclick="contentSelection('sewing','current')">Nesaf</button></div>
+      <div></div>
+    </div>
+  </div>
+  <div id="sewing" style="display: none;">
+    <h2>Gwn&iuml;o eich dyluniad</h2>
+    <p>Pan fyddwch yn fodlon &acirc;'ch dyluniad/patrwm, gallwn geisio ei greu gan ddefnyddio peiriant brodio.</p> 
+    <p>Yn gyntaf, bydd angen i ni gynhyrchu ffeil o'r cyfarwyddiadau o TurtleStitch. Ar gyfer y peiriannau a ddefnyddir yn ystod ein gweithdai ni, bydd angen i chi ddewis y botwm 'Export as Tajima/DST' ar y panel sydd ar y dde.</p>
+    <p>Bydd hynny'n creu copi o'r dyluniad yn ffolder y cyfrifiadur ar gyfer lawrlwythiadau. Bydd angen i chi ei symud i yriant USB.</p>
+    <p>Yna, gallwch blygio'r ddyfais USB i mewn i'r peiriant brodio lle gallwch ei lwytho.</p>
+    <p>Pan fydd wedi'i lwytho, fe welwch chi ffenestr sy'n dangos rhagolwg o'r dyluniad a'i leoliad. Mae ambell offeryn golygu ar gael yma, sy'n cynnwys opsiynau lleoli a chwyddo/lleihau.</p>
+    <p>Ewch drwy'r opsiynau i gadarnhau pob peth, a phan fyddwch yn fodlon pwyswch y botwm dechrau (y botwm sydd wedi goleuo ar y peiriant) a dilynwch y cyfarwyddiadau a roddir ar y sgrin.</p>
+    <p><strong>PWYSIG:</strong> Cadwch eich dwylo i ffwrdd o'r peiriant pan fydd yn gweithio.</p>
+    <div class="fiveColumnGrid">
+      <div></div>
+      <div><button class="revealButton" onclick="contentSelection('functions','current')">Yn &ocirc;l</button></div>
+      <div><button class="revealButton" onclick="contentSelection('index','current')">Mynegai</button></div>
+      <div><button class="revealButton" onclick="contentSelection('examples','current')">Nesaf</button></div>
+      <div></div>
+    </div>
+  </div>
+  <div id="examples" style="display: none;">
+    <h2>Dyluniadau Enghreifftiol</h2>
+    <p>Mae Dr Hannah Dee wedi rhoi caniat&acirc;d i'r rhaglenni dylunio hyn gael eu rhannu, eu defnyddio a'u haddasu.</p>
+    <p>Cliciwch ar y llun rhagweld isod i agor y rhaglen yn TurtleStitch.</p>
+    <div class="fourColumnGrid">
+      <div>
+        <a href="https://www.turtlestitch.org/users/handee/projects/heartpatch"><img width="90%" src="../../../ImageLibrary/CompSci/Programming/TurtleStitch/caru-aber.png" alt="Clwt si&acirc;p calon sy'n cynnwys yr ymadrodd 'caru aber' a chalon lai o faint ar ongl."></a>
+      </div>
+      <div>
+        <a href="https://www.turtlestitch.org/users/handee/projects/patch2"><img width="90%" src="./TurtleStitch/Patches/Images/seren.png" alt="Clwt crwn sy'n cynnwys tair seren a'r gair 'seren'."></a>
+      </div>
+      <div>
+        <a href="https://www.turtlestitch.org/users/handee/projects/sunflower"><img width="90%" src="../../../ImageLibrary/CompSci/Programming/TurtleStitch/Fibonacci-flower.png" alt="Dyluniad cymhleth o flodyn."></a>
+      </div>
+      <div>
+        <a href="https://www.turtlestitch.org/users/handee/projects/firework"><img width="90%" src="../../../ImageLibrary/CompSci/Programming/TurtleStitch/firework.png" alt="Dyluniad o d&acirc;n gwyllt."></a>
+      </div>
+    </div>
+    <div class="fiveColumnGrid">
+      <div></div>
+      <div><button class="revealButton" onclick="contentSelection('sewing','current')">Yn &ocirc;l</button></div>
+      <div><button class="revealButton" onclick="contentSelection('index','current')">Mynegai</button></div>
+      <div></div>
+      <div></div>
+    </div>
+  </div>
+
+  <div id="homePageButton"></div>
+  <script src="../../../Templates/Scripts/collapsibles.js"></script>
+</body>
+</html>
+
+<!--
+    <button type="button" class="collapsible"></button>
+    <div class="collapsibleContent">
+
+    </div>
+-->
+
+  <!--
+    <div class="tile">
+      <a class="tileAgeKS3" href=""></a>
+      <a href=""><img class="tileImage" src="" alt=""></a>
+      <a class="tileTextKS3" href=""></a>
+    </div>
+  -->

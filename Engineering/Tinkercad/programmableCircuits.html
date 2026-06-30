@@ -1,0 +1,487 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Programmable Circuits</title>
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
+  <!--Other groups including Google+-->
+  <meta itemprop='url' content=''/>
+  <meta itemprop="name" content="">
+  <meta itemprop='description' content='' />
+  <meta itemprop='image' content='' />
+
+  
+  <link rel="stylesheet" href="../../Templates/Styles/banners.css">
+  <link rel="stylesheet" href="../../Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../Templates/Styles/grids.css">
+  <link rel="stylesheet" href="../../Templates/Styles/BlockProgramming/tinkercad.css">
+  <script src="../../Templates/Scripts/generic.js"></script>
+  <script src="../../Templates/Scripts/contentSelection.js"></script>
+  <!--Collapsibles.js is activated at the bottom of the body of this html-->
+
+
+</heading>
+<body>
+    <div>
+    <img class="aberLogo" src="https://outreach-hub.aber.ac.uk/Images/AberLogo.png" width="35%">
+    </div>
+    <div class="lang">
+    <p><a class="langTab" href="./programmableCircuitsCy.html">Cymraeg</a></p>
+    </div>
+    <div class="constructionBanner">
+    <p>THIS PAGE IS UNDERGOING CHANGES - PLEASE RETURN SHORTLY</p>
+    </div>
+    <div class="heading">
+    <h1>Beginners Guide to Programmable Circuits using Tinkercad</h1>
+    <p>An online activity on how to design, create, and program electonic cicruits using <a href="https://www.Tinkercad.com" target="_blank" rel="noreferrer">Tinkercad</a>.</p>
+    <p>We have designed this to follow on directly from our <a href="../../Physics/Electronics/intro2Circuits.html" target="_blank">Introduction to Circuits using Tinkercad</a> activity.</p>
+    <p>As we shall be using BBC Micro:Bits as the programmable controller in this session, we would recommend those of you unfamiliar with this computer to visit our <a href="../../CompSci/BBCMicroBit/microBitSeries.html">Online Micro:Bit Workshop Series</a> first.</p>
+    <p>Click on the below headings to expand or collapse each section.</p>
+    </div>
+    <button type="button" class="collapsible">Revision: Component symbols</button>
+    <div class="collapsibleContent">
+        <p>Before we begin, test yourself with the following circuit diagram symbols, how many can you identify?</p>
+        <div id="ContentOne">
+            <div class="fiveColumnGrid">
+                <div>
+                    <img src="./Images/Symbols/Battery.png" width="50%" alt="A symbol which looks like two H's where the same side of each 'H' is longer in both directions">
+                    <br>
+                </div>
+                <div>
+                    <img src="../../ImageLibrary/Engineering/Circuits/Diagrams/Components/Filament-Bulb.png" width="50%" alt="A circle where the wires enter slightly on both sides and are then joined by a half-circle arc">
+                    <br>
+                </div>
+                <div>
+                    <img src="./Images/Symbols/Wire.png" width="50%" alt="A straight line">
+                    <br>
+                </div>
+                <div>
+                    <img src="./Images/Symbols/Closed-Switch.png" width="50%" alt=" A small circle with a straight line from the centre that connects to the left side of another equal sized circle directly below.">
+                    <br>
+                </div>
+                <div>
+                    <img src="../Electronics/Images/Symbols/Generic-Bulb.png" width="50%" alt="A circle with a cross inside">
+                    <br>
+                </div>
+                <div>
+                    <img src="./Images/Symbols/LED.png" width="50%" alt="A circle containing a triangle with two parallel arrows pointing from one triangle edge to outside the circle overlaying the wire line.">
+                    <br>
+                </div>
+                <div>
+                    <img src="../Electronics/Images/Symbols/Open-switch.png" width="50%" alt="A small circle above another with a straight line from the bottom centre that goes out in a slight diagonal to show it is not connected to the bottom circle.">
+                    <br>
+                </div>
+                <div>
+                    <img src="./Images/Symbols/Ammeter.png" width="50%" alt="A circle with a large capital A inside">
+                    <br>
+                </div>
+                <div>
+                    <img src="./Images/Symbols/Resistor.png" width="50%" alt="A rectangle with wire passing in and out of the shorter sides.">
+                    <br>
+                </div>
+                <div>
+                    <img src="./Images/Symbols/Voltmeter.png" width="50%" alt="A circle with a large capital V inside">
+                    <br>
+                </div>
+            </div>
+            <br>
+        <center><button type="button" class="collapsibleAnswer" onclick="switchContent('ContentOne', 'ContentTwo')">Reveal Answers</button></center>
+        <br>
+        </div>
+        
+        <div id="ContentTwo"  style="display: none;">
+            <div class="fiveColumnGrid">
+                <div>
+                    <img src="./Images/Symbols/Battery.png" width="50%" alt="A symbol which looks like two H's where the same side of each 'H' is longer in both directions">
+                    <p>Power Supply (Battery)</p>
+                </div>
+                <div>
+                    <img src="../../ImageLibrary/Engineering/Circuits/Diagrams/Components/Filament-Bulb.png" width="50%" alt="A circle where the wires enter slightly on both sides and are then joined by a half-circle arc">
+                    <p>Filament Light Bulb</p>
+                </div>
+                <div>
+                    <img src="./Images/Symbols/Wire.png" width="50%" alt="A straight line">
+                    <p>Wire</p>
+                </div>
+                <div>
+                    <img src="./Images/Symbols/Closed-Switch.png" width="50%" alt=" A small circle with a straight line from the centre that connects to the left side of another equal sized circle directly below.">
+                    <p>Closed Switch (on)</p>
+                </div>
+                <div>
+                    <img src="../Electronics/Images/Symbols/Generic-Bulb.png" width="50%" alt="A circle with a cross inside">
+                    <p>Light/Lamp</p>
+                </div>
+                <div>
+                    <img src="./Images/Symbols/LED.png" width="50%" alt="A circle containing a triangle with two parallel arrows pointing from one triangle edge to outside the circle overlaying the wire line.">
+                    <p>Light Emitting Diode (LED)</p>
+                </div>
+                <div>
+                    <img src="../Electronics/Images/Symbols/Open-switch.png" width="50%" alt="A small circle above another with a straight line from the bottom centre that goes out in a slight diagonal to show it is not connected to the bottom circle.">
+                    <p>Open Switch (off)</p>
+                </div>
+                <div>
+                    <img src="./Images/Symbols/Ammeter.png" width="50%" alt="A circle with a large capital A inside">
+                    <p>Ammeter</p>
+                </div>
+                <div>
+                    <img src="./Images/Symbols/Resistor.png" width="50%" alt="A rectangle with wire passing in and out of the shorter sides.">
+                    <p>Resistor</p>
+                </div>
+                <div>
+                    <img src="./Images/Symbols/Voltmeter.png" width="50%" alt="A circle with a large capital V inside">
+                    <p>Voltmeter</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <br>
+    <button type="button" class="collapsible">Exercise: Circuit Revision</button>
+    <div class="collapsibleContent">
+        <p>Recreate this circuit in Tinkercad:</p>
+        <img src="../../Physics/Electronics/Images/LED-Resistor-Circuit-Diagram.png" alt="A circuit connecting a 3V battery to a 1000k&ohm; resistor and a LED.">
+        <br>
+        <button type="button" class="collapsibleAnswer">Answer</button>
+        <div class="collapsibleContent">
+            <br>
+            <img src="../../Physics/Electronics/Images/LED-Resistor-Tinkercad.png" alt="A circuit connecting a 3V battery to a 1000k&ohm; resistor and a LED.">
+            <p>Using 2 AA batteries instead of the button battery is also correct.</p>
+        </div>
+    </div>
+    <br>
+    <button type="button" class="collapsible">Input and Output</button>
+    <div class="collapsibleContent">
+        <p>We shall be looking at a range of different electronic components, some are inputs and others are outputs.</p>
+        <p>It is important to know the difference, especially when writing a program.</p>
+        <p><Strong>Input:</Strong> A device/component which sends signals (information) to the computer.</p>
+        <p><strong>Output:</strong> A device/component which receives signals (information) from the computer.</p>
+        <p>Try and identify whether these computer components are inputs or outputs. Click on each component to reveal the answer.</p>
+        <div class="sixColumnGrid">
+            <div>
+                <button type="button" class="collapsibleAnswer">
+                    <img src="./Images/Components/Camera.png" width="90%" alt="">
+                    <p>Camera</p>
+                </button>
+                <div class="collapsibleContent">
+                    <p>INPUT</p>
+                </div>                
+            </div>
+            <div>
+                <button type="button" class="collapsibleAnswer">
+                    <img src="./Images/Components/Keyboard.png" width="90%" alt="Web">
+                    <p>Keyboard</p>
+                </button>
+                <div class="collapsibleContent">
+                    <p>INPUT</p>
+                </div>                
+            </div>            
+            <div>
+                <button type="button" class="collapsibleAnswer">
+                    <img src="../Electronics/ProgrammableCircuits/Images/Screen.png" width="90%" alt="Web">
+                    <p>Screen</p>
+                </button>
+                <div class="collapsibleContent">
+                    <p>OUTPUT</p>
+                </div>                
+            </div>
+            <div>
+                <button type="button" class="collapsibleAnswer">
+                    <img src="./Images/Components/Microphone.png" width="90%" alt="Web">
+                    <p>Microphone</p>
+                </button>
+                <div class="collapsibleContent">
+                    <p>INPUT</p>
+                </div>                
+            </div>
+            <div>
+                <button type="button" class="collapsibleAnswer">
+                    <img src="./Images/Components/Mouse.png" width="90%" alt="Web">
+                    <p>Mouse</p>
+                </button>
+                <div class="collapsibleContent">
+                    <p>INPUT</p>
+                </div>                
+            </div>
+            <div>
+                <button type="button" class="collapsibleAnswer">
+                    <img src="./Images/Components/Speaker.png" width="90%" alt="Web">
+                    <p>Speaker</p>
+                </button>
+                <div class="collapsibleContent">
+                    <p>OUTPUT</p>
+                </div>                
+            </div>
+        </div>
+        <p>It is also possible for a device/component to be both an input and an output. For example, a touchscreen is both as it has touch input and image output.</p>
+        <p>Now let us look at the components on a BBC Micro:Bit.</p>
+        <div class="twoColumnGrid">
+            <div>
+                <p><strong>Inputs</strong></p>
+                <p>
+                    Buttons A and B
+                    <br>Light sensor
+                    <br>Radio antenna
+                    <br>Accelerometer/Movement sensor
+                    <br>Compass
+                    <br>Touch sensor (v2 only)
+                    <br>Microphone/Sound sensor (v2 only)
+                </p>                
+            </div>
+            <div>
+                <p><strong>Outputs</strong></p>
+                <p>
+                    LEDs
+                    <br>Radio antenna
+                    <br>Speaker (v2 only)
+                </p>
+            </div>
+        </div>
+        <p>Notice how the radio antenna is both an input and an output device. This is because it can both receive and send radio signals.</p>
+    </div>
+    <br>
+    <button type="button" class="collapsible">Exercise: Adding the Micro:Bit</button>
+    <div class="collapsibleContent">
+        <p>A BBC Micro:Bit can simply be used as a 3V power supply, with no programming required.</p>
+        <p>The GND pin acts as the negative terminal, whilst the 3V pin acts as a positive terminal.</p>
+        <p>Recreate this circuit in Tinkercad to see this:</p>
+        <img src="./Images/CircuitDiagrams/MicroBit/Starter.png" width="35%" alt="A circuit with an LED and a 1 k&ohm; resistor connected to the 3V pin and GND pin on the Micro:Bit">
+        <p>When you run the simulation the LED should light-up.</p>
+        <p>You should also see a smiley face appear on the Micro:Bit screen - this is due to the default code used by Tinkercad to show the Micro:Bit has power.</p>
+        <button type="button" class="collapsibleAnswer">Answer</button>
+        <div class="collapsibleContent">
+            <br>
+            <img src="./Images/TinkercadCircuits/MicroBit/Starter.png" alt="A Tinkercad circuit with an LED and a 1 k&ohm; resistor connected to the 3V pin and GND pin on the Micro:Bit">
+        </div>
+        <p>Now, update your circuit to match the one below:</p>
+        <img src="./Images/CircuitDiagrams/MicroBit/Program-Pin-Demo.png" width="35%" alt="The same circuit with the addition of another LED and reistor connected to Pin 0 and GND">
+        <p>Have you noticed the arch in the wire? This is to illustrate that the wires are not connected - they are just crossing over each other.</p>
+        <button type="button" class="collapsibleAnswer">Answer</button>
+        <div class="collapsibleContent">
+            <br>
+            <img src="./Images/TinkercadCircuits/MicroBit/Program-Pin-Demo.png" width="35%" alt="A Tinkercad circuit with two sets containing an LED and 1k&ohm; resistor each. One set is connected to the GND and 3V pins of the Micro:Bit. The other to the GND and 0 pins.">
+        </div>
+        <p>When you run the simulator you will see that the LED connected to pin 0 does not light up.</p>
+        <p>This is because pins 0, 1, and 2 are programmable pins that require instruction from the Micro:Bit's program.</p>     
+    </div>
+    <br>
+    <button type="button" class="collapsible">Programming in Tinkercad</button>
+    <div class="collapsibleContent">
+        <p>To access the programming editor on your circuit click on the code button (next to the start simulation button)</p>
+        <p class="parentalSupervision">You can only access the code if you have a controller (Micro:Bit or Arduino) in the circuit build area.</p>
+        <p>We shall be using the Blocks option in the top left of this editor.</p>
+        <p class="parentalSupervision">If you switch between blocks and text you will lose your program.</p>
+        <p>Remember that anything in the 'on start' loop only runs once when the program starts. Anything in the 'forever' loop will keep repeating until the program is exited.</p>
+        <p>You can click and drag the blocks from the side menu into your program.</p>
+        <p class="parentalSupervision">You cannot edit your code if the simulation is running.</p>
+    </div>
+    <br>
+    <button type="button" class="collapsible">Digital components</button>
+    <div class="collapsibleContent">
+        <p>If a component only has two settings - on and off for example, this is a digital device. In Tinkercad we use a digital signal of HIGH to turn a component on. Setting the signal to LOW will turn the device off. </p>
+        <p>Here is an image of a basic Tinkercad program that will turn on a digital component connected to pin 0 on the Micro:Bit.</p>
+        <img src="./Images/Blocks/Digital-HIGH.png" alt="A forever loop containing a 'digital write pin P0 to HIGH' block">
+        <p>To turn off a digital component connected to the same pin we would change the HIGH to LOW:</p>
+        <img src="./Images/Blocks/Digital-LOW.png" alt="A forever loop containing a 'digital write pin P0 to LOW' block">
+    </div>    
+    <button type="button" class="collapsible">Exercise: Flashing LED</button>
+    <div class="collapsibleContent">
+        <p>If you haven't already, create this circuit:</p>
+        <img src="./Images/CircuitDiagrams/MicroBit/Program-Pin-Demo.png" width="35%" alt="A circuit with two sets containing an LED and 1k&ohm; resistor each. One set is connected to the GND and 3V pins of the Micro:Bit. The other to the GND and 0 pins.">
+        <br>
+        <button type="button" class="collapsibleAnswer">Answer</button>
+        <div class="collapsibleContent">
+            <br>
+            <img src="./Images/TinkercadCircuits/MicroBit/Program-Pin-Demo.png" width="35%" alt="A Tinkercad circuit with two sets containing an LED and 1k&ohm; resistor each. One set is connected to the GND and 3V pins of the Micro:Bit. The other to the GND and 0 pins.">
+        </div>
+        <p>Now open the block code window and program your Micro:Bit to make the LED connected to pin 0 flash on and off.</p>
+        <p><em>Tip: The LED is an output.</em></p>
+        <p><em>Tip: You will need to use pauses between turning on and off. If these are not included, the simulation will either make the LED appear to be permanently on or off as it's running through the code too fast.</em></p>
+        <button type="button" class="collapsibleAnswer">Answer</button>
+        <div class="collapsibleContent">
+            <br>
+            <img src="./Images/BlockPrograms/MicroBit/Flashing-LED.png" width="25%" alt="The program reads: Forever {'digital write pin P0 to HIGH', 'wait 1 secs', 'digital write pin P0 to LOW', 'wait 1 secs'}">
+            <p>Note how we need a wait block after each signal change, not just one in the middle.</p>
+        </div>
+    </div>
+    <br>
+    <button type="button" class="collapsible">Analog components</button>
+    <div class="collapsibleContent">
+        <p>Digital commands work well for turning on and off devices or for reading key/button presses.</p>
+        <p>However a lot of components have a range of values they can send and/or receive. These are called analog components/devices.</p>
+        <p>For example, the BBC Micro:Bits built-in light sensor measures light level on a scale of 0 to 255. The higher the value, the brighter the light detected. The microphone uses the same range of values for sound, the higher the value, the louder the noise detected.</p>
+        <p>This means that we need to use programming instructions that have more options than just HIGH and LOW.</p>
+        <p>Let's say we have an analog output connected to pin 0 of our Micro:Bit and we want to change its value, we'd need to use this block:</p>
+        <img src="./Images/Blocks/Analog-Write.png" alt="The forever loop contains an 'write analog pin P0 to 167' block">
+        <p>You will need to know the range of values for your component to ensure you only send a number that falls in it.</p>
+    </div>
+    <br>
+    <button type="button" class="collapsible">Excercise: LEDs as analog outputs</button>
+    <div class="collapsibleContent">
+        <p>LEDs have the ability to be either a digital or an analog component.</p>
+        <p>How? Well, the LED has more options than just on and off, it can also shine at different brightness levels.</p>
+        <p>The full range of an LED is between 0 and 255. The higher the number, the brighter the LED will shine.</p>
+        <p>Returning to the circuit we created in the last exercise, replace the digital write blocks with analog write set to 255 and 0.</p>
+        <p><em>Tip: To delete blocks, click and drag them back into the block menu.</em></p>
+        <button type="button" class="collapsibleAnswer">Answer</button>
+        <div class="collapsibleContent">
+            <br>
+            <img src="./Images/BlockPrograms/MicroBit/Analog-Flashing-LED.png" alt="The program reads: Forever {'write analog pin P0 to 255', 'wait 1 secs', 'write analog pin P0 to 0', 'wait 1 secs'}">
+        </div>
+        <p>In the simulation, the program looks no different, because we're sending the same commands of fully on and fully off.</p>
+        <p>So, let us now have the LED flash on, somewhere in between (165 is a good mid-value), and then off.</p>
+        <p><em>Tip: Remember to add another wait block for whilst the LED is at this level too.</em></p>
+        <button type="button" class="collapsibleAnswer">Answer</button>
+        <div class="collapsibleContent">
+            <br>
+            <img src="./Images/BlockPrograms/MicroBit/Analog-LED-3-Levels.png" alt="The program reads: Forever {'write analog pin P0 to 255', 'wait 1 secs', 'write analog pin P0 to 165', 'wait 1 secs', 'write analog pin P0 to 0', 'wait 1 secs'}">
+        </div>
+    </div>
+    <br>
+    <button type="button" class="collapsible">Challenge: RGB LED</button>
+    <div class="collapsibleContent">
+        <p>An RGB LED has three individually programmed colours (red, green, and blue). This allows the user to change the colour and/or choose a specific one.</p>
+        <p>To do this, the RGB LED has four pins, as shown below.</p>
+        <div class="twoColumnGrid">
+            <div>
+                <p>The RGB LED</p>
+                <img src="./Images/Components/RGB-LED.png" width="40%" alt="An image of the RGB LED with the pins labelled from left to right as Red, Cathode, Blue, and Green.">
+            </div>
+            <div>
+                <p>Circuit diagram symbol for an RGB LED</p>
+                <br>
+                <br>
+                <img src="./Images/Symbols/RGB-LED.png" width="50%" alt="Shown as a wire split into three parallel lines each with a equilateral triangle positioned with a tip pointing back toware the single wire. There is then a line, the same height as the triangle drawn at this tip. The triangles are coloured; the top is red, the middle is green and the bottom is blue. The wire ends are marked with a small circle to illustrate connection points.">
+            </div>
+        </div>
+        <p>Now, create this circuit in Tinkercad:</p>
+        <img src="./Images/CircuitDiagrams/MicroBit/RGB-LED-Solo.png" width="40%" alt="A circuit showing an RGB LED with the cathode connected to the GND pin on a Micro:Bit. The red pin of the LED is connected to pin 2 on the Micro:Bit, green to pin 1 and blue to pin 0.">
+        <br>
+        <button type="button" class="collapsibleAnswer">Answer</button>
+        <div class="collapsibleContent">
+            <br>
+            <img src="../../ImageLibrary/Engineering/Tinkercad/SessionSolutions/ProgrammableCircuits/RGB-LED-Solo.png" alt="A Tinkercad circuit showing an RGB LED with the cathode connected to the GND pin on a Micro:Bit. The red pin of the LED is connected to pin 2 on the Micro:Bit, green to pin 1 and blue to pin 0. The wires are coloured to match.">
+            <p>Note how I used different coloured wires to be able to easily see which colour is connected to each pin.</p>
+            <p>If you've re-used the Tinkercad file, then you'll need to delete the current code inside the forever loop.</p>
+        </div>
+        <p>We now need to write a program to activate this component in different ways.</p>
+        <ol>
+            <li>
+                Have the RGB LED shine bright white when the program starts.
+                <p><em>Tip: You can use either the digital or analog options for this challenge. The provided answers use analog controls.</em></p>
+                <button type="button" class="collapsibleAnswer">Hint</button>
+                <div class="collapsibleContent">
+                    <p>White light is produced by using the maximum value (255) for red, green, and blue.</p>
+                    <button type="button" class="collapsibleAnswer">Answer</button>
+                    <div class="collapsibleContent">
+                        <br>
+                        <div class="basicBlock onStart">
+                            <p>on start &nbsp;&nbsp;&nbsp;</p>
+                            <div class="blockNotch">
+                                <div class="outputBlock">
+                                    <p>write analog pin &nbsp;<span class="dropdownInsert">&nbsp; P0 &#9660; &nbsp;</span>&nbsp; to &nbsp;<span class="valueInsert">&nbsp;&nbsp; 255 &nbsp;&nbsp;</span> &nbsp;&nbsp;</p>
+                                </div>
+                                <div class="outputBlock">
+                                    <p>write analog pin &nbsp;<span class="dropdownInsert">&nbsp; P1 &#9660; &nbsp;</span>&nbsp; to &nbsp;<span class="valueInsert">&nbsp;&nbsp; 255 &nbsp;&nbsp;</span> &nbsp;&nbsp;</p>
+                                </div>
+                                <div class="outputBlock">
+                                    <p>write analog pin &nbsp;<span class="dropdownInsert">&nbsp; P2 &#9660; &nbsp;</span>&nbsp; to &nbsp;<span class="valueInsert">&nbsp;&nbsp; 255 &nbsp;&nbsp;</span> &nbsp;&nbsp;</p>
+                                </div>
+                            </div>
+                            <br>
+                        </div>
+                    </div>
+                </div>
+            </li>
+            <br>
+            <li>
+                Have the RGB LED shine red when button A is pressed.
+                <p><em>Tip: Button A is an input.</em></p>
+                <p><em>Tip: Set all three pins for this as we'll be using different colours on other inputs.</em></p>
+                <button type="button" class="collapsibleAnswer">Hint</button>
+                <div class="collapsibleContent">
+                    <p>One pin should be set to 255, while the others are 0.</p>
+                    <button type="button" class="collapsibleAnswer">Answer</button>
+                    <div class="collapsibleContent">
+                        <br>
+                        <img src="../../ImageLibrary/Engineering/Tinkercad/BlockPrograms/MicroBit/RGB-LED-Red.png" alt="An 'on button A pressed' loop with two 'write analog to 0' blocks for pins 0 and 1 and a 'write analog to 255' block for pin 2.">
+                    </div>                  
+                </div>
+            </li>
+            <br>
+            <li>
+                Have the RGB LED shine blue when button B is pressed.
+                <br>
+                <br>
+                <button type="button" class="collapsibleAnswer">Answer</button>
+                    <div class="collapsibleContent">
+                        <br>
+                        <img src="../../ImageLibrary/Engineering/Tinkercad/BlockPrograms/MicroBit/RGB-LED-Blue.png" alt="An 'on button B pressed' loop with a 'write analog to 255' block for pin 0 and two 'write analog to 0' blocks for pins 1 and 2.">
+                    </div>  
+            </li>
+            <br>
+            <li>
+                Have the RGB LED shine yellow when buttons A and B are both pressed.
+                <br>
+                <br>
+                <button type="button" class="collapsibleAnswer">Hint</button>
+                    <div class="collapsibleContent">
+                        <p>Yellow is a secondary colour of light, this means its a mix of two colours.</p>
+                        <p>For more information on how rgb colour mixing works, you can check out our <a href="../../Physics/AstroPhysics/Planetary Exploration/Mars/colours.html">Colour Workshop</a>.</p>
+                        <button type="button" class="collapsibleAnswer">Answer</button>
+                    <div class="collapsibleContent">
+                        <br>
+                        <img src="./Images/BlockPrograms/MicroBit/RGB-LED-Yellow.png" alt="An 'on button A+B pressed' loop with a 'write analog to 0' block for pin 0 and two 'write analog to 255' blocks for pins 1 and 2.">
+                    </div>
+                    </div>             
+            </li>
+        </ol>     
+    </div>
+    <br>
+    <button type="button" class="collapsible">Micro:Bit light sensor</button>
+    <div class="collapsibleContent">
+        <p>The BBC Micro:Bit includes a built-in light sensor. In Tinkercad, different light levels can be set using a slide scale on the Micro:Bit's sensor panel, which activates when you start the simulation:</p>
+        <img width="25%" src="../Electronics/Images/TinkercadSims/MicroBit-Light-Level-Tinkercad-Sim.png" alt="A screenshot of the Micro:Bit sensor panel within the Tinkercad simulator with the light level slider highlighted.">
+        <p>We need to program our circuit to use the light level reading the sensor collects.</p>
+        <p>First, we need to know the range of the sensor - in this case, 0 - 255. We also need to know what the values mean, for this sensor, the higher the reading, the brighter the light.</p>
+        <p>To have a circuit that reacts to a sensor reading, we will need to use an <strong>if-statement</strong> in the program.</p>
+        <p>Below is an example if statement made using a combination of blocks from the control, maths, and input menus. This program will have all the LEDs that make up the Micro:Bit's screen turn on when the light level detected is less than 75, otherwise the screen is cleared (all LEDs turned off). In effect, it makes the Micro:Bit into a torch that activates itself when it is dark.</p>
+        <img width="25%" src="../../ImageLibrary/Engineering/Tinkercad/BlockPrograms/MicroBit/Auto-Torch.png" alt="The Tinkercad block program inside the forever loop read as if light level < 75 then show leds (all), else clear screen.">
+    </div>
+    <button type="button" class="collapsible">Excercise: Reacting to Sensor Input</button>
+    <div class="collapsibleContent">
+        <p>Tinkercad only supports the first version of the Micro:Bit. This restricts how many built-in sensors we have available to experiment with.</p>
+        <!--Write exercises using the light sensor and the temperature sensor-->
+        <!--Do not forget to mention that the temperature is for the processor, not the environment-->
+    </div>
+    <!--
+    <br>
+    <button type="button" class="collapsible"></button>
+    <div class="collapsibleContent">
+
+    </div>
+
+    <button type="button" class="collapsibleAnswer">Answer</button>
+    <div class="collapsibleContent">
+        <br>
+        
+    </div>
+-->
+    <div>
+        <br>
+        <p><center><button class="homeButton" onclick="goBack1home()">Home</button></center></p>
+    </div>
+    <script src="../../Templates/Scripts/collapsibles.js"></script>
+</body>
+</html>

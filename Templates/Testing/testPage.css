@@ -1,0 +1,115 @@
+/*
+.matrix {
+    text-align: center;
+}
+.matrixWidth {
+    width: 3rem;
+}
+.matrixHeight {
+    height: 3rem;
+}
+.matrix td {
+    border: 1px dashed;
+}
+.matrix td:hover {
+    background-color: #ffcc00;
+    color: #242753;
+}
+*/
+
+/*CSS experimentation with makecode block design*/
+body {
+  zoom: normal;
+}
+
+.makeCode {
+  font-size: smaller;
+}
+.whiteBorder {
+  border: solid white;
+}
+.whiteBack {
+  background-color: white;
+}
+.innerBlock {
+  border-top: solid white;
+  border-bottom: solid white;
+  border-left: solid white;
+  
+  padding-right: 0.5rem;
+}
+
+/*CSS for the Big Red Button*/
+.bigRedButton {
+    background-image: radial-gradient(red, red, darkred);
+    width: 20vw;
+    height: 20vw;
+    border-radius: 10vw;
+}
+
+#message {
+    text-align: center;
+}
+
+.whisper {
+    font-size: small;
+    font-style: italic;
+    text-align: left;
+}
+
+/*CSS for the idle game building test page*/
+.scroll {
+    width: 90%;
+}
+pre {
+    overflow-x: auto;   
+}
+
+/* Testing new snowfall */
+
+/*#snow-container {  
+    height: 100vh;
+    overflow: hidden;
+    position: absolute;
+    top: 0;
+    transition: opacity 500ms;
+    width: 100%;
+  }
+  
+  .snow {
+    animation: fall ease-in infinite, sway ease-in-out infinite;
+    color: skyblue;
+    position: absolute;
+  }
+
+  @keyframes fall {
+    0% {
+      opacity: 0;
+    }
+    50% {
+      opacity: 1;
+    }
+    100% {
+      top: 100vh;
+      opacity: 1;
+    }
+  }
+  
+  @keyframes sway {
+    0% {
+      margin-left: 0;
+    }
+    25% {
+      margin-left: 50px;
+    }
+    50% {
+      margin-left: -50px;
+    }
+    75% {
+      margin-left: 50px;
+    }
+    100% {
+      margin-left: 0;
+    }
+  }*/
+

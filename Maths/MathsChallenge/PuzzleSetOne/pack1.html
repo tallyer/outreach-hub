@@ -1,0 +1,273 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Maths Challenge 1</title>
+  <link rel="stylesheet" href="../PuzzleSetFour/pack4Style.css">
+  <link rel="stylesheet" href="../../../Templates/Styles/generic.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>
+  <script src="../packTemplateJava.js"></script>
+  <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <script src="../../../Templates/Scripts/generic.js"></script>
+</heading>
+<body onload="activateJS('maths', 'done')">
+  <div id="aberLogoHeader"></div>
+  <div class="lang">
+    <p><a class="langTab" href="./pack1Cy.html">Cymraeg</a></p>
+  </div>
+  <div id="banner"></div>
+  <div class="header">
+    <h1>Maths Challenge 1</h1>
+  </div>
+  <br>
+  <div class="card">
+    <div class="card-header">
+      <a class="card-link" data-toggle="collapse" href="#collapseOne">
+        <h2>1: Rugby Experiment<a class="descript">Percentages and Statistics</a></h2>
+        </a>
+      </div>
+      <div id="collapseOne" class="collapse">
+        <div class="card-body">
+          <p>As an experiment, Fred asked rugby fans at the end of two different matches for volunteers to attempt a drop-kick goal. He wanted to see if being on a home field was advantageous. The results are shown below</p>
+          <img src="./Images/simpsonsParadoxTable.jpg" alt="Table of results" width=50%>
+          <p>Fred is happy to see that he was right, fans on their home field were better than the away fans. Why?</p>
+          <p><button onclick="showHint1()">Hints:</button></p>
+          <p id="hint1">
+            You will need to work out how many fans were successful for both home and away.
+          </p>
+          <p> <button onclick="showAnswer1()">Answer:</button> </p>
+          <p id="answer1">
+          By looking at how many of each fan group were successful, he saw that home fans success was <sup>45</sup>&frasl;<sub>150</sub> (30%), whilst away fans success was only <sup>34</sup>&frasl;<sub>150</sub> (22.67%).
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <a class="collapsed card-link" data-toggle="collapse" href="#collapseTwo">
+          <h2>2: Einstein's Riddle<a class="descript">Logic</a></h2>
+        </a>
+      </div>
+      <div id="collapseTwo" class="collapse">
+        <div class="card-body">
+          <p>This is a riddle believed to have been created by Albert Einstein when he was just a child. This challenge can be overcome purely by logic.</p>
+          <p>There are five neighbouring houses, painted five different colours. A person with a different nationality lives in each house. The five house owners each drink a certain type of beverage, play a certain sport, and keep a certain pet. No owners have the same pet, play the same sport, or drink the same beverage.</p>
+          <p> <strong>Who owns the fish?</strong> </p>
+          <p>You will need to use the following facts to work this out.</p>
+          <ol>
+            <li>The Briton lives in the red house.</li>
+            <li>The Swede keeps dogs as pets.</li>
+            <li>The Dane drinks tea.</li>
+            <li>The green house is on the left of the white house.</li>
+            <li>The owner of the green house drinks coffee.</li>
+            <li>The person who plays football rears birds.</li>
+            <li>The owner of the yellow house plays baseball.</li>
+            <li>The man living in the centre house drinks milk.</li>
+            <li>The Norwegian lives in the first house.</li>
+            <li>The man who plays volleyball lives next to the one who keeps cats.</li>
+            <li>The man who keeps the horse lives next to the man who plays baseball.</li>
+            <li>The owner who plays tennis drinks beer.</li>
+            <li>The German plays hockey.</li>
+            <li>The Norwegian lives next to the blue house.</li>
+            <li>The man who plays volleyball has a neighbour who drinks water.</li>
+          </ol>
+          <p> <button onclick="showHint2()">Hints:</button> </p>
+          <p id="hint2">
+          You will need to use this <a href="../../../ResourceLibrary/Maths/PuzzlePacks/PP1-Einstein-Grid.pdf">Logic Grid</a>. If you do not know how to use a logic grid, you can visit this <a href="https://logic.puzzlebaron.com/how-to-solve-a-logic-puzzle.php">logic puzzle website</a> for a tutorial
+          </p>
+          <p> <button onclick="showAnswer2()">Answer:</button> </p>
+          <div id="answer2">
+          <table class="einsteinTable">
+            <tr>
+              <th class="thEin"></th>
+              <th class="thEin">House 1</th>
+              <th class="thEin">House 2</th>
+              <th class="thEin">House 3</th>
+              <th class="thEinAnswer">House 4</th>
+              <th class="thEin">House 5</th>
+            </tr>
+            <tr>
+              <td class="tdEinHead">Nationality</td>
+              <td class="tdEin">Norwegian</td>
+              <td class="tdEin">Danish</td>
+              <td class="tdEin">British</td>
+              <td class="tdEinAnswer">German</td>
+              <td class="tdEin">Swedish</td>
+            </tr>
+            <tr>
+              <td class="tdEinHead">Colour</td>
+              <td class="tdEin">yellow</td>
+              <td class="tdEin">blue</td>
+              <td class="tdEin">red</td>
+              <td class="tdEinAnswer">green</td>
+              <td class="tdEin">white</td>
+            </tr>
+            <tr>
+              <td class="tdEinHead">beverage</td>
+              <td class="tdEin">water</td>
+              <td class="tdEin">tea</td>
+              <td class="tdEin">milk</td>
+              <td class="tdEinAnswer">coffee</td>
+              <td class="tdEin">beer</td>
+            </tr>
+            <tr>
+              <td class="tdEinHead">Sport</td>
+              <td class="tdEin">baseball</td>
+              <td class="tdEin">volleyball</td>
+              <td class="tdEin">football</td>
+              <td class="tdEinAnswer">hockey</td>
+              <td class="tdEin">tennis</td>
+            </tr>
+            <tr>
+              <td class="tdEinHead">Pet</td>
+              <td class="tdEin">cat</td>
+              <td class="tdEin">horse</td>
+              <td class="tdEin">bird</td>
+              <td class="tdEinAnswer">fish</td>
+              <td class="tdEin">dog</td>
+            </tr>
+          </table>
+          <br>
+          <br>
+          <strong>So, the German owns the Fish</strong>
+        </div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <a class="collapsed card-link" data-toggle="collapse" href="#collapseThree">
+          <h2>3: What comes next?<a class="descript"><!--maths skill required-->Sequences</a></h2>
+        </a>
+      </div>
+      <div id="collapseThree" class="collapse">
+        <div class="card-body">
+          <!--Puzzle-->
+          <h2>Sequence 1</h2>
+          <p>1, 4, 7, 10, 13 ...</p>
+          <p>What are the next two numbers in this sequence?</p>
+          <p>What number comes after 40?</p>
+          <h2>Sequence 2</h2>
+          <p>1, 3, 9, 27, 81 ...</p>
+          <p>What are the next two numbers in this sequence?</p>
+          <p>What number comes after 6,561?</p>
+          <h2>Sequence 3</h2>
+          <p>1, 3, 6, 10, 15 ...</p>
+          <p>What are the next two numbers in this sequence?</p>
+          <p>What number comes after 45?</p>
+          <h2>Sequence 4</h2>
+          <p>1, 8, 27, 64, 125 ...</p>
+          <p>What are the next two numbers in this sequence?</p>
+          <p>What number comes after 729?</p>
+          <h2>Sequence 5</h2>
+          <p>0, 1, 1, 2, 3, 5, 8 ...</p>
+          <p>What are the next two numbers in this sequence?</p>
+          <p>What number comes after 55?</p>
+          <h2>Sequence 6</h2>
+          <p>4, 9, 25, 49 ...</p>
+          <p>What are the next two numbers in the sequence?</p>
+          <p>What number comes after 961?</p>
+          <p> <button onclick="showHint3()">Hints:</button> </p>
+          <p id="hint3">
+            <!--enter hint here-->
+            Sequence 1: What is the common difference between each number?
+            <br>Sequence 2: What do you need to do to the previous number to get the next?
+            <br>Sequence 3: Think triangles...
+            <br>Sequence 4: Think cubes...
+            <br>Sequence 5: This sequence involves adding 2 numbers together
+            <br>Sequence 6: This involves squares of certain numbers
+          </p>
+          <p> <button onclick="showAnswer3()">Answer:</button> </p>
+          <p id="answer3">
+          <!--enter answer here-->
+          Sequence 1:
+            <br>Add 3 each time:
+            <br>1, 4, 7, 10, 13, <a class="greenText">16, 19</a> ... 40, <a class="greenText">43</a>
+          <br>Sequence 2:
+            <br>Multiply by 3 each time:
+            <br>1, 3, 9, 27, 81, <a class="greenText">243, 729</a> ... 6561, <a class="greenText">19683</a>
+          <br>Sequence 3:
+            <br>Triangular numbers or +1, +2, +3, +4 .... etc:
+            <br>1, 3, 6, 10, 15, <a class="greenText">21, 28</a> ... 45, <a class="greenText">55</a>
+          <br>Sequence 4:
+            <br>Cubed numbers:
+            <br>1, 8, 27,  64, 125, <a class="greenText">216, 343</a> ... 729, <a class="greenText">1000</a>
+          <br>Sequence 5:
+            <br>Fibonacci Sequence (add the last number numbers together for the next):
+            <br>0, 1, 1, 2, 3, 5, 8,<a class="greenText"> 13, 21</a> ... 55, <a class="greenText">89</a>
+          <br>Sequence 6:
+            <br>Squares of prime numbers:
+            <br>4, 9, 25, 49,<a class="greenText"> 121, 169</a> ... 961, <a class="greenText">1369</a>
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <a class="card-link" data-toggle="collapse" href="#collapseFour">
+          <h2>4: The Price of Pizza<a class="descript"><!--maths skill required-->Basic Operations</a> </h2>
+        </a>
+      </div>
+      <div id="collapseFour" class="collapse">
+        <div class="card-body">
+          <!--Puzzle-->
+          <p>Three house-mates ordered pizza. When it arrived the delivery man billed them &pound;25. The house-mates each paid &pound;10. The delivery man gave them five &pound;1 coins in change. As they couldn't divide it equally, they took &pound;1 each and tipped the delivery man &pound;2. They then realised that they had each paid a total of &pound;9 which meant they paid &pound;27 for the pizza and then tipped the delivery man &pound;2 bringing the total to &pound;29. Where did the other &pound;1 go?</p>
+          <p> <button onclick="showHint4()">Hints:</button> </p>
+          <p id="hint4">
+          <!--enter hint here-->
+          How many times are they including the tip in their calculation
+          </p>
+          <p> <button onclick="showAnswer4()">Answer:</button> </p>
+          <p id="answer4">
+          <!--enter answer here-->
+          They paid &pound;27 for the pizza <strong>and</strong> the tip. Then they received &pound;3 change making a total of &pound;30. Their reasoning is flawed because they've added the tip twice but not the change value.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <a class="card-link" data-toggle="collapse" href="#collapseFive">
+          <h2>5: The Crocodile Challenge<a class="descript"><!--maths skill required-->Calculus and Trigonometry (AS-Level)</a></h2>
+        </a>
+      </div>
+      <div id="collapseFive" class="collapse">
+        <div class="card-body">
+          <!--Puzzle-->
+          <p>This maths problem is from a Scottish Highers Exam by SQA (2015, Paper 2, Q8).</p>
+          <h4>The Exam Question:</h4>
+          <p>A crocodile is stalking prey located 20 metres further upstream on the opposite bank of a river.</p>
+          <p>Crocodiles travel at different speeds on land and in water.</p>
+          <p>The time taken for the crocodile to reach its prey can be minimised if it swims to a particular point, P, <em>x</em> metres upstream on the other side of the river as shown in the diagram.</p>
+          <img class="framedImage" src="../../../ImageLibrary/Maths/RandomPuzzles/Croc-Challenge.png" alt="There is a river, on the near bank, to the left, is a crocodile. On the far bank and 20 metres to the right of the crocodile, is a zebra." width=50%>
+          <p>The time taken, <em>T</em>, measured in tenths of a second, is given by</p>
+          <!--The below equation uses MathJax and accesses the js above using \[equation\]-->
+          <p class="equation">\[T(x) = 5\sqrt{36 + x^2} + 4(20 - x)\]</p>
+          <ol>
+            <li>Calculate the time taken if the crocodile does not travel on land. </li>
+            <li>Calculate the time taken if the crocodile swims the shortest distance possible. </li>
+            <li>Between these two extremes there is one value of <em>x</em> which minimises the time taken. Find the value of <em>x</em> and hence calculate the minimum possible time. </li>
+          </ol>
+          <p> <button onclick="showHint5()">Hints:</button> </p>
+          <p id="hint5">
+          <!--enter hint here-->
+          The equation gives you the width of the river, just look for the Pythagoras equation.
+          </p>
+          <p> <button onclick="showAnswer5()">Answer:</button> </p>
+          <p id="answer5">
+          <!--enter answer here-->
+              1. 10.4 seconds
+              <br>
+              2. 11 seconds
+              <br>
+              3. <em>x</em> = 8, so T = 9.8 seconds
+
+          </p>
+        </div>
+      </div>
+    </div>
+    <div id="homePageButton"></div>
+  </body>
+  </html>

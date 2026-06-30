@@ -1,0 +1,415 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Intro 2 Electronics</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
+
+  <link rel="stylesheet" href="../../../../Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../../../Templates/Styles/grids.css">
+  <script src="../../../../Templates/Scripts/genericV2.js"></script>
+  
+</heading>
+<body onload="activateJS('compSci', 'done')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div id="mainBody"></div>
+
+  <div id="cymraeg" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" href="./index.html?cy=0">English</a></p>
+    </div>
+    <!--Welsh content here-->
+  </div>
+  <div id="english" style="display: none;">
+    <!--<div class="lang">
+      <p><a class="langTab" href="./index.html?cy=1">Cymraeg</a></p>
+    </div>-->
+    <div class="heading">
+      <h1>Introduction to Electronics</h1>
+      <p>These resources have been developed to support our in-person workshop.</p>
+    </div>
+    <div id="ex1" style="display: block;">
+      <h2>Exercise One: LEDs</h2>
+      <ol>
+        <li>
+          <p>Create a new project on <a href="https://makecode.microbit.org" target="_blank">Makecode</a>.</p>
+        </li>
+        <li>
+          <p>Program your Micro:Bit to make the red LED in the below circuit flash on and off.</p>
+          <img src="./Images/ex1.png" alt="" width="75%" class="imageBorder">
+          <p><em>Programming tip:</em> You will find the digital write blocks needed in the Pins menu (inside the Advanced drop-down menu)</p>
+          <button class="revealButton" onclick="reveal('program1')">Reveal Program</button>
+          <div id="program1" style="display: none;">
+            <div class="codingBox">
+              <pre>
+                <code>
+  on start
+    show string "Aber"
+
+  forever
+    digital write pin P1 to 1
+    pause (ms) 500
+    digital write pin P1 to 0
+    pause (ms) 500
+                </code>
+              </pre>
+            </div>
+          </div>
+        </li>
+        <li>
+          <p>Create this circuit using the electronics provided to test your program.</p>
+          <p><em>Programming tip:</em> Your program must have a pause after turning on <strong>and</strong> after turning off the LED. You can change the pause length if you want to make the LED flash faster or slower.</p>
+        </li>
+      </ol>
+      <br>
+      <div class="fourColumnGrid">
+        <div></div>
+        <div></div>
+        <div></div>
+        <div>
+          <center><button class="largeRevealButton" onclick="contentSelection('ex2', 'mainContent'); hide('ex1');">Next <a style="font-size: xx-large;">&#8680;</a></button></center>
+        </div>
+      </div>
+    </div>
+    <div id="mainContent" style="display: block;">
+      
+    </div>
+    <div id="ex2" style="display: none;">
+      <h2>Exercise Two: Ultrasonic</h2>
+      <p>The ultrasonic sensor has four connection points and requires additional set-up. You will need the extension for sonar to include a specialist block in your menu.</p>
+      <ol>
+        <li>
+          <p>Create a variable in your program called "ultrasonic" and set it to 0 in the on start block.</p> 
+          <p>To keep taking fresh readings from the ultrasonic you will need to set this new variable to the sonar reading (in cm) inside the <strong>forever</strong> block. Check the wiring image below to ensure you set the trig and echo pins correctly.</p>
+          <p><em>Programming tip: Variables should always start with a lower-case letter and not include spaces. Variables should always be declared in the set-up (on start block).</em></p>
+          <button class="revealButton" onclick="reveal('program2')">Reveal Program</button>
+          <div id="program2" style="display: none;">
+            <div class="codingBox">
+              <pre>
+                <code>
+  on start
+    set ultrasonic to 0
+    show string "Aber"
+  
+  forever
+    set ultrasonic to ping trig P10
+                      echo P11
+                      unit cm
+    digital write pin P1 to 1
+    pause (ms) 500
+    digital write pin P1 to 0
+    pause (ms) 500
+                </code>
+              </pre>
+            </div>
+          </div>
+        </li>
+        <li>
+          <p>Change your code to have the red light only come on when something is detected 5cm or less from the sensor.</p>
+          <p><em>Programming Tip:</em> Best way to do this is with an if and an else statement, the if will let you set the distance for turning the light on, whilst the else can be used to turn it off again.</p>
+          <button class="revealButton" onclick="reveal('program3')">Reveal Program</button>
+          <div id="program3" style="display: none;">
+            <div class="codingBox">
+              <pre>
+                <code>
+  on start
+    set ultrasonic to 0
+    show string "Aber"
+  
+  forever
+    set ultrasonic to ping trig P10
+                      echo P11
+                      unit cm
+    if ultrasonic &le; 5 then
+      digital write pin P1 to 1
+      pause (ms) 500
+    else
+      digital write pin P1 to 0
+      pause (ms) 500
+                </code>
+              </pre>
+            </div>
+          </div>
+        </li>
+        <li>
+          <p>Add the ultrasonic sensor to your circuit as shown:</p>
+          <img src="./Images/ex2.png" class="imageBorder" width="75%" alt="">
+          <p><em>Wiring Tip:</em> Notice how the ultrasonic sensor is not on the board but connected to it.</p>
+          <p>Now you can test your program.</p>
+        </li>
+      </ol>
+      <br>
+      <div class="fourColumnGrid">
+        <div>
+          <center><button class="largeRevealButton" onclick="contentSelection('ex1', 'mainContent')"><a style="font-size: xx-large;">&#8678;</a> Back</button></center>
+        </div>
+        <div></div>
+        <div></div>
+        <div>
+          <center><button class="largeRevealButton" onclick="contentSelection('ex3', 'mainContent')">Next <a style="font-size: xx-large;">&#8680;</a></button></center>
+        </div>
+      </div>
+    </div>
+    <div id="ex3" style="display: none;">
+      <h2>Exercise Three: Inputs</h2>
+      <ol>
+        <li>
+          <p>For this exercise we shall be adding a light dependent resitor (LDR) to your circuit.</p>
+          <p>This component allows us to measure the light level and have our circuit react to different brightnesses detected.</p>
+          <p>Update your cicuit to match this wiring diagram:</p>
+          <img src="./Images/ex3.png" alt="" class="imageBorder" width="75%">
+          <p><em>Wiring Tip:</em> Notice how we use a resistor in place of a wire for bridging a gap on a breadboard.</p>
+          <p>Add an instruction to your program to show the input values on the Makecode serial monitor.</p>
+          <p><em>Programming Tip:</em> You will need to create a new variable to store the input value of the LDR.</p>
+          <button class="revealButton" onclick="reveal('program4')">Reveal Program</button>
+          <div id="program4" style="display: none;">
+            <div class="codingBox">
+              <pre>
+                <code>
+on start
+  set ultrasonic to 0
+  set ldr to 0
+  show string "Aber"
+
+forever
+    set ultrasonic to ping trig P10
+                      echo P11
+                      unit cm
+    set ldr to analog read pin P4
+    if ultrasonic &le; 5 then
+      digital write pin P1 to 1
+      pause (ms) 500
+    else
+      digital write pin P1 to 0
+      pause (ms) 500
+    serial write value "lightLevel" = ldr
+    pause (ms) 500
+                </code>
+              </pre>
+            </div>
+          </div>
+          <p>To test this, you will need to leave the Micro:Bit plugged into your computer and access the serial monitor for the device. This will allow you to see the range of values being measured.</p>
+        </li>
+        <li>
+          <p>Let us now add a button to our circuit as shown in the below diagram.</p>
+          <img src="./Images/ex4.png" alt="" class="imageBorder" width="75%">
+        </li>
+        <li>
+          <p>A new variable called 'button' will be needed to read the digital input from the button. the value of 1 means the button is being pressed, 0 means it is not.</p>
+          <button class="revealButton" onclick="reveal('program5')">Reveal Program</button>
+          <div id="program5" style="display: none;">
+            <div class="codingBox">
+              <pre>
+                <code>
+  on start
+    set ultrasonic to 0
+    set ldr to 0
+    set button to 0
+    show string "Aber"
+
+  forever
+    set ultrasonic to ping trig P10
+                      echo P11
+                      unit cm
+    set ldr to analog read pin P4
+    if ultrasonic &le; 5 then
+      digital write pin P1 to 1
+      pause (ms) 500
+    else
+      digital write pin P1 to 0
+      pause (ms) 500
+    serial write value "lightLevel" = ldr
+    pause (ms) 500
+                </code>
+              </pre>
+            </div>
+          </div>
+        </li>
+        <li>
+          <p>Add another new variable called 'power' to your program. Have this value change between on and off (1 and 0) whenever the button is pressed.</p>
+          <p><em>Programming Tip:</em> You can put if-statements inside other if-statements - we call this stacking.</p>
+          <button class="revealButton" onclick="reveal('program6')">Reveal Program</button>
+          <div id="program6" style="display: none;">
+            <div class="codingBox">
+              <pre>
+                <code>
+  on start
+    set ultrasonic to 0
+    set ldr to 0
+    set button to 0
+    set power to 0
+    show string "Aber"
+
+  forever
+    set ultrasonic to ping trig P10
+                      echo P11
+                      unit cm
+    if ultrasonic &le; 5 then
+      digital write pin P1 to 1
+    else
+      digital write pin P1 to 0
+    set button to digital read pin P0
+    serial write value "lightLevel" = ldr
+    pause (ms) 500
+    if button = 1 then
+      if power = 0
+        set power to 1
+      else
+        set power to 0
+                </code>
+              </pre>
+            </div>
+          </div>
+        </li>
+        <li>
+          <p>For the last part of this exercise, you now need to get the reading from the LDR to show on the screen when the button is pressed.</p>
+          <p>Move the set ldr to analog input block into this new if-statement to make sure the reading is true to when the button is pressed and not from a different stage in the program.</p>
+          <p>We no longer need the ldr value showing in the serial monitor, or the pause connected to that instruction.</p>
+          <p><em>Programming Tip:</em> You will need to reset the power variable to 0 after showing the LDR value to allow a single reading.</p>
+          <button class="revealButton" onclick="reveal('program7')">Reveal Program</button>
+          <div id="program7" style="display: none;">
+            <div class="codingBox">
+              <pre>
+                <code>
+  on start
+    set ultrasonic to 0
+    set ldr to 0
+    set button to 0
+    set power to 0
+    show string "Aber"
+
+  forever
+    set ultrasonic to ping trig P10
+                      echo P11
+                      unit cm
+    if ultrasonic &le; 5 then
+      digital write pin P1 to 1
+    else
+      digital write pin P1 to 0
+    set button to digital read pin P0
+    if button = 1 then
+      if power = 0
+        set power to 1
+      else
+        set power to 0
+    if power = 1 then
+      set ldr to anolog read pin P4
+      show number LDR
+      set power to 0
+                </code>
+              </pre>
+            </div>
+          </div>
+        </ol>
+        <br>
+        <div class="fourColumnGrid">
+          <div>
+            <center><button class="largeRevealButton" onclick="contentSelection('ex2', 'mainContent')"><a style="font-size: xx-large;">&#8678;</a> Back</button></center>
+          </div>
+          <div></div>
+          <div></div>
+          <div>
+            <center><button class="largeRevealButton" onclick="contentSelection('ex4', 'mainContent')">Next <a style="font-size: xx-large;">&#8680;</a></button></center>
+          </div>
+        </div>
+      </div>
+      <div id="ex4" style="display: none;">
+        <h2>Exercise Four: Smart Home System</h2>
+        <p>This exercise looks at modelling some practical applications to the circuit you've created.</p>
+        <p>Start a new program for this. Save the previous one for reference on code each of the components.</p>
+        <p>Our new program should do the following:</p>
+        <ol>
+          <li>
+            <p>The red LED should only turn on when the LDR detects darkness.</p>
+            <p><em>Programming Tip:</em> Testing this with the serial monitor in exercise three, should have provided you with a suitable value to use.</p>
+          </li>
+          <li>
+            <p>The button should activate/deactivate an alarm system which is shown as on or off using relevant images on the Micro:Bit's screen.</p>
+          </li>
+          <li>
+            <p>The Micro:Bit has a speaker we can use as the alarm when the Ultrasonic detects an object in front of it (for testing purposes use 5cm for the alarm range).</p>
+            <p><em>Programming Tip:</em> Please be aware of the annoyance alarm noises can cause to others, so keep it to a simple, short alert that lets you know the program works.</p>
+          </li>
+        </ol>
+        <br>
+        <div class="fourColumnGrid">
+          <div>
+            <center><button class="largeRevealButton" onclick="contentSelection('ex3', 'mainContent')"><a style="font-size: xx-large;">&#8678;</a> Back</button></center>
+          </div>
+          <div></div>
+          <div></div>
+          <div>
+            <center><button class="largeRevealButton" onclick="contentSelection('ex5', 'mainContent')">Next <a style="font-size: xx-large;">&#8680;</a></button></center>
+          </div>
+        </div>
+      </div>
+      <div id="ex5" style="display: none;">
+        <h2>Extension: NeoPixels</h2>
+        <p>This involves creating a new circuit, so please do not attempt until you've completed and successfully programmed the workshop's 'smart home' system.</p>
+        <ol>
+          <li>
+            <p>Create the circuit below.</p>
+            <img src="./Images/ext1.png" class="imageBorder" width="40%">
+            <p><em>Wiring Tip:</em> Quite often the connections on the components are arranged in a different order to diagrams. This is one example. Make sure that you check the back of the NeoPixel strip to ensure it's wired correctly. GND goes to the the G pin, VCC goes to the V1 pin, whilst the DIN goes to pin 0.</p>
+          </li>
+          <li>
+            <p>To program this in Makecode, you will need to add the neopixel extension.</p>
+            <p>In this new set of programming blocks you have some default variables for the LED strip. A 'strip' refers to the strip of LEDS connected - you have to tell the program how many LEDs it has. A range refers to part of the strip.</p>
+            <p>Set the strip variable to pin 0 with 10 RGB LEDs in the on start block.</p>
+            <p>Tell the program to have the strip display a rainbow.</p>
+            <button class="revealButton" onclick="reveal('extpro1')">Reveal Program</button>
+            <div id="extpro1" style="display: none">
+              <div class="codingBox">
+                <pre>
+                  <code>
+  on start
+    set strip to NeoPixel at pin P0 with 10 leds as RGB (GRB format)
+  
+  forever
+    strip show rainbow from 1 to 360
+                  </code>
+                </pre>
+              </div>
+            </div>
+            <p>Test your circuit and program.</p>
+            <p><strong>WARNING!</strong> These LEDs are very bright. Do not direct them towards eyes (yours or other peoples). They are dazzling.</p>
+          </li>
+          <li>
+            <p>Now try to program the LEDs on the strip to turn on one at a turn to make it seem like the light is travelling along the strip.</p>
+            <p><em>Programming Tip:</em> You will need to create 10 range variables, one for each LED to achieve this.</p>
+          </li>
+          <li>
+            <p>Using everything we've looked at during these exercise, see if you can wire up an ultrasonic sensor alongside your neopixel strip. Then, write a program where the LED strip acts as an indicator for how close something is.</p>
+          </li>
+        </ol>
+        <p>For more information and additional challenges in electronics - visit our online <a href="../../../../Engineering/Tinkercad/electronicsSeries.html" target="_blank">Electronics Series</a>.</p>
+        <div class="fourColumnGrid">
+          <div>
+            <center><button class="largeRevealButton" onclick="contentSelection('ex4', 'mainContent')"><a style="font-size: xx-large;">&#8678;</a> Back</button></center>
+          </div>
+          <div></div>
+          <div></div>
+          <div></div>
+        </div>
+      </div>
+    </div>
+  
+  <div id="homePageButton"></div>
+</body>
+</html>
+

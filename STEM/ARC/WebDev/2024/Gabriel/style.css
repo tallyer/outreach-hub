@@ -1,0 +1,69 @@
+body {
+    background-color: black;
+    color: white;
+    font-family: sans-serif;
+  }
+  
+  h1 {
+    color: red;
+  }  
+  
+  .twoColumnGrid {
+    display: grid;
+    width: 100%;
+    grid-gap: 1%;
+    grid-template-columns: 49% 49%;
+    
+  }
+  
+  .intro{
+     font-size: 20px;
+  }
+  
+  .mobility {
+    color: black;
+    background-color: white;
+    border-style: double;
+    border-color: red;
+    border-radius: 10px;
+    
+    
+  }
+  
+  .sensors {
+    color: black;
+    background-color: white;
+    border-style: double;
+    border-color: red;
+    border-radius: 10px;
+    
+    
+  }
+  
+  .design {
+    color: black;
+    background-color: white;
+    border-style: double;
+    border-color: red;
+    border-radius: 10px;
+  }
+  
+  .summary {
+    font-size: 20px;
+  }
+  
+  #collapseTextOne{
+    display: none;
+    
+  }
+  
+  button{
+    color: red;
+    background-color: black;
+    border-radius: 10px;
+    border-color: red;
+    cursor: pointer;
+  }
+  
+  
+  

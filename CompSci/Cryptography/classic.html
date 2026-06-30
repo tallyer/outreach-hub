@@ -1,0 +1,713 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Classic Cryptography</title>
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/generic.css">
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/grids.css">
+  <link rel="stylesheet" href="../../Templates/Styles/tables.css">
+  <script src="../../Templates/Scripts/generic.js"></script>
+  <!--collapsibles.js activated at bottom of page-->
+</heading>
+<body onload="activateJS('compSci', 'underDev')">
+    <div id="aberLogoHeader"></div>
+    <div class="lang">
+        <p><a class="langTab" href="">Cymraeg</a></p>
+    </div>
+    <div id="banner"></div>
+    <div class="heading">
+        <h1>Classic Cryptography</h1>
+        <p>Cryptography is the study of making communications secure between two specific parties whilst preventing a third party from being able to intercept and read it.</p>
+        <p>This online activity is designed to look at the types of ciphers/codes used before we had computers.</p>
+        <p>These are referred to as being 'classic' and tend to fall in three categories: Transposition, substitution, and steganography.</p>
+        <p>Select a heading below to find out more.</p>
+    </div>
+    <div class="threeColumnGrid">
+      <div>
+        <!--Using the collapsibleAnswer class for styling not js-->
+        <center><button type="button" class="collapsibleAnswer" onclick="contentSelection('transContents', 'contents')">Transposition</button></center>
+      </div>
+      <div>
+        <!--Using the collapsibleAnswer class for styling not js-->
+        <center><button type="button" class="collapsibleAnswer" onclick="contentSelection('subContents', 'contents')">Substitution</button></center>
+      </div>
+      <div>
+        <!--Using the collapsibleAnswer class for styling not js-->
+        <center><button type="button" class="collapsibleAnswer" onclick="contentSelection('stegContents', 'contents')">Steganography</button></center>
+      </div>
+    </div>
+
+    <div id="contents"></div>
+
+    
+    <div id="transContents" style="display: none;">
+      <h2>Contents</h2>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div></div>
+        <div><a class="brandedLink" onclick="contentSelection('transIntro','mainSection')">Introduction</a><br><br></div>
+        <div></div>
+        <div></div>
+        <div><a class="brandedLink" onclick="contentSelection('scytale','mainSection')">Scytale Ciphers</a><br><br></div>
+        <div><a class="brandedLink" onclick="contentSelection('railFence','mainSection')">The Rail Fence Cipher</a><br><br></div>
+        <div><a class="brandedLink" onclick="contentSelection('route','mainSection')">Route Ciphers</a><br><br></div>
+        <div><a class="brandedLink" onclick="contentSelection('columnar','mainSection')">Columnar Transposition</a><br><br></div>
+        <div><a class="brandedLink" onclick="contentSelection('mysz','mainSection')">Myszkowski Transposition</a><br><br></div>
+        <div></div>
+        <div></div>
+        <div><a class="brandedLink" onclick="contentSelection('transQs','mainSection')">Exercises</a><br><br></div>
+      </div>
+    </div>
+    <div id="subContents" style="display: none;">
+      <h2>Contents</h2>
+    </div>
+    <div id="stegContents" style="display: none;">
+      <h2>Contents</h2>
+    </div>
+
+    <div id="mainSection"></div>
+
+    <div id="transIntro" style="display: none;">
+      <h2>Introduction to Transposition Ciphers</h2>
+      <h3>What is Transposition?</h3>
+      <p>Transposition is the act of rearranging objects.</p>
+      <p>We could rearrange the letters in a word to create an anagram, this is an example of letter transposition.</p>
+      <h3>What is a transposition cipher?</h3>
+      <p>To make the transposition of letters a cipher, it has to be done to a regular system or pattern known to both the sender and receiver of the message.</p>
+      <p>We have included a range of different transposition ciphers, their rules, examples, and exercises.</p>
+      <div class="fourColumnGrid">
+        <div></div>
+        <div></div>
+        <div><button type="button" class="collapsibleAnswer" onclick="contentSelection('scytale','mainSection')">Next: Scytale Ciphers</button></div>
+        <div></div>
+      </div>
+    </div>
+    <div id="scytale" style="display: none;">
+      <h2>Scytale Ciphers</h2>
+      <p>This is an ancient cipher technique recorded as being used by the Military of Greece and Sparta</p>
+      <p>It involved wrapping a strap of leather around a rod of a set thickness/number of sides to encrypt and decrypt messages on it</p>
+      <p>So if you needed to write the message 'We are surrounded Send reinforcements fast' using a four sided scytale (this is what the rod was called), you would wrap the leather around the scytale and write the message along each of the scytale's sides.</p>
+      <!--Need to finish explanation without reliance on table imagery-->
+      <!--Demostrate how to decipher-->
+      <div class="fourColumnGrid">
+        <div></div>
+        <div><button type="button" class="collapsibleAnswer" onclick="contentSelection('transIntro','mainSection')">Prev: Introduction to Transposition</button></div>
+        <div><button type="button" class="collapsibleAnswer" onclick="contentSelection('railFence','mainSection')">Next:The Rail Fence Cipher</button></div>
+        <div></div>
+      </div>
+    </div>
+    <div id="railFence" style="display: none;">
+      <h2>The Rail Fence Cipher</h2>
+      <p>This is also referred to as a zig-zag cipher and is an evolution of scytale cipher.</p>
+        <p>Instead of writing the message along horizontal lines, it zig-zags up and down several lines. The number of lines is the key to the ciipher that only the sender and receiver would know.</p>
+        <p>For example, let us start with the message 'The target is on the move Please advise action'.</p>
+        <p>We shall use 3 lines for the zig-zag and start the message in the top left.</p>
+        <p>The below shows how this would appear. For anyone using a screen reader, we have used tables to show the placement of letters.</p>
+        <table width="90%">
+          <tr>
+            <td>T</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>a</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>t</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>n</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>m</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>P</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>s</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>v</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>a</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>o</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td>h</td>
+            <td></td>
+            <td>t</td>
+            <td></td>
+            <td>r</td>
+            <td></td>
+            <td>e</td>
+            <td></td>
+            <td>i</td>
+            <td></td>
+            <td>o</td>
+            <td></td>
+            <td>t</td>
+            <td></td>
+            <td>e</td>
+            <td></td>
+            <td>o</td>
+            <td></td>
+            <td>e</td>
+            <td></td>
+            <td>l</td>
+            <td></td>
+            <td>a</td>
+            <td></td>
+            <td>e</td>
+            <td></td>
+            <td>d</td>
+            <td></td>
+            <td>i</td>
+            <td></td>
+            <td>e</td>
+            <td></td>
+            <td>c</td>
+            <td></td>
+            <td>i</td>
+            <td></td>
+            <td>n</td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td>e</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>g</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>s</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>h</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>v</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>e</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>a</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>s</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>t</td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+        </table>
+        <p>The encrypted message is then created by re-writing the message as it reads left to right on each line.</p>
+        <p>In this case: <strong>Tatnm Psvao htrei oteoe laedi ecine gshve ast</strong></p>
+        <p>The challenge with this cipher, is that the decryption process is time consuming. The best approach is to draw a grid which has the same number of lines as the key says, and a column for each letter of the message.</p>
+        <p>Let's decrypt the following message: <strong>Heaep odctr fnihw orpal ccety ier</strong></p>
+        <p>This uses a key of 4 lines and there are a total of 28 letters.</p>
+        <p>This means we need a table made up of 4 rows and 28 columns.</p>  
+        <p>The starting point is the top left square. From there, mark each box on the zig-zag path, as shown below.</p>
+        <table width="90%" class="standardTable">
+          <tr>
+            <td>*</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>*</td>
+          </tr>
+        </table>
+        <p>Now, replace each of these marked boxes with the coded message, from left to right on each rown in turn.</p>
+        <p>So, the first row will look like this:</p>
+        <table width="90%" class="standardTable">
+          <tr>
+            <td>H</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>e</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>a</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>e</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>p</td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          
+          <tr>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>*</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>*</td>
+          </tr>
+        </table>
+        <p>Once all the letters have been added, follow the zig-zag to read the message.</p>
+        <button type="button" class="collapsibleAnswer" onclick="contentSelection('railEG','ansRailEG')">Reveal Answer</button>
+        <div id="ansRailEG"></div>
+        <div class="fourColumnGrid">
+          <div></div>
+          <div><button type="button" class="collapsibleAnswer" onclick="contentSelection('scytale','mainSection')">Prev: Scytale Ciphers</button></div>
+          <div><button type="button" class="collapsibleAnswer" onclick="contentSelection('route','mainSection')">Next: Route Ciphers</button></div>
+          <div></div>
+        </div>
+    </div>
+    <div id="route" style="display: none;">
+      <h2>Route Ciphers</h2>
+      <center><div class="warningBack"><p class="yellowFont"><strong>Coming Soon</strong></p></div></center>
+    </div>
+    <div id="columnar" style="display: none;">
+      <h2>Columnar Transposition</h2>
+      <center><div class="warningBack"><p class="yellowFont"><strong>Coming Soon</strong></p></div></center>
+    </div>
+    <div id="mysz" style="display: none;">
+      <h2>Myszkowski Transposition</h2>
+      <center><div class="warningBack"><p class="yellowFont"><strong>Coming Soon</strong></p></div></center>
+    </div>
+    <div id="transQs" style="display: none;">
+      <h2>Transposition Exercises</h2>
+      <center><div class="warningBack"><p class="yellowFont"><strong>Coming Soon</strong></p></div></center>
+      <!--  
+      <p class="workshopQuestion">Exercise: Can you solve the below anagrams? Rearrange the letters to create a word related to computing.</p>
+      <ol type="a">
+        <li>Eco Trump</li>
+        <li>Bakery do</li>
+        <li>Tin Room</li>
+        <li>Emu So</li>
+        <li>Ark Seeps</li>
+        <li>Neomorphic</li>
+      </ol>
+      <button class="collapsibleAnswer">Answers</button>
+      <div class="collapsibleContent">
+        <ol type="a">
+          <li>Eco Trump ----- Computer</li>
+          <li>Bakery do ----- Keyboard</li>
+          <li>Tin Room ----- Monitor</li>
+          <li>Emu So ----- Mouse</li>
+          <li>Ark Seeps ----- Speakers</li>
+          <li>Neomorphic ----- Microphone</li>
+        </ol>
+      </div>-->
+      
+      <!--
+
+      
+      
+      <button type="button" class="collapsibleH3">Under Development: Exercises</button>
+        <div class="collapsibleContent">
+          <!--Mix in the exercises using the scytale, fix the numbering accordingly and have each answer assigned to it's question with working where relevant.-->
+          <!--Add other cipher exercises as sections are added-->
+         <!-- <ol>
+            <li><p>Use the Rail Fence cipher to encrypt the following using the number of rails specified in the brackets.</p>
+              <ol type="a">
+                <li>I really like this cipher (4)</li>
+                <li>I think this will impress my friends (5)</li>
+                <li>The rail fence cipher is fun (3)</li>
+              </ol>
+            </li>
+            <li><p>Use the Rail Fence cipher to decrypt the following using the number of rails specified in the brackets.</p>
+              <ol type="a">
+                <li>Pessn hlimd aeyla eedep meitl (2)</li>
+                <li>Wecrl teerd soeef eaoca ivden (3)</li>
+                <li>Ytdoe toaug iotsa engti rgh (5)</li>
+              </ol>
+            </li>
+          </ol>
+          <p><strong>Extension challenge:</strong></p>
+          <p>Decrypt the following by putting it through a 3 rail cipher, twice. The underscores represent spaces in the original message.</p>
+          <p>Ys_oo &nbsp; thfpw &nbsp; ehaa_ &nbsp; rcr__ &nbsp; _ar__ &nbsp; lncee &nbsp; mfi_n &nbsp; tir_o &nbsp; aeuee</p>
+          <br>
+        </div>-->
+    </div>
+
+    <!--Answers Content-->
+    <div id="railEG" style="display: none;">
+      <p>The completed grid:</p>
+      <table width="90%" class="standardTable">
+        <tr>
+          <td>H</td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>e</td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>a</td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>e</td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>p</td>
+          <td></td>
+          <td></td>
+          <td></td>
+        </tr>          
+        <tr>
+          <td></td>
+          <td>o</td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>d</td>
+          <td></td>
+          <td>c</td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>t</td>
+          <td></td>
+          <td>r</td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>f</td>
+          <td></td>
+          <td>n</td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>i</td>
+          <td></td>
+          <td>h</td>
+          <td></td>
+          <td></td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td>w</td>
+          <td></td>
+          <td>o</td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>r</td>
+          <td></td>
+          <td>p</td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>a</td>
+          <td></td>
+          <td>l</td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>c</td>
+          <td></td>
+          <td>c</td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>e</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>t</td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>y</td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>i</td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>e</td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>r</td>
+        </tr>
+      </table>
+      <p>The decrypted message: <strong>How to decrypt a rail fence cipher</strong>.</p>
+    </div>
+
+    
+
+    <br>
+    <br>
+  <div id="homePageButton"></div>
+  <script src="../../Templates/Scripts/collapsibles.js"></script>
+</body>
+</html>
+
+  <!--
+    <div class="tile">
+      <a class="tileAgeKS3" href=""></a>
+      <a href=""><img class="tileImage" src="" alt=""></a>
+      <a class="tileTextKS3" href=""></a>
+    </div>
+  -->

@@ -1,0 +1,170 @@
+.basic {
+    width: 50%;
+}
+.basic th {
+    width: 25%;
+    font-weight: bold;
+    border-bottom: black dashed;
+}
+.basic td {
+    width: 25%;
+    border-bottom: black dashed;
+}
+.resultsTable {
+    border-collapse: collapse;
+    border: black solid;
+}
+.resultsTable th {
+    font-weight: bold;
+    background-color: lightgrey;
+    border: black solid;
+}
+.resultsTable td {
+    border:black dashed;
+}
+
+/*Overflow container for screenwidth width - scroll bar*/
+.table-container {
+  overflow-x: auto;
+  width: 100%;
+}
+
+
+/*Competition Table (used for Robot Olympics)*/
+
+.winning {
+    font-size: larger;
+}
+.second {
+    font-size: large;
+}
+
+.results {
+    border-collapse: collapse;
+    width: 95%;
+} 
+
+.results td, .results th {
+    border: 1px solid;
+    padding: 8px;
+}
+
+.results tr:hover {
+    background: #242753;
+    color: #ffcc00;
+}
+
+.results th {
+    padding-top: 12px;
+    padding-bottom: 12px;
+    text-align: left;
+    background-color:#ffcc00;
+    color:#242753;
+}
+
+/*Dice Matrix Tables*/
+
+.matrix {
+    text-align: center;
+}
+.matrixWidth {
+    width: 3rem;
+}
+.matrixHeight {
+    height: 3rem;
+}
+.matrix td {
+    border: black 1px dashed;
+}
+.matrix td:hover {
+    background-color: #ffcc00;
+    color: #242753;
+}
+
+/*simple table with width set in html - used for rail fence cipher illustration*/
+.standardTable {
+    
+    border-collapse: collapse; 
+    table-layout: fixed;
+}
+.standardTable td {
+    border: black solid;
+}
+
+/*Xmas tables*/
+.xmasTable {
+  border-collapse: collapse;
+  background: linear-gradient(to bottom, #fff8f0, #ffe4e1);
+  color: #3b1f1f;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.xmasTable th,
+.xmasTable td {
+  border: 2px solid #c0392b;
+  padding: 12px;
+  text-align: center;  
+}
+
+.xmasTable th {
+  background-color: #d32f2f;
+  color: white;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.xmasTable tr:nth-child(even) {
+  background-color: #fff0f5;
+}
+
+.xmasTable tr:hover {
+  background-color: #fce4ec;
+}
+
+.xmasTable caption {
+  caption-side: top;
+  font-size: 1.5em;
+  margin-bottom: 10px;
+  color: #b71c1c;
+  font-weight: bold;
+}
+
+.xmasTable .status-ready {
+  background-color: #c8e6c9;
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+.xmasTable .status-inprogress {
+  background-color: #fff9c4;
+  color: #fbc02d;
+  font-weight: bold;
+}
+
+.xmasTable .status-notstarted {
+  background-color: #ffcdd2;
+  color: #c62828;
+  font-weight: bold;
+}
+
+.xmasTable .xmasLink {
+  color: #b71c1c;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 4px 8px;
+  border-radius: 4px;
+  background: linear-gradient(to right, #ffe0e0, #fff5f5);
+  box-shadow: 0 0 4px rgba(183, 28, 28, 0.3);
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.xmasTable .xmasLink:hover {
+  background: linear-gradient(to right, #ffcccc, #ffe6e6);
+  color: #d32f2f;
+  transform: scale(1.05);
+  box-shadow: 0 0 6px rgba(183, 28, 28, 0.5);
+}
+
+

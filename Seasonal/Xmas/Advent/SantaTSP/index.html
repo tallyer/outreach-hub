@@ -1,0 +1,457 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Grotto Tour</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
+
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../../../Templates/Styles/tables.css">
+  <link rel="stylesheet" href="../../../../Templates/Styles/grids.css">
+  <script src="https://outreach-hub.aber.ac.uk/Templates/Scripts/genericV2.js"></script>
+  
+</heading>
+<body onload="activateJS('advent', 'done'); contentSelection('intro', 'shownText')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div id="mainBody"></div>
+
+  <div id="cymraeg" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" href="./index.html?cy=0">English</a></p>
+    </div>
+    <h1>Taith Fawr i'r Ogof&acirc;u</h1>
+    <div id="shownText">
+      
+    </div>
+    <div id="intro" style="display: none;">
+      <p>Mae Si&ocirc;n Corn yn paratoi at ei daith flynyddol i ogof&acirc;u ar draws y Canolbarth cyn y Nadolig. Bydd yn dechrau ac yn gorffen ei daith yn Aberystwyth, lle mae'r sled wedi'i llenwi ac mae'r ceirw yn ysu am gael cychwyn. Ei dasg? Ymweld &acirc; phob tref unwaith yn union, dosbarthu'r nwyddau Nadoligaidd, a dychwelyd i Aberystwyth cyn iddi nosi.</p>      
+      <p>I helpu Si&ocirc;n Corn i gynllunio ei daith i'r ogof&acirc;u, rydym wedi rhoi'r pellteroedd rhwng pob p&acirc;r o drefi mewn tabl cyfeirio defnyddiol. Mae rhai o'r llwybrau wedi'u dangos yn y map isod - ond mae'r rhwydwaith llawn yn cynnwys pob cysylltiad uniongyrchol posib, sy'n golygu y gall Si&ocirc;n Corn ddewis y llwybr mwyaf effeithlon ar gyfer ei sled.</p>
+      <h2>Y map anghyflawn:</h2>
+      <center><img width="70%" src="./Images/InitialMapCy.png" alt="Diagram fector sy'n dangos detholiad o'r data a roddir yn y tabl isod."></center>
+      <h2>Y tabl cyfeirio:</h2>
+      <div class="table-container">
+        <table class="xmasTable" style="width: fit-content;">
+          <tr>
+            <th></th>
+            <th>Aberystwyth</th>
+            <th>Llanfair-ym-Muallt</th>
+            <th>Llanidloes</th>
+            <th>Machynlleth</th>
+            <th>Y Drenewydd</th>
+            <th>Y Trallwng</th>
+          </tr>
+          <tr>
+            <th>Aberystwyth</th>
+            <td>-</td>
+            <td>34</td>
+            <td>23</td>
+            <td>18</td>
+            <td>29</td>
+            <td>43</td>
+          </tr>
+          <tr>
+            <th>Llanfair-ym-Muallt</th>
+            <td>34</td>
+            <td>-</td>
+            <td>27</td>
+            <td>36</td>
+            <td>26</td>
+            <td>37</td>
+          </tr>
+          <tr>
+            <th>Llanidloes</th>
+            <td>23</td>
+            <td>27</td>
+            <td>-</td>
+            <td>17</td>
+            <td>11</td>
+            <td>22</td>
+          </tr>
+          <tr>
+            <th>Machynlleth</th>
+            <td>18</td>
+            <td>36</td>
+            <td>17</td>
+            <td>-</td>
+            <td>17</td>
+            <td>30</td>
+          </tr>
+          <tr>
+            <th>Y Drenewydd</th>
+            <td>29</td>
+            <td>26</td>
+            <td>11</td>
+            <td>17</td>
+            <td>-</td>
+            <td>12</td>
+          </tr>
+          <tr>
+            <th>Y Trallwng</th>
+            <td>43</td>
+            <td>37</td>
+            <td>22</td>
+            <td>30</td>
+            <td>12</td>
+            <td>-</td>
+          </tr>
+        </table>
+      </div>
+      <br>
+      <br>
+      <div class="lineBreak"></div>
+      <br>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div></div>
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('maths','shownText')">Nesaf</button></div>
+        <div></div>
+      </div>
+    </div>
+    <div id="maths" style="display: none;">
+      <h2>Sut i ddatrys yr her</h2>
+      <p>Dyma enghraifft o Broblem y Trafaeliwr Gwerthu (neu Broblem y Gwerthwr Teithiol). Mae sawl ffordd wahanol o ddatrys y rhain. Bydd y rhan hon yn eich tywys trwy'r dull mathemategol y gwnaethom ni ei ddefnyddio.</p>
+      <h3>Cam 1: Y map</h3>
+      <p>Fel y dywedwyd, mae'r map a roddir gyda'r pos hwn yn anghyflawn. Felly, efallai y bydd angen i chi ail-lunio'r map gyda'r holl gysylltiadau a mesuriadau i'ch helpu i weld y broblem hon.</p>
+      <button class="revealButton" onclick="reveal('fullMap')">Dangos y map llawn</button>
+      <div id="fullMap" style="display: none;">
+        <p>Rydym wedi dangos y llinellau coll &acirc; lliw glas.</p>
+        <center><img width="70%" src="./Images/FullMapCy.png" alt="Map o'r holl fectorau rhwng y nodau gyda'r pellteroedd sy'n cyfateb i'r tabl cyfeirio."></center>
+      </div>
+      <h3>Cam 2: Coeden Rychwantu Leiaf (MST)</h3>
+      <p>I'r broblem hon, fe ddewisasom ni lunio rhywbeth o'r enw Coeden Rychwantu Leiaf, a ddatblygwyd gan ddefnyddio dull o'r enw <em>Algorithm Prim</em>. Mae hyn yn cysylltu'r holl leoedd &acirc;'i gilydd gan ddefnyddio'r llwybrau byrraf posib. Gadewch i mi fynd &acirc; chi trwy sut mae hyn yn gweithio.</p>
+      <ol>
+        <li>
+          <p>Edrychwch ar Aberystwyth a nodi'r llwybr byrraf sy'n arwain i ffwrdd ohoni.</p>
+          <button class="revealButton" onclick="reveal('step1')">Datgelu'r datrysiad i'r cam hwn</button>
+          <div id="step1" style="display: none;">
+            <p></p>
+            <div class="twoColumnGrid">
+              <div>
+                <img class="border" style="padding: 5%;" width="90%" src="./Images/Step1Cy.png" alt="Map yn dangos y cysylltiad rhwng Aberystwyth a Machynlleth yn unig.">
+              </div>
+              <div></div>
+            </div>
+          </div>
+        </li>
+        <br>
+        <li>
+          <p>Nawr mae angen dod o hyd i'r llwybr byrraf i ffwrdd o'r naill neu'r llall o'r nodau cysylltiedig hyn. Ond arhoswch - mae dau opsiwn! Mae hyn yn golygu y bydd angen i ni greu ail goeden rychwantu fel y gallwn ddilyn y ddau bosibilrwydd.</p>
+          <button class="revealButton" onclick="reveal('step2')">Datgelu'r datrysiad i'r cam hwn</button>
+          <div id="step2" style="display: none;">
+            <div class="twoColumnGrid">
+              <div>
+                <p>Llwybr 1:</p>
+                <img class="border" style="padding: 5%;" width="90%" src="./Images/Step2aCy.png" alt="Yn y llwybr hwn mae gennym Aberystwyth wedi'i chysylltu &acirc; Machynlleth, a Machynlleth wedi'i chysylltu &acirc;'r Drenewydd">
+              </div>
+              <div>
+                <p>Llwybr 2:</p>
+                <img class="border" style="padding: 5%;" width="90%" src="./Images/Step2bCy.png" alt="Yn y llwybr hwn mae gennym Aberystwyth wedi'i chysylltu &acirc; Machynlleth, a Machynlleth wedi'i chysylltu &acirc; Llanidloes">
+              </div>
+            </div>
+          </div>
+        </li>
+        <br>
+        <li>
+          <p>Y cam nesaf yw ystyried p'un yw'r llwybr byrraf sydd ar gael i gysylltu tref arall &acirc;'n rhwydwaith. Bob tro rydyn ni'n gwneud hyn rydym ni'n cysylltu trefi newydd &acirc;'n rhwydwaith.</p>
+          <button class="revealButton" onclick="reveal('step3')">Datgelu'r datrysiad i'r cam hwn</button>
+          <div id="step3" style="display: none;">
+            <div class="twoColumnGrid">
+              <div>
+                <p>Llwybr 1:</p>
+                <img class="border" style="padding: 5%;" width="90%" src="./Images/Step3aCy.png" alt="Mae'r llwybr rhwng y Drenewydd a Llanidloes bellach wedi'i ychwanegu">
+              </div>
+              <div>
+                <p>Llwybr 2:</p>
+                <img class="border" style="padding: 5%;" width="90%" src="./Images/Step3bCy.png" alt="Mae'r llwybr rhwng y Drenewydd a Llanidloes bellach wedi'i ychwanegu">
+              </div>
+            </div>
+          </div>
+        </li>
+        <li>
+          <p>Ailadroddwch y cam blaenorol i ychwanegu'r trefi olaf at ein rhwydwaith.</p>
+          <button class="revealButton" onclick="reveal('step4')">Datgelu'r datrysiad i'r cam hwn</button>
+          <div id="step4" style="display: none;">
+            <div class="twoColumnGrid">
+              <div>
+                <p>Llwybr 1:</p>
+                <img class="border" style="padding: 5%;" width="90%" src="./Images/Step4aCy.png" alt="Mae llwybrau o'r Drenewydd i'r Trallwng ac o'r Drenewydd i Lanfair-ym-Muallt wedi'u hychwanegu">
+              </div>
+              <div>
+                <p>Llwybr 2:</p>
+                <img class="border" style="padding: 5%;" width="90%" src="./Images/Step4bCy.png" alt="Mae llwybrau o'r Drenewydd i'r Trallwng ac o'r Drenewydd i Lanfair-ym-Muallt wedi'u hychwanegu">
+              </div>
+            </div>
+          </div>
+        </li>
+      </ol>
+      <h3>Cam 3: Ffurfio'r ddolen</h3>
+      <p>Erbyn hyn mae gennym ni ddwy Goeden Rychwantu Leiaf sy'n cysylltu ein trefi &acirc;'i gilydd drwy'r llwybrau byrraf. Serch hynny, nid yw'r llwybrau hyn yn addas ar gyfer ein her ni, oherwydd er mwyn teithio i bob lle ac yn &ocirc;l i Aberystwyth, fe fyddai'n rhaid i Si&ocirc;n Corn fynd drwy rai mannau fwy nag unwaith.</p>
+      <p>Felly, mae angen i ni ystyried sut i roi'r llwybr ar ffurf dolen.</p>
+      <p>I wneud hyn, gadewch i ni edrych ar ein llwybrau. Yn y ddau achos mae ein llwybr yn ymrannu yn y Drenewydd. Mae angen i ni edrych ar sut y gallwn gael gwared ar yr un hiraf o'r rhain a rhoi, yn ei le, ddolen sy'n cysylltu yn &ocirc;l ag Aberystwyth.</p>
+      <button class="revealButton" onclick="reveal('loops')">Ateb</button>
+      <div id="loops" style="display: none;">
+        <p>Yn y mapiau isod mae'r ychwanegiadau newydd wedi'u marcio &acirc; llinellau doredig du, a'r llwybrau sydd wedi'u dileu wedi'u dangos &acirc; llinellau coch.</p>
+        <div class="twoColumnGrid">
+          <div class="border" style="padding: 5%;">
+            <p>Llwybr 1:</p>
+            <img width="90%" src="./Images/LoopaCy.png" alt="Mae llwybrau o'r Drenewydd i'r Trallwng ac o'r Drenewydd i Lanfair-ym-Muallt wedi'u tynnu a'u disodli gan dri llwybr newydd: Llanidloes i Lanfair-ym-Muallt, Llanfair-ym-Muallt i'r Trallwng, a'r Trallwng i Aberystwyth">
+            <p>Y ddolen derfynol fyddai:</p>
+            <p>Aberystwyth &rarr; Machynlleth &rarr; Y Drenewydd &rarr; Llanidloes &rarr; Llanfair-ym-Muallt &rarr; Y Trallwng &rarr; Aberystwyth</p>
+            <p>Cyfanswm y pellter fyddai:</p>
+            <p>18 + 17 + 11 + 27 + 37 + 43 = 153</p>
+          </div>
+          <div class="border" style="padding: 5%;">
+            <p>Llwybr 2:</p>
+            <img width="90%" src="./Images/LoopbCy.png" alt="Mae'r llwybr o'r Drenewydd i Lanfair-ym-Muallt wedi'i ddileu a'i ddisodli gan ddau lwybr newydd: Aberystwyth i Lanfair-ym-Muallt a Llanfair-ym-Muallt i'r Trallwng">
+            <p>Y ddolen derfynol fyddai:</p>
+            <p>Aberystwyth &rarr; Machynlleth &rarr; Llanidloes &rarr; Y Drenewydd &rarr; Y Trallwng &rarr; Llanfair-ym-Muallt &rarr; Aberystwyth</p>
+            <p>Cyfanswm y pellter fyddai:</p>
+            <p>18 + 17 + 11 + 12 + 37 + 34 = 129</p>
+          </div>
+        </div>
+        <center><p><strong>Mae hyn yn golygu mai Llwybr 2 sy'n creu'r llwybr byrraf i Si&ocirc;n Corn fel  y bydd yn gallu cwblhau'r her hon!</strong></p></center>
+      </div>
+      <br>
+      <br>
+      <div class="lineBreak"></div>
+      <br>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('intro','shownText')">&Ocirc;l</button></div>
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+    </div>
+  </div>
+  <div id="english" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" href="./index.html?cy=1">Cymraeg</a></p>
+    </div>
+    <h1>The Great Grotto Route</h1>
+    <div id="shownText">
+      
+    </div>
+    <div id="intro" style="display: none;">
+      <p>Santa is preparing for his annual pre-Christmas grotto tour across Mid Wales. He'll be starting and finishing his journey in Aberystwyth, where the sleigh is stocked and the reindeer are raring to go. His mission? To visit each town exactly once, deliver festive supplies, and return to Aberystwyth before nightfall.</p>      
+      <p>To help Santa plan his grotto drop-offs, we've gathered the distances between each pair of towns into a handy reference table. Some of these routes are shown in the map below - but the full network includes every possible direct connection, so Santa can choose the most efficient path for his sleigh</p>
+      <h2>The incomplete map:</h2>
+      <center><img width="70%" src="./Images/InitialMap.png" alt="A vector diagram illustrating a selection of the data provided in the below table."></center>
+      <h2>The reference table:</h2>
+      <div class="table-container">
+        <table class="xmasTable" style="width: fit-content;">
+          <tr>
+            <th></th>
+            <th>Aberystwyth</th>
+            <th>Builth Wells</th>
+            <th>Llanidloes</th>
+            <th>Machynlleth</th>
+            <th>Newtown</th>
+            <th>Welshpool</th>
+          </tr>
+          <tr>
+            <th>Aberystwyth</th>
+            <td>-</td>
+            <td>34</td>
+            <td>23</td>
+            <td>18</td>
+            <td>29</td>
+            <td>43</td>
+          </tr>
+          <tr>
+            <th>Builth Wells</th>
+            <td>34</td>
+            <td>-</td>
+            <td>27</td>
+            <td>36</td>
+            <td>26</td>
+            <td>37</td>
+          </tr>
+          <tr>
+            <th>Llanidloes</th>
+            <td>23</td>
+            <td>27</td>
+            <td>-</td>
+            <td>17</td>
+            <td>11</td>
+            <td>22</td>
+          </tr>
+          <tr>
+            <th>Machynlleth</th>
+            <td>18</td>
+            <td>36</td>
+            <td>17</td>
+            <td>-</td>
+            <td>17</td>
+            <td>30</td>
+          </tr>
+          <tr>
+            <th>Newtown</th>
+            <td>29</td>
+            <td>26</td>
+            <td>11</td>
+            <td>17</td>
+            <td>-</td>
+            <td>12</td>
+          </tr>
+          <tr>
+            <th>Welshpool</th>
+            <td>43</td>
+            <td>37</td>
+            <td>22</td>
+            <td>30</td>
+            <td>12</td>
+            <td>-</td>
+          </tr>
+        </table>
+      </div>
+      <br>
+      <br>
+      <div class="lineBreak"></div>
+      <br>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div></div>
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('maths','mainBody')">Next</button></div>
+        <div></div>
+      </div>
+    </div>
+    <div id="maths" style="display: none;">
+      <h2>How to solve</h2>
+      <p>This is an example of a Travelling Salesperson Problem (TSP). There are several different approaches to solving these. This section will take you through the mathematical method we used.</p>
+      <h3>Step 1: The map</h3>
+      <p>As stated, the map provided with this puzzle is incomplete. So, you may need to redraw the map with all connections and measurements as a visual aid to this problem.</p>
+      <button class="revealButton" onclick="reveal('fullMap')">Reveal full map</button>
+      <div id="fullMap" style="display: none;">
+        <p>We have highlighted the missing lines in blue.</p>
+        <center><img width="70%" src="./Images/FullMap.png" alt="A map of all vectors between nodes with distances matching the reference table provided."></center>
+      </div>
+      <h3>Step 2: Minimum Spanning Tree (MST)</h3>
+      <p>For this problem, we chose to produce something called a Minimum Spanning Tree developed using an approach called <em>Prim's Algorithm</em>. This connects all the places together with the shortest possible routes. Let me take you through how this works.</p>
+      <ol>
+        <li>
+          <p>Look at Aberystwyth and identify the shortest route leading away.</p>
+          <button class="revealButton" onclick="reveal('step1')">Reveal stage solution</button>
+          <div id="step1" style="display: none;">
+            <p></p>
+            <div class="twoColumnGrid">
+              <div>
+                <img class="border" style="padding: 5%;" width="90%" src="./Images/Step1.png" alt="A map showing only the connection between Aberystwyth and Machynlleth.">
+              </div>
+              <div></div>
+            </div>
+          </div>
+        </li>
+        <br>
+        <li>
+          <p>Now find the shortest route away from either of these connected nodes. But wait - there are two options! This means we will need to create a second spanning tree so we can follow both possibilities.</p>
+          <button class="revealButton" onclick="reveal('step2')">Reveal stage solution</button>
+          <div id="step2" style="display: none;">
+            <div class="twoColumnGrid">
+              <div>
+                <p>Route 1:</p>
+                <img class="border" style="padding: 5%;" width="90%" src="./Images/Step2a.png" alt="In this route we have Aberystwyth connected to Machynlleth, and Machynlleth connected to Newtown">
+              </div>
+              <div>
+                <p>Route 2:</p>
+                <img class="border" style="padding: 5%;" width="90%" src="./Images/Step2b.png" alt="In this route we have Aberystwyth connected to Machynlleth, and Machynlleth connected to Llanidloes">
+              </div>
+            </div>
+          </div>
+        </li>
+        <br>
+        <li>
+          <p>The next step involves looking at which is the shortest route available to connect a different town to our network. Each time we do this we are connecting new towns to our network.</p>
+          <button class="revealButton" onclick="reveal('step3')">Reveal stage solution</button>
+          <div id="step3" style="display: none;">
+            <div class="twoColumnGrid">
+              <div>
+                <p>Route 1:</p>
+                <img class="border" style="padding: 5%;" width="90%" src="./Images/Step3a.png" alt="The route between Newtown and Llanidloes has now been added">
+              </div>
+              <div>
+                <p>Route 2:</p>
+                <img class="border" style="padding: 5%;" width="90%" src="./Images/Step3b.png" alt="The route between Newtown and Llanidloes has now been added">
+              </div>
+            </div>
+          </div>
+        </li>
+        <li>
+          <p>Repeat the previous step to attach the last to towns to our network.</p>
+          <button class="revealButton" onclick="reveal('step4')">Reveal stage solution</button>
+          <div id="step4" style="display: none;">
+            <div class="twoColumnGrid">
+              <div>
+                <p>Route 1:</p>
+                <img class="border" style="padding: 5%;" width="90%" src="./Images/Step4a.png" alt="The routes of Newtown to Welshpool and Newtown to Builth Wells have been added">
+              </div>
+              <div>
+                <p>Route 2:</p>
+                <img class="border" style="padding: 5%;" width="90%" src="./Images/Step4b.png" alt="The routes of Newtown to Welshpool and Newtown to Builth Wells have been added">
+              </div>
+            </div>
+          </div>
+        </li>
+      </ol>
+      <h3>Step 3: Forming the loop</h3>
+      <p>We now have two Minimum Spanning Trees connecting our towns with the shortest routes. However, these routes are not suitable for the challenge set as to travel to each place and back to Aberystwyth, Santa would have to stop at some places more than once.</p>
+      <p>So, we need to consider how to form this into a loop.</p>
+      <p>To do this, let us look at our routes. In both cases our route splits at Newtown. We need to look at how we can remove the longest of these splits and replace them with a loop connecting back to Aberystwyth.</p>
+      <button class="revealButton" onclick="reveal('loops')">Answer</button>
+      <div id="loops" style="display: none;">
+        <p>In the below maps the new additions are marked with black dashed lines and removed routes with red dashed lines.</p>
+        <div class="twoColumnGrid">
+          <div class="border" style="padding: 5%;">
+            <p>Route 1:</p>
+            <img width="90%" src="./Images/Loopa.png" alt="The routes of Newtown to Welshpool and Newtown to Builth Wells have been removed and replaced with three new routes: Llanidloes to Builth Wells, Builth Wells to Welshpool, and Welshpool to Aberystwyth">
+            <p>The final loop would be :</p>
+            <p>Aberystwyth &rarr; Machynlleth &rarr; Newtown &rarr; Llanidloes &rarr; Builth Wells &rarr; Welshpool &rarr; Aberystwyth</p>
+            <p>The total distance would be:</p>
+            <p>18 + 17 + 11 + 27 + 37 + 43 = 153</p>
+          </div>
+          <div class="border" style="padding: 5%;">
+            <p>Route 2:</p>
+            <img width="90%" src="./Images/Loopb.png" alt="The route of Newtown to Builth Wells has been removed and replaced with two new routes: Aberystwyth to Builth Wells and Builth Wells to Welshpool">
+            <p>The final loop would be:</p>
+            <p>Aberystwyth &rarr; Machynlleth &rarr; Llanidloes &rarr; Newtown &rarr; Welshpool &rarr; Builth Wells &rarr; Aberystwyth</p>
+            <p>The total distance would be:</p>
+            <p>18 + 17 + 11 + 12 + 37 + 34 = 129</p>
+          </div>
+        </div>
+        <center><p><strong>This means that Route 2 creates the shortest route for Santa to complete this challenge!</strong></p></center>
+      </div>
+      <br>
+      <br>
+      <div class="lineBreak"></div>
+      <br>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('intro','shownText')">Prev</button></div>
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+    </div>
+  </div>
+  
+  <div id="homePageButton"></div>
+</body>
+</html>
+

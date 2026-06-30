@@ -1,0 +1,792 @@
+<!--MISSING: Alt text for graph images. Sent to translation 29/4/26-->
+<!--MISSING: Welsh version of the graph selection flow chart (currently marked as yn Saesneg)-->
+<!doctype html>
+<html>
+<heading>
+  <title>Graphs</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="I have data - now, what type of graph should I use? An online resource guiding learners through the terminology (GCSE) and graph selection process.">
+  <meta name="keywords" content="free, educational, outreach, workshop, Aberystwyth, Aber, teacher, learner, student, GCSE, A-Level, graphs, science, surveys, data, charts">
+  <meta name="author" content="nar25">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Which graph should I use?">
+  <meta name="twitter:description" content="I have data - now, what type of graph should I use? An online resource guiding learners through the terminology (GCSE) and graph selection process.">
+  <meta name="twitter:image" content="https://outreach-hub.aber.ac.uk/STEM/DataScience/Graphs/Images/graphs.png">
+  <meta property="og:url" content="https://outreach-hub.aber.ac.uk/STEM/DataScience/Graphs/index.html" />
+  <meta property="og:title" content="Which graph should I use?" />
+  <meta property="og:description" content="I have data - now, what type of graph should I use? An online resource guiding learners through the terminology (GCSE) and graph selection process." />
+  <meta property="og:site_name" content="Aberystwyth University's Outreach Hub" />
+  <meta property="og:image" content="https://outreach-hub.aber.ac.uk/STEM/DataScience/Graphs/Images/graphs.png" />
+
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../Templates/Styles/tables.css">
+  <link rel="stylesheet" href="../../Templates/Styles/grids.css">
+  <script src="https://outreach-hub.aber.ac.uk/Templates/Scripts/guidePages.js"></script>
+  
+</heading>
+<body onload="activateJS('dataSci', 'done', '3')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div id="mainBody"></div>
+
+  <div id="cymraeg" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" onclick="guideLang('0')">English</a></p>
+    </div>
+    <h1>Graffiau</h1>
+    <div id="selectedContent"></div>
+    <div id="section0" style="display: none;">
+      <p>Rydyn ni wedi datblygu'r adnodd hwn i helpu dysgwyr i ddeall mwy am ddewis, llunio a darllen gwahanol fathau o graffiau.</p>
+      <p>Mae graffiau'n cael eu defnyddio i arddangos gwybodaeth at amrywiaeth o wahanol ddibenion - boed yn arolygon, polau, arbrofion gwyddonol neu werthiant (i enwi dim ond rhai) - ac mae'n bwysig ein bod ni'n gallu eu deall.</p>
+      <p>Cliciwch ar y botwm 'Nesaf' isod i ddechrau deall sut i ddewis y graff cywir ar gyfer y data.</p>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section1" style="display: none;">
+      <h2>Rhai diffiniadau</h2>
+      <p>Cyn i ni ddechrau, dyma ambell i derm allweddol y mae angen i chi eu gwybod i helpu gyda'r broses.</p>
+      <ul>
+        <li>
+          <strong><em>Newidyn Annibynnol:</em></strong> Y peth a newidiwyd (arbrawf) neu'r opsiynau sydd ar gael (arolwg).
+        </li>
+        <li>
+          <strong><em>Newidyn Dibynnol:</em></strong> Y peth a fesurwyd (arbrawf) neu'r canlyniadau (arolwg).
+        </li>
+        <li>
+          <strong><em>Data Di-dor:</em></strong> Gwerthoedd mesuradwy gyda degolion posib.
+        </li>
+        <li>
+          <strong><em>Data Arwahanol:</em></strong> Rhifau cyfan rhifadwy
+        </li>
+        <li>
+          <strong><em>Data Categor&iuml;aidd:</em></strong> Gwerthoedd sy'n trefnu'n grwpiau, labeli neu eiriau.
+        </li>
+      </ul>
+      <p><button class="revealButton" onclick="reveal('eg1')">Dangos Enghreifftiau</button></p>
+      <div id="eg1" style="display: none;">
+        <h3>Enghreifftiau:</h3>
+        <p>Yn aml, nid yw darllen diffiniadau yn ddigon i'n helpu i'w deall. Rydyn ni felly wedi paratoi rhai enghreifftiau ar eich cyfer chi.</p>
+        <p><strong>Set ddata 1</strong></p>
+        <p>Gofynnwyd i 10 disgybl enwi eu hoff ffrwythau, a chofnodwyd y data mewn tabl:</p>
+        <table class="resultsTable" width="20%">
+          <tr>
+            <th>Ffrwyth	</th><th>Cyfanswm</th>
+          </tr>
+          <tr>
+            <td>Afal</td><td>4</td>             
+          </tr>
+          <tr>
+            <td>Oren</td><td>1</td>
+          </tr>
+          <tr>
+            <td>Banana</td><td>3</td>
+          </tr>
+          <tr>
+            <td>Grawnwin</td><td>2</td> 
+          </tr>
+        </table>
+        <p>1. Pa golofn o'r tabl sy'n dangos y <em>newidyn annibynnol</em> a pha un yw'r <em>newidyn dibynnol</em>?
+        <p>2. Ai data di-dor, arwahanol neu gategor&iuml;aidd yw'r ffrwythau?</p>
+        <p>3. Ai data di-dor, arwahanol neu gategor&iuml;aidd yw'r cyfanswm ar gyfer pob ffrwyth?</p>
+        <p><button class="revealButton" onclick="reveal('ans1')">Dangos Atebion</button></p>
+        <div id="ans1" style="display: none;">
+          <p>1. Y rhestr o ffrwythau sydd ar gael i'w dewis yw'r <em>newidyn annibynnol</em>, a'r cyfanswm ar gyfer pob un yw'r <em>newidyn dibynnol</em>.</p>
+          <p>2. Mae enwau'r ffrwythau yn eiriau yn hytrach na rhifau, felly data <em>categor&iuml;aidd</em> yw hwn.</p>
+          <p>3. Mae'r cyfansymiau i gyd yn rhifau cyfan, felly data <em>arwahanol</em> yw hwn.</p>
+        </div>
+        <p class="lineBreak"></p>
+        <p><strong>Set ddata 2</strong></p>
+        <p>Mae athro yn penderfynu mesur tymheredd ei baneidiau o goffi dros amser.</p>
+        <p>1. Beth yw'r newidynnau <em>annibynnol</em> a <em>dibynnol</em> ar gyfer hyn?</p>
+        <p>2. Pa fath o ddata yw mesuriadau tymheredd?</p>
+        <p>3. Pa fath o ddata yw amser?</p>
+        <p><button class="revealButton" onclick="reveal('ans2')">Dangos Atebion</button></p>
+        <div id="ans2" style="display: none;">
+          <p>1. Mae'r athro yn mesur y tymheredd, sy'n golygu mai dyna yw'r newidyn dibynnol. Amser fyddai'r newidyn annibynnol.</p>
+          <p>2. Mae tymheredd yn werth rhifiadol mesuredig, sy'n golygu ei fod yn ddata di-dor.</p>
+          <p>3. Mae amser hefyd yn werth rhifiadol mesuredig, sy'n golygu ei fod yn ddata di-dor.</p>
+        </div>
+        <p class="lineBreak"></p>
+        <!--<p><strong>Data Set 3</strong></p>
+        <p>A class looks at which height categories 18 volunteers fall into.</p>
+        <table class="resultsTable" width="40%">
+          <tr>
+            <th>Height</th><th>Total</th>
+          </tr>
+          <tr>
+            <td>130-139cm</td><td>2</td>
+          </tr>
+          <tr>
+            <td>140-149cm</td><td>5</td>
+          </tr>
+          <tr>
+            <td>150-159cm</td><td>8</td>
+          </tr>
+          <tr>
+            <td>160-169cm</td><td>3</td>
+          </tr>
+        </table>
+        <p>1. Which variable is the independent?</p>
+        <p>2. What type of data is the height?</p>
+        <p>3. What type of data is the total?</p>
+        <p><button class="revealButton" onclick="reveal('ans3')">Show Answers</button></p>
+        <div id="ans3" style="display: none;">
+          <p>1. In this situation, the height is the independent variable with the count being the dependent one.</p>
+          <p>2. The height measurements have been grouped, making this categorical data.</p>
+          <p>3. The total is a count, making it discrete data.</p>
+        </div>
+        <p class="lineBreak"></p>-->
+        <p><strong>Set ddata 3</strong></p>
+        <p>Casglodd ysgol y data canlynol am y grwpiau dosbarth ym Mlwyddyn 8</p>
+        <table class="resultsTable" width="50%">
+          <tr>
+            <th>Gr&wcirc;p Dosbarth</th><th>Nifer y disgyblion</th><th>Cyfartaledd taldra (cm)</th>
+          </tr>
+          <tr>
+            <td>Aderyn 8</td><td>28</td><td>152.4</td>
+          </tr>
+          <tr>
+            <td>Cwmhir 8</td><td>30</td><td>158.1</td>
+          </tr>
+          <tr>
+            <td>Tarren 8</td><td>27</td><td>149.9</td>
+          </tr>
+          <tr>
+            <td>Glyncoed 8</td><td>29</td><td>160.2</td>
+          </tr>
+          <tr>
+            <td>Eryri 8</td><td>31</td><td>155.5</td>
+          </tr>
+        </table>
+        <p>1. Pa fath o ddata yw enw'r gr&wcirc;p dosbarth?</p>
+        <p>2. Ai data di-dor neu ddata arwahanol yw maint y dosbarth?</p>
+        <p>3. Pa fath o ddata yw'r mesuriadau taldra?</p>
+        <p>4. Os ydyn ni'n edrych ar ba ddosbarth sydd &acirc;'r cyfartaledd taldra uchaf, pa ddata yw'r newidyn annibynnol?</p>
+        <p>5. Beth fyddai'r newidyn annibynnol pe baech chi'n edrych ar effaith maint dosbarth ar gyfartaledd taldra?</p>
+        <p>6. I gloi, os yw'r cwestiwn dan sylw yn ystyried a yw taldra yn dylanwadu ar y dosbarth y rhoddwyd disgybl ynddo, pa newidyn yw'r un dibynnol?</p>
+        <p><button class="revealButton" onclick="reveal('ans4')">Dangos Atebion</button></p>
+        <div id="ans4" style="display: none;">
+          <p>1. Enwau yw'r rhain, sy'n golygu mai data categor&iuml;aidd yw hwn.</p>
+          <p>2. Nifer yw maint dosbarth, sy'n golygu ei fod yn ddata arwahanol.</p>
+          <p>3. Mae'r cyfartaledd taldra yn werth rhifiadol mesuredig, sy'n golygu ei fod yn ddata di-dor.</p>
+          <p>4. Y gr&wcirc;p dosbarth yw'r newidyn annibynnol.</p>
+          <p>5. Maint y dosbarth yw'r newidyn annibynnol.</p>
+          <p>6. Yn yr achos hwn, y gr&wcirc;p dosbarth yw'r newidyn dibynnol.</p>
+        </div>
+        <p>Mae'r enghraifft hon yn dangos sut mae'r cwestiwn sy'n cael ei ofyn yn penderfynu pa newidyn yw'r un annibynnol a pha un yw'r newidyn dibynnol.</p>          
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section2" style="display: none;">
+      <h2>Dewis eich math o graff</h2>
+      <p>Mae deall dewis graff yn eich helpu i gyfleu canlyniadau'n glir ac i osgoi delweddau camarweiniol.</p>
+      <p>Mae llawer o wahanol fathau o siartiau a graffiau ar gael i'w defnyddio. Bydd y cwestiynau isod yn eich tywys drwy'r broses o ddewis y math gorau ar gyfer eich data.</p>
+      <p>Bydd angen i chi fod wedi nodi newidynnau annibynnol a dibynnol eich graff, yn ogystal &acirc;'r math o ddata (arwahanol, di-dor neu gategor&iuml;aidd), er mwyn bwrw ymlaen.</p>
+      <p>Bydd y botwm 'Ailosod' yn mynd &acirc; chi'n &ocirc;l i gwestiwn 1:</p>
+      <button class="revealButton" onclick="navTo('jumpTo', '2')">Ailosod</button>
+      <p>Fel dewis arall, rydyn ni wedi cynllunio siart llif i fapio'r holl opsiynau ar eich cyfer - <a href="./Images/graphSelectFlowchartCy.pdf" class="brandedLink" target="_blank">cliciwch yma i weld/argraffu'r siart llif</a>.</p>
+      <div id="questionArea">
+        <h3>Cwestiwn 1</h3>        
+        <p><strong>Ai data di-dor yw data'r newidyn annibynnol?</strong></p>
+        <p>Mae enghreifftiau o ddata di-dor yn cynnwys tymheredd, amser, m&agrave;s, hyd, uchder, cyfaint neu bellter. Mae'r rhain i gyd yn fesuradwy ar raddfa ac mae'n bosib pennu unrhyw werth iddyn nhw o fewn ystod benodol.</p>
+        <button class="revealButton" onclick="contentSelection('y1', 'questionArea')">Ie</button>&nbsp;&nbsp;&nbsp;&nbsp;
+        <button class="revealButton" onclick="contentSelection('n1', 'questionArea')">Nage</button>
+      </div>
+      <div id="y1" style="display: none;">
+        <h3>Cwestiwn 2</h3>
+        <p><strong>Ai data di-dor yw data'r newidyn dibynnol?</strong></p>
+        <p>Mae enghreifftiau o ddata di-dor yn cynnwys tymheredd, amser, m&agrave;s, hyd, uchder, cyfaint neu bellter. Mae'r rhain i gyd yn fesuradwy ar raddfa ac mae'n bosib pennu unrhyw werth iddyn nhw o fewn ystod benodol.</p>
+        <button class="revealButton" onclick="contentSelection('y1y1', 'questionArea')">Ie</button>&nbsp;&nbsp;&nbsp;&nbsp;
+        <button class="revealButton" onclick="contentSelection('y1n1', 'questionArea')">Nage</button>
+      </div>
+      <div id="n1" style="display: none;">
+        <h3>Cwestiwn 2</h3>
+        <p><strong>Ai data arwahanol yw data'r newidyn annibynnol?</strong></p>
+        <p>Mae mathau o ddata arwahanol yn tueddu i fod yn <em>nifer o</em> rywbeth. Er enghraifft, <em>nifer</em> y myfyrwyr mewn dosbarth, neu <em>nifer</em> y darnau siocled mewn cwci.</p>
+        <button class="revealButton" onclick="contentSelection('n1y1', 'questionArea')">Ie</button>&nbsp;&nbsp;&nbsp;&nbsp;
+        <button class="revealButton" onclick="contentSelection('n1n1', 'questionArea')">Nage</button>
+      </div>        
+      <div id="y1y1" style="display: none;">
+        <h3>Cwestiwn 3</h3>
+        <p><strong>Ydych chi'n edrych ar ddosbarthiad y canlyniadau?</strong></p>
+        <p>Mae'r cwestiwn hwn yn gofyn a ydych chi'n bwriadu creu rhywbeth sy'n edrych ar batrwm y set ddata gyfan yn hytrach na gwerthoedd unigol.</p>
+        <button class="revealButton" onclick="contentSelection('hist', 'questionArea')">Ydw</button>&nbsp;&nbsp;&nbsp;&nbsp;
+        <button class="revealButton" onclick="contentSelection('y1y1n1', 'questionArea')">Na ydw</button>            
+      </div>
+      <div id="y1n1" style="display: none;">
+        <h3>Cwestiwn 3</h3>
+        <p><strong>Ai data arwahanol yw'r data dibynnol?</strong></p>
+        <p>Mae mathau o ddata arwahanol yn tueddu i fod yn <em>nifer o</em> rywbeth. Er enghraifft, <em>nifer</em> y myfyrwyr mewn dosbarth, neu <em>nifer</em> y darnau siocled mewn cwci.</p>
+        <button class="revealButton" onclick="contentSelection('y1y1', 'questionArea')">Ie</button>&nbsp;&nbsp;&nbsp;&nbsp;
+        <button class="revealButton" onclick="contentSelection('y1n1n1', 'questionArea')">Nage</button>   
+      </div>
+      <div id="n1y1" style="display: none;">
+        <h3>Cwestiwn 3</h3>
+        <p><strong>Ai data di-dor yw data'r newidyn dibynnol?</strong></p>
+        <p>Mae enghreifftiau o ddata di-dor yn cynnwys tymheredd, amser, m&agrave;s, hyd, uchder, cyfaint neu bellter. Mae'r rhain i gyd yn fesuradwy ar raddfa ac mae'n bosib pennu unrhyw werth iddyn nhw o fewn ystod benodol.</p>
+        <button class="revealButton" onclick="contentSelection('scatter', 'questionArea')">Ie</button>&nbsp;&nbsp;&nbsp;&nbsp;
+        <button class="revealButton" onclick="contentSelection('n1y1n1', 'questionArea')">Nage</button>   
+      </div>
+      <div id="n1n1" style="display: none;">
+        <h3>Cwestiwn 3</h3>
+        <p><strong>A yw'r data dibynnol ar ffurf naill ai canran neu niferoedd?</strong></p>
+        <button class="revealButton" onclick="contentSelection('pie', 'questionArea')">Ie</button>&nbsp;&nbsp;&nbsp;&nbsp;
+        <button class="revealButton" onclick="contentSelection('bar', 'questionArea')">Nage</button>   
+      </div>
+      <div id="y1y1n1" style="display: none;">
+        <h3>Cwestiwn 4</h3>
+        <p><strong>Ai amser yw'r newidyn annibynnol?</strong></p>
+        <button class="revealButton" onclick="contentSelection('line', 'questionArea')">Ie</button>&nbsp;&nbsp;&nbsp;&nbsp;
+        <button class="revealButton" onclick="contentSelection('scatter', 'questionArea')">Nage</button>   
+      </div>
+      <div id="y1n1n1" style="display: none;">
+        <h3>Cam prosesu</h3>
+        <p><strong>Bydd angen i chi drosi'r newidyn dibynnol yn ganrannau</strong></p>
+        <button class="revealButton" onclick="contentSelection('hist', 'questionArea')">Nesaf</button>&nbsp;&nbsp;&nbsp;&nbsp;  
+      </div>
+      <div id="n1y1n1" style="display: none;">
+        <h3>Cwestiwn 4</h3>
+        <p><strong>Ai amser yw'r newidyn annibynnol?</strong></p>
+        <!--Give examples-->
+        <button class="revealButton" onclick="contentSelection('line', 'questionArea')">Ie</button>&nbsp;&nbsp;&nbsp;&nbsp;
+        <button class="revealButton" onclick="contentSelection('bar', 'questionArea')">Nage</button>   
+      </div>
+      <div id="bar" style="display: none;">
+        <h3>Graff Gorau:</h3>
+        <p>O ran y data rydych chi wedi'i gasglu, y graff gorau i'w ddefnyddio yw <strong>siart bar</strong>.</p>
+        <p>I gael rhagor o wybodaeth am y math hwn o graff, cliciwch ar y botwm 'Nesaf' isod a dewiswch y math o graff cyfatebol o'r ddewislen sydd yno.</p>          
+      </div>
+      <div id="hist" style="display: none;">
+        <h3>Graff Gorau:</h3>
+        <p>O ran y data rydych chi wedi'i gasglu, y graff gorau i'w ddefnyddio yw <strong>histogram</strong>.</p>
+        <p>I gael rhagor o wybodaeth am y math hwn o graff, cliciwch ar y botwm 'Nesaf' isod a dewiswch y math o graff cyfatebol o'r ddewislen sydd yno.</p>          
+      </div>
+      <div id="line" style="display: none;">
+        <h3>Graff Gorau:</h3>
+        <p>O ran y data rydych chi wedi'i gasglu, y graff gorau i'w ddefnyddio yw <strong>graff llinell</strong>.</p>
+        <p>I gael rhagor o wybodaeth am y math hwn o graff, cliciwch ar y botwm 'Nesaf' isod a dewiswch y math o graff cyfatebol o'r ddewislen sydd yno.</p>          
+      </div>
+      <div id="pie" style="display: none;">
+        <h3>Graff Gorau:</h3>
+        <p>O ran y data rydych chi wedi'i gasglu, y graff gorau i'w ddefnyddio yw <strong>siart cylch</strong> neu <strong>siart bar</strong>.</p>
+        <p>I gael rhagor o wybodaeth am y math hwn o graff, cliciwch ar y botwm 'Nesaf' isod a dewiswch y math o graff cyfatebol o'r ddewislen sydd yno.</p>          
+      </div>
+      <div id="scatter" style="display: none;">
+        <h3>Graff Gorau:</h3>
+        <p>O ran y data rydych chi wedi'i gasglu, y graff gorau i'w ddefnyddio yw <strong>graff gwasgariad</strong>.</p>
+        <p>I gael rhagor o wybodaeth am y math hwn o graff, cliciwch ar y botwm 'Nesaf' isod a dewiswch y math o graff cyfatebol o'r ddewislen sydd yno.</p>          
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section3" style="display: none;">
+      <h2>Mathau o Graffiau</h2>
+      <p>Nod unrhyw graff/siart yw arddangos canlyniadau mewn 'delwedd' unigol sy'n caniat&aacute;u i ddefnyddwyr ddeall y canlyniad ar unwaith heb orfod cyfeirio at y tabl canlyniadau. Dyma pam mae teitlau a labeli yn hanfodol i lwyddiant eich graff.</p>
+      <p>I gael rhagor o wybodaeth ac arweiniad ar wahanol fathau o graffiau, cliciwch ar y math perthnasol isod.</p>
+      <div class="threeColumnGrid">
+        <div><p><button class="revealButton" onclick="contentSelection('barChart', 'selectedContent')">Siart Bar</button></p></div>
+        <div><p><button class="revealButton" onclick="contentSelection('histogram', 'selectedContent')">Histogram</button></p></div>  
+        <div><p><button class="revealButton" onclick="contentSelection('lineGraph', 'selectedContent')">Graff Llinell</button></p></div>
+        <div><p><button class="revealButton" onclick="contentSelection('pieChart', 'selectedContent')">Siart Cylch</button></p></div>
+        <div><p><button class="revealButton" onclick="contentSelection('scatterGraph', 'selectedContent')">Graff gwasgariad</button></p></div>
+        <!--<div><p><button class="revealButton" onclick="navTo('otherGraphs')">Other</button></p></div>-->        
+      </div>
+      <!--<p>The next section looks at testing yourself and checking your understanding.</p>-->
+      <p class="lineBreak"></p>
+    </div>
+    <div id="barChart" style="display: none;">
+      <h2>Siartiau Bar</h2>
+      <center><img src="./Images/exampleBarChartCy.png" width="50%" alt="A bar chart titled 'A graph to show the favourite ice cream flavours of students in a class' with the x-axis showing flavours and the y-axis showing number of students. The bars match the heights on the y-axis for the following: 12 for vanilla, 18 for chocolate, 7 for strawberry, 5 for mint, and 14 for cookie dough. There are equal gaps between each bar."></center>        
+      <p>Mae'r rhain yn defnyddio colofnau (neu fariau) i ddangos data mewn siart. Gan amlaf, maen nhw'n cynrychioli niferoedd neu ganran o niferoedd mewn ystod o gategor&iuml;au. Mae brig y bar yn cyfateb i raddfa'r echelin y i roi syniad o'r cyfanswm ar gyfer y categori hwnnw i'r defnyddiwr. Po uchaf yw'r bar, yr uchaf yw'r nifer.</p>
+      <p><strong>Rheolau safonol siartiau bar:</strong></p>
+      <ul>
+        <li>Mae'r newidyn annibynnol <strong>bob amser</strong> yn mynd ar hyd yr echelin x (ar draws y gwaelod).</li>
+        <li>Mae angen labelu graddfeydd yn glir ac yn gywir.</li>
+        <li>Mae angen teitl a labeli echelinau er mwyn i'r defnyddiwr ddeall beth mae'n ei weld.</li>
+        <li>Dylid gadael bwlch (o'r un maint) rhwng pob bar.</li>          
+      </ul>        
+      <p class="lineBreak"></p>
+      <div class="navBar">
+        <div><button class="largeRevealButton" onclick="navTo('jumpTo', '3')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Ar &ocirc;l</button></div>
+      </div> 
+    </div>
+    <div id="histogram" style="display: none;">
+      <h2>Histogramau</h2>
+      <center><img width="50%" src="./Images/exampleHistogramCy.png" alt="A histogram entitled 'Heights of baby dragons in a creche'. This graph shows equal sized height brackets (with height measured to the nearest cm) along the x-axis and the number of dragons on the y-axis. There are no gaps between the bars. The data shown is: 3 dragons between 20 and 29cm, 8 dragons between 30 and 39cm, 12 dragons between 40 and 49cm, 6 dragons between 50 and 59cm, 1 dragon between 60 and 69cm"></center>
+      <p>Amrywiad ar siart bar yw hwn, a'r prif wahaniaeth yw'r angen i roi data di-dor mewn categor&iuml;au heb fylchau neu orgyffwrdd.</p>
+      <p>Mae'r rhain yn cael eu defnyddio ar gyfer newidynnau annibynnol fel taldra, pwysau ac oedran.</p>
+      <p><strong>Rheolau safonol histogramau:</strong></p>
+      <ul>
+        <li>Mae'r newidyn annibynnol <strong>bob amser</strong> yn mynd ar hyd yr echelin x (ar draws y gwaelod).</li>
+        <li>Mae angen labelu graddfeydd yn glir ac yn gywir.</li>
+        <li>Mae angen teitl a labeli echelinau er mwyn i'r defnyddiwr ddeall beth mae'n ei weld.</li>
+        <li>Ni ddylai fod bylchau na gorgyffwrdd rhwng bariau.</li>          
+      </ul>  
+      <p>Oherwydd natur y math hwn o siart, mae hefyd yn bosib cynnwys <em>cromlin ddosraniad</em> ar gyfer y bariau yn &ocirc;l yr angen.</p>
+      <!--Need an example but Excel sux!-->     
+      <p class="lineBreak"></p>
+      <div class="navBar">
+        <div><button class="largeRevealButton" onclick="navTo('jumpTo', '3')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Ar &ocirc;l</button></div>
+      </div> 
+    </div>
+    <div id="lineGraph" style="display: none;">
+      <h2>Graffiau Llinell</h2>
+      <center><img src="./Images/exampleLineGraphCy.png" width="50%" alt="A line graph to show distance (in metres) flown by a dragon over time (in minutes). The plotted points are at 0m at 0, 15m at 2, 35m at 4, 40m at 6, 55m at 8, and 80m at 10 minutes. These plotted points are then all connected by a line traveling from left to right."></center>
+      <p>Mae graff llinell yn cysylltu pob pwynt a nodwyd &acirc;'r nesaf yn y gyfres ar yr echelin x.</p>
+      <p>Prif ddefnydd graffiau llinell yw ar gyfer cofnodi canlyniadau dros amser. Er, mae newidynnau annibynnol cynyddol (trefn ystyrlon) eraill yn bosib, megis tymheredd, lefel sain a chrynodiadau cemegol.</p>
+      <p>Yn y rhan fwyaf o achosion, byddwch yn defnyddio graff gwasgariad gyda <em>llinell ffit orau</em> yn hytrach na graff llinell.</p>
+      <p></p>
+      <p><strong>Rheolau safonol graffiau llinell:</strong></p>
+      <ul>
+        <li>Mae'r newidyn annibynnol <strong>bob amser</strong> yn mynd ar hyd yr echelin x (ar draws y gwaelod).</li>
+        <li>Mae angen labelu graddfeydd yn glir ac yn gywir.</li>
+        <li>Mae angen teitl a labeli echelinau er mwyn i'r defnyddiwr ddeall beth mae'n ei weld.</li>
+        <li>Bydd y llinell yn cysylltu pob pwynt a nodwyd o'r chwith i'r dde.</li>          
+      </ul>   
+      <p class="lineBreak"></p>
+      <div class="navBar">
+        <div><button class="largeRevealButton" onclick="navTo('jumpTo', '3')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Ar &ocirc;l</button></div>
+      </div> 
+    </div>
+    <div id="pieChart" style="display: none;">
+      <h2>Siartiau Cylch</h2>
+      <center><img src="./Images/examplePieChartCy.png" width="50%" alt="A pie chart which shows a circle broken down into proportional coloured wedges for the different categories. The title explains how the chart is showing the main method students used to revise for a test. 35% for Short Videos, 25% for Revision Apps, 20% for Flashcards, 15% for Group Study and the last 5% for Textbook."></center>
+      <p>Siartiau crwn yw'r rhain sy'n dangos sut mae canlyniadau'n cael eu rhannu ar draws categor&iuml;au. Y drafferth wrth gynhyrchu'r rhain yw bod angen i chi gyfrifo eich graddfa gan ddefnyddio'r 360&deg; sydd ar gael. Felly, os ydych chi'n gweithio gyda chanrannau, mae sector o'r cylch gydag ongl o 3.6&deg; yn gyfystyr ag 1%, tra bod sector gydag ongl o 36&deg; yn hafal i 10%.</p>
+      <p>Mae'r rhain yn cael eu defnyddio'n bennaf ar gyfer arddangos canlyniadau arolwg, ond mae cyfyngiadau ar eu defnydd. Mae'r cyfyngiadau hynny yn cynnwys y gallu i labelu'r adrannau - mae gormod o ganlyniadau m&acirc;n eu gwerth yn creu llanast o labeli allanol - ac ni all llygad dynol weld gwahaniaeth rhwng yr onglau pan fydd canlyniadau'n cyfateb yn agos i'w gilydd. Maen nhw hefyd yn cymryd llawer o amser i'w llunio heb gymorth cyfrifiadur.</p>
+      <p><strong>Rheolau safonol siartiau cylch:</strong></p>
+      <ul>
+        <li>Dim ond gyda llai na 10 o gategor&iuml;au y dylid eu defnyddio yn ddelfrydol; fel arall, defnyddiwch siart bar.</li>
+        <li>Mae angen labelu pob sector yn glir; os nad oes lle yn y sector, tynnwch linell daclus i label y tu allan i'r cylch.</li>
+        <li>Mae angen teitl ar y siart - yn ddelfrydol, y cwestiwn a ofynnwyd yn yr arolwg.</li>       
+      </ul>
+      <p>Dyma enghraifft o sut mae siart cylch yn gallu bod yn rhy anniben ac yn anodd ei ddarllen:</p>
+      <center><img src="./Images/exampleBadPieChart1Cy.png" width="40%" alt="A pie chart with 15 different categories of snacks to show the proportions of each bought into school for a week. The numbers have become so small that 7 of category labels have ended up outside the circle."></center>
+      <p>Mae hyn hefyd yn profi sut mae dewis y categor&iuml;au anghywir yn gallu arwain at ganlyniadau dryslyd, gan mai 'Arall' yw cyfran fwyaf yr atebion.</p> 
+      <p class="lineBreak"></p>
+      <div class="navBar">
+        <div><button class="largeRevealButton" onclick="navTo('jumpTo', '3')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Ar &ocirc;l</button></div>
+      </div> 
+    </div>
+    <div id="scatterGraph" style="display: none;">
+      <h2>Graffiau Gwasgariad</h2>
+      <center><img src="./Images/exampleScatterGraphCy.png" width="50%" alt="A graph to show how the number of hours of sleep the night before (x-axis) affects the number of mistakes made in class (y-axis). There are points plotted on as crosses to mark 18 mistakes for 4 hours of sleep, 15 for 5, 12 for 6, 9 for 7, 6 for 8, 4 for 9, and finally 3 mistakes for 10 hours sleep."></center>
+      <p>Mae'r graffiau hyn yn defnyddio'r un dyluniad echel a phlotio &acirc; graff llinell, ond heb y llinell gyswllt. Dyma'r graff sy'n cael ei ddefnyddio amlaf ar gyfer canlyniadau arbrawf ac mae'n caniat&aacute;u i gr&euml;wr a/neu ddefnyddiwr y graff greu <em>llinell ffit orau</em>.</p>
+      <p>Dyma'r un graff eto, ond gyda llinell ffit orau (llinell unigol sy'n cynrychioli patrwm y data) wedi'i hychwanegu.</p>
+      <center><img src="./Images/exampleScatterGraph2Cy.png" width="50%" alt="Same as above but with a curved line showing the pattern of the plotted points."></center>
+      <p>Yn wahanol i graffiau llinell, mae hyn yn caniat&aacute;u i ni ddangos data lle mae sawl mesuriad gwahanol yn bosib ar gyfer yr un gwerth newidyn annibynnol.</p>
+      <p><strong>Rheolau safonol graffiau gwasgariad:</strong></p>
+      <ul>
+        <li>Mae'r newidyn annibynnol <strong>bob amser</strong> yn mynd ar hyd yr echelin x (ar draws y gwaelod).</li>
+        <li>Mae angen labelu graddfeydd yn glir ac yn gywir.</li>
+        <li>Mae angen teitl a labeli echelinau er mwyn i'r defnyddiwr ddeall beth mae'n ei weld.</li>
+        <li>Dylai'r pwyntiau a nodwyd fod yn glir; mae tynnu llun croes yn hytrach na dot yn helpu.</li>          
+      </ul>        
+      <p class="lineBreak"></p>
+      <div class="navBar">
+        <div><button class="largeRevealButton" onclick="navTo('jumpTo', '3')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Ar &ocirc;l</button></div>
+      </div> 
+    </div>
+    <!--Sections still to do:-->
+    <!--<div id="section4" style="display: none;">
+      <h2>Exercises</h2>
+      <p>We have put together this worksheet of questions and answers to allow learners the opportunity to test their knowledge and understanding.</p>
+      <h3>Data types</h3>
+      <h3>Identifying variables</h3>
+      <h3>Suitable graphs</h3>
+      <h3>Spot the errors</h3>
+      <p class="lineBreak"></p>
+      <div class="navBar">
+        <div><button class="largeRevealButton" onclick="navTo('jumpTo', '3')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Back</button></div>
+        <div><button class="largeRevealButton" onclick="navTo('jumpTo', '5')">Next &nbsp;&nbsp;&nbsp;&nbsp;&rArr;</button></div>
+      </div>
+    </div>
+    <div id="section5" style="display: none;">
+      <h2>Extension Activity</h2>
+      <p class="lineBreak"></p>
+      <div class="navBar">
+        <div><button class="largeRevealButton" onclick="navTo('jumpTo', '3')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Back</button></div>
+      </div>
+    </div>-->
+  </div>
+  <div id="english" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" onclick="guideLang('1')">Cymraeg</a></p>
+    </div>
+    <h1>Graphs</h1>
+    <div id="selectedContent"></div>
+    <div id="section0" style="display: none;">
+      <p>We have developed this resource to help learners understand more about choosing, drawing, and reading different graph types.</p>
+      <p>Graphs are used to display information for a variety of different purposes - whether they be surveys, polls, science experiments, or sales (to name just a few uses) - our ability to understand them is important.</p>
+      <p>Click on the next button below to get started with how to choose the right graph for the data.</p>
+      <p class="lineBreak"></p>
+    </div>
+      <div id="section1" style="display: none;">
+        <h2>Some definitions</h2>
+        <p>Before we get started, here are some key terms you will need to know to help with the process.</p>
+        <ul>
+          <li>
+            <strong><em>Independent Variable:</em></strong> The thing that was changed (experiment) or the options made available (survey).
+          </li>
+          <li>
+            <strong><em>Dependent Variable:</em></strong> The thing that was measured (experiment) or the results (survey)
+          </li>
+          <li>
+            <strong><em>Continuous Data:</em></strong> Measurable values with possible decimals
+          </li>
+          <li>
+            <strong><em>Discrete Data:</em></strong> Countable whole numbers
+          </li>
+          <li>
+            <strong><em>Categorical Data:</em></strong> Values that sort into groups, labels, or words.
+          </li>
+        </ul>
+        <p><button class="revealButton" onclick="reveal('eg1')">Show Examples</button></p>
+        <div id="eg1" style="display: none;">
+          <h3>Examples:</h3>
+          <p>Just reading definitions is often not enough to help us to understand them. So, we've prepared some examples for you.</p>
+          <p><strong>Data Set 1</strong></p>
+          <p>10 pupils were asked about their favourite fruit, the data was recorded in a table:</p>
+          <table class="resultsTable" width="20%">
+            <tr>
+              <th>Fruit</th><th>Total</th>
+            </tr>
+            <tr>
+              <td>Apple</td><td>4</td>             
+            </tr>
+            <tr>
+              <td>Orange</td><td>1</td>
+            </tr>
+            <tr>
+              <td>Banana</td><td>3</td>
+            </tr>
+            <tr>
+              <td>Grape</td><td>2</td> 
+            </tr>
+          </table>
+          <p>1. Which column of this table shows the <em>independent</em> and which is the <em>dependent</em> variable?</p>
+          <p>2. Is the fruit continuous, discrete, or categorical data?</p>
+          <p>3. Is the total for each fruit continuous, discrete, or categorical data?</p>
+          <p><button class="revealButton" onclick="reveal('ans1')">Show Answers</button></p>
+          <div id="ans1" style="display: none;">
+            <p>1. The list of fruit available to choose from is the <em>independent</em> variable with total for each being the <em>dependent</em>.</p>
+            <p>2. The fruit names are words rather than numbers, so this is <em>categorical</em> data.</p>
+            <p>3. The totals are whole numbers only, so this is <em>discrete</em> data.</p>
+          </div>
+          <p class="lineBreak"></p>
+          <p><strong>Data Set 2</strong></p>
+          <p>A teacher decides to measure the temperature of their cup of coffee over time.</p>
+          <p>1. What are the <em>independent</em> and <em>dependent</em> variables for this?</p>
+          <p>2. Temperature measurements are what type of data?</p>
+          <p>3. Time is a type of what data?</p>
+          <p><button class="revealButton" onclick="reveal('ans2')">Show Answers</button></p>
+          <div id="ans2" style="display: none;">
+            <p>1. The teacher is measuring the temperature which makes it the <em>dependent</em> variable. The independent variable would be time.</p>
+            <p>2. Temperature is a measured numerical value, making it continuous data.</p>
+            <p>3. Time is also a measured numerical value, making it continuous data.</p>
+          </div>
+          <p class="lineBreak"></p>
+          <!--<p><strong>Data Set 3</strong></p>
+          <p>A class looks at which height categories 18 volunteers fall into.</p>
+          <table class="resultsTable" width="40%">
+            <tr>
+              <th>Height</th><th>Total</th>
+            </tr>
+            <tr>
+              <td>130-139cm</td><td>2</td>
+            </tr>
+            <tr>
+              <td>140-149cm</td><td>5</td>
+            </tr>
+            <tr>
+              <td>150-159cm</td><td>8</td>
+            </tr>
+            <tr>
+              <td>160-169cm</td><td>3</td>
+            </tr>
+          </table>
+          <p>1. Which variable is the independent?</p>
+          <p>2. What type of data is the height?</p>
+          <p>3. What type of data is the total?</p>
+          <p><button class="revealButton" onclick="reveal('ans3')">Show Answers</button></p>
+          <div id="ans3" style="display: none;">
+            <p>1. In this situation, the height is the independent variable with the count being the dependent one.</p>
+            <p>2. The height measurements have been grouped, making this categorical data.</p>
+            <p>3. The total is a count, making it discrete data.</p>
+          </div>
+          <p class="lineBreak"></p>-->
+          <p><strong>Data Set 3</strong></p>
+          <p>A school collected this data about their year 8 form groups</p>
+          <table class="resultsTable" width="50%">
+            <tr>
+              <th>Form Group</th><th>Number of pupils</th><th>Average height (cm)</th>
+            </tr>
+            <tr>
+              <td>Aderyn 8</td><td>28</td><td>152.4</td>
+            </tr>
+            <tr>
+              <td>Cwmhir 8</td><td>30</td><td>158.1</td>
+            </tr>
+            <tr>
+              <td>Tarren 8</td><td>27</td><td>149.9</td>
+            </tr>
+            <tr>
+              <td>Glyncoed 8</td><td>29</td><td>160.2</td>
+            </tr>
+            <tr>
+              <td>Eryri 8</td><td>31</td><td>155.5</td>
+            </tr>
+          </table>
+          <p>1. What type of data is the form group name?</p>
+          <p>2. Is the class size continuous or discrete data?</p>
+          <p>3. The height measurements are what type of data?</p>
+          <p>4. If we are looking at which form has the highest average height, which data is the independent variable?</p>
+          <p>5. If you were to instead look at whether class size affects average height, what is the independent variable?</p>
+          <p>6. Finally, if the question being investigated was whether height influenced which form a student was put in, which variable is the dependent one?</p>
+          <p><button class="revealButton" onclick="reveal('ans4')">Show Answers</button></p>
+          <div id="ans4" style="display: none;">
+            <p>1. These are names which means this is categorical data.</p>
+            <p>2. Class size is a count, making it discrete data.</p>
+            <p>3. The average height is a measured numerical value, making it continuous data.</p>
+            <p>4. The form group is the independent variable.</p>
+            <p>5. The class size is the independent variable.</p>
+            <p>6. In this case, the form group is the dependent variable.</p>
+          </div>
+          <p>This example demonstrates how the question being asked determines which variable is the independent and which is the dependent.</p>          
+        </div>
+        <p class="lineBreak"></p>
+      </div>
+      <div id="section2" style="display: none;">
+        <h2>Choosing your graph type</h2>
+        <p>Understanding graph choice helps you communicate results clearly and avoid misleading visuals.</p>
+        <p>There are many different chart and graph types available to use. The below questions will take you through how to select the best type for your data.</p>
+        <p>You will need to have identified the independent and dependent variables of your graph, as well as the data type (discrete, continuous, or categorical), to proceed.</p>
+        <p>This reset button will return you to question 1:</p>
+        <button class="revealButton" onclick="navTo('jumpTo', '2')">Reset</button>
+        <p>Alternatively, we have designed a flowchart to map out all the options for you - <a href="./Images/graphSelectFlowchart.pdf" class="brandedLink" target="_blank">click here to view/print the flowchart</a>.</p>
+        <div id="questionArea">
+          <h3>Question 1</h3>        
+          <p><strong>Is the independent variable's data continuous?</strong></p>
+          <p>Examples of continuous data could include temperature, time, mass, length, height, volume, distance. These are all measurable on a scale and can take any value within a range.</p>
+          <button class="revealButton" onclick="contentSelection('y1', 'questionArea')">Yes</button>&nbsp;&nbsp;&nbsp;&nbsp;
+          <button class="revealButton" onclick="contentSelection('n1', 'questionArea')">No</button>
+        </div>
+        <div id="y1" style="display: none;">
+          <h3>Question 2</h3>
+          <p><strong>Is the dependent variable's data continuous?</strong></p>
+          <p>Examples of continuous data could include temperature, time, mass, length, height, volume, distance. These are all measurable on a scale and can take any value within a range.</p>
+          <button class="revealButton" onclick="contentSelection('y1y1', 'questionArea')">Yes</button>&nbsp;&nbsp;&nbsp;&nbsp;
+          <button class="revealButton" onclick="contentSelection('y1n1', 'questionArea')">No</button>
+        </div>
+        <div id="n1" style="display: none;">
+          <h3>Question 2</h3>
+          <p><strong>Is the independent variable's data discrete?</strong></p>
+          <p>Discrete data types tend to be the <em>number of</em> something. For example, the <em>number of</em> students in a class, or the <em>number of</em> chocolate chips in a cookie.</p>
+          <button class="revealButton" onclick="contentSelection('n1y1', 'questionArea')">Yes</button>&nbsp;&nbsp;&nbsp;&nbsp;
+          <button class="revealButton" onclick="contentSelection('n1n1', 'questionArea')">No</button>
+        </div>        
+        <div id="y1y1" style="display: none;">
+          <h3>Question 3</h3>
+          <p><strong>Are you looking at the distribution of results?</strong></p>
+          <p>This is asking if you are looking to draw something that looks at the pattern in the whole data set rather than for individual values.</p>
+          <button class="revealButton" onclick="contentSelection('hist', 'questionArea')">Yes</button>&nbsp;&nbsp;&nbsp;&nbsp;
+          <button class="revealButton" onclick="contentSelection('y1y1n1', 'questionArea')">No</button>            
+        </div>
+        <div id="y1n1" style="display: none;">
+          <h3>Question 3</h3>
+          <p><strong>Is the dependent data discrete?</strong></p>
+          <p>Discrete data types tend to be the <em>number of</em> something. For example, the <em>number of</em> students in a class, or the <em>number of</em> chocolate chips in a cookie.</p>
+          <button class="revealButton" onclick="contentSelection('y1y1', 'questionArea')">Yes</button>&nbsp;&nbsp;&nbsp;&nbsp;
+          <button class="revealButton" onclick="contentSelection('y1n1n1', 'questionArea')">No</button>   
+        </div>
+        <div id="n1y1" style="display: none;">
+          <h3>Question 3</h3>
+          <p><strong>Is the dependent data continuous?</strong></p>
+          <p>Examples of continuous data could include temperature, time, mass, length, height, volume, distance. These are all measurable on a scale and can take any value within a range.</p>
+          <button class="revealButton" onclick="contentSelection('scatter', 'questionArea')">Yes</button>&nbsp;&nbsp;&nbsp;&nbsp;
+          <button class="revealButton" onclick="contentSelection('n1y1n1', 'questionArea')">No</button>   
+        </div>
+        <div id="n1n1" style="display: none;">
+          <h3>Question 3</h3>
+          <p><strong>Is the dependent data in the form of either percentage or counts?</strong></p>
+          <button class="revealButton" onclick="contentSelection('pie', 'questionArea')">Yes</button>&nbsp;&nbsp;&nbsp;&nbsp;
+          <button class="revealButton" onclick="contentSelection('bar', 'questionArea')">No</button>   
+        </div>
+        <div id="y1y1n1" style="display: none;">
+          <h3>Question 4</h3>
+          <p><strong>Is the independent variable time?</strong></p>
+          <button class="revealButton" onclick="contentSelection('line', 'questionArea')">Yes</button>&nbsp;&nbsp;&nbsp;&nbsp;
+          <button class="revealButton" onclick="contentSelection('scatter', 'questionArea')">No</button>   
+        </div>
+        <div id="y1n1n1" style="display: none;">
+          <h3>Processing stage</h3>
+          <p><strong>You will need to convert the dependent variable into percentages</strong></p>
+          <button class="revealButton" onclick="contentSelection('hist', 'questionArea')">Next</button>&nbsp;&nbsp;&nbsp;&nbsp;  
+        </div>
+        <div id="n1y1n1" style="display: none;">
+          <h3>Question 4</h3>
+          <p><strong>Is your independent variable time?</strong></p>
+          <!--Give examples-->
+          <button class="revealButton" onclick="contentSelection('line', 'questionArea')">Yes</button>&nbsp;&nbsp;&nbsp;&nbsp;
+          <button class="revealButton" onclick="contentSelection('bar', 'questionArea')">No</button>   
+        </div>
+        <div id="bar" style="display: none;">
+          <h3>Best Graph:</h3>
+          <p>For the data you've collected, the best graph to use is a <strong>bar chart</strong>.</p>
+          <p>For more information on this graph type, click on the next button below and select the matching graph type from the menu provided.</p>          
+        </div>
+        <div id="hist" style="display: none;">
+          <h3>Best Graph:</h3>
+          <p>For the data you've collected, the best graph to use is a <strong>histogram</strong>.</p>
+          <p>For more information on this graph type, click on the next button below and select the matching graph type from the menu provided.</p>          
+        </div>
+        <div id="line" style="display: none;">
+          <h3>Best Graph:</h3>
+          <p>For the data you've collected, the best graph to use is a <strong>line graph</strong>.</p>
+          <p>For more information on this graph type, click on the next button below and select the matching graph type from the menu provided.</p>          
+        </div>
+        <div id="pie" style="display: none;">
+          <h3>Best Graph:</h3>
+          <p>For the data you've collected, the best graph to use is either a <strong>pie chart</strong> or a <strong>bar graph</strong>.</p>
+          <p>For more information on this graph type, click on the next button below and select the matching graph type from the menu provided.</p>          
+        </div>
+        <div id="scatter" style="display: none;">
+          <h3>Best Graph:</h3>
+          <p>For the data you've collected, the best graph to use is a <strong>scatter graph</strong>.</p>
+          <p>For more information on this graph type, click on the next button below and select the matching graph type from the menu provided.</p>          
+        </div>
+        <p class="lineBreak"></p>
+      </div>
+      <div id="section3" style="display: none;">
+        <h2>Graph Types</h2>
+        <p>The aim of any graph/chart is to display results in a single 'image' that allows viewers to instantly understand the outcome without needing to refer to the results table. This is why titles and labels are vital to your graph's success.</p>
+        <p>For more information and guidance on different graph types please click on the relevant type below.</p>
+        <div class="threeColumnGrid">
+          <div><p><button class="revealButton" onclick="contentSelection('barChart', 'selectedContent')">Bar Chart</button></p></div>
+          <div><p><button class="revealButton" onclick="contentSelection('histogram', 'selectedContent')">Histogram</button></p></div>  
+          <div><p><button class="revealButton" onclick="contentSelection('lineGraph', 'selectedContent')">Line Graph</button></p></div>
+          <div><p><button class="revealButton" onclick="contentSelection('pieChart', 'selectedContent')">Pie Chart</button></p></div>
+          <div><p><button class="revealButton" onclick="contentSelection('scatterGraph', 'selectedContent')">Scatter Graph</button></p></div>
+          <!--<div><p><button class="revealButton" onclick="navTo('otherGraphs')">Other</button></p></div>-->        
+        </div>
+        <!--<p>The next section looks at testing yourself and checking your understanding.</p>-->
+        <p class="lineBreak">
+      </div>
+      <div id="barChart" style="display: none;">
+        <h2>Bar Charts</h2>
+        <center><img src="./Images/exampleBarChart.png" width="50%" alt="A bar chart titled 'A graph to show the favourite ice cream flavours of students in a class' with the x-axis showing flavours and the y-axis showing number of students. The bars match the heights on the y-axis for the following: 12 for vanilla, 18 for chocolate, 7 for strawberry, 5 for mint, and 14 for cookie dough. There are equal gaps between each bar."></center>        
+        <p>These use columns (or bars) to show data in a chart. Most often the count or a percentage of a count for a range of categories. The top of the bar reads across to the y-axis to give the viewer an idea of the total for that category. The taller the bar, the higher the count.</p>
+        <p><strong>The standard rules of bar charts:</strong></p>
+        <ul>
+          <li>The independent variable <strong>always</strong> goes along the x-axis (across the bottom).</li>
+          <li>Scales need to be labelled clearly and correctly.</li>
+          <li>A title and axis labels are needed for the viewer to understand what they are looking at.</li>
+          <li>There should be gaps (of the same size) between each bar.</li>          
+        </ul>        
+        <p class="lineBreak"></p>
+        <div class="navBar">
+          <div><button class="largeRevealButton" onclick="navTo('jumpTo', '3')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Back</button></div>
+        </div> 
+      </div>
+      <div id="histogram" style="display: none;">
+        <h2>Histogram</h2>
+        <center><img width="50%" src="./Images/exampleHistogram.png" alt="A histogram entitled 'Heights of baby dragons in a creche'. This graph shows equal sized height brackets (with height measured to the nearest cm) along the x-axis and the number of dragons on the y-axis. There are no gaps between the bars. The data shown is: 3 dragons between 20 and 29cm, 8 dragons between 30 and 39cm, 12 dragons between 40 and 49cm, 6 dragons between 50 and 59cm, 1 dragon between 60 and 69cm"></center>
+        <p>This is a variation of a bar chart, the main difference being the need to put our continuous data into categories with no gaps or overlap.</p>
+        <p>These are used for independent variables such as height, weight, and age.</p>
+        <p><strong>The standard rules of histograms:</strong></p>
+        <ul>
+          <li>The independent variable <strong>always</strong> goes along the x-axis (across the bottom).</li>
+          <li>Scales need to be labelled clearly and correctly.</li>
+          <li>A title and axis labels are needed for the viewer to understand what they are looking at.</li>
+          <li>There should be no gaps or overlapping between bars.</li>          
+        </ul>  
+        <p>Due to the nature of this type of chart, we can also include a <em>distribution curve</em> for the bars when needed.</p>
+        <!--Need an example but Excel sux!-->     
+        <p class="lineBreak"></p>
+        <div class="navBar">
+          <div><button class="largeRevealButton" onclick="navTo('jumpTo', '3')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Back</button></div>
+        </div> 
+      </div>
+      <div id="lineGraph" style="display: none;">
+        <h2>Line Graphs</h2>
+        <center><img src="./Images/exampleLineGraph.png" width="50%" alt="A line graph to show distance (in metres) flown by a dragon over time (in minutes). The plotted points are at 0m at 0, 15m at 2, 35m at 4, 40m at 6, 55m at 8, and 80m at 10 minutes. These plotted points are then all connected by a line traveling from left to right."></center>
+        <p>A line graph connects each plotted result to the next in the series on the x-axis.</p>
+        <p>The main use for line graphs is for recording results over time. Although, other progressive (meaningful order) independent variables are possible, such as temperature, sound level, and chemical concentrations.</p>
+        <p>In most instances, you will use a scatter graph with a <em>line of best fit</em> rather than a line graph.</p>
+        <p></p>
+        <p><strong>The standard rules of line graphs:</strong></p>
+        <ul>
+          <li>The independent variable <strong>always</strong> goes along the x-axis (across the bottom).</li>
+          <li>Scales need to be labelled clearly and correctly.</li>
+          <li>A title and axis labels are needed for the viewer to understand what they are looking at.</li>
+          <li>The line will join each plotted result from left to right.</li>          
+        </ul>   
+        <p class="lineBreak"></p>
+        <div class="navBar">
+          <div><button class="largeRevealButton" onclick="navTo('jumpTo', '3')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Back</button></div>
+        </div> 
+      </div>
+      <div id="pieChart" style="display: none;">
+        <h2>Pie Charts</h2>
+        <center><img src="./Images/examplePieChart.png" width="50%" alt="A pie chart which shows a circle broken down into proportional coloured wedges for the different categories. The title explains how the chart is showing the main method students used to revise for a test. 35% for Short Videos, 25% for Revision Apps, 20% for Flashcards, 15% for Group Study and the last 5% for Textbook."></center>
+        <p>These are circle charts that show how results are split across categories. The difficulty in producing these is that you will need to calculate your scale using the 360&deg; available. So, if you are working in percentages, a section of the 'pie' (circle) with an angle of 3.6&deg; is the same as 1%, whilst a section with an angle of 36&deg; equals 10%.</p>
+        <p>These are mostly used for displaying survey results but have limitations. These include, being able to label the sections - too many small value results make it a mess of external labels or having results that are too closely matching for the angle's variation to be detectable easily with the human eye. They are also very time-consuming to draw without computer aid.</p>
+        <p><strong>The standard rules of pie charts:</strong></p>
+        <ul>
+          <li>Ideally, only use if less than 10 categories, otherwise use a bar chart.</li>
+          <li>Label each section clearly, if there's no space in the section, neatly draw a line to a label outside the circle.</li>
+          <li>The chart needs a title - preferably the question asked in the survey.</li>       
+        </ul>
+        <p>Here is an example of how a pie chart can become overly cluttered and hard to read:</p>
+        <center><img src="./Images/exampleBadPieChart1.png" width="40%" alt="A pie chart with 15 different categories of snacks to show the proportions of each bought into school for a week. The numbers have become so small that 7 of category labels have ended up outside the circle."></center>
+        <p>This is also a demonstration of how choosing the wrong categories can lead to confusing results, as the largest proportion of answers were 'Other'.</p> 
+        <p class="lineBreak"></p>
+        <div class="navBar">
+          <div><button class="largeRevealButton" onclick="navTo('jumpTo', '3')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Back</button></div>
+        </div> 
+      </div>
+      <div id="scatterGraph" style="display: none;">
+        <h2>Scatter Graphs</h2>
+        <center><img src="./Images/exampleScatterGraph.png" width="50%" alt="A graph to show how the number of hours of sleep the night before (x-axis) affects the number of mistakes made in class (y-axis). There are points plotted on as crosses to mark 18 mistakes for 4 hours of sleep, 15 for 5, 12 for 6, 9 for 7, 6 for 8, 4 for 9, and finally 3 mistakes for 10 hours sleep."></center>
+        <p>These graphs use the same axis design and plotting as a line graph, just without the connecting line. This is the most common graph used for experiment results and allows the creator and/or user of the graph to apply a <em>line of best fit</em>.</p>
+        <p>Here is the same graph again but with a line of best fit (a single line that represents the pattern of the data) added.</p>
+        <center><img src="./Images/exampleScatterGraph2.png" width="50%" alt="Same as above but with a curved line showing the pattern of the plotted points."></center>
+        <p>Unlike line graphs, this allows us to show data that may have several differing measurements for the same independent variable value.</p>
+        <p><strong>The standard rules of scatter graphs:</strong></p>
+        <ul>
+          <li>The independent variable <strong>always</strong> goes along the x-axis (across the bottom).</li>
+          <li>Scales need to be labelled clearly and correctly.</li>
+          <li>A title and axis labels are needed for the viewer to understand what they are looking at.</li>
+          <li>The plotted points should be clear, drawing a cross rather than a dot helps.</li>          
+        </ul>        
+        <p class="lineBreak"></p>
+        <div class="navBar">
+          <div><button class="largeRevealButton" onclick="navTo('jumpTo', '3')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Back</button></div>
+        </div> 
+      </div>
+      <!--Sections still to do:-->
+      <!--<div id="section4" style="display: none;">
+        <h2>Exercises</h2>
+        <p>We have put together this worksheet of questions and answers to allow learners the opportunity to test their knowledge and understanding.</p>
+        <h3>Data types</h3>
+        <h3>Identifying variables</h3>
+        <h3>Suitable graphs</h3>
+        <h3>Spot the errors</h3>
+        <p class="lineBreak"></p>
+        <div class="navBar">
+          <div><button class="largeRevealButton" onclick="navTo('jumpTo', '3')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Back</button></div>
+          <div><button class="largeRevealButton" onclick="navTo('jumpTo', '5')">Next &nbsp;&nbsp;&nbsp;&nbsp;&rArr;</button></div>
+        </div>
+      </div>
+      <div id="section5" style="display: none;">
+        <h2>Extension Activity</h2>
+        <p class="lineBreak"></p>
+        <div class="navBar">
+          <div><button class="largeRevealButton" onclick="navTo('jumpTo', '3')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Back</button></div>
+        </div>
+      </div>-->
+    </div>
+  </div>
+  
+  <div id="homePageButton"></div>
+</body>
+</html>
+

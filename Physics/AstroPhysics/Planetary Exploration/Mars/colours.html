@@ -1,0 +1,189 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Colour Workshop</title>
+  <link rel="stylesheet" href="../../../../Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../../../Templates/Styles/grids.css">
+  <script src="../../../../Templates/Scripts/generic.js"></script>
+  <!--Collapsibles Active-->
+</heading>
+<body onload="activateJS('physics', 'done')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div class="lang">
+    <p><a class="langTab" href="./coloursCy.html">Cymraeg</a></p>
+  </div>
+ <div class="heading">
+    <h1>Colour Workshop</h1>
+    <p>This workshop is looking at what colour is, how we see colour and the difficulties of determining the colour of objects on other planet surfaces.</p>
+    < p>All of this links in to Aberystwyth University's role in the current EXOMars space expedition which will hopefully launch in 2028.</p>
+    <p>Click on the headings below to reveal more.</p>
+  </div>
+  <button type="button" class="collapsible">What is Colour?</button>
+  <div class="collapsibleContent">
+    <p>We all know about how objects have different colours. Why? What makes something a certain colour?</p>
+    <p>When we look at objects in sunlight, we are looking at them using white light from the sun.</p>
+    <p>What is so special about white light is that it is made up of lots of different colours. This can be seen when water droplets in the air split the light to form natural rainbows. We can also replicate the effect using a prism, as shown below.</p>
+    <img src="./Images/prism.jpg" alt="White light being split by a prism" width="60%">
+    <br>
+    <a class="fig">Figure 1: </a><a class="imgRef" href="https://www.vecteezy.com/free-vector/abstract">Abstract Vectors by Vecteezy</a>
+    <p>When the white light hits an object, some of the colours are absorbed and some are reflected. We see the reflected colour.</p>
+    <p>For example: A red ball reflects the red colour from the white light and absorbs all the others.</p>
+    <p>But what about black?</p>
+    <p>You have probably heard that black is not really a colour, this is because it absorbs all the white light, meaning no colours are reflected.</p>
+    <p>This means that black is the absence of light</p>
+  </div>
+  <button type="button" class="collapsible">Changing the Colour of the Light</button>
+  <div class="collapsibleContent">
+    <p>Have you ever noticed how something looks a different colour outside than it does under indoor lights?</p>
+    <p>Perhaps you've also noticed a change in colour in different room lights.</p>
+    <p>Why is this?</p>
+    <p>Indoor lights differ from sunlight. Some are more blue, some more yellow. This means that the range of colours an object can absorb and reflect are slightly different.</p>
+    <p>Let us look at how obvious light colour changes effect how we see things.</p>
+    <div id="colouredImage">
+      <center><img src="./Images/redBall.png" alt="A red ball on a black post outside, with trees in the background" width="50%">
+      <p class="fig">Figure 1: <a class="imgRef" href="https://commons.wikimedia.org/wiki/File:Flickr_-_Laenulfean_-_red_ball.jpg" target="_blank">Image by Matanya on Flickr</a></p></center>  
+    </div>
+    <div class="eightColumnGrid">
+      <div><!--Intentionally Blank--></div>
+      <div><!--Intentionally Blank--></div>
+      <div>
+        <button class="hintButton" onclick="contentSelection('white1', 'colouredImage')">White Light</button>
+      </div>
+      <div>
+        <button class="hintButton" onclick="contentSelection('red1', 'colouredImage')">Red Light</button>
+      </div>
+      <div>
+        <button class="hintButton" onclick="contentSelection('green1', 'colouredImage')">Green Light</button>
+      </div>
+      <div>
+        <button class="hintButton" onclick="contentSelection('blue1', 'colouredImage')">Blue Light</button>
+      </div>
+      <div></div>
+      <div></div>
+    </div>
+    <div id="white1" style="display: none;">
+      <center><img src="./Images/redBall.png" alt="A red ball on a black post outside, with trees in the background" width="50%">
+      <p class="fig">Figure 2: <a class="imgRef" href="https://commons.wikimedia.org/wiki/File:Flickr_-_Laenulfean_-_red_ball.jpg" target="_blank">Image by Matanya on Flickr</a></p></center> 
+    </div>
+    <div id="red1" style="display: none;">
+      <center><img src="./Images/redBallRed.png" alt="A red ball on a black post outside, with trees in the background through a red filter" width="50%">
+      <p class="fig">Figure 2: <a class="imgRef" href="https://commons.wikimedia.org/wiki/File:Flickr_-_Laenulfean_-_red_ball.jpg" target="_blank">Image by Matanya on Flickr</a></p></center>
+    </div>
+    <div id="green1" style="display: none;">
+      <center><img src="../../SolarSystem/Mars/Images/redBallGreen.png" alt="A red ball on a black post outside, with trees in the background through a green filter" width="50%">
+      <p class="fig">Figure 2: <a class="imgRef" href="https://commons.wikimedia.org/wiki/File:Flickr_-_Laenulfean_-_red_ball.jpg" target="_blank">Image by Matanya on Flickr</a></p></center>
+    </div>
+    <div id="blue1" style="display: none;">
+      <center><img src="./Images/redBallBlue.png" alt="A red ball on a black post outside, with trees in the background through a blue filter" width="50%">
+      <p class="fig">Figure 2: <a class="imgRef" href="https://commons.wikimedia.org/wiki/File:Flickr_-_Laenulfean_-_red_ball.jpg" target="_blank">Image by Matanya on Flickr</a></p></center>
+    </div>
+    
+    <div class="item11">
+      <h3>Activity:</h3>
+      <p>Why does the post and ball look to be the same colour in blue or green light?</p>
+      <p>Try and find different coloured objects that are see-through (transparent). Look through them and explore how different coloured objects appear.</p>
+    </div>
+  </div>
+  <button type="button" class="collapsible">How we see colour</button>
+  <div class="collapsibleContent">
+    <p>We have now looked at how colour is produced through the reflection and absorption of different colours of light.</p>
+    <p>Now, let us look at how we 'see' colours.</p>
+    <p>Would you be surprised if we told you that the human eye has the ability to detect only three colours? It's true.</p>
+    <p>Mixing light colours is very different to mixing paint colours.</p>
+    <p>In art, the primary colours (from which all other colours are mixed) are; red, blue and yellow.</p>
+    <p>Our eyes see in three primary light colours; red, green and blue, and we process their mixing to create all the colours we can see.</p>
+    <p>The below diagram gives a basic example of how the three colours we see overlap to form others</p>
+    <img src="../../../../ImageLibrary/Physics/Astrophysics/SolarSystem/Mars/Colours/rgbVision.jpg" alt="red, green and blue circles overlapping to show where yellow, cyan and magenta appear">
+    <p>Wait a minute, are we trying to tell you that we see yellow through a mixture of red and green?</p>
+    <h3>Demonstration</h3>
+    <p>Let us try an experiment to prove this.</p>
+    <p>Please note: If you are colour-blind or are using a colour filtered screen, this demonstration will not work as intended.</p>
+    <p>Below is an image showing the primary and secondary colours of light.</p>
+    <p>We have put these on a white background. We know that white will reflect any and all colours, so it will show you which colour light we are 'shining' onto the image</p>
+    <p>To make this into an experiment, draw a table of results that will allow you to show what colour each square appears under each colour of light.</p>
+    <p>Now would be a good time to try and predict what you think will happen.</p>
+    <div id="experiment">
+      <img src="./Images/colourSquares.jpg" alt="six squares; red, green, blue, magenta, yellow and cyan." width="40%">
+    </div>
+    <p>For the experiment use the below buttons to change the viewing light.</p>
+    <div class="threeColumnGrid" style="width: 40%;">
+      <div>
+        <button class="hintButton" style="width: 75%;" onclick="contentSelection('red2', 'experiment')">Red</button>
+      </div>
+      <div>
+        <button class="hintButton" style="width: 75%;" onclick="contentSelection('green2', 'experiment')">Green</button>
+      </div>
+      <div>
+        <button class="hintButton" style="width: 75%;" onclick="contentSelection('blue2', 'experiment')">Blue</button>
+      </div>
+      <div>
+        <button class="hintButton" style="width: 75%;" onclick="contentSelection('magenta2', 'experiment')">Magenta</button>
+      </div>
+      <div>
+        <button class="hintButton" style="width: 75%;" onclick="contentSelection('yellow2', 'experiment')">Yellow</button>
+      </div>
+      <div>
+        <button class="hintButton" style="width: 75%;" onclick="contentSelection('cyan2', 'experiment')">Cyan</button>
+      </div>
+      <div><!--Intentionally Blank--></div>
+      <div>
+        <button class="hintButton" style="width: 75%;" onclick="contentSelection('white2', 'experiment')">White</button>
+      </div>      
+    </div>
+    <div id="red2" style="display: none;">
+      <img src="./Images/redSquares.png" alt="six squares on red background; red, black, black, red, red, and black." width="40%">
+    </div>
+    <div id="green2" style="display: none;">
+      <img src="./Images/greenSquares.png" alt="six squares on green background; black, green, black, black, green, and green." width="40%">
+    </div>
+    <div id="blue2" style="display: none;">
+      <img src="../../../../ImageLibrary/Physics/Astrophysics/SolarSystem/Mars/Colours/blueSquares.png" alt="six squares on blue background; black, black, blue, blue, black, and blue." width="40%">
+    </div>
+    <div id="magenta2" style="display: none;">
+      <img src="./Images/magentaSquares.png" alt="six squares on magenta background; red, black, blue, magenta, red, and blue." width="40%">
+    </div>
+    <div id="yellow2" style="display: none;">
+      <img src="./Images/yellowSquares.png" alt="six squares on yellow background; red, green, black, red, yellow, and green." width="40%">
+    </div>
+    <div id="cyan2" style="display: none;">
+      <img src="./Images/cyanSquares.png" alt="six squares on cyan background; black, green, blue, blue, green, and cyan." width="40%">
+    </div>
+    <div id="white2" style="display: none;">
+      <img src="./Images/colourSquares.jpg" alt="six squares; red, green, blue, magenta, yellow and cyan." width="40%">
+    </div>
+    <p>Hopefully this exercise has helped you understand how we see light.</p>
+    <p>How could you use these results to prove that we see yellow through the mixture of red and green light?</p>
+    <h3>Extension Activity</h3>
+    <p>To produce the different light effects for the above images we used the free software: LibreOffice Draw</p>
+    <p>We took the original images and altered the lighting using the rgb filters.</p>
+    <p>For example, to make it appear as under red light we reduced green and blue to -100% and increased red to 100%, before setting the brightness to -75%.</p>
+    <p>Using this, or another image altering software with the same ability, play with some of your own photos or images.</p>
+    <p>How alien can you make a landscape look just by altering the lighting?</p>
+    <p>Feel free to share your results with others by sending them to nar25@aber.ac.uk.</p>
+    <!-- need the bitesize diagram of vision colours and overlaps -->
+    <!-- Test to see if they know which colour lights will detect certain colours -->
+    <!-- Multiple choice quiz? -->
+  </div>
+  <button type="button" class="collapsible">Exploring other Planets</button>
+  <div class="collapsibleContent">
+    <p>Our world would look very different if the light we got from the sun was any colour other than white.</p>
+    <p>The problem is, not all planets get white light at their surface. For planets in our own solar system, their atmospheres are very different to ours and these can change the colour of the light.</p>
+    <p>This means that when we send vehicles to other planets to take camera images and videos, the colours we see may not be correct.</p>
+    <p>We don't know what colour the light is on these planets accurately enough to just cancel them out completely on images.</p>
+    <h3>Mars Exploration</h3>
+    <p>NASA's surface images of Mars (from their rovers) are altered using expert predictions for colouring.</p>
+    <p>Physicists at Aberystwyth University are helping to make a camera for a future rover (the Rosalind Franklin EXOMars Rover) to take pictures of the true colour of the Martian surface.</p>
+    <p>This will help prove/disprove colour predictions used for previous surface exploration.</p>
+    <p>Below is an image of the Barnes Rover (a full-size model of the Rosalind Franklin) used for research at Aberystwyth University</p>
+    <img src="./Images/barnesRover.jpg" alt="The Barnes Rover: A replica model of the Rosalind Franklin" width="40%">
+    <h3>How does it work?</h3>
+    <p>Our researchers have created a little colour-chart (called a calibration target) to fit onto the rover. We know exactly what these colours are. So when the rover reaches Mars, it can then use these known colours, to  filter out the differences in appearance caused by the alien lighting.</p>
+    <p>This is what the colour calibration target looks like:</p>
+    <img src="../../../../ImageLibrary/Physics/Astrophysics/SolarSystem/Mars/ExoMars/calibrationTarget.jpg" alt="The EXOMars PanCam colour calibration target" width="40%">
+    <p class="imgRef">Image Credit: <a href="https://www.flickr.com/photos/uclmssl/47015294044/in/album-72157691332047453/">M. de la Nougerede, UCL/MSSL 2019</a>.</p>
+  </div>
+  <div id="homePageButton"></div>
+  <script src="../../../../Templates/Scripts/collapsibles.js"></script>
+</body>
+</html>

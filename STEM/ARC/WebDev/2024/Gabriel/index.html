@@ -1,0 +1,71 @@
+<html>
+  <head>
+    <script src="./script.js"></script>
+    <title>Gabriel's advanced vehicle design page</title>
+    <link rel="stylesheet" href="./style.CSS">
+  </head>
+  <body>
+    <h1>Gabriel's advanced vehicle design project webpage</h1>
+    <div class="twoColumnGrid">
+    <div class="intro"><p>Welcome to my <strong>Aber Robotics Club advanced vehicle design project webpage.</strong> Here
+    I'll talk about my design, the <em>All terrain Utility Vehicle</em> (AtUV).</p> 
+    <p>Here's a picture
+    of my design:</p></div>
+    <div><img src="https://outreach-hub.aber.ac.uk/STEM/ARC/Gabriel.png" alt="my vehicle design" width= "100%"></div>
+    
+    <div class="mobility">
+      
+        <h2>Mobility...</h2>
+      <p>
+       The AtUV has four wheels, each linked to a seperate Hobby Gear Motor. To steer, rather than turning the wheels, the different motors spin
+       independently.
+      </p>
+     </div>  
+    </div>
+   
+    <div class="twoColumnGrid">
+     <ul>
+      <p>Here's a list of components:</p>
+    
+      <li>Hobby Gear Motor x4</li>
+      <li>IR-TCRT5000 x3</li>
+      <li>LDR x1</li>
+      <li>SPDT switch toggle x1</li>
+      <li>Accu 18650 3.7V x2</li>
+      <li>Arduino Uno R3 x1</li>
+      <li>H3-SR04 x1</li>
+      <li>Motor Driver L2 x1</li>
+      <li>Micro Servo x1</li>
+      
+    </ul>
+     <div class="sensors">
+      
+        <h2>Sensors...</h2>
+      <p>
+       The AtUV is equipped with the following sensors: line following sensors(IR-TCRT5000), light level sensor(LDR) and
+       ultrasonic distance sensor(H3-SR04). the ultrasonic is mounted on the servo
+       to allow it to turn from side to side. The line following sensors are fitted between the front wheels
+       and the LDR is slotted into the middle of the roof.
+      </p>
+     </div>
+     <div class="design">
+       <h2>Design...</h2>
+       The AtUV is constructed with regular screw holes to allow for easy seperation of components.
+       This vehicle has been built up around the components and designed
+       to fit with my first design which was an all terrain exploration vehicle.
+       
+     </div>
+     </div>
+     <br>
+     <center><button onClick="hideShowOne()"><h2>Summary...</h2></button></center>
+     <div class="summary" id="collapseTextOne">
+       <center>
+       The AtUV is an all terrain fully automated robotic vehicle equipped with a
+       range of sensors and is the larger, more detailed and advanced counter part
+       to my first explorer vehicle.
+       </center>
+     </div>
+   
+     
+  </body>
+</html>

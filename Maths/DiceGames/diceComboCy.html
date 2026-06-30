@@ -1,0 +1,140 @@
+<!doctype html>
+<html>
+<head>
+  <title>Hapchwarae gyda dis gwahanol</title>
+  <link rel="stylesheet" href="../../Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../Templates/Styles/tables.css">
+  <script src="../../Templates/Scripts/generic.js"></script>
+</head>
+<body onload="activateJS('mathsCy', 'done')">
+  <div id="aberLogoHeader"></div>
+  <div class="lang">
+    <p><a class="langTab" href="./diceCombo.html">English</a></p>
+  </div>
+  <div id="banner"></div>
+  <div>
+    <h1 class="tallyFont">Ymchwilio i Gyfuniadau Deis Gwahanol</h1>
+    <p class="tallyFont">Yn yr ymchwiliad hwn byddwn yn edrych ar sut mae newid dis yn newid tebygolrwydd.</p>
+    <p class="tallyFont">I ddechrau, bydd angen i chi edrych ar y <a href="./dragonRacingCy.html">g&ecirc;m rasio'r ddraig</a> o weithgaredd CA2. Mae croeso i chi wneud eich fersiwn eich hun gan fod rhai pobl yn gweithio'n well drwy ei chymhwyso i'r byd go iawn i roi cynnig arni.</p>
+    <h2 class="tallyFont">Dis 12-ochrog</h2>
+    <p class="tallyFont">Pe baem yn chwarae g&ecirc;m rasio'r ddraig neu unrhyw g&ecirc;m siawns sy'n cynnwys defnyddio un dis 12-ochrog, mae siawns neu debygolrwydd cyfartal o rolio unrhyw rif. Mae hyn yn golygu na fyddem yn gallu rhagfynegi'r gwerth buddugol yn fathemategol. Os ydych chi am roi cynnig arni, dyma'r templed ar gyfer <a href="../../ImageLibrary/Maths/FunMaths/DiceTemplates/12SidedDice.png">deis 12-ochrog</a> i'w wneud, os nad oes gennych fodd o gael gafael ar un.</p>
+    <p class="tallyFont">Gellir ysgrifennu tebygolrwydd unrhyw rif yn cael ei rolio fel 1 mewn 12 neu <sup>1</sup>&frasl;<sub>12</sub>. Gallwn hefyd gyfrifo'r siawns fel canran drwy ddefnyddio 1 wedi'i rannu &acirc; 12 wedi'i luosi &acirc; 100 (cofiwch eich bod bob amser yn rhannu cyn lluosi). Felly, mae gennych siawns o 8.33% o rolio siawns 1, 8.33% o rolio 2, ac ati.</p>
+    <h2 class="tallyFont">Defnyddio dau ddis 6-ochrog</h2>
+    <p class="tallyFont">Gan ddefnyddio tebygolrwydd, gallwn ragweld pa rifau sydd fwyaf tebygol o ennill mewn ras. Trwy gael dau ddis 6-ochrog yr un yn lle'r un dis 12-ochrog rydym wedi newid y posibiliadau. Yn gyntaf, rydym wedi ei gwneud yn amhosibl rholio 1 felly rydym yn gwybod i beidio &acirc; chefnogi'r ddraig honno. Pa effeithiau eraill sy'n dod yn sgil y newid hwn?</p>
+    <p class="tallyFont">Os nad ydych wedi gwneud hynny eisoes, byddwn yn eich cynghori i 'chwarae' y g&ecirc;m rasio'r ddraig ychydig o weithiau, gan ddefnyddio'r <a href="./Pdfs/blankResultsTableCy.pdf">tabl canlyniadau gwag</a> a ddarperir, bwrdd chwarae, neu trwy recordio rholiau eich dis yn eich meddwl. Dyma <a href="./Images/diceTemplate.png">dempled dis 6-ochrog</a> os na allwch ddod o hyd i rai.</p>
+    <p class="tallyFont">Wrth ddefnyddio un dis 12-ochrog, dim ond 12 canlyniad posib oedd yna. Bob tro roeddech chi'n rholio'r dis, roeddech chi'n mynd i gael gwerth rhwng 1 a 12 bob tro. Gyda dau ddis 6-ochrog mae'r cyfanswm bellach wedi'i gyfyngu i unrhyw rif rhwng 2 a 12, fodd bynnag, mae nifer y cyfuniadau o werthoedd dis wedi cynyddu. Sut gallwn ni gyfrifo faint o gyfuniadau dis sydd yna? Gallem eu hysgrifennu i lawr ac yna adio faint sydd yna:</p>
+    <center>
+      1 + 2 = 3
+      <br>
+      5 + 4 = 9
+      <br>
+      2 + 1 = 3
+      <br>
+      6 + 3 = 9
+      <br>
+      etc...
+    </center>
+    <br>
+    <p class="tallyFont">Byddai hyn yn gallu cymryd cryn amser, ac os byddwch chi'n colli cyfuniad, bydd eich cyfanswm yn anghywir a bydd unrhyw gyfrifiadau tebygolrwydd a wnewch yn ddiweddarach yn anghywir. Dull arall fyddai llunio matrics:</p>
+    
+    <center><table class="matrix">
+          <tr>
+            <th></th>
+            <th></th>
+            <th colspan="6">Dis 1<br><br></th>
+          </tr>
+          <tr>
+            <th></th>
+            <th class="matrixWidth"></th>
+            <th class="matrixWidth">1</th>
+            <th class="matrixWidth">2</th>
+            <th class="matrixWidth">3</th>
+            <th class="matrixWidth">4</th>
+            <th class="matrixWidth">5</th>
+            <th class="matrixWidth">6</th>
+          </tr>
+          <tr>
+            <th rowspan="6" style="transform: rotate(-90deg);">Dis 2</th>
+            <th class="matrixHeight">1</th>
+            <td>2</td>
+            <td>3</td>
+            <td>4</td>
+            <td>5</td>
+            <td>6</td>
+            <td>7</td>
+          </tr>
+          <tr>
+            <th class="matrixHeight">2</th>
+            <td>3</td>
+            <td>4</td>
+            <td>5</td>
+            <td>6</td>
+            <td>7</td>
+            <td>8</td>
+          </tr>
+          <tr>
+            <th class="matrixHeight">3</th>
+            <td>4</td>
+            <td>5</td>
+            <td>6</td>
+            <td>7</td>
+            <td>8</td>
+            <td>9</td>
+          </tr>
+          <tr>
+            <th class="matrixHeight">4</th>
+            <td>5</td>
+            <td>6</td>
+            <td>7</td>
+            <td>8</td>
+            <td>9</td>
+            <td>10</td>
+          </tr>
+          <tr>
+            <th class="matrixHeight">5</th>
+            <td>6</td>
+            <td>7</td>
+            <td>8</td>
+            <td>9</td>
+            <td>10</td>
+            <td>11</td>
+          </tr>
+          <tr>
+            <th class="matrixHeight">6</th>
+            <td>7</td>
+            <td>8</td>
+            <td>9</td>
+            <td>10</td>
+            <td>11</td>
+            <td>12</td>
+          </tr>
+        </table>
+    </center>
+    <br>
+    <p class="tallyFont">Nawr gallwn weld yr holl roliau dis posib a phenderfynu'n rhwydd bod yna 36 cyfuniad gwahanol. Gallwn hefyd weld bod mwy o gyfuniadau yn adio i 7 nag unrhyw rif arall. Mae hyn yn golygu ein bod ni'n gwybod yn fathemategol y bydd y ddraig rhif 7 yn ennill yn amlach. Nawr, os ydym yn anwybyddu'r ras a dim ond yn canolbwyntio ar y rholiau dis, beth yw'r tebygolrwydd, ar ffurf ffracsiynau <strong>a</strong> chanrannau, o rolio pob rhif?</p>
+    <p class="tallyFont">Gadewch imi roi enghraifft i'ch gosod ar y ffordd: Y tebygolrwydd o rolio cyfanswm o 5 yw 4 mewn 36. Dyma nifer y cyfuniadau sy'n hafal i 5 yn y matrics allan o gyfanswm nifer yr holl gyfuniadau posibl. Fel ffracsiwn gallem ysgrifennu <sup>4</sup>&frasl;<sub>36</sub>. Fodd bynnag, dylem bob amser ysgrifennu ffracsiwn yn ei ffurf symlaf, yn yr achos hwn <sup>4</sup>&frasl;<sub>36</sub> = <sup>1</sup>&frasl;<sub>9</sub>. Dyma'r ddolen i wefan allanol sy'n egluro <a href="https://www.mathsisfun.com/simplifying-fractions.html">symleiddio ffracsiynau</a> os oes angen nodyn atgoffa arnoch neu os nad ydych wedi astudio hyn yn y dosbarth eto. Fel canran, byddai hyn wedyn yn 1 &divide; 9 &times; 100 = 11.11%. Mae hyn yn golygu ein bod yn fwy tebygol o rolio cyfanswm o 5 ar ddau ddis 6-ochrog nag yr ydym ar ddis 12-ochrog.</p>
+    <h2 class="tallyFont">Defnyddio dis anarferol</h2>
+    <p class="tallyFont">Rydym bellach wedi gweld effaith newid o un dis 12-ochrog i ddau ddis 6-ochrog ar debygolrwydd. Beth pe gallem ddefnyddio cyfuniad o ddau ddis gwahanol sy'n adio i 12? A fyddai hyn yn newid y siawns o rolio ambell i gyfanswm? Dewch i ni weld.</p>
+    <p contenteditable="tallyFont">Gadewch inni ddychmygu bod gennym ddis 5-ochrog a dis 7-ochrog. Y cyfanswm uchaf yn dal yw 12, ond faint o gyfuniadau sydd? Bydd angen i chi lunio matrics newydd i ddarganfod faint o gyfuniadau a sawl cyfanswm sydd yna.</p>
+    <p class="tallyFont">Ar &ocirc;l i chi gwblhau'r matrics, cyfrifwch y tebygolrwydd i bob rhif rhwng 2 a 12 gael eu rholio, a hynny ar ffurf ffracsiwn a chanran.</p>
+    <p class="tallyFont">Nawr gwnewch yr un peth; cyfrifiad matrics a thebygolrwydd, ar gyfer defnyddio dis 4-ochrog gyda dis 8-ochrog.</p>
+    <h2 class="tallyFont">Defnyddio tri dis 4-ochrog</h2>
+    <p class="tallyFont">Mae un broblem amlwg i'w weld yn syth wrth ddefnyddio tri dis; dydyn ni ddim bellach yn gallu rolio 1 neu 2. Problem fathemategol yw na allwn ddefnyddio un matrics i arddangos y gwahanol gyfuniadau. Fodd bynnag, gallwn benderfynu faint o gyfuniadau sydd. Wrth edrych yn &ocirc;l ar eich matricsau blaenorol gallwch weld pan oedd gennym ddau ddis 6-ochrog roedd 36 cyfuniad; mae gan ddis 5-ochrog a dis 7-ochrog 35 cyfuniad; ac mae gan y dis 4-ochrog ac 8-ochrog 32. A allwch chi weld y patrwm?</p>
+    <p class="tallyFont">Os ydym yn lluosi cyfanswm ochrogau pob dis gyda'i gilydd, rydym yn cael cyfanswm y cyfuniadau posibl. Felly, i gyfrifo ar gyfer tri dis 4-ochrog mae angen i ni wneud 4 &times; 4 &times; 4 = 64 cyfuniad!</p>
+    <p class="tallyFont">Gallem arddangos yr holl gyfuniadau gwahanol hyn ar draws pedwar matrics, gyda'r cyntaf yn cael 1 ychwanegol wedi'i ychwanegu at bob cyfanswm i gynrychioli rolio un ar y trydydd dis, mae gan yr ail +2, y trydydd +3 a'r pedwerydd +4 fel y dangosir isod:</p>
+    <center><img src="./Matrices/3d4MatrixAnswersCy.png" alt="Un dull o ddefnyddio matricsau are gyfer y broblem hon">
+        <br>
+        <a class="accessLink" href="../../ResourceLibrary/Accessibility/Maths/DiceGames/3d4CompletedMatrixCy.xlsx">Fersiwn Excel o matrics dri dis 4-ochrog ar gyfer darllenwyr sgrin</a></center>
+    <br>
+    <p class="tallyFont">Nawr eich bod wedi cael y matricsau gallwch gyfrifo tebygolrwydd pob cyfanswm sy'n cael ei rolio fel ffracsiwn a chanran.</p>
+    <h2 class="tallyFont">Defnyddio tri dis gwahanol</h2>
+    <p class="tallyFont">Yn olaf, mae'n bryd ichi roi'r holl fethodoleg uchod ar waith, a chyfrifo'r tebygolrwyddau mewn canran ar gyfer pob cyfanswm rholio posibl wrth ddefnyddio'r cyfuniad o ddis 3-ochrog, dis 4-ochrog a dis 5-ochrog.</p>
+    <h2 class="tallyFont">Estyniad</h2>
+    <p class="tallyFont">Sut fyddech chi'n ymchwilio ac yn cyfrifo'r posibiliadau pe byddem yn defnyddio pedwar dis 3-ochrog? Rhowch gynnig arni.</p>
+    <p class="tallyFont">Felly pa gyfuniad dis sydd orau ar gyfer pob un o'r dreigiau yn y ras?</p>
+    <h2 class="tallyFont">Atebion</h2>
+    <p class="tallyFont">Dyma ddolen i'r  <a href="./Answers/diceComboAnswersCy.html">dudalen atebion</a>. Ynddo mae'r holl atebion wrth gyfrifo'r gwaith. Peidiwch &acirc;'i ddefnyddio nes eich bod wedi gorffen yr holl adrannau y gallwch eu gwneud neu os ydych yn hollol sownd.</p>
+  </div>
+  <div id="homePageButton"></div>
+</body>
+</html>

@@ -1,0 +1,424 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Power of Mince Pies</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
+
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../../../Templates/Styles/grids.css">
+  <script src="https://outreach-hub.aber.ac.uk/Templates/Scripts/genericV2.js"></script>
+  
+</heading>
+<body onload="activateJS('advent', 'done'); contentSelection('intro', 'shownText')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div id="mainBody"></div>
+
+  <div id="cymraeg" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" href="./index.html?cy=0">English</a></p>
+    </div>
+    <h1>P&wcirc;er Mins Peis</h1>
+    <div id="shownText"></div>
+    <div id="intro" style="display: none;">
+      <div class="twoColumnGrid2to1">
+        <div>
+          <p>Rydyn ni i gyd yn gadael mins peis ar y pentan i Si&ocirc;n Corn ar Noswyl Nadolig.</p>
+          <p>Gyda bron i 400 miliwn o blant i ymweld &acirc; nhw, mae hynny'n llawer o ddanteithion melys!</p>
+          <p>Nid yw Si&ocirc;n Corn, hyd yn oed, yn gallu bwyta cymaint o deisennau melys. </p>
+          <p>Felly, beth sy'n digwydd i'r holl rai sy'n weddill? </p>
+          <p>Efallai nad ydych chi'n gwybod hyn, ond tra bo car yn defnyddio petrol, disel, neu drydan ar gyfer tanwydd, mae sled Si&ocirc;n Corn yn defnyddio mins peis.</p>
+          <p>Yn y gweithgaredd hwn, byddwn yn cyfrifo faint o fins peis fyddai eu hangen i hedfan Si&ocirc;n Corn ar draws y byd.</p>
+        </div>
+        <div><img src="./Images/Sleigh.png" alt="Sled Si&ocirc;n Corn yn cael ei bweru gan fins peis a'i lywio gan geirw hudol" width="100%"></div>
+      </div>
+      <br>
+      <div class="lineBreak"></div>
+      <br>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div></div>
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('step1','shownText')">Nesaf</button></div>
+        <div></div>
+      </div>
+    </div>
+    <div id="step1" style="display: none;">
+      <h2>Faint o egni sydd mewn mins pei?</h2>
+      <div class="twoColumnGrid2to1">
+        <div>
+          <p>Ceir amrywiaeth mawr o wahanol mins peis a phob un yn cynnwys gwahanol gynhwysion a / neu galor&iuml;au.</p>
+          <p>Mae calor&iuml;au yn ddull o fesur faint o egni y gall ein corff ei gael o fwyd a diod.</p>
+          <p>Ar gyfer y gweithgaredd hwn, byddwn yn defnyddio nifer y calor&iuml;au a geir mewn mins pei a brynwyd ar hap o siop - 226kCal (cilocalor&iuml;au).</p>
+          <p>Mae angen i ni drosi'r mesuriad hwn i Joules - uned wahanol o egni sy'n cyd-fynd &acirc;'r rhan fwyaf o systemau y tu allan i'r corff dynol.</p>
+          <p>Gan ddefnyddio: 1kCal = 4.184kJ (cilojoules), allwch chi weithio allan faint o cilojoules o egni sydd mewn mins pei?</p>
+          <button class="revealButton" onclick="reveal('wt1')">Datrysiad</button>
+          <div id="wt1" style="display: none;">
+            <p>Os yw mins pei yn cynnwys 226kCal a bod pob kCal yn gyfwerth &acirc; 4.187kJ, gallwn ddefnyddio'r isod i gyfrifo nifer y cilojoules mewn un mins pei.</p>
+            <p>226 &times; 4.187</p>
+            <button class="revealButton" onclick="reveal('ans1')">Ateb</button>
+            <div id="ans1" style="display: none;">
+              <p>226 &times; 4.187 = <strong>945.962kJ</strong></p>
+            </div>
+          </div>
+          <!--Extension activities such as how long a light would stay on or how far a car could travel-->
+        </div>
+        <div>
+          <center><img src="./Images/MincePies.png" alt="Mins peis" width="60%"></center>
+        </div>
+      </div>
+      <br>
+      <div class="lineBreak"></div>
+      <br>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('intro','shownText')">&Ocirc;l</button></div>
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('step2','shownText')">Nesaf</button></div>
+        <div></div>
+      </div>
+    </div>
+    <div id="step2" style="display: none;">
+      <h2>Faint o egni i hedfan am awr?</h2>
+      <div class="twoColumnGrid2to1">
+        <div>
+          <p>Credwn fod Sled Si&ocirc;n Corn, oherwydd ei hud Nadoligaidd, yn gallu teithio ar gyflymder uwchsonig (yn gynt na chyflymder sain).  Felly, byddai hyn yn gofyn am yr un faint o danwydd ag sydd ei angen ar awyren jet uwchsonig.</p>
+          <p>Mae'r egni sydd gan un cilogram o danwydd jet yn gyfwerth &acirc; 44.65MJ (44,650kJ).</p>
+          <p>Defnyddiodd Concorde - awyren uwchsonig i deithwyr, 25,699kg o danwydd i deithio 2179km mewn un awr!</p>
+          <p>Gan ddefnyddio'r wybodaeth uchod, allwch chi gyfrifo faint o egni yr oedd y Concorde yn ei ddefnyddio yn ystod awr o hedfan?</p>
+          <button class="revealButton" onclick="reveal('wt2')">Datrysiad</button>
+          <div id="wt2" style="display: none;">
+            <p>Yn y sefyllfa hon, rydym yn gwybod pa sawl cilogram o danwydd a losgwyd mewn awr o hedfan (25,699) a bod pob kg o danwydd yn cynnwys 44.65MJ o ynni.</p>
+            <p>Trwy luosi'r ddau ffigur hyn byddwn yn cael cyfanswm yr ynni a ddefnyddir yn ystod awr o hedfan.</p>
+            <p>25,699 &times; 44.65</p>
+            <button class="revealButton" onclick="reveal('ans2')">Ateb</button>
+            <div id="ans2" style="display: none;">
+              <p>25,699 &times; 44.65 = <strong>1,147,970.35MJ</strong></p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <img src="./Images/concorde.png" alt="Awyren Concorde ar redfa" width="100%">
+        </div>  
+      </div>
+      
+      <br>
+      <div class="lineBreak"></div>
+      <br>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('step1','shownText')">&Ocirc;l</button></div>
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('step3','shownText')">Nesaf</button></div>
+        <div></div>
+      </div>
+    </div>
+    <div id="step3" style="display: none;">
+      <h2>Pa mor hir i deithio'r byd?</h2>
+      <div class="twoColumnGrid2to1">
+        <div>
+          <p>Ar gyfer hyn, rhaid i ni eto ragdybio neu wneud cymhariaeth.  Yn yr achos hwn rydyn ni'n mynd i ddyfalu y byddai Si&ocirc;n Corn yn teithio ar hyd yr un llwybr &acirc;'r Orsaf Ofod Ryngwladol.</p>
+          <p>Byddai hyn yn golygu taith o 43,000km.</p>
+          <p>Cofiwch, mae Concorde yn teithio ar gyflymder o 2179km yr awr.</p>
+          <p>Felly, pa mor hir fyddai'n ei gymryd i Concorde (ac felly Si&ocirc;n Corn) deithio'r pellter hwn?</p>
+          <button class="revealButton" onclick="reveal('wt3')">Datrysiad</button>
+          <div id="wt3" style="display: none;">
+            <p>I gyfrifo hyn, mae angen i ni rannu'r pellter a deithiwyd &acirc;'r cyflymder.</p>
+            <p>43,000km &divide; 2179kmph</p>
+            <button class="revealButton" onclick="reveal('ans3')">Ateb</button>
+            <div id="ans3" style="display: none;">
+              <p> 43,000 &divide; 2179 = <strong>19.734 awr</strong></p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <img src="./Images/Orbit.png" alt="Sled Si&ocirc;n Corn yn teithio o amgylch y Ddaear" width="100%">
+        </div>
+      </div>      
+      <br>
+      <div class="lineBreak"></div>
+      <br>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('step2','shownText')">&Ocirc;l</button></div>
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('step4','shownText')">Nesaf</button></div>
+        <div></div>
+      </div>
+    </div>
+    <div id="step4" style="display: none;">
+      <h2>Y cyfrifiadau terfynol</h2>
+      <p>Nawr, mae gennym yr holl wybodaeth sydd ei hangen arnom i gyfrifo faint o fins peis y byddai ei angen ar sled Si&ocirc;n Corn.</p>
+      <p>Rydym bellach yn gwybod pa mor hir mae'n ei gymryd i deithio o amgylch y byd mewn awyren Concorde a faint o ynni sy'n cael ei ddefnyddio fesul awr.  Mae hyn yn golygu y gallwn weithio allan faint o egni sydd ei angen i gyd.</p>
+      <button class="revealButton" onclick="reveal('wt4')">Datrysiad</button>
+      <div id="wt4" style="display: none;">
+        <p>Rydym eisoes wedi cyfrifo'r amser teithio fel 19.734 awr, a bod un awr o deithio yn defnyddio 1,147,970.35MJ o ynni.</p>
+        <p>Bydd lluosi'r ddau ffigur hyn gyda'i gilydd yn rhoi'r cyfanswm egni sydd ei angen i deithio o amgylch y Ddaear.</p>
+        <button class="revealButton" onclick="reveal('ans4')">Ateb</button>
+        <div id="ans4" style="display: none;">
+          <p> 19.734 &times; 1,147,970.35 = <strong>22,654,046.887MJ</strong></p>
+        </div>
+      </div>
+      <p>Rydym hefyd yn gwybod faint o egni sydd gan un mins pei mewn kilojoules.  Sy'n golygu y gallwn nawr gyfrifo sawl mins pei fyddai ei angen yn danwydd i'r sled ar gyfer y daith hon.</p>
+      <button class="revealButton" onclick="reveal('wt5')">Datrysiad</button>
+      <div id="wt5" style="display: none;">
+        <p>Rydym eisoes wedi cyfrifo faint o egni sydd mewn mins pei sef 945.962kJ.</p>
+        <p>Y broblem sydd gennym yw bod y ddau ffigur sydd gennym mewn mesuriadau gwahanol (kJ a MJ).</p>
+        <p>Mae angen i ni drosi'r 945.962kJ i MJ.  Mae 1000kJ mewn MJ.</p>
+        <p>Felly, 945.962kJ &divide; 1000 = <strong>0.946MJ</strong></p>
+        <p>Nawr gallwn rannu'r cyfanswm egni sydd ei angen gan hyn i gael cyfanswm nifer y mins peis sydd eu hangen.</p>
+        <button class="revealButton" onclick="reveal('ans5')">Ateb</button>
+        <div id="ans5" style="display: none;">
+          <p>22,654,046.887MJ &divide; 0.946MJ = <strong>23,947,195.441 mins pei</strong></p>
+          <p>Mae hyn yn golygu y byddai angen bron i 24 miliwn mins pei i fwydo sled Si&ocirc;n Corn &acirc; thanwydd ar gyfer ei thaith o amgylch y byd. </p>
+        </div>
+      </div>
+      <br>
+      <br>
+      <div class="lineBreak"></div>
+      <br>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('step3','shownText')">&Ocirc;l</button></div>
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('exts','shownText')">Nesaf</button></div>
+        <div></div>
+      </div>
+    </div>
+    <div id="exts" style="display: none;">
+      <h2>Estyniadau</h2>
+      <p>Llongyfarchiadau ar gwblhau'r cyfrifiadau!</p>
+      <p>I'r rhai ohonoch a fwynhaodd y gweithgaredd hwn, dyma rai syniadau ychwanegol i'w hystyried:</p>
+      <ul>
+        <li>Os oes gennych ambell fins pei yn eich cwpwrdd - edrychwch ar yr wybodaeth ynglŷn &acirc; maeth i ddod o hyd i'r gwerth kCal a gweithiwch allan faint o'r mins peis hynny fyddai ei angen. </li>
+        <br>
+        <li>A oes unrhyw fwydydd Nadolig a fyddai'n gweithio'n well fel tanwydd i sled Si&ocirc;n Corn?</li>
+        <br>
+        <li>Pe gallwn harneisio'r egni mewn mins pei, pa mor hir y gallem ni bweru bwlb golau neu ddyfeisiau trydanol eraill? </li>
+      </ul>
+      <br>
+      <div class="lineBreak"></div>
+      <br>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('step4','shownText')">&Ocirc;l</button></div>
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+    </div>
+  </div>
+  <div id="english" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" href="./index.html?cy=1">Cymraeg</a></p>
+    </div>
+    <h1>The Power of Mince Pies</h1>
+    <div id="shownText"></div>
+    <div id="intro" style="display: none;">
+      <div class="twoColumnGrid2to1">
+        <div>
+          <p>We all leave mince pies out on the fireplace for Santa on Christmas Eve.</p>
+          <p>With nearly 400 million children to visit, that is a lot of sweet treats!</p>
+          <p>Not even Santa can eat that many tasty bakes.</p>
+          <p>So, what happens to all the leftovers?</p>
+          <p>What you may not know, is that where a car uses petrol, diesel, or electricity for fuel; Santa's sleigh uses mince pies.</p>
+          <p>In this activity, we shall calculate how many mince pies would be needed to fly Father Christmas around the world.</p>
+        </div>
+        <div><img src="./Images/Sleigh.png" alt="Santa's Mince Pie powered sleigh guided by magic reindeer" width="100%"></div>
+      </div>
+      <br>
+      <div class="lineBreak"></div>
+      <br>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div></div>
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('step1','shownText')">Next</button></div>
+        <div></div>
+      </div>
+    </div>
+    <div id="step1" style="display: none;">
+      <h2>How much energy is in a mince pie?</h2>
+      <div class="twoColumnGrid2to1">
+        <div>
+          <p>There is a large range of different mince pies available, each containing different ingredients and/or calories.</p>
+          <p>Calories are a measure of how much energy our body can get from food and drink.</p>
+          <p>For this activity, we shall use the number of calories in a randomly selected store-bought mince pie - 226kCal (kiloCalories).</p>
+          <p>We need to convert this measurement to Joules - a different unit of energy which matches with most systems outside the human body.</p>
+          <p>Using: 1kCal = 4.184kJ (kiloJoules), can you work out how many kiloJoules of energy a mince pie holds?</p>
+          <button class="revealButton" onclick="reveal('wt1')">Work-Through</button>
+          <div id="wt1" style="display: none;">
+            <p>If a mince pie contains 226kCal and each kCal is equal to 4.187kJ we can use the below to calculate the number of kiloJoules in a single mince pie.</p>
+            <p>226 &times; 4.187</p>
+            <button class="revealButton" onclick="reveal('ans1')">Answer</button>
+            <div id="ans1" style="display: none;">
+              <p>226 &times; 4.187 = <strong>945.962kJ</strong></p>
+            </div>
+          </div>
+          <!--Extension activities such as how long a light would stay on or how far a car could travel-->
+        </div>
+        <div>
+          <center><img src="./Images/MincePies.png" alt="Mince pies" width="60%"></center>
+        </div>
+      </div>
+      <br>
+      <div class="lineBreak"></div>
+      <br>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('intro','shownText')">Previous</button></div>
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('step2','shownText')">Next</button></div>
+        <div></div>
+      </div>
+    </div>
+    <div id="step2" style="display: none;">
+      <h2>How much energy to fly for an hour?</h2>
+      <div class="twoColumnGrid2to1">
+        <div>
+          <p>We believe that Santa's Sleigh, due to it's festive magic, is capable of travelling at supersonic speeds (faster than the speed of sound). So, the amount of fuel needed would be the same as a supersonic jet plane.</p>
+          <p>A kilogram of jet fuel has energy equal to 44.65MJ (44,650kJ).</p>
+          <p>The Concorde - a supersonic passenger plane, used 25,699kg of fuel to travel 2179km in one hour!</p>
+          <p>Using the above information, can you calculate how much energy the Concorde was using during one hour of flight?</p>
+          <button class="revealButton" onclick="reveal('wt2')">Work-Through</button>
+          <div id="wt2" style="display: none;">
+            <p>For this we know how many kilograms of fuel was burned in an hour of flight (25,699) and that each kg of fuel contains 44.65MJ of energy.</p>
+            <p>By multiplying these two figures we will get the total amount of energy used during an hour of flight.</p>
+            <p>25,699 &times; 44.65</p>
+            <button class="revealButton" onclick="reveal('ans2')">Answer</button>
+            <div id="ans2" style="display: none;">
+              <p>25,699 &times; 44.65 = <strong>1,147,970.35MJ</strong></p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <img src="./Images/concorde.png" alt="A Concorde plane on a runway" width="100%">
+        </div>  
+      </div>
+      
+      <br>
+      <div class="lineBreak"></div>
+      <br>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('step1','shownText')">Previous</button></div>
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('step3','shownText')">Next</button></div>
+        <div></div>
+      </div>
+    </div>
+    <div id="step3" style="display: none;">
+      <h2>How long to travel the world?</h2>
+      <div class="twoColumnGrid2to1">
+        <div>
+          <p>For this, we again need to make an assumption or comparison. In this case we're going to guess that Santa would travel the same route as the ISS (International Space Station).</p>
+          <p>This would mean a journey of 43,000km.</p>
+          <p>Remember, a Concorde travels at a speed of 2179km per hour.</p>
+          <p>So, how long would it take for a Concorde (and therefore Santa) to complete this distance?</p>
+          <button class="revealButton" onclick="reveal('wt3')">Work-Through</button>
+          <div id="wt3" style="display: none;">
+            <p>To calculate this, we need to divide the distance travelled by the speed.</p>
+            <p>43,000km &divide; 2179kmph</p>
+            <button class="revealButton" onclick="reveal('ans3')">Answer</button>
+            <div id="ans3" style="display: none;">
+              <p> 43,000 &divide; 2179 = <strong>19.734 hours</strong></p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <img src="./Images/Orbit.png" alt="Santa's sleigh traveling around Earth" width="100%">
+        </div>
+      </div>      
+      <br>
+      <div class="lineBreak"></div>
+      <br>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('step2','shownText')">Previous</button></div>
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('step4','shownText')">Next</button></div>
+        <div></div>
+      </div>
+    </div>
+    <div id="step4" style="display: none;">
+      <h2>The final calculations</h2>
+      <p>We now have all the information we need to calcualte how many mince pies Santa's sleigh would need.</p>
+      <p>We now know how long it takes to travel around the world in a concorde and how much energy is used per hour. This allows us to work out how much energy in total is required.</p>
+      <button class="revealButton" onclick="reveal('wt4')">Work-Through</button>
+      <div id="wt4" style="display: none;">
+        <p>We have already calculated the time of travel as 19.734 hours, and that one hour of travel uses 1,147,970.35MJ of energy.</p>
+        <p>Multiplying these two figures together will give us the total energy required to orbit the Earth.</p>
+        <button class="revealButton" onclick="reveal('ans4')">Answer</button>
+        <div id="ans4" style="display: none;">
+          <p> 19.734 &times; 1,147,970.35 = <strong>22,654,046.887MJ</strong></p>
+        </div>
+      </div>
+      <p>We also know how much energy a mince pie has in kiloJoules. Which means we can now calculate how many mince pies would be needed to fuel the sleigh for this journey.</p>
+      <button class="revealButton" onclick="reveal('wt5')">Work-Through</button>
+      <div id="wt5" style="display: none;">
+        <p>We have already calculated the amount of energy in a mince pie as 945.962kJ.</p>
+        <p>The problem we have is that the two figures we have are in different measurements (kJ and MJ).</p>
+        <p>We need to convert the 945.962kJ into MJ. There are 1000kj in a MJ.</p>
+        <p>Therefore, 945.962kJ &divide; 1000 = <strong>0.946MJ</strong></p>
+        <p>Now we can divide the total energy required by this to get total number of mince pies needed.</p>
+        <button class="revealButton" onclick="reveal('ans5')">Answer</button>
+        <div id="ans5" style="display: none;">
+          <p>22,654,046.887MJ &divide; 0.946MJ = <strong>23,947,195.441 mince pies</strong></p>
+          <p>This means that Santa's sleigh would need nearly 24 million mince pies to fuel its travel around the globe.</p>
+        </div>
+      </div>
+      <br>
+      <br>
+      <div class="lineBreak"></div>
+      <br>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('step3','shownText')">Previous</button></div>
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('exts','shownText')">Next</button></div>
+        <div></div>
+      </div>
+    </div>
+    <div id="exts" style="display: none;">
+      <h2>Extensions</h2>
+      <p>Congratualtions on completing the calculations!</p>
+      <p>For those of you who enjoyed this activity, here are some additional ideas to investigate.</p>
+      <ul>
+        <li>If you have some mince pies in your cupboard - look at the nutritional information to find the kCal value and work out how many of those mince pies would be needed.</li>
+        <br>
+        <li>Are there any Christmas foodstuffs which would do a better job of fuelling Santa's sleigh?</li>
+        <br>
+        <li>If we could harnass the energy in a mince pie, how long could we power a light bulb or other electrical devices?</li>
+      </ul>
+      <br>
+      <div class="lineBreak"></div>
+      <br>
+      <div class="fiveColumnGrid">
+        <div></div>
+        <div><button type="button" class="largeRevealButton" onclick="contentSelection('step4','shownText')">Previous</button></div>
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+    </div>
+  </div>
+  
+  <div id="homePageButton"></div>
+</body>
+</html>
+

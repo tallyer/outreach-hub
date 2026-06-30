@@ -1,0 +1,442 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Transposition Ciphers</title>
+  <link rel="stylesheet" href="../classicCiphers.css">
+  <link rel="stylesheet" href="../../../../Templates/Styles/generic.css">
+  <script src="../classicCiphers.js"></script>
+  <script src="../../../../Templates/Scripts/generic.js"></script>
+</heading>
+<body onload="activateJS('compSci', 'done')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <!--<div class="lang">
+    <p><a class="langTab" href="./transpositionCy.html">Cymraeg</a></p>
+  </div>-->
+  <div class="heading">
+    <h1>Transposition Ciphers</h1>
+  </div>
+  <div class="intro">
+    <p>This activity will introduce you to a selection of transposition ciphers.</p>
+    <p>The aim is to start building an understanding of encryption and decryption on a basic level before moving on to the more complex forms required for computing.</p>
+  </div>
+  <div class="whatIs">
+    <h2>What is transposition?</h2>
+    <p>Transposition is the act of rearranging objects.</p>
+    <p>We could rearrange the letters in a word to create an anagram, this would be a basic example of letter transposition.</p>
+    <p class="workshopQuestion">Exercise: Can you solve the below anagrams? Rearrange the letters to create a word related to computing.</p>
+    <ol type="a">
+      <li>Eco Trump</li>
+      <li>Bakery do</li>
+      <li>Tin Room</li>
+      <li>Emu So</li>
+      <li>Ark Seeps</li>
+      <li>Neomorphic</li>
+    </ol>
+    <button class="hintButton" onclick="showAnswers1()">Reveal Answers</button>
+    <div id="answers1">
+      <ol type="a">
+        <li>Eco Trump -----> Computer</li>
+        <li>Bakery do -----> Keyboard</li>
+        <li>Tin Room -----> Monitor</li>
+        <li>Emu So -----> Mouse</li>
+        <li>Ark Seeps -----> Speakers</li>
+        <li>Neomorphic -----> Microphone</li>
+      </ol>
+    </div>
+    <h3>So, what is a transposition cipher?</h3>
+    <p>To make the transposition of letters a cipher, it has to be done to a regular system or pattern known to both the sender and receiver of the message.</p>
+    <p>The above exercise was to highlight that one worded or short messages using any form of transposition cipher could be easily intercepted and read by a third party. Therefore, the message needs to be put into larger blocks of text to increase the difficulty of someone else reading it without knowing the system used.</p>
+    <p>We shall now look at a selection of different transposition ciphers</p>
+  </div>
+  <div>
+    <h2>The Rail Fence Cipher</h2>
+    <p>Let us start with the message 'The target is on the move Please advise action'</p>
+    <p>The Rail Fence cipher involves putting this message on a fence like structure, see below</p>
+    <table class="railCipher" alt="Table used to demonstrate the layout of lettering in the message into the zig-zag pattern of the rail fence cipher (full-stops represent gaps)">
+      <tr>
+        <td>T</td>
+        <td>.</td>
+        <td>.</td>
+        <td>.</td>
+        <td>a</td>
+        <td>.</td>
+        <td>.</td>
+        <td>.</td>
+        <td>t</td>
+        <td>.</td>
+        <td>.</td>
+        <td>.</td>
+        <td>n</td>
+        <td>.</td>
+        <td>.</td>
+        <td>.</td>
+        <td>m</td>
+        <td>.</td>
+        <td>.</td>
+        <td>.</td>
+        <td>P</td>
+        <td>.</td>
+        <td>.</td>
+        <td>.</td>
+        <td>s</td>
+        <td>.</td>
+        <td>.</td>
+        <td>.</td>
+        <td>v</td>
+        <td>.</td>
+        <td>.</td>
+        <td>.</td>
+        <td>a</td>
+        <td>.</td>
+        <td>.</td>
+        <td>.</td>
+        <td>o</td>
+        <td>.</td>
+      </tr>
+      <tr>
+        <td>.</td>
+        <td>h</td>
+        <td>.</td>
+        <td>t</td>
+        <td>.</td>
+        <td>r</td>
+        <td>.</td>
+        <td>e</td>
+        <td>.</td>
+        <td>i</td>
+        <td>.</td>
+        <td>o</td>
+        <td>.</td>
+        <td>t</td>
+        <td>.</td>
+        <td>e</td>
+        <td>.</td>
+        <td>o</td>
+        <td>.</td>
+        <td>e</td>
+        <td>.</td>
+        <td>l</td>
+        <td>.</td>
+        <td>a</td>
+        <td>.</td>
+        <td>e</td>
+        <td>.</td>
+        <td>d</td>
+        <td>.</td>
+        <td>i</td>
+        <td>.</td>
+        <td>e</td>
+        <td>.</td>
+        <td>c</td>
+        <td>.</td>
+        <td>i</td>
+        <td>.</td>
+        <td>n</td>
+      </tr>
+      <tr>
+        <td>.</td>
+        <td>.</td>
+        <td>e</td>
+        <td>.</td>
+        <td>.</td>
+        <td>.</td>
+        <td>g</td>
+        <td>.</td>
+        <td>.</td>
+        <td>.</td>
+        <td>s</td>
+        <td>.</td>
+        <td>.</td>
+        <td>.</td>
+        <td>h</td>
+        <td>.</td>
+        <td>.</td>
+        <td>.</td>
+        <td>v</td>
+        <td>.</td>
+        <td>.</td>
+        <td>.</td>
+        <td>e</td>
+        <td>.</td>
+        <td>.</td>
+        <td>.</td>
+        <td>a</td>
+        <td>.</td>
+        <td>.</td>
+        <td>.</td>
+        <td>s</td>
+        <td>.</td>
+        <td>.</td>
+        <td>.</td>
+        <td>t</td>
+        <td>.</td>
+        <td>.</td>
+        <td>.</td>
+      </tr>
+    </table>
+    <p>Notice how the message travels in a zig-zag across three rows or 'rails' in a fence-like pattern.</p>
+    <p>The next step is to then read off the letters to produce the following:</p>
+    <p><strong>TatnmPsvaohtreioteoelaediecinegshveast</strong></p>
+    <p>It is good practice to but code into easier to read blocks to avoid missing letters during decryption at the other end. So what we will send is this message:</p>
+    <p><strong>Tatnm Psvao htrei oteoe laedi ecine gshve ast</strong></p>
+    <p>For the receiver to decrypt this message they will need to know how many rails were used to reorganise the letters back to the original message.</p>
+    <h4>Exercise:</h4>
+    <ol>
+      <li><p>Use the Rail Fence cipher to encrypt the following using the number of rails specified in the brackets.</p>
+        <ol type="a">
+          <li>I really like this cipher (4)</li>
+          <li>I think this will impress my friends (5)</li>
+          <li>The rail fence cipher is fun (3)</li>
+        </ol>
+      </li>
+      <li><p>Use the Rail Fence cipher to decrypt the following using the number of rails specified in the brackets.</p>
+        <ol type="a">
+          <li>Pessn hlimd aeyla eedep meitl (2)</li>
+          <li>Wecrl teerd soeef eaoca ivden (3)</li>
+          <li>Ytdoe toaug iotsa engti rgh (5)</li>
+        </ol>
+      </li>
+    </ol>
+    <p><strong>Extension challenge:</strong></p>
+    <p>Decrypt the following by putting it through a 3 rail cipher, twice. The underscores represent spaces in the original message.</p>
+    <p>Ys_oo &nbsp; thfpw &nbsp; ehaa_ &nbsp; rcr__ &nbsp; _ar__ &nbsp; lncee &nbsp; mfi_n &nbsp; tir_o &nbsp; aeuee</p>
+    <br>
+    <button class="hintButton" onclick="showAnswers2()">Reveal Answers</button>
+    <div id="answers2">
+      <ol>
+        <li>
+          1. Encryption
+          <ol type="a">
+            <li>I really like this cipher (4) -----> Iyhhr lltip eelie sirak c</li>
+            <li>I think this will impress my friends (5) -----> Iiprt hsmrf ihtwi eyeik ilsmn snlsd</li>
+            <li>The rail fence cipher is fun (3) -----> Taece fhrif neihr suelc pin</li>
+          </ol>
+        </li>
+        <br>
+        <li>
+          2. Decryption
+          <ol type="a">
+            <li>Pessn hlimd aeyla eedep meitl (2) -----> Please send help immediately</li>
+            <li>Wecrl teerd soeef eaoca ivden (3) -----> We are discovered Flee at once</li>
+            <li>Ytdoe toaug iotsa engti rgh (5) -----> You are getting good at this</li>
+          </ol>
+        </li>
+      </ol>
+      <p>Extension:</p>
+      <p>Ys_oo &nbsp; thfpw &nbsp; ehaa_ &nbsp; rcr__ &nbsp; _ar__ &nbsp; lncee &nbsp; mfi_n &nbsp; tir_o &nbsp; aeuee -----> You_are_now_a_master_of_the_rail_fence_cipher</p>
+    </div>
+  </div>
+
+  <div class="scytale">
+    <h2>The Scytale Cipher</h2>
+    <p>This is an ancient cipher technique recorded as being used by the Military of Greece and Sparta</p>
+    <p>It involved wrapping a strap of leather around a rod of a set thickness/number of sides to encrypt and decrypt messages on it</p>
+    <p>So if you needed to write the message 'We are surrounded Send reinforcements fast' using a four sided scytale (this is what the rod was called), you would wrap the leather around the scytale and write the message along each side. See below:</p>
+    <table class="scytaleCipher" alt="This table demonstrates the arrangement of the leather around a four sided object with the message written across the rows">
+      <tr>
+        <td></td>
+        <td></td>
+        <td>|</td>
+        <td></td>
+        <td>|</td>
+        <td></td>
+        <td>|</td>
+        <td></td>
+        <td>|</td>
+        <td></td>
+        <td>|</td>
+        <td></td>
+        <td>|</td>
+        <td></td>
+        <td>|</td>
+        <td></td>
+        <td>|</td>
+        <td></td>
+        <td>|</td>
+        <td></td>
+        <td>|</td>
+        <td></td>
+        <td>|</td>
+      </tr>
+      <tr>
+        <td></td>
+        <td></td>
+        <td>|</td>
+        <td>W</td>
+        <td>|</td>
+        <td>e</td>
+        <td>|</td>
+        <td>a</td>
+        <td>|</td>
+        <td>r</td>
+        <td>|</td>
+        <td>e</td>
+        <td>|</td>
+        <td>s</td>
+        <td>|</td>
+        <td>u</td>
+        <td>|</td>
+        <td>r</td>
+        <td>|</td>
+        <td>r</td>
+        <td>|</td>
+        <td></td>
+        <td>|</td>
+      </tr>
+      <tr>
+        <td></td>
+        <td>_</td>
+        <td>|</td>
+        <td>o</td>
+        <td>|</td>
+        <td>u</td>
+        <td>|</td>
+        <td>n</td>
+        <td>|</td>
+        <td>d</td>
+        <td>|</td>
+        <td>e</td>
+        <td>|</td>
+        <td>d</td>
+        <td>|</td>
+        <td>S</td>
+        <td>|</td>
+        <td>e</td>
+        <td>|</td>
+        <td>n</td>
+        <td>|</td>
+        <td>_</td>
+        <td>|</td>
+      </tr>
+      <tr>
+        <td>|</td>
+        <td></td>
+        <td>|</td>
+        <td>d</td>
+        <td>|</td>
+        <td>r</td>
+        <td>|</td>
+        <td>e</td>
+        <td>|</td>
+        <td>i</td>
+        <td>|</td>
+        <td>n</td>
+        <td>|</td>
+        <td>f</td>
+        <td>|</td>
+        <td>o</td>
+        <td>|</td>
+        <td>r</td>
+        <td>|</td>
+        <td>c</td>
+        <td>|</td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>|</td>
+        <td></td>
+        <td>|</td>
+        <td>m</td>
+        <td>|</td>
+        <td>e</td>
+        <td>|</td>
+        <td>n</td>
+        <td>|</td>
+        <td>t</td>
+        <td>|</td>
+        <td>s</td>
+        <td>|</td>
+        <td>f</td>
+        <td>|</td>
+        <td>a</td>
+        <td>|</td>
+        <td>s</td>
+        <td>|</td>
+        <td>t</td>
+        <td>|</td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>|</td>
+        <td></td>
+        <td>|</td>
+        <td></td>
+        <td>|</td>
+        <td></td>
+        <td>|</td>
+        <td></td>
+        <td>|</td>
+        <td></td>
+        <td>|</td>
+        <td></td>
+        <td>|</td>
+        <td></td>
+        <td>|</td>
+        <td></td>
+        <td>|</td>
+        <td></td>
+        <td>|</td>
+        <td></td>
+        <td>|</td>
+        <td></td>
+        <td></td>
+      </tr>
+    </table>
+    <p>Then, when you unwrap the leather the message strip reads: "WodmeureanenrditeenssdffuSoarersrnct".</p>
+    <p>This cipher is not rewritten into blocks for simplification because then, the cipher would not work.</p>
+    <p>This method was good for high speed messages in military conflicts, however they were easy to identify as using the Scytale Cipher. This meant officers would have to vary the size and sides of their scytales regularly to stop messages being intercepted and decrypted too easily.</p>
+    <h4>Exercise:</h4>
+    <ol>
+      <li>
+        Encrypt each of the below messages using the number in the brackets to tell you how many sides the scytale has:
+        <ol type="a">
+          <li>Send cavalry round to flank the enemy infantry (3)</li>
+          <li>Bring in the siege engines at dawn (4)</li>
+          <li>Prisoners are being relocated to the west (7)</li>
+        </ol>
+      </li>
+      <br>
+      <li>
+        Decrypt each of the below messages using the number in the brackets to tell you how many sides the scytale has:
+        <ol type="a">
+          <li>Wsrdetesveohaoeffwkbdesansinoleensul (6)</li>
+          <li>Deeiessdcteurdeatacotthtiieodmnepnrt (3)</li>
+          <li>Eihonneegpruaimvgnarecne (4)</li>
+        </ol>
+      </li>
+    </ol>
+    <p><strong>Extension Activity</strong></p>
+    <p>These exercises show the theory behind the Scytale Cipher. Now, let's try it in practice. Get some long strips of paper and something to wrap them around to produce your own messages and then look at how easy or hard it is to find a different object that would allow your message to be read. How could you make it harder for the message to be cracked by someone else?</p>
+    <br>
+    <button class="hintButton" onclick="showAnswers3()">Reveal Answers</button>
+    <div id="answers3">
+      <ol>
+        <li>
+          Encryption
+          <ol type="a">
+            <li>Send cavalry round to flank the enemy infantry (3) -----> Sueennndedtmcoyafivlnaaflnarknyttrhroey</li>
+            <li>Bring in the siege engines at dawn (4) -----> Btesrheaientnsgdgiiaienwngen</li>
+            <li>Prisoners are being relocated to the west (7) -----> Pnrnodereegctwirbraoesseettsoaileht</li>
+          </ol>
+        </li>
+        <br>
+        <li>
+          Decryption
+          <ol type="a">
+            <li>Wsrdetesveohaoeffwkbdesansinoleensul (6) -----> Weakness observed in defense of south wall</li>
+            <li>Deeiessdcteurdeatacotthtiieodmnepnrt (3) -----> Distraction needed to hide rescue attempt</li>
+            <li>Eihonneegpruaimvgnarecne (4) -----> Engage in pincher manoeuvre</li>
+          </ol>
+        </li>
+      </ol>
+    </div>
+  </div>
+  <div class="underConstruction">
+    <p>Coming Soon: Route cipher, Columnar transposition and Myszkowski transposition.</p>
+  </div>
+  <div id="homePageButton"></div>
+</body>
+</html>

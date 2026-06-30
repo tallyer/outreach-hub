@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>
+    <script>
+    function goBack() {
+      window.location.href ="../../homePage.html";
+    }
+    </script>
+    <link rel="stylesheet" href="../../../Templates/Styles/generic.css">
+    <link rel="stylesheet" href="../../../Templates/Styles/accordions.css">
+    <link rel="stylesheet" href="../../../Templates/Styles/images.css">
+
+    <title>Space Game in Scratch</title>
+  </head>
+  <body>
+    <div>
+      <img class="aberLogo" src="../../../Images/AberLogo.png" width="35%">
+    </div>
+    <div class="lang">
+      <p><a class="langTab" href="./spaceGameCy.html">Cymraeg</a></p>
+    </div>
+    <div class="heading">
+      <h1>How to Make a Basic Space Game in Scratch</h1>
+      <center><p>We have tried to make our normal outreach workshop accessible to all ages online. We welcome all feedback to help improve this page. If anyone gets totally stuck or does not know why their program doesn't work just send the file to nar25@aber.ac.uk and we will get back to you.</p></center>
+    </div>
+    <div class="container">
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseLayout">
+              Using Scratch - Basic Layout
+            </a>
+          </div>
+          <div id="collapseLayout" class="collapse">
+            <div class="card-body">
+              <p>You can use <a href="https://scratch.mit.edu/projects/editor">browser-based Scratch</a> or <a href="https://scratch.mit.edu/download">downlaod the desktop version</a>. See the below image for the general layout of Scratch. I have added labels for the key areas of the screen to help you find your way around - look out for the <a class="workshopLabel">highlighted text</a> to show when these label names are used</p>
+              <center><img class="workshopFullscreenImage" src="./img/scratchInterface.png" alt="A screenshot of the default Scratch work area. Highlights the block menu down the left-hand side, the scripts area in the centre and the stage in the top right with the sprite list and stage contents below." width="100%"></center>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseStepOne">
+            Step 1: Getting Started
+          </a>
+          </div>
+          <div id="collapseStepOne" class="collapse">
+            <div class="card-body">
+              <p>First thing is to create a file name for your game. You can do this by entering your chosen game name in the box highlighted below</p>
+              <img class="workshopHalfscreenImage" src="./img/scratchFileName.png" alt="A red square highlighting the file name field on the Scratch toolbar" width="50%">
+              <p>Now take a little while to look at the 'blocks' in the <a class="workshopLabel">Block Menu</a></p>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseStepTwo">
+              Step 2: Changing Character
+            </a>
+          </div>
+          <div id="collapseStepTwo" class="collapse">
+            <div class="card-body">
+              <p>If you look at your <a class="workshopLabel">Stage</a> you will see a cat image. This image is called a <a class="workshopTerminology">sprite</a>. You can also see it in the <a class="workshopLabel">Sprite List</a>.</p>
+              <br>
+              <p>I think we should choose a more Space-Age character for this game. This means we need to delete the cat from our <a class="workshopLabel">Sprite List</a> using the bin image shown below</p>
+              <img class="workshopHalfscreenImage" src="./img/scratchDeleteSprite.png" alt="The dustbin icon in the top right corner of the cat image in the sprite list">
+              <p>Now our <a class="workshopLabel">Stage</a> is empty. We can add a new <a class="workshopTerminology">sprite</a> using the icon in the <a class="workshopLabel">Sprite List</a> as shown below</p>
+              <img class="workshopHalfscreenImage" src="./img/scratchAddSprite.png" alt="The add sprite button in the bottom left corner of the Sprite List">
+              <p>This will load up a selection of different <a class="workshopTerminology">sprites</a>. Look for and select the 'Retro Robot'</p>
+              <p>Your <a class="workshopLabel">Stage</a> should now look like this...</p>
+              <img class="workshopHalfscreenImage" src="./img/scratchStageStepOne.png" alt="A robot sprite in the Stage">
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseStage">
+              Using Scratch - The Stage
+            </a>
+          </div>
+          <div id="collapseStage" class="collapse">
+            <div class="card-body">
+              The <a class="workshopLabel">stage</a> is where you can test your program. When writing a program it is good to test it after every <a class="workshopTerminology">script</a> change. Below is an image of how to use the stage.</p>
+              <center><img class="workshopFullscreenImage" src="./img/scratchStage.png" alt="The top left of the stage has a green flag to start a program, and a red octagon to stop it. The top right has an option to expand the stage to full screen." width="100%"></center>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseStepThree">
+              Step 3: Moving our Robot with the Mouse
+            </a>
+          </div>
+          <div id="collapseStepThree" class="collapse">
+            <div class="card-body">
+              <div>
+                <img class="workshopLeftImage" src="./img/scratchBlockListGoTo.png" alt="The location of the 'go to random position' block in the Motion section of the Block Menu.">
+                <br>
+                <p>It is now time to make our first <a class="workshopTerminology">script</a>. We want the robot to be our main character and move with our mouse around the screen.</p>
+                <br>
+                <p>Find the 'Go To' block in the <a class="workshopLabel">Block List</a>, as highlighted in the image to the left, and change the 'random position' to 'mouse-pointer' on the drop down menu.</p>
+                <br>
+                <p>Now click and drag the block into the <a class="workshopLabel">Scripts Area</a>.</p>
+                <br>
+                <p>Well done, you have just created your first line of programming for this game.</p>
+              </div>
+              <div>
+                <br>
+                <p>The block we now have in the <a class="workshopLabel">Scripts Area</a> tells the robot to go to where the mouse is on the screen. The problem is that we haven't told it when or how often. We want it to follow the mouse for the whole game. To do this we need to put this block inside a <a class="workshopTerminology">forever loop</a> This means the command to go to the mouse pointer will repeat 'forever'.</p>
+                <img class="workshopRightImage" src="./img/scratchScriptOne.png" alt="A complete script of a 'forever' block with a 'go to mouse pointer' block inserted">
+                <br>
+                <p>To do this, you will need to find the forever block in the <a class="workshopLabel">Block List</a> and drag it to the <a class="workshopLabel">Script Area</a>. We can then move the blocks together like a jigsaw so the 'go to' command is inside the 'forever loop'. See the image to the right.</p>
+                <br>
+                <p>The <a class="workshopTerminology">script</a> is not quite finished. We now need to tell it when to start this part of the program. We want it to start from the very beginning, which is when we click the green flag icon on the <a class="workshopLabel">Stage</a>. For this we need to find the block that tells it 'when the green flag is clicked' and drag it onto the top of our <a class="workshopTerminology">script</a>.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseTestOne">
+              Test 1
+            </a>
+          </div>
+          <div id="collapseTestOne" class="collapse">
+            <div class="card-body">
+              <p>Having completed a <a class="workshopTerminology">script</a> we should now test our program. We can do this in the <a class="workshopLabel">Stage</a> by clicking on the green flag. To stop the program click on the red icon next to the flag. Remember you can also make the stage fullscreen to really test the movement</p>
+              <p>Does your robot follow the mouse wherever you move it to? If yes, then the <a class="workshopTerminology">script</a> worked. If not, have another look at the instructions in Step 3.</p>
+              <p><a class="workshopTerminology">Hint</a> - You should have <a class="workshopTerminology">three</a> blocks jigsawed together in your <a class="workshopTerminology">script</a>.</p>
+              <br>
+              <p>If you are really, really, really stuck... Here is the <a href="./solutions.html">solution for Step 3</a>.</p>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseStepFour">
+              Step 4: Adding a Background
+            </a>
+          </div>
+          <div id="collapseStepFour" class="collapse">
+            <div class="card-body">
+              <p>We now need a background for our game. We do this in a very similar way to adding new a new <a class="workshopTerminology">sprite</a>. There is an add background icon at the bottom of the <a class="workshopLabel">Stage Contents</a>. See image below.</p>
+              <img class="workshopHalfscreenImage" src="./img/scratchAddBackground.png" alt="The add background icon in the very bottom right, at the base of the Stage Contents area.">
+              <p>Select the moon surface image from the list that comes up. Now your stage should look something like this;</p>
+              <img class="workshopHalfscreenImage" src="../../../ImageLibrary/CompSci/Programming/Scratch/SpaceGame/scratchStageStepFour.png" alt="The stage with a moonscape background behind the robot sprite">
+              <p>Remember, if you've run the program, the robot will be in the last position you stopped the program at, meaning it will probably be half off the screen in the top left corner. You can move the robot <a class="workshopTerminology">sprite</a> to a different location on the <a class="workshopLabel">Stage</a> by clicking and dragging.</p>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseStepFive">
+              Step 5: Adding an Object
+            </a>
+          </div>
+          <div id="collapseStepFive" class="collapse">
+            <div class="card-body">
+              <p>In this step we shall be adding another item or <a class="workshopTerminology">sprite</a> to the game.</p>
+              <br>
+              <p>Being on the moon means there would not be much for the robot to collect, so we shall have it picking up rocks for study by scientists on Earth.</p>
+              <br>
+              <p>To do this we need to add a new sprite like we did in Step 2 for our robot, this time we will select rocks from the list</p>
+              <br>
+              <p>You should now be able to see both your robot and the a pile of rocks on your <a class="workshopLabel">Stage</a></p>
+              <br>
+              <p class="workshopQuestion">What do you think will happen if we run the program now?</p>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseTestTwo">
+              Test 2
+            </a>
+          </div>
+          <div id="collapseTestTwo" class="collapse">
+            <div class="card-body">
+            <p>Let's run the program to see what happens...</p>
+            <br>
+            <p>Your robot should continue to move around with the mouse pointer.</p>
+            <br>
+            <p>The rock does nothing.</p>
+            <br>
+            <p>The robot just moves over the rock as if it wasn't there.</p>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseStepSix">
+              Step 6: Making Objects Interact
+            </a>
+          </div>
+          <div id="collapseStepSix" class="collapse">
+            <div class="card-body">
+              <p>We want the game to do something when the robot touches the rock, in this section we'll look at how to do this.</p>
+              <p>Have you noticed that when we added the Rocks to our program your <a class="workshopTerminology">script</a> disappeared?</p>
+              <p>This is because each item or <a class="workshopTerminology">sprite</a> has its own <a class="workshopLabel">Script Area</a>. If you click on the Robot sprite in the <a class="workshopLabel">Sprite List</a> the script will reappear. There is also a little image in the top right corner of the <a class="workshopLabel"> Scripts Area</a> showing which item we are looking at.</p>
+              <p>Now select the Rocks <a class="workshopTerminology">sprite</a> to open its empty <a class="workshopLabel">Scripts Area</a>. We want to tell the rocks to do something when the robot touches.</p>
+              <p>To start with you will need to put together the below <a class="workshopTerminology">script</a></p>
+              <img src="./img/scratchRockScriptFramework.png" alt="A script block starting with a 'when green flag clicked' block, followed by a 'forever' block with a 'wait until' block inserted. The hexagon to represent what the command needs to wait until is empty." width="15%">
+              <p>Can you see what is missing? There is a darkened section with no instruction as to what the rocks need to wait for. See is you can find the correct block to go inside that will tell the rocks to 'wait until touching Retro Robot'</p>
+              <p>We cannot test to see if you got it right yet, as we haven't told the rocks what to do when they are touching the robot. Let's start by telling them to make a popping noise. Find the block that says 'play sound pop until done' and put it inside the forever loop underneath the wait until block</p>
+              <p>Now we have a complete set of instructions for the rock to follow. Time to test it and see if you got it right.</p>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseTestThree">
+              Test 3
+            </a>
+          </div>
+          <div id="collapseTestThree" class="collapse">
+            <div class="card-body">
+              <p>What happens when you run the program now?</p>
+              <p>What <a class="workshopTerminology">should</a> happen?</p>
+              <p>- The robot should move with the mouse</p>
+              <p>- The rock should stay still</p>
+              <p>- When the robot is touching the rock it makes a popping sound until you move the robot away</p>
+
+              <p>Possible problems:</p>
+              <p>The robot doesn't move - Check you have one script in the robot sprite and one in the rocks sprite</p>
+              <p>The rock moves but not the robot - Check each item has the correct script</p>
+              <p>No sound - Check your volume is on</p>
+              <p>Only pops once - check your script for the rocks says play sound 'pop' <a class="workshopTerminology">until done</a></p>
+
+              <p>If you are really stuck, you can check here for the <a href="./solutions.html">solution to Step 6</a>.</p>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseStepSeven">
+              Step 7: Collecting Items
+            </a>
+          </div>
+          <div id="collapseStepSeven" class="collapse">
+            <div class="card-body">
+              <p>Now we need to make it so the robot 'picks up' the rocks. One way we can do this is for them to jump to a new location when the robot touches them. This means the player can chase the rocks around the screen</p>
+              <p>To do this we need to find a block that we can put into the rock sprite script, inside the forever loop below the play sound command, that tells the rock to 'go to random position'</p>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseTestFour">
+              Test 4
+            </a>
+          </div>
+          <div id="collapseTestFour" class="collapse">
+            <div class="card-body">
+              <p>As we have made a new change to the script for this program we should test it to make sure it works</p>
+              <p>Now the rock should make a single pop noise when the robot touches it and then jump to a new location. This should repeat whenever the robot touches the rock.</p>
+              <p>If it doesn't do this then double check the instructions in Step 7.</p>
+              <p>Still having issues then you can check the <a href="./solutions.html">solution for Step 7</a></p>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseStepEight">
+              Step 8: Scoring
+            </a>
+          </div>
+          <div id="collapseStepEight" class="collapse">
+            <div class="card-body">
+              <p>At the moment it appears that the rocks are being mena to the robot and keep running away.
+                <img class="workshopRightImage" src="./img/scratchScoreVariable.png" alt="The Variables section of the Block Menu showing a tick next to a 'score' block indicating this is visible on the Stage">
+                Instead we want to make it seem like the robot is collecting them. One way to do this is to add a scoring system to tell the player how many times they have collected the rocks.</p>
+              <p>The problem is, where can we find a block for scoring?</p>
+              <p>For information in a game that needs to be kept track of, like a score, inventory or number of lives we need to have <a class="workshopTerminology">variables</a>. These are named values that we can change.</p>
+              <p>To create a variable for scoring we need to find the option 'Make a Variable' on the Block Menu, click on it and name it 'Score'</p>
+              <p>This new block should now be visible in the Block Menu, as shown in the image. The tick in the box next to it puts the score box on the Stage, untick it and the score is no longer visible to the player. We want the player to know there score so make sure the box is ticked.</p>
+              <p>We now need to find a way to tell the program how to keep score.</p>
+              <p>As we gain points by touching the rocks we will add the scoring instructions to the rocks script. To make sure you have the correct Scripts Area open check the image in the top right corner is a faint picture of the rocks sprite.</p>
+              <p>First we need to tell the program that the score should be zero at the start of the game using a block that reads 'set score to 0'. Then, we need a second block that tells the score to go up by 1 everytime the rock is touched this will read 'change score by 1'.</p>
+              <p>See if you can find the right blocks and put them in the right places in the script</p>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseTestFive">
+              Test 5
+            </a>
+          </div>
+          <div id="collapseTestFive" class="collapse">
+            <div class="card-body">
+              <p>Let's see if you found the right block and put them in the right places. Run the program in the stage, give it a play and check what happens to the score. Then stop the program and restart oit to make sure that the score starts at 0 again.</p>
+
+              <p>The score should go up by one point everytime you touch a rock, and it should reset to zero when you start a new game.</p>
+
+              <p>Don't worry if it doesn't work first, second, or even third time as this was a bit of a challenge</p>
+              <p>The correct script is shown below.</p>
+              <img src="./img/scratchRockScoreScript.png" alt="The script starts with the 'when green flag clicked' block connected to a 'set Score to 0' block before connecting to a 'forever' block containing; 'wait until touching Retro Robot?', 'change Score by 1', 'play sound pop until done' and 'go to random position' blocks (in that order)">
+              <p>See how the instruction to set the score to zero is not inside the forever loop. If it was the game would forever keep setting the score to zero, we only want it to do it once, at the very start.</p>
+              <p>The change score command is then inside the loop so it happens every time the robot touches it.</p>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseStepNine">
+              Step 9: Adding a Computer Character (NPC)
+            </a>
+          </div>
+          <div id="collapseStepNine" class="collapse">
+            <div class="card-body">
+              <p>It's time to make the game more challenging, let's bring in an NPC - a Non Player Character - to compete with.</p>
+              <p>This means adding a new sprite. This time you choose who your enemy should be by picking the sprite. Make sure it is different to the rocks and retro robot or the game could become very confusing. If you need a reminder for how to add a sprite re-visit Step 2.</p>
+              <p>Once you've chosen your NPC we need to give it a script for what to do. Below is a basic script that can be added to the blank scripts area for your NPC sprite. It instructs our new character to move towards the rocks 10 steps at a time.</p>
+                <img src="./img/scratchNPCScript.png" alt="This script starts with the 'when green flag clicked' then connects to a 'forever' block containing a 'point towards Rocks' block and a 'move 10 steps' block (in that order).">
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseTestSix">
+              Test 6
+            </a>
+          </div>
+          <div id="collapseTestSix" class="collapse">
+            <div class="card-body">
+              <p>Let's test our new script by running the program.</p>
+              <p><a class="workshopTerminology">OH NO!</a> What's happening?</p>
+              <p>The program should still allow the player's robot to pick up the rocks and get a score with no problem as the enemy is chasing and glitching over the rocks whilst not staying the right way up.</p>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseStepTen">
+              Step 10: Debugging the NPC
+            </a>
+          </div>
+          <div id="collapseStepTen" class="collapse">
+            <div class="card-body">
+              <p>When a program starts to do something that you didn't expect it is called a bug. Debugging is the name given to the corrections we have to make to fix the problems.</p>
+              <p>The first 'bug' we will fix is the NPC not staying the right way round as it moves around.</p>
+              <p>This is quite easy to correct, all we need to do is add a block that reads 'set rotation style...' Then select 'don't rotate' in the drop down list. Add this block to the NPC's script - inside the forever loop so it doesn't ever spin</p>
+              <p>To solve the second problem that the NPC just hovers over the rocks doing nothing to stop the player, we need to make the NPC steal the rocks</p>
+              <p>This is probably a good time to tell you that a sprite can have more than one script of instructions. As we need the rock to now react when the enemy touches it we need to build a second script in the Rocks Sprite.</p>
+              <p>The new script should start with the 'When (green flag) Clicked' block, then a forever loop with 'wait until touching (NPC sprite)' and 'go to random position' blocks inside it.</p>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseTestSeven">
+              Test 7
+            </a>
+          </div>
+          <div id="collapseTestSeven" class="collapse">
+            <div class="card-body">
+              <p>Having introduced a new script to our program we need to test it again, so run the program and see what happens.</p>
+              <p>The NPC should now be stealing the rocks whenever it gets there first, it is now a race to collect each rock</p>
+              <p>If there are still issues with your program that you cannot fix or you are just stuck here are the <a href="./solutions.html">solutions for the both the rock script and NPC script</a></p>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseStepEleven">
+              Step 11: Game-Over
+            </a>
+          </div>
+          <div id="collapseStepEleven" class="collapse">
+            <div class="card-body">
+              <p>Now we need to tell the program when to stop instead of going on with no real challenge forever. To do this we need to stop the game when the NPC touches the player. Then the game will be to collect the rocks whilst avoiding the NPC.</p>
+              <p>To do this we shall add a new script to the Player (retro robot) sprite. You will need to start with the same block of when (green flag) clicked attached to a forever loop. Inside that forever loop we need to add an instruction to wait until touching (NPC) and a block to tell the program to 'stop all' when this happens.</p>
+              <p>Can you find and put together all these blocks correctly? If you are struggling to get this to work, then check out the <a href="./solutions.html"> solution for Step 11</a>.</p>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseStepTwelve">
+              Step 12: Changing Sprite Sizes
+            </a>
+          </div>
+          <div id="collapseStepTwelve" class="collapse">
+            <div class="card-body">
+              <p>As a final activity, we should look to shrink down the sprites in our game to give us more space for the players to move around. I have done this for the Retro Robot script shown in the <a href="./img/scratchEndGameScript.png">solution for Step 11</a>. You need to copy and then repeat in just one of the scripts for each of the sprites. It doesn't matter which of the scripts as the instruction goes between the start point and forever loop.</p>
+              <p>Your game is now ready to play. See who can get the highest score. Perhaps check out the next section of ideas for how to improve and/or personalise your game. Make it your own. Enjoy!</p>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseIdeas">
+              Further Ideas
+            </a>
+          </div>
+          <div id="collapseIdeas" class="collapse">
+            <div class="card-body">
+              <p>Below I have added a list of ideas for how you could personalise your game and continue to develop it</p>
+              <p>More sound effects...</p>
+              <p>Background music...</p>
+              <p>Different sprites...</p>
+              <p>More Sprites...</p>
+              <p>Different Background...</p>
+              <p>A start screen...</p>
+              <p>A Game Over message...</p>
+              <p>Change NPC movement speed...</p>
+              <p>Add a Computer score...</p>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseShare">
+            Share with Others
+          </a>
+          </div>
+          <div id="collapseShare" class="collapse">
+            <div class="card-body">
+              <p>We would love to see what you've created using this workshop and would welcome you to send us your Scratch files to nar25@aber.ac.uk</p>
+              <p>We hope to share your projects with others</p>
+              <a href="https://scratch.mit.edu/projects/397415433">Space Game by Malay</a>
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="card">
+          <div class="branded-card-header">
+            <a class="branded-card-link" data-toggle="collapse" href="#collapseFAQ">
+            FAQ
+          </a>
+          </div>
+          <div id="collapseFAQ" class="collapse">
+            <div class="card-body">
+              Have any questions related to this workshop then email nar25@aber.ac.uk and I will post the question and answer on this section of the page.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <p><center><button class="homeButton" onclick="goBack()">Home</button></center></p>
+    </div>
+  </body>
+</html>

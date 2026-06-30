@@ -1,0 +1,184 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Remote Controls</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
+
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../../../../../../Templates/Styles/grids.css">
+  <link rel="stylesheet" href="../Introduction/blocks.css">
+  <script src="../../../../../../../Templates/Scripts/guidePages.js"></script>
+  <script src="../Introduction/blocks.js"></script>
+  
+</heading>
+<body onload="activateJS('compSci', 'done', '3')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div id="mainBody"></div>
+
+  <div id="cymraeg" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" onclick="guideLang('0')">English</a></p>
+    </div>
+    <!--Welsh content here-->
+  </div>
+  <div id="english" style="display: none;">
+    <div class="lang">
+      <!--<p><a class="langTab" onclick="guideLang('1')">Cymraeg</a></p>-->
+    </div>
+    <h1>Micro:Bit Maqueen: Remote Control</h1>
+    <div id="selectedContent"></div>
+    <div id="section0" style="display: none;">
+      <p>This activity is designed as part of a workshop offered by our outreach team.</p>
+      <h2>Getting Started</h2>
+      <p>For this, you will be working in groups of four. One pair will be working on the remote control, whilst the other programs the robot.</p>
+      <p>First of all, you will need a 'New Project' on <a href="https://makecode.microbit.org" target="_blank">Makecode</a></p>
+      <h3>IMPORTANT: Before you start your program</h3>
+      <p>You will then need to go to <strong>'Extensions'</strong> in the block menu. If you are programming the robot - search for 'maqueen' and click on the "maqueen" option. If you are programming the remote control, search for 'game controller' and select "kitronik-game-controller".</p>
+      <button id="button1" style="display: block;" class="revealButton" onclick="reveal('button1'); reveal('extHelp')">Click here for help</button>
+      <div id="extHelp" style="display: none;">
+        <p>There are lots of different devices and robots for Micro:Bits. Each one has their own set of programming blocks which we need to add to our program.</p>
+        <p>Step 1: Look for and click on the 'Extensions' options underneath 'Maths' in the block menu.</p>
+        <center><img src="./Images/ExtensionsMenuLocation.png" width="75%" alt="A screenshot to illustrate the above step."></center>
+        <p>step 2: Search for and select the extension you need.</p>
+        <p><strong>For the remote control program:</strong> you need to search for 'game controller' and click on the kitronik-game-controller option.</p>
+        <center><img src="./Images/RemoteExtension.png" width="75%" alt=""></center>
+        <p><strong>For the robot's program:</strong> you need to search for 'maqueen' and click on the maqueen option.</p>
+        <center><img src="./Images/MaqueenExtension.png" width="75%" alt=""></center>
+      </div>
+      <p>Now, you have all the blocks necessary for this challenge.</p>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section1" style="display: none;">
+      <h2>The 'on start' program</h2>
+      <p>As you will be working as a team, you will need to start your programs with a way to tell which Micro:Bit is the controller and which is the robot. This can be done with a short message or a picture.</p>
+      <p>As your Micro:Bits will need to talk to each other you will also need to agree on a radio group - this can be any number between 1 and 255.</p>
+      <p>Both of your programs will need a 'radio set group' block with the same value inside the 'on start' program.</p>
+      <button id="button1" style="display: block;" class="largeRevealButton" onclick="reveal('helpMe'); reveal('button1'); onstart('notch1', 'basic', 'code1'); showString('Robot', 'notch1'); radioGroup('100', 'notch1')">Show example</button>
+      <div id="helpMe" style="display: none;">
+        <p><strong>Change the radio group number and message (string) to match what you need.</strong></p>
+        <center><div id="code1"></div></center>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section2" style="display: none;">
+      <div id="selection1" style="display: block;">
+        <center><p>Select the program you're working on to get started.</p></center>
+        <div class="fourColumnGrid">
+          <div></div>
+          <div><button class="largeRevealButton" onclick="contentSelection('s2remote', 's2selected'); reveal('selection1')">Remote Control</button></div>
+          <div><button class="largeRevealButton" onclick="contentSelection('s2robot', 's2selected'); reveal('selection1')">Maqueen Robot</button></div>
+          <div></div>
+        </div>
+      </div>
+      <div id="s2selected"></div>
+      <div id="s2remote" style="display: none;">
+        <h2>The Remote Control</h2>
+        <p>Your job is to have the program send a different number (using the radio) depending on the button pressed.</p>
+        <p>You will be using a Kitonik Game Controller that your Micro:Bit plugs into.</p>
+        <p>The controller has labels on each button that match with the block options.</p>
+        <p><strong>Inside your forever loop</strong>, you will need to use an if statement with lots of else if statements - enough for each button you wish to use.</p>
+        <button id="button2" style="display: block;" class="largeRevealButton" onclick=" reveal('button2'); reveal('egIf'); ifStatement('para1', 'notch2', 'white', 'if1', 'code2'); parameter('gameController', 'buttonP8', 'para1'); radioSendNo('#', 'notch2'); elseif('para2', 'notch3', 'white', 'if1'); parameter('gameController', 'buttonP14', 'para2'); radioSendNo('#', 'notch3'); elseStatement('notch4', 'empty', 'if1')">Show Example</button>
+        <div id="egIf" style="display: none;">
+          <center>
+            <div id="code2"></div>
+            <strong><p>You will need at least 3 more else if statements. You can add more using the + symbol at the bottom of the block.</p></strong>
+            <p>Remember to replace each <strong>#</strong> with the number you want to use for that control.</p>
+          </center>
+        </div>
+       
+        <p>You will need to let the other pair in your team know what the robot should do for each number.</p>
+        <p>The actions need to include: Stop, Forward, Backwards, Left, and Right.</p>
+        <p>If you finish first, look at adding images to the screen for each button used.</p>
+      </div>
+      <div id="s2robot" style="display: none;">
+        <h2>The Robot Motors</h2>
+        <p>Instead of a forever loop you will be using a 'on radio received receivedNumber' block. Inside this, you will need an if statement with lots of else if statements - enough for each number being sent from the remote control.</p>
+        <button id="button3" style="display: block;" class="largeRevealButton" onclick=" reveal('button3'); reveal('radioReceived'); radioReceiveNo('var1', 'notch5', 'white', 'code3'); variable('receivedNumber', 'var1'); ifStatement('para3', 'notch6', 'empty', 'if2', 'notch5'); parameter('logic', 'equals', 'para3'); variable('receivedNumber', 'para3a'); editValue('#', 'para3b'); elseif('para4', 'notch7', 'empty', 'if2'); parameter('logic', 'equals', 'para4'); variable('receivedNumber', 'para4a'); editValue('#', 'para4b'); elseStatement('notch8', 'empty', 'if2')">Show Example</button>
+        <div id="radioReceived" style="display: none;">
+          <center>
+            <div id="code3"></div>
+            <p><strong>To use the 'receivedNumber' block inside the if statements, click and drag it from the 'on radio received' block to create a copy.</strong></p>
+            <strong><p>You will need at least 3 more else if statements. You can add more using the + symbol at the bottom of the block.</p></strong>
+            <p>Remember to replace each <strong>#</strong> with the correct number for that movement.</p>
+          </center>
+        </div>
+        <p>You will need to speak to your team-mates to find out which numbers it should be receiving and what the robot should do with each one.</p>
+        <p>You will be using the motor blocks from the <strong>Maqueen v4</strong> menu.</p>
+        <p>For each instruction you will need to program <strong>both</strong> motors.</p>
+        <button id="button4" style="display: block;" class="largeRevealButton" onclick="reveal('button4'); reveal('motorCombos'); maQv4motor('all', 'Forward', '255', 'code4'); maQv4motor('left', 'Forward', '150', 'code5');  maQv4motor('right', 'Forward', '50', 'code5'); maQv4motor('right', 'Forward', '100', 'code6');  maQv4motor('left', 'Backward', '100', 'code6'); maQv4motorStop('all', 'code7')">Show Examples</button>
+        <div id="motorCombos" style="display: none;">
+          <div class="twoColumnGrid">
+            <div>
+              <p><strong>Forward</strong></p>
+              <center><div id="code4"></div></center>
+            </div>
+            <div>
+              <p><strong>Turn</strong></p>
+              <center><div id="code5"></div><center>
+            </div>
+            <div>
+              <p class="lineBreak"></p>
+              <p><strong>Spin</strong></p>
+              <center><div id="code6"></div></center>
+            </div>
+            <div>
+              <p class="lineBreak"></p>
+              <p><strong>Stop</strong></p>
+              <center><div id="code7"></div></center>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section3" style="display: none;">
+      <h2>Testing</h2>
+      <p>Plug your Micro:Bit into the computer.</p>
+      <p><strong>Important:</strong> Do not have the Micro:Bit plugged in to anything else at the same time as the computer - this can damage it.</p>
+      <p>In the bottom left of your Makecode program there is a big blue button labelled 'download' with a darker section labelled '...'. You need to click on the three dots and select 'Connect Device' from the menu that appears. Click Next, click pair, click on the device listed and then click Connect.</p>
+      <button class="revealButton" onclick="reveal('connecting')">Click for screenshots</button>
+      <div id="connecting" style="display: none;">
+        <p>Step 1: Click on the '...' next to the download button.</p>
+        <img src="./Images/ConnectingS1.png" width="30%" alt="">
+        <p>Step 2: Make sure your Micro:Bit is plugged in as shown and then click 'next'.</p>
+        <img src="./Images/ConnectingS2.png" width="30%" alt="">
+        <p>Step 3: Watch the instructions for what to do next, and then Click on 'Pair'</p>
+        <img src="./Images/ConnectingS3.png" width="30%" alt="">
+        <p>Step 4: Do as the instructions showed you in step 3.</p>
+        <p class="lineBreak"></p>
+      </div>
+      <p>Now, you can click on the big blue download button to copy your program to the Micro:Bit.</p>
+      <p>Once the download is complete, unplug the Micro:Bit and insert it into the correct hardware (the controller or the robot).</p>
+      <p>Turn on the remote control and the robot - make sure the robot is on the floor in a safe area when turned on to make sure it doesn't accidentally fall or get crushed.</p>
+      <p>Can you drive it around easily?</p>
+      <p>You can change the programs if you are not happy with them.</p>
+      <center>
+        <p><strong>Ready for the next challenge?</strong></p>
+        <a href="../MaQueenLineFollowing/index.html" target="_blank"><button class="largeRevealButton">Maqueen Line Following</button></a>
+      </center>
+      
+      <p class="lineBreak"></p>
+      
+    </div>
+  </div>
+  
+  <div id="homePageButton"></div>
+</body>
+</html>
+

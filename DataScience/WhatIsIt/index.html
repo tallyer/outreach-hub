@@ -1,0 +1,443 @@
+<!doctype html>
+<html>
+<heading>
+  <title>What is Data Science?</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="Bwriad y gweithgaredd hwn yw cyflwyno dysgwyr i'r syniad o wyddor data a sut mae'n dilyn yn naturiol o'r sgiliau dadansoddi maen nhw eisoes yn eu datblygu mewn gwersi gwyddoniaeth.
+  This activity aims to introduce learners to the idea of data science and how it is a natural progression from analysis skills they are already developing in science lessons.">
+  <meta name="keywords" content="data science, STEM, Aber, Aberystwyth, gwyddor data, outreach, allgymorth, am ddim, free, educational, addysgol">
+  <meta name="author" content="nar25">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Beth yw Gwyddor Data?
+  What is Data Science">
+  <meta name="twitter:description" content="Bwriad y gweithgaredd hwn yw cyflwyno dysgwyr i'r syniad o wyddor data a sut mae'n dilyn yn naturiol o'r sgiliau dadansoddi maen nhw eisoes yn eu datblygu mewn gwersi gwyddoniaeth.
+  This activity aims to introduce learners to the idea of data science and how it is a natural progression from analysis skills they are already developing in science lessons.">
+  <meta name="twitter:image" content="https://outreach-hub.aber.ac.uk/DataScience/WhatIsIt/Images/intro-tile.png">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="Beth yw Gwyddor Data?
+  What is Data Science" />
+  <meta property="og:description" content="Bwriad y gweithgaredd hwn yw cyflwyno dysgwyr i'r syniad o wyddor data a sut mae'n dilyn yn naturiol o'r sgiliau dadansoddi maen nhw eisoes yn eu datblygu mewn gwersi gwyddoniaeth.
+  This activity aims to introduce learners to the idea of data science and how it is a natural progression from analysis skills they are already developing in science lessons." />
+  <meta property="og:site_name" content="outreach-hub.aber.ac.uk" />
+  <meta property="og:image" content="https://outreach-hub.aber.ac.uk/DataScience/WhatIsIt/Images/intro-tile.png" />
+
+  <link rel="stylesheet" href="../../Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../Templates/Styles/tables.css">
+  <script src="../../Templates/Scripts/guidePages.js"></script>
+  
+</heading>
+<body onload="activateJS('dataSci', 'done', '6')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div id="mainBody"></div>
+
+  <div id="cymraeg" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" onclick="guideLang('0')">English</a></p>
+    </div>
+    <h1>Beth yw Gwyddor Data?</h1>
+    <div id="selectedContent"></div>
+    <div id="section0" style="display: none;">
+      <p>Bwriad y gweithgaredd hwn yw cyflwyno dysgwyr i'r syniad o wyddor data a sut mae'n dilyn yn naturiol o'r sgiliau dadansoddi maen nhw eisoes yn eu datblygu mewn gwersi gwyddoniaeth.</p>
+      <p>Cliciwch ar y botwm 'Nesaf' isod i gychwyn.</p>
+      <p class="lineBreak"></p>      
+    </div>
+    <div id="section1" style="display: none;">
+      <h2>Yr Arbrawf</h2>
+      <p>Mae gr&wcirc;p o fyfyrwyr yn ymchwilio i faint o law sy'n disgyn yn eu hysgol nhw bob mis drwy gydol blwyddyn.</p>
+      <p>I wneud hyn, maen nhw wedi gosod tri mesurydd mewn gwahanol leoliadau ar dir yr ysgol. Maen nhw wedi dewis tri lleoliad i fesur glawiad cyfartalog ar draws yr ardal, ac ar gyfer ailadrodd er mwyn gwneud yr arbrawf yn fwy teg a chywir.</p>
+      <p>Mae'r canlyniadau yn cael eu casglu ar ddiwedd pob mis a'u cofnodi yn y tabl canlyniadau isod.</p>
+      
+      <center>
+        <p><strong>Glawiad misol (mewn milimetrau) o dri mesurydd</strong></p>
+        <table class="resultsTable" width="75%">
+          <tr>
+            <th>Mis</th><th>Mesurydd A</th><th>Mesurydd B</th><th>Mesurydd C</th><th>Cyfartaledd</th>
+          </tr>
+          <tr>
+            <td>Ionawr</td><td>142</td><td>138</td><td>145</td><td></td>
+          </tr>
+          <tr>
+            <td>Chwefror</td><td>108</td><td>112</td><td>110</td><td></td>
+          </tr>
+          <tr>
+            <td>Mawrth</td><td>95</td><td>90</td><td>100</td><td></td>
+          </tr>
+          <tr>
+            <td>Ebrill</td><td>78</td><td>82</td><td>80</td><td></td>
+          </tr>
+          <tr>
+            <td>Mai</td><td>74</td><td>70</td><td>76</td><td></td>
+          </tr>
+          <tr>
+            <td>Mehefin</td><td>88</td><td>84</td><td>86</td><td></td>
+          </tr>
+          <tr>
+            <td>Gorfennaf</td><td>92</td><td>68</td><td>95</td><td></td>
+          </tr>
+          <tr>
+            <td>Awst</td><td>115</td><td>108</td><td>112</td><td></td>
+          </tr>
+          <tr>
+            <td>Medi</td><td>128</td><td>135</td><td>130</td><td></td>
+          </tr>
+          <tr>
+            <td>Hydref</td><td>162</td><td>158</td><td>165</td><td></td>
+          </tr>
+          <tr>
+            <td>Tachwedd</td><td>170</td><td>175</td><td>168</td><td></td>
+          </tr>
+          <tr>
+            <td>Rhagfyr</td><td>155</td><td>150</td><td>160</td><td></td>
+          </tr>
+        </table>
+      </center>
+      <h3>Tasg 1:</h3>
+      <p>Bydd angen i chi gop&iuml;o'r tabl canlyniadau a chwblhau'r golofn olaf drwy gyfrifo'r <em>cyfartaledd cymedrig</em> ar gyfer pob mis.</p>
+      <!--Add an assist button on how to calculate averages (check if the choc data description will apply here)-->
+      <h3>Tasg 2:</h3>
+      <p>Gan ddefnyddio'r gwerthoedd cyfartalog ar gyfer pob mis, lluniwch graff priodol.</p>
+      <!--Good practice for graph selection and drawing section needed-->
+      <p>Ar &ocirc;l i chi orffen eich graff, cliciwch ar y botwm 'Nesaf'isod i ddechrau'r dadansoddiad.</p>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section2" style="display: none;">
+      <h2>Dadansoddiad</h2>
+      <p>Wrth ysgrifennu arbrofion gwyddoniaeth, mae angen i chi ddilyn eich canlyniadau gyda dadansoddiad. Dyma lle rydyn ni'n ysgrifennu am y canlyniadau a'r hyn maen nhw'n ei ddangos i ni.</p>
+      <h3>Tasg 3:</h3>
+      <p>Ysgrifennwch baragraff sy'n esbonio'r canlyniadau. Gweler y rhestr isod am syniadau yngl&ycirc;n &acirc;'r hyn y gallech ei gynnwys.</p>
+      <ul>
+        <li>Pa fis oedd y gwlypaf?</li>
+        <li>Pa fis oedd y sychaf?</li>
+        <li>A oedd unrhyw ganlyniadau anarferol?</li>
+        <li>A oedd y canlyniadau i'w disgwyl?</li>
+        <li>Gawsoch chi eich synnu gan unrhyw un o'r canlyniadau?</li>
+      </ul>
+      <p>Hyd yn hyn, dylai popeth fod yn gyfarwydd i chi - rydyn ni wedi bod yn dilyn fformat safonol adroddiad arbrawf gwyddonol. Bydd yr adran nesaf yn dechrau dangos i chi sut i roi egwyddorion gwyddor data ar waith gyda'r un wybodaeth.</p>
+
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section3" style="display: none;">
+      <h2>Dechrau Cwestiynu</h2>
+      <p>Gadewch i ni ddechrau ein taith tuag at feddwl fel gwyddonydd data drwy gwestiynu'r data.</p>
+      <p>Cliciwch ar unrhyw un o'r cwestiynau isod i ddysgu mwy am bwysigrwydd gofyn hyn.</p>
+      <ol>
+        <li>
+          <a class="langTab" onclick="reveal('q1')"><strong>O ble ddaeth y data?</strong></a>
+          <div id="q1" style="display: none;">
+            <p>Mae disgrifiad sylfaenol o'r arbrawf wedi'i roi i chi. Fodd bynnag, nid yw'r dull casglu/mesur wedi'i bennu. Ystyriwch sut y gallai hyn fod wedi effeithio ar y canlyniadau.</p>
+            <!--Add a selection of concerns surrounding the missing methodology-->
+          </div>
+        </li>
+        <br>
+        <li>
+          <a class="langTab" onclick="reveal('q2')"><strong>Pam mae canlyniadau'r mesuryddion yn wahanol ar gyfer pob mis?</strong></a>
+          <div id="q2" style="display: none;">
+            <p>Y rheswm dros ailadrodd mewn arbrawf yw gwneud mesuriadau niferus o'r un peth i wella cywirdeb. Gall hefyd dynnu sylw at ganlyniadau anrheolaidd ac at broblemau yn y fethodoleg.</p>
+            <p>Gall y data a ddarparwyd ymddangos yn debyg - gallwn ei archwilio'n fwy dwfn drwy lunio graff cymharu yn hytrach na defnyddio'r cyfartaledd yn unig.</p>
+            <img width="50%" src="./Images/3GaugeGraphCy.png" alt="Graff llinell yn gorchuddio'r tri darlleniad mesurydd gwahanol dros gyfnod o ddeuddeg mis.">
+            <p>Mae'r graff hwn yn dangos nad yw llinell medrydd 2 yn cyd-fynd &acirc;'r lleill. Yn ddiddorol, y medrydd hwn hefyd sydd wedi cynhyrchu'r darlleniad isaf ac uchaf. </p>
+            <p>Caiff y wybodaeth hon ei cholli pan fyddwn ni'n dadansoddi'r gwerth cyfartalog yn unig - efallai eich bod eisoes wedi sylwi ar y canlyniad anrheolaidd ar gyfer mis Gorffennaf ar fedrydd 2 ond mae'n gliriach nawr.</p>
+            <p>Pa fath o ffactorau a allai ateb pam nad yw'r darlleniadau medrydd hyn yn cyd-fynd yn agosach?</p>            
+          </div>
+        </li>
+        <br>
+        <li>
+          <a class="langTab" onclick="reveal('q3')"><strong>Pa newidynnau eraill allai chwarae rhan yn yr arbrawf?</strong></a>
+          <div id="q3" style="display: none;">
+            <p>Meddyliwch sut y gallai tymheredd ac amodau tywydd eraill effeithio ar y canlyniadau. Hefyd, meddyliwch sut y gallai gosodiad y medryddion mewn perthynas ag adeiladau neu goed effeithio ar ddarlleniadau o'r fath hefyd.</p>
+          </div>            
+        </li>
+        <br>
+        <li>
+          <a class="langTab" onclick="reveal('q4')"><strong>A allwn ni ehangu'r data sydd ar gael drwy fesur y ffactorau ychwanegol hyn?</strong></a>
+          <div id="q4" style="display: none">
+            <p>Mae hyn yn golygu edrych ar gasglu data i gadarnhau neu ddileu'r newidynnau ychwanegol a ystyrir uchod.</p>
+            <p>Beth fyddech chi'n ei fesur ochr yn ochr &acirc;'r medryddion glawiad i gynnwys ffactorau eraill?</p>
+          </div>            
+        </li>
+        <br>
+        <li>
+          <a class="langTab" onclick="reveal('q5')"><strong>Beth oedd y ddamcaniaeth?</strong></a>
+          <div id="q5" style="display: none;">
+            <p>Dydyn ni ddim yn gwybod beth oedd y myfyriwr a gyflawnodd yr arbrawf yn ceisio ei brofi. Gallai hyn gyflwyno math o duedd i'r technegau, y dewis o leoliad a/neu gasglu data.</p>
+            <p>Dyna pam fod hypothesis yn bwysig wrth drafod data. Gall pwy oedd yn cynnal yr arbrawf a pham ddylanwadu ar y dull, y disgwyliadau a sut y caiff y canlyniadau eu dethol/cynrychioli.</p>
+            <p>Er enghraifft, os oedden ni am wybod a yw bacwn yn ddiogel i'w fwyta, a ddylen ni ddefnyddio data gan gigydd, y GIG neu elusen? Sut allai pob un o'r grwpiau hyn ddylanwadu (yn fwriadol neu beidio) ar y canlyniadau hynny a pham?</p>
+          </div>
+        </li>
+        <br>
+        <li>
+          <a class="langTab" onclick="reveal('q6')"><strong>A oes unrhyw duedd arall ar waith?</strong></a>
+          <div id="q6" style="display: none;">
+            <p>Mae tuedd mewn arbrofion gwyddonol yn cyfeirio at ddulliau a ddefnyddir i gasglu data sy'n anghywir, gwallus a/neu dan ddylanwad. Gyda'r wybodaeth sydd ar gael ar gyfer yr arbrawf hwn, gallwn ystyried y ffurfiau posibl hyn:</p>
+            <ul>
+              <li>Tuedd lleoliad - lle gosodwyd y mesuryddion</li>
+              <li>Tuedd mesur - sut y gwnaed y mesuriadau</li>
+              <li>Tuedd amgylcheddol - effaith y strwythurau o'u cwmpas ar y mesuryddion</li>
+              <li>Tuedd amser - y penderfyniad i wneud y darlleniadau'n fisol</li>
+              <li>Gwall dynol/tuedd cofnodi - camddarllen mesuriadau'r mesurydd, gwallau cofnodi, camddehongli os yw wedi'i ysgrifennu &acirc; llaw (h.y. llawysgrifen wael)</li>
+              <li>Tuedd dethol - y penderfyniad i fesur glawiad yn unig.</li>
+            </ul>
+          </div>          
+        </li>
+      </ol>
+      <h3>Tasg 4:</h3>
+      <p>Ar &ocirc;l ystyried yr holl gwestiynau uchod, ewch ati i greu dull newydd er mwyn rhoi cynnig ar eich fersiwn eich hun o'r arbrawf.</p>
+      <p>Mae gwyddor data yn fwy na dim ond cwestiynu data; cam cyntaf y broses yw hynny. Mae'r adran nesaf yn edrych ar greu rheolau a/neu fodelau ar sail data.</p>
+      <!--Add a task to write a methodology to repeat this experiment-->
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section4" style="display: none;">
+      <h2>Creu Rheolau</h2>
+      <p>Un o nodau gwyddor data yw defnyddio data i greu rheolau a modelau i gynorthwyo gyda rhagweld a dirnad.</p>
+      <p>Mae'r canlyniadau a gasglwyd yn yr arbrawf hwn yn gyfyngedig iawn - dim ond blwyddyn o bwyntiau data misol sydd ar gael, heb fesur unrhyw ffactorau/newidynnau eraill. Fodd bynnag, mae digon o ddata ar gael i greu rhai rheolau cyffredinol, megis:</p>
+      <ul>
+        <li>Mae llai o law yn y gwanwyn a'r haf nag yn yr hydref a'r gaeaf.</li>
+        <li>Os yw'r glawiad cyfartalog ar gyfer mis yn llai na 100mm, mae'n fis rhwng dechrau Mawrth a diwedd Gorffennaf.</li>
+      </ul>
+      <p>Nid yw'r cyfyngiadau data yn caniatáu rheolau manylach - ac mae'n rhaid peidio ag ystyried bod y rhai rydyn ni'n gallu eu dylunio yn gywir nes bod sawl blwyddyn arall o ddata wedi'i gasglu a'i wirio.</p>
+      <h3>Tasg 5:</h3>
+      <p>Allwch chi ysgrifennu rheol gan ddefnyddio'r data hwn? Drwy wrthdroi geiriad un o'r enghreifftiau uchod efallai, neu mae'n bosib eich bod chi wedi sylwi ar batrwm gwahanol.</p>
+      <!--<p>Byddwn yn ymdrin &acirc; rheolau a modelu data yn fanylach yn ein .<a href="" class="brandedLink">gweithgaredd Modelu Data</a>.</p>-->
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section5" style="display: none;">
+      <h2>Darogan y Dyfodol</h2>
+      <p>Drwy greu rheolau a/neu fodelau, mae gwyddonwyr data yn gallu darogan.</p>
+      <p>Ond mae cywirdeb y darogan hwnnw yn dibynnu'n llwyr ar y data sydd ar gael.</p>
+      <p>Rydyn ni eisoes wedi edrych ar ba mor gyfyngedig yw'r set ddata sydd ar gael yma, a bod hynny'n gwneud unrhyw reolau, modelau a darogan yn annibynadwy.</p>
+      <p>Fodd bynnag, fel rhan o'r gweithgaredd hwn, byddwn yn defnyddio'r data sydd ar gael i ddarogan ychydig ynghylch glawiad yn ystod y flwyddyn nesaf yn yr ysgol.</p>
+      <h3>Tasg 6:</h3>
+      <p>Allwch chi ragweld pa dymor fydd y sychaf/gwlypaf?</p>
+      <p>Pa fis fydd yn gweld y lleiaf/mwyaf o law?</p>
+      <h3>Diolch!</h3>
+      <p>Gobeithio eich bod chi wedi mwynhau'r gweithgaredd hwn ac wedi dechrau cydnabod sut mae gwyddor data yn esblygiad o'r gwaith dadansoddi rydych chi eisoes yn ei wneud yn rheolaidd yn yr ystafell ddosbarth.</p>
+      <p>Os hoffech roi cynnig ar weithgaredd estynol ychwanegol cyn symud ymlaen, cliciwch ar y botwm 'Nesaf' isod. Fel arall, mae croeso i chi glicio ar y botwm tudalen gwyddor data ar waelod y sgrin i archwilio'r pwnc ymhellach.</p>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section6" style="display: none;">
+      <h2>Estyniad</h2>
+      <p>Gan ddefnyddio popeth rydych chi wedi'i ddysgu drwy gwestiynu pob cam o'r arbrawf a'r data a ddarparwyd, allwch chi lunio eich fersiwn eich hun o'r arbrawf ar gyfer eich ysgol neu gymdogaeth? Rydyn ni wedi darparu rhestr wirio gyflym isod.</p>
+      <h3>Rhestr wirio dylunio arbrawf</h3>
+      <p>
+        <input type="checkbox">&#9; <strong>Cyflwyniad</strong> - disgrifiad byr o'r arbrawf. <br>
+        <br><input type="checkbox">&#9; <strong>Damcaniaeth</strong> - beth ydych chi'n ceisio ei gyflawni? <br>
+        <br><input type="checkbox">&#9; <strong>Dull</strong> - yr offer, y lleoliadau a sut mae'r arbrawf yn cael ei gynnal. <br>
+        <br><input type="checkbox">&#9; <strong>Canlyniadau</strong> - pa fesuriadau fydd yn cael eu cymryd, pryd a sut? Dylid ystyried dulliau cofnodi a chynllun tablau ar gyfer yr adran hon.<br>
+        <br><input type="checkbox">&#9; <strong>Dadansoddiad</strong> - sut fyddwch chi'n prosesu'r data i brofi/gwrthbrofi eich damcaniaeth? Pa ddarogan a/neu reolau ydych chi'n gobeithio gallu eu gwneud? 
+      </p>
+      <h3>I gloi...</h3>
+      <p>Tasg olaf yr ymarfer yn ei gyfanrwydd yw ysgrifennu gwerthusiad ar gyfer yr arbrawf gwreiddiol - gan ddefnyddio eich dadansoddiad a'ch fersiwn eich hun o'r arbrawf i'ch cynorthwyo.</p>
+      <p class="lineBreak"></p>
+    </div>
+  </div>
+  <div id="english" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" onclick="guideLang('1')">Cymraeg</a></p>
+    </div>
+    <h1>What is Data Science?</h1>
+    <div id="selectedContent">
+
+    </div>
+    <div id="section0" style="display: none;">
+      <p>This activity aims to introduce learners to the idea of data science and how it is a natural progression from analysis skills they are already developing in science lessons.</p>
+      <p>Click on the 'next' button below to get started.</p>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section1" style="display: none;">
+      <h2>The Experiment</h2>
+      <p>A group of students are investigating how much rainfall their school gets each month throughout a year.</p>
+      <p>To do this, they have set up three gauges in different locations on the school grounds. They've chosen three locations to provide an average rainfall value across the area, and for repetition to increase fairness and accuracy.</p>
+      <p>The results are then collected at the end of each month and logged in the below results table.</p>
+      
+      <center>
+        <p><strong>Monthly rainfall (in millimetres) from three gauges</strong></p>
+        <table class="resultsTable" width="75%">
+          <tr>
+            <th>Month</th><th>Gauge A</th><th>Gauge B</th><th>Gauge C</th><th>Average</th>
+          </tr>
+          <tr>
+            <td>January</td><td>142</td><td>138</td><td>145</td><td></td>
+          </tr>
+          <tr>
+            <td>February</td><td>108</td><td>112</td><td>110</td><td></td>
+          </tr>
+          <tr>
+            <td>March</td><td>95</td><td>90</td><td>100</td><td></td>
+          </tr>
+          <tr>
+            <td>April</td><td>78</td><td>82</td><td>80</td><td></td>
+          </tr>
+          <tr>
+            <td>May</td><td>74</td><td>70</td><td>76</td><td></td>
+          </tr>
+          <tr>
+            <td>June</td><td>88</td><td>84</td><td>86</td><td></td>
+          </tr>
+          <tr>
+            <td>July</td><td>92</td><td>68</td><td>95</td><td></td>
+          </tr>
+          <tr>
+            <td>August</td><td>115</td><td>108</td><td>112</td><td></td>
+          </tr>
+          <tr>
+            <td>September</td><td>128</td><td>135</td><td>130</td><td></td>
+          </tr>
+          <tr>
+            <td>October</td><td>162</td><td>158</td><td>165</td><td></td>
+          </tr>
+          <tr>
+            <td>November</td><td>170</td><td>175</td><td>168</td><td></td>
+          </tr>
+          <tr>
+            <td>December</td><td>155</td><td>150</td><td>160</td><td></td>
+          </tr>
+        </table>
+      </center>
+      <h3>Task 1:</h3>
+      <p>You will need to copy the results table and complete the last column by calculating the <em>mean average</em> for each month.</p>
+      <!--Add an assist button on how to calculate averages (check if the choc data description will apply here)-->
+      <h3>Task 2:</h3>
+      <p>Using the average values for each month draw an appropriate graph.</p>
+      <!--Good practice for graph selection and drawing section needed-->
+      <p>Once you've finished your graph, click on the next button below to start the analysis.</p>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section2" style="display: none;">
+      <h2>Analysis</h2>
+      <p>When writing up science experiments, you need to follow your results with an analysis. This is where we write about the results and what they show us.</p>
+      <h3>Task 3:</h3>
+      <p>Write a paragraph explaining the results. See the below list for ideas as to what you could include.</p>
+      <ul>
+        <li>Which month was the wettest?</li>
+        <li>Which month was the driest?</li>
+        <li>Were there any anomalous results</li>
+        <li>Are the results expected?</li>
+        <li>Have you been surprised by any of the results?</li>
+      </ul>
+      <p>So far, everything should be familiar to you - we have been following the standard format of a science experiment report. The next section will start to show you how to apply data science principles to the same information.</p>
+
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section3" style="display: none;">
+      <h2>Start Questioning</h2>
+      <p>Let's begin our journey towards thinking like a data scientist by questioning the data.</p>
+      <p>Click on any of the questions below to find out more about why asking this is important.</p>
+      <ol>
+        <li>
+          <a class="langTab" onclick="reveal('q1')"><strong>Where has it come from?</strong></a>
+          <div id="q1" style="display: none;">
+            <p>You've been provided with a basic description of the experiment. However, the method of collection/measuring is not specified. Consider how this may have affected the results.</p>
+            <!--Add a selection of concerns surrounding the missing methodology-->
+          </div>
+        </li>
+        <br>
+        <li>
+          <a class="langTab" onclick="reveal('q2')"><strong>Why are the gauge measurements different for each month?</strong></a>
+          <div id="q2" style="display: none;">
+            <p>The reason for repetition within an experiment is to take multiple measurements of the same thing to improve accuracy. It can also highlight anomalous results and highlight issues within the methodology.</p>
+            <p>The data provided may seem similar - we can examine it more deeply by producing a comparison graph instead of only using the average.</p>
+            <img width="50%" src="./Images/3GaugeGraph.png" alt="A line graph overlaying the three different gauge readings over a twelve month period.">
+            <p>This graph shows that gauge 2's line does not match the others. Interestingly, this is also the gauge to produce both the lowest and highest reading. </p>
+            <p>This is information we lose when we only analyse the average value - you may have picked up on the anomalous result for July on gauge 2 previously but it is clearer now.</p>
+            <p>What sort of factors could answer why these gauge readings do not match more closely?</p>            
+          </div>
+        </li>
+        <br>
+        <li>
+          <a class="langTab" onclick="reveal('q3')"><strong>What other variables may play a part in the experiment?</strong></a>
+          <div id="q3" style="display: none;">
+            <p>Think about how temperature and other weather conditions may affect the results. Also, think about how positioning of gauges related to buildings or trees may affect such readings too.</p>
+          </div>            
+        </li>
+        <br>
+        <li>
+          <a class="langTab" onclick="reveal('q4')"><strong>Could we expand the data available by measuring these additional factors?</strong></a>
+          <div id="q4" style="display: none">
+            <p>This is looking at data collection to confirm or eliminate the additional variables considered above.</p>
+            <p>What would you measure alongside the rainfall gauges to include other factors?</p>
+          </div>            
+        </li>
+        <br>
+        <li>
+          <a class="langTab" onclick="reveal('q5')"><strong>What was the hypothesis?</strong></a>
+          <div id="q5" style="display: none;">
+            <p>We do not know what the students who carried out this experiment were looking to prove. This may of introduced a form of bias to their techniques, location selection, and/or data collection.</p>
+            <p>This is why an hypothesis is important when discussing data. Who and why they were doing the experiment may influence approach, expectations, and how the results are selected/represented.</p>
+            <p>For example, if we wanted to know if bacon is safe to eat, should we use data provided by a butcher, the NHS, or a charity? How would each of these groups may influence (intentionally or not) those results and why?</p>
+          </div>
+        </li>
+        <br>
+        <li>
+          <a class="langTab" onclick="reveal('q6')"><strong>Any other bias present?</strong></a>
+          <div id="q6" style="display: none;">
+            <p>Bias in science experiments refers to the incorrect, inaccurate and/or influenced methods used to collect data. With the information available for this experiment, we can consider these possible forms:</p>
+            <ul>
+              <li>Location bias - where the gauges were placed</li>
+              <li>Measurement bias - how the measurements were taken</li>
+              <li>Environmental bias - the impact of surrounding structures on gauges</li>
+              <li>Temporal bias - the decision to take readings monthly</li>
+              <li>Human error/Recording bias - mis-reading of gauge measurements, errors in recording, misinterpretation if handwritten initially (ie. bad handwriting).</li>
+              <li>Selection bias - the decision to only measure rainfall.</li>
+            </ul>
+          </div>          
+        </li>
+      </ol>
+      <h3>Task 4:</h3>
+      <p>Produce a new method for attempting your own version of this experiment after considering all the above questions.</p>
+      <p>Data science is not just about questioning data; it is just the first step in the progress. The next section looks at creating rules and/or models from data.</p>
+      <!--Add a task to write a methodology to repeat this experiment-->
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section4" style="display: none;">
+      <h2>Creating Rules</h2>
+      <p>One of the aims of data science is to take data to create rules and models to aid with predictions and understanding.</p>
+      <p>The results gathered in this experiment are very limited - we only have one year of monthly data points with no other factors/variables measured. However, there is still enough to make some general rules, such as:</p>
+      <ul>
+        <li>There is less rainfall in spring and summer than autumn and winter.</li>
+        <li>If average rainfall is less than 100mm, it is a month between and including March and July.</li>
+      </ul>
+      <p>The data limitations do not allow more detailed rules - and the ones we can design should not be taken as accurate until several more years' worth of data has been collected to check.</p>
+      <h3>Task 5:</h3>
+      <p>Can you write a rule using this data? Perhaps by reversing the wording of one of the above examples or, perhaps, you've spotted a different pattern.</p>
+      <!--<p>We shall cover more about rules and data modelling in our <a href="" class="brandedLink">Data Modelling activity</a>.</p>-->
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section5" style="display: none;">
+      <h2>Predicting the Future</h2>
+      <p>By creating rules and/or models, data scientists can make predictions.</p>
+      <p>These predictions are only as accurate as the data available to them.</p>
+      <p>We've already looked at how limited the provided dataset here is, which makes any rules, models, and predictions un-reliable.</p>
+      <p>However, as part of this activity, we shall use the data we have to make some predictions for the next year's rainfall at the school.</p>
+      <h3>Task 6:</h3>
+      <p>Can you predict which season will be driest/wettest?</p>
+      <p>Which month will see the least/most rain?</p>
+      <h3>Thank you!</h3>
+      <p>We hope that you've enjoyed this activity and have started to recognise how data science is an evolution on the analysis you already do in the classroom regularly.</p>
+      <p>If you would like an additional extension activity before moving on, please click on the next button below. Otherwise, feel free to click on the data science page button at the very bottom of the screen to explore the subject further.</p>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section6" style="display: none;">
+      <h2>Extension</h2>
+      <p>Using everything you've learned through questioning each stage of the experiment and data provided, can you write your own version of the experiment for your school or neighbourhood? We have provided a quick checklist below.</p>
+      <h3>Experiment design checklist</h3>
+      <p>
+        <input type="checkbox">&#9; <strong>Introduction</strong> - A brief description of the experiment. <br>
+        <br><input type="checkbox">&#9; <strong>Hypothesis</strong> - What are you trying to prove? <br>
+        <br><input type="checkbox">&#9; <strong>Method</strong> - The equipment, the locations, and how the experiment will be carried out. <br>
+        <br><input type="checkbox">&#9; <strong>Results</strong> - What measurements will be taken, when, and how? Recording methods and table design should be considered for this section.<br>
+        <br><input type="checkbox">&#9; <strong>Analysis</strong> - How will you process this data to prove/disprove your hypothesis? What predictions and/or rules do you hope to be able to make? 
+      </p>
+      <h3>Finally...</h3>
+      <p>The ultimate task for this entire exercise, is to write an evaluation for the original experiment - using your analysis and  experiment re-design to assist.</p>
+      <p class="lineBreak"></p>
+    </div>
+  </div>
+  
+  <div id="homePageButton"></div>
+</body>
+</html>
+

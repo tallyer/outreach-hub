@@ -1,0 +1,113 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Geometry</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
+
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../../Templates/Styles/grids.css">
+  <script src="../../../Templates/Scripts/guidePages.js"></script>
+  
+</heading>
+<!--When adding sections, don't forget to increase the totalSections parameter...-->
+<body onload="activateJS('maths', 'underDev', '2')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div id="mainBody"></div>
+
+  <div id="cymraeg" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" onclick="guideLang('0')">English</a></p>
+    </div>
+    <!--Welsh content here-->
+  </div>
+  <div id="english" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" onclick="guideLang('1')">Cymraeg</a></p>
+    </div>
+    <h1>Geometry Puzzles</h1>
+    <div id="selectedContent">
+      
+    </div>
+    <div id="section0" style="display: none;">
+      <p>A selection of geometry based puzzles.</p>
+      <p>Click on Next to get started</p>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section1" style="display: none;">
+      <h2>A Mysterious Note</h2>
+      <p>On clearing out her attic, Glenwyn found an old padlocked wooden crate.</p>
+      <p>The lock used on it was a number combination, it needed 4 digits to open.</p>
+      <p>An old, tattered piece of paper was pinned to the lid. It read:</p>
+      <center><div class="letter1">
+        <center><p>To whomever finds this box.</p>
+        <p>I, Tobius Flint, have locked away my most treasured possession in this box. Only those that know the year of my birth shall be able to open it.</p>
+        <p>Yours Sincerely</p>
+        <p>T.Flint</p>
+        <p>30<sup>th</sup> March 1964</p>
+        <br>
+        <p>
+          (-3,4)(3,-4)(-3,2)(-1,-1)(2,2)(2,4)(1,-4)(-3,-4)(3,4)(-3,0)
+          <br>
+          (1,4)(2,-4)(-2,-2)(2,-2)(-3,1)(-1,4)(0,-4)(1,-2)(2,0)(-1,0)
+          <br>
+          (-2,4)(-1,-4)(-1,2)(3,2)(-1,1)(3,0)(-3,-2)(3,-2)(1,0)(-2,2)
+          <br>
+          (0,4)(-2,-4)(-2,2)(1,2)(-3-1)(-1,-2)
+          <br>
+          (3,1)(1,-1)(-2,0)
+        </p></center>
+      </div></center>
+      <p><strong>What is the four digit number needed to unlock this padlock?</strong></p>
+      <button class="revealButton" onclick="reveal('hint')">Hint</button>
+      <div id="hint" style="display: none;">
+        <p>Use squared paper and rather than plotting co-ordinates on vertices, try colouring in squares for a clearer picture</p>
+        <button class="revealButton" onclick="reveal('answer')">Answer</button>
+        <div id="answer" style="display: none;">
+          <p>By plotting the co-ordinates into squares and colouring them according to the note you should have:</p>
+          <img src="./Images/ks3-9-answer.jpg" alt="The finished grid shows the number 82 with a line both over and under it" width="30%">
+          <p>This number could either be the man's age or the last two digits of his date of birth. Using the date on the letter, both approaches will reward you with the answer: 1882. </p>
+        </div>
+      </div>
+    </div>
+    <div id="section2" style="display: none;">
+      <h2>Infinite Chocolate</h2>
+      <button class="revealButton" onclick="reveal('hint')">Hint</button>
+      <div id="hint" style="display: none;">
+        <p></p>
+        <button class="revealButton" onclick="reveal('answer')">Answer</button>
+        <div id="answer" style="display: none;">
+          <p></p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div id="homePageButton"></div>
+</body>
+</html>
+
+<!--
+      <button class="revealButton" onclick="reveal('hint')">Hint</button>
+      <div id="hint" style="display: none;">
+        <p></p>
+        <button class="revealButton" onclick="reveal('answer')">Answer</button>
+        <div id="answer" style="display: none;">
+          <p></p>
+        </div>
+      </div>
+-->

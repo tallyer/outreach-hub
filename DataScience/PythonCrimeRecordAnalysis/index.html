@@ -1,0 +1,1597 @@
+<!doctype html>
+<html>
+<heading>
+  <title></title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
+
+
+  <link rel="stylesheet" href="../../../Templates/Styles/generic.css">
+  <script src="../../../Templates/Scripts/guidePages.js"></script>
+  
+</heading>
+<body onload="activateJS('dataSci', 'underDev', '9')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div id="mainBody"></div>
+
+  <div id="cymraeg" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" onclick="guideLang('0')">English</a></p>
+    </div>
+    <!--Welsh content here-->
+    <p>Welsh content coming soon</p>
+  </div>
+  <div id="english" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" onclick="guideLang('1')">Cymraeg</a></p>
+    </div>
+    <h1>Python analysis of Welsh crimes and punishment</h1>
+    <div id="selectedContent"></div>
+    <div id="section0" style="display: none;">
+        <p>This is designed as a follow-on activity to our <a class="brandedLink" href="../IntroducingPython/index.html">Introducing Python for Data Science</a>.</p>
+        <p>In this series of challenges, you'll be working with a real historical dataset: Welsh crime and punishment records from 1730 to 1830, kindly provided by The National Library of Wales. These records offer a fascinating glimpse into everyday life, social structures, and the justice system of the time - and you'll be using Python to uncover patterns hidden within them.</p>
+        <p>The original archive includes a wide range of offences, described in the language of the period. For this activity, the dataset has been carefully cleaned so that you can explore it safely. Violent, graphic, sexual, and other sensitive offences have been removed, leaving behind non-violent property and economic crimes, nuisance cases, and some wonderfully quirky misdemeanours.</p>
+        <p>You will also notice that some entries include the death sentence. This has not been removed, because it was a standard part of the legal system during this period, known as the "Bloody Code". The term refers to a set of laws that made many non-violent crimes punishable by death. Although the sentence appears in the records, it does not include graphic detail, and it is included here to help you understand the historical context of the data.</p>
+        <p>Every effort has been made to make the dataset appropriate for you to work with. However, historical records can be inconsistent or unexpectedly phrased, so there's always a small chance that something borderline may have slipped through. If you come across anything that feels unsuitable or uncomfortable, you can simply skip that entry - and you're very welcome to let us know at <a class="brandedLink" href="mailto:outreach@aber.ac.uk">outreach@aber.ac.uk</a> so we can remove it from future versions.</p>
+        <p>With that in mind, you're ready to start exploring how Python can help you analyse real historical data and discover the stories it contains.</p>
+        <p>We've put together a set of starter questions to help you build confidence and get used to working with the dataset. Once you're comfortable, you'll have the freedom to explore your own ideas, interests, and questions using the data.</p>
+        <p>Click on 'Next' to begin.</p>
+        <p class="lineBreak"></p>        
+    </div>
+    <div id="section1" style="display: none;">
+        <h2>Getting started</h2>
+        <h3>Step 1:</h3>
+        <p>First you will need a copy of the dataset:</p>
+        <a href="./Crime_Punishment_Clean.csv"><button class="revealButton">Click here to download the crime and punishment CSV</button></a>
+        <p>Create a new folder to save this into. Then, in the same folder create a Python file using your chosen editor. All examples, work-throughs, and answers presented will match the Thonny editor's format. Colour schemes vary between editors.</p>
+        <h3>Step 2:</h3>
+        <p>Import your csv and set up your records list in Python. You can choose your own variable names or <a class="brandedLink" onclick="reveal('set-up')">click here to reveal our set-up</a>. Treat all the data as <em>strings</em> - in other words do not assign integer types to them like we did in our previous activity.</p>
+        <div id="set-up" style="display: none;">
+            <div class="codingBox" style="width:95%; overflow-x: auto;">
+                <pre>
+                    <code>
+    <span class="purpleFont"><strong>import</strong></span> csv
+    
+    crime_records = []
+    
+    <span class="purpleFont"><strong>with</strong> open</span>(<span class="greenFont">"Crime_Punishment_Clean.csv"</span>, newline=<span class="greenFont">""</span>) <span class="purpleFont"><strong>as</strong></span> file:    
+       reader = csv.reader(file)
+       <span class="purpleFont">next</span>(reader)
+    
+       <span class="purpleFont"><strong>for</strong></span> row <span class="purpleFont"><strong>in</strong></span> reader: 
+          row_id = row[<span class="brownFont">0</span>]
+          file_no = row[<span class="brownFont">1</span>]
+          doc_no = row[<span class="brownFont">2</span>]
+          f_name = row[<span class="brownFont">3</span>]
+          surname = row[<span class="brownFont">4</span>]
+          sex = row[<span class="brownFont">5</span>]
+          alias = row[<span class="brownFont">6</span>]
+          parish = row[<span class="brownFont">7</span>]
+          county = row[<span class="brownFont">8</span>]
+          status = row[<span class="brownFont">9</span>]
+          crime_id = row[<span class="brownFont">10</span>]
+          day = row[<span class="brownFont">11</span>]
+          month = row[<span class="brownFont">12</span>]
+          year = row[<span class="brownFont">13</span>]
+          parish_of_crime = row[<span class="brownFont">14</span>]
+          county_of_crime = row[<span class="brownFont">15</span>]
+          accusor = row[<span class="brownFont">16</span>]
+          plea = row[<span class="brownFont">17</span>]
+          verdict = row[<span class="brownFont">18</span>]
+          punishment = row[<span class="brownFont">19</span>]
+          testimonial_1 = row[<span class="brownFont">20</span>]
+          testimonial_2 = row[<span class="brownFont">21</span>]
+          testimonial_3 = row[<span class="brownFont">22</span>]
+          testimonial_4 = row[<span class="brownFont">23</span>]
+          testimonial_5 = row[<span class="brownFont">24</span>]
+    
+          crime_records.append((row_id, file_no, doc_no, f_name, surname, sex, alias, parish, county, status, crime_id, day, month, year, parish_of_crime, county_of_crime, accusor, plea, verdict, punishment, testimonial_1, testimonial_2, testimonial_3, testimonial_4, testimonial_5))
+                    </code>
+                </pre>
+            </div>
+        </div>
+        <p class="lineBreak"></p>
+    </div>
+    <div id="section2" style="display: none;">
+        <h2>Searching for data</h2>
+        <p>Using for-loops with if-statements to find specific information in our dataset.</p>
+        <p>In case you skipped straight to the exercises - these are testing knowledge covered in our <a href="../IntroducingPython/index.html">Introducing Python</a> activity.</p>
+        <p>We have included the option of viewing hints, walk-throughs, and/or answers.</p>
+        <div>
+            <h3>Exercise 1</h3>
+            <p><strong>How many alleged crimes involved the theft of nutmeg?</strong></p>
+            
+            <div id="h1" style="display: none;">
+                <strong>Hints:</strong>
+                <ul>
+                    <li>This involves searching for 'nutmeg' in the column labelled testun_1 (testimonial_1).</li>
+                    <br>
+                    <li>You will need to create a for-loop to go through all the records.</li>
+                    <br>
+                    <li>Produce an if-statement looking for nutmeg with and without a capital N to be thorough.</li>
+                    <br>
+                    <li>A counter variable will allow you to answer this question</li>
+                    <br>
+                    <li>You may want to print these records to double check the details regarding the crime - there may be some records which do not fit the context of the question.</li>
+                </ul>
+            </div>
+            <div id="w1" style="display: none;">
+                <strong>Walk-through</strong>
+                <ol>
+                    <li>
+                        We need to identify which column needs searching - in this case it is the one labelled as testun_1 in the CSV. This is item number 20 in our Python list (remember: computer programs start counting at 0).
+                    </li>
+                    <br>
+                    <li>
+                        Now we will need to write a for loop to look through all the records. The below example uses the variable of <code>crime_records</code> for our imported data.
+                        <br>
+                        <div class="codingBox">
+                            <pre>
+                                <code>
+        <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records:
+                                </code>
+                            </pre>
+                        </div>
+                    </li>
+                    <br>
+                    <li>
+                        We now need an if-statement to search for the word 'nutmeg' or, to be thorough, 'Nutmeg'.
+                        <br>
+                        <div class="codingBox">
+                            <pre>
+                                <code>
+        <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records:
+            <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"nutmeg"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">20</span>] <span class="purpleFont"><strong>or</strong></span> <span class="greenFont">"Nutmeg"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">20</span>]:
+                                </code>
+                            </pre>
+                        </div>
+                    </li>
+                    <br>
+                    <li>
+                        We can include a counter. This means creating a counter variable set to 0 before the for-loop and then adding one each time the if-statement triggers. A print instruction is then needed to tell us the result.
+                        <div class="codingBox">
+                            <pre>
+                                <code>
+        nutmeg_counter = <span class="brownFont">0</span>
+
+        <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records:
+            <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"nutmeg"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">20</span>] <span class="purpleFont"><strong>or</strong></span> <span class="greenFont">"Nutmeg"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">20</span>]:
+                nutmeg_counter += <span class="brownFont">1</span>
+
+        <span class="purpleFont">print</span>(<span class="greenFont">"Total references to nutmeg:"</span>, nutmeg_counter)
+                                </code>
+                            </pre>
+                        </div>
+                        <br>
+                        The answer printed in the shell should read as <code>Total references to nutmeg: 7</code>
+                    </li>
+                    <br>
+                    <li>
+                        We do not know what the reference is to nutmeg and so it is good practice to view them ourselves. So, we need to add a line that prints each of these records to read, in this example we've also printed the count to show the start of each record. We can then remove this line afterwards (or comment it out - hiding it by putting a #before the instruction).
+                        <div class="codingBox">
+                            <pre>
+                                <code>
+        nutmeg_counter = <span class="brownFont">0</span>
+
+        <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records:
+            <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"nutmeg"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">20</span>] <span class="purpleFont"><strong>or</strong></span> <span class="greenFont">"Nutmeg"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">20</span>]:
+                nutmeg_counter += <span class="brownFont">1</span>
+                <span class="purpleFont">print</span>(nutmeg_counter, record[<span class="brownFont">20</span>])
+
+        <span class="purpleFont">print</span>(<span class="greenFont">"Total references to nutmeg:"</span>, nutmeg_counter)
+                                </code>
+                            </pre>
+                        </div>
+                        <br>
+                        Reviewing these results helps us to recognise thefts of nutmeg vs thefts of nutmeg graters.
+                    </li>
+                </ol>
+            </div>
+            <div id="a1" style="display: none;">
+                <strong>Answer:</strong>
+                <p>There are 7 references to nutmeg within the testimonials. Four are regarding theft of nutmeg graters. Meaning, the answer is 3.</p>
+
+
+            </div>
+            <button class="revealButton" onclick="(reveal('h1'))">Hints</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('w1'))">Walk-through</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('a1'))">Answer</button>
+        </div>
+        <div>
+            <h3>Exercise 2</h3>
+            <p><strong>Can you determine the crime allocated the rhif_trosedd (crime_id) of 2050?</strong></p>
+            <div id="h2" style="display: none;">
+                <strong>Hints</strong>
+                <ul>
+                    <li>This involves searching for '2050' in the column labelled rhif_trosedd (crime_id).</li>
+                    <br>
+                    <li>We will then need to print the crime descriptions in the column labelled testun_1 (testimonial_1).</li>
+                    <br>
+                    <li>Use the results to determine the crime.</li>
+                </ul>
+            </div>
+            <div id="w2" style="display: none;">
+                <strong>Walk-through</strong>
+                <ol>
+                    <li>
+                        We already have a 'for loop' going through the records from exercise 1 - we do not need to create a new one but include a latest 'if statement' inside it.
+                    </li>
+                    <br>
+                    <li>
+                        We will need to add the following if-statement to find the relevant crime id records:
+                        <br>
+                        <div class="codingBox">
+                            <pre>
+                                <code>
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"2050"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">10</span>]:
+                                </code>
+                            </pre>
+                        </div>
+                    </li>
+                    <br>
+                    <li>
+                        We then need to print the first testimonial column contents for each occurrence.
+                        <br>
+                        <div class="codingBox">
+                            <pre>
+                                <code>
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"2050"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">10</span>]:
+            <span class="purpleFont">print</span>(<span class="greenFont">"Crime listed against 2050:"</span>, record[<span class="brownFont">20</span>])
+                                </code>
+                            </pre>
+                        </div>            
+                    </li>
+                    <br>
+                    <li>
+                        This is how our code should look now:
+                        <br>
+                        <div class="codingBox">
+                            <pre>
+                                <code>
+        nutmeg_counter = <span class="brownFont">0</span>
+
+        <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records:
+            <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"nutmeg"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">20</span>] <span class="purpleFont"><strong>or</strong></span> <span class="greenFont">"Nutmeg"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">20</span>]:
+                nutmeg_counter += <span class="brownFont">1</span>
+                <span class="grayFont">#print(nutmeg_counter, record[20])</span>
+            <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"2050"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">10</span>]:
+                <span class="purpleFont">print</span>(<span class="greenFont">"Crime listed against 2050:"</span>, record[<span class="brownFont">20</span>])
+            
+
+        <span class="purpleFont">print</span>(<span class="greenFont">"Total references to nutmeg:"</span>, nutmeg_counter)
+                                </code>
+                            </pre>
+                        </div>
+                    </li>
+                    <br>
+                    <li>
+                        Read the printed messages to work out the crime associated with the id number of 2050.
+                    </li>
+                </ol>
+            </div>
+            <div id="a2" style="display: none;">
+                <strong>Answer</strong>
+                <p>Crime 2050 refers to three cases of illegal sheep shearing - shearing a sheep that does not belong to you and stealing the wool.</p>
+            </div>
+            <button class="revealButton" onclick="(reveal('h2'))">Hints</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('w2'))">Walk-through</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('a2'))">Answer</button>
+        </div>
+        <div>
+            <h3>Exercise 3</h3>
+            <p><strong>What is the full name of the woman alleged to have used a 'pickle' as a weapon?</strong></p>
+            <div id="h3" style="display: none;">
+                <strong>Hints</strong>
+                <ul>
+                    <li>You will need to search for the word pickle in the column titles testun_1 (testimonial_1).</li>
+                    <br>
+                    <li>Then, you will need to print the first name (in the enw_cyntaf column) and the surname (in the cyfenw column).</li>
+                    <br>
+                    <li>Remember: As you build up your code, make sure your print lines have enough detail to pick them out and/or 'comment out' the lines that are not relevant using a hash symbol at the beginning of the line.</li>
+                </ul>
+            </div>
+            <div id="w3" style="display: none;">
+                <strong>Walk-through</strong>
+                <ol>
+                    <li>
+                        If you want to comment out the previous exercise from your code you will need to remove the whole 'if statement' as you cannot leave it empty of active code.
+                    </li>
+                    <br>
+                    <li>
+                        It is also very good practice to <em>document</em> your code. This means adding additional comments (using the hash symbols) to your code to allow you and others to understand what each section does. Here is an example of how we've documented the code so far:
+                        <br>
+                        <div class="codingBox">
+                            <pre>
+                                <code>
+    nutmeg_counter = <span class="brownFont">0</span>
+
+        <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records:
+            <span class="grayFont">#Excercise 1 -----</span>
+            <span class="grayFont">#if "nutmeg" in record[20] or"Nutmeg" in record[20]:</span>
+                <span class="grayFont">#nutmeg_counter += 1</span>
+                <span class="grayFont">#print(nutmeg_counter, record[20])</span>
+            <span class="grayFont">#-----</span>
+            <span class="grayFont">#Excercise 2 -----</span>
+            <span class="grayFont">#if "2050" in record[10]:</span>
+                <span class="grayFont">#print("Crime listed against 2050:", record[20])</span>
+            <span class="grayFont">#-----</span>
+        
+        <span class="grayFont">#Excercise 1 -----</span>
+        <span class="grayFont">#print("Total references to nutmeg:", nutmeg_counter)</span>
+        <span class="grayFont">#-----</span>
+                                </code>
+                            </pre>
+                        </div>
+                    </li>
+                    <br>
+                    <li>
+                        You will need a new 'if statement' inside the for loop to look for the word pickle in the column labelled testun_1
+                        <br>
+                        <div class="codingBox">
+                            <pre>
+                                <code>
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"pickle"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">20</span>]:
+            
+                                </code>
+                            </pre>
+                        </div>
+                    </li>
+                    <br>
+                    <li>
+                        Using a print instruction, you can have your program show you the first name and surname from the relevant columns.
+                        <br>
+                        <div class="codingBox">
+                            <pre>
+                                <code>
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"pickle"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">20</span>]:
+            <span class="purpleFont">print</span>(<span class="greenFont">"Full name of pickle wielder:"</span>, record[<span class="brownFont">3</span>], record[<span class="brownFont">4</span>])
+                                </code>
+                            </pre>
+                        </div>
+                    </li>
+                    <br>
+                    <li>
+                        This should print the answer in your shell/terminal when the program is run.
+                    </li>
+                </ol>
+            </div>
+            <div id="a3" style="display: none;">
+                <strong>Answer</strong>
+                <p>The name of the woman who allegedly used a pickle to maim a horse is: Jane Richards.</p>
+            </div>
+            <button class="revealButton" onclick="(reveal('h3'))">Hints</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('w3'))">Walk-through</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('a3'))">Answer</button>
+        </div>
+        <div>
+            <h3>Exercise 4</h3>
+            <p><strong>What was the crime for which someone escaped the death penalty with a King's special pardon?</strong></p>
+            <div id="h4" style="display: none;">
+                <strong>Hints</strong>
+                <ul>
+                    <li>There is only one record with the exact phrasing of 'King's special pardon' within the column titled cosb (sentence).</li>
+                    <br>
+                    <li>As with previous exercises, the crime can be identified by printing the column entitled testun_1 (testimonial_1).</li>
+                    <br>
+                    <li>Remember: To keep you code tidy and easy to refer back to, document it as you go.</li>
+                </ul>
+            </div>
+            <div id="w4" style="display: none;">
+                <strong>Walk-through</strong>
+                <ol>
+                    <li>
+                        Let's add a new if statement to our for loop to look for the phrase "King's special pardon" in the cosb (sentence) column.
+                        <br>
+                        <div class="codingBox">
+                            <pre>
+                                <code>
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"King's special pardon"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">19</span>]:            
+                                </code>
+                            </pre>
+                        </div>
+                    </li>
+                    <br>
+                    <li>
+                        Now, print out the contents of the testun_1 (testimonial_1) column for this crime.
+                        <br>
+                        <div class="codingBox">
+                            <pre>
+                                <code>
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"King's special pardon"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">19</span>]: 
+            <span class="purpleFont">print</span>(<span class="greenFont">"The King's special pardon was given to the prson found guilty of:"</span>, record[<span class="brownFont">20</span>])       
+                                </code>
+                            </pre>
+                        </div>
+                    </li>
+                    <br>
+                    <li>
+                        When you run the program, you should now see the crime in your shell/terminal window.
+                    </li>
+                </ol>
+            </div>
+            <div id="a4" style="display: none;">
+                <strong>Answer</strong>
+                <p>The King's special pardon was given to a person found guilty of the crime of 'Coining' - the counterfeiting of coins.</p>
+            </div>
+            <button class="revealButton" onclick="(reveal('h4'))">Hints</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('w4'))">Walk-through</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('a4'))">Answer</button>
+        </div>
+        <div>
+            <!--Need to review wording to give correct word of Rescue rather than rescued-->
+            <h3>Exercise 5</h3>
+            <p><strong>There are a number of cases where someone is accused of the 'Rescue' of someone. How many people were rescued from gaol - the old English spelling of jail?</strong></p>
+            <div id="h5" style="display: none;">
+                <strong>Hints</strong>
+                <ul>
+                    <li>You will need to work out the keywords to search for in the testun_1 column.</li>
+                    <br>
+                    <li>Then, you will need to go through each record to confirm the number of people rescued - there may be some repeats due to multiple people being involved.</li>
+                </ul>
+            </div>
+            <div id="w5" style="display: none;">
+                <strong>Walk-through</strong>
+                <ol>
+                    <li>
+                        First, you will need to identify the keywords we need to search for in the testun_1 column. These are: 'Rescue' and 'gaol'.
+                    </li>
+                    <br>
+                    <li>
+                        You will need an 'if statement' that looks for both of these words:
+                        <br>
+                        <div class="codingBox">
+                            <pre>
+                                <code>
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"Rescue"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">20</span>] <span class="purpleFont"><strong>and</strong></span> <span class="greenFont">"gaol"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">20</span>]:
+            
+                                </code>
+                            </pre>
+                        </div>
+                    </li>
+                    <br>
+                    <li>
+                        You will then need to print the full details from the testun_1 column for these occurrences.
+                        <br>
+                        <div class="codingBox">
+                            <pre>
+                                <code>
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"Rescue"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">20</span>] <span class="purpleFont"><strong>and</strong></span> <span class="greenFont">"gaol"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">20</span>]:
+            <span class="purpleFont">print</span>(<span class="greenFont">"Occurence of jail-break:"</span>, record[<span class="brownFont">20</span>])  
+                                </code>
+                            </pre>
+                        </div>
+                    </li>
+                    <br>
+                    <li>
+                        Read through the information this program provides in your shell/terminal to identify the number of people rescues/escaped from jail.
+                    </li>
+                </ol>
+            </div>
+            <div id="a5" style="display: none;">
+                <strong>Answer</strong>
+                <p>There are 6 alleged crimes of rescuing/escaping jail. However, due to multiple accused for some of these crimes, the testimonial shows only three different people were broken out of jail.</p>
+            </div>
+            <button class="revealButton" onclick="(reveal('h5'))">Hints</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('w5'))">Walk-through</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('a5'))">Answer</button>
+        </div>
+        <div>
+            <h3>Exercise 6</h3>
+            <p><strong>What are the full names of the owners of forty hounds that triggered a nuisance complaint?</strong></p>
+            <div id="h6" style="display: none;">
+                <strong>Hints</strong>
+                <ul>
+                    <li>This question has the same structure and involves searching the same columns as the one involving a pickle.</li>
+                </ul>
+            </div>
+            <div id="w6" style="display: none;">
+                <strong>Walk-through</strong>
+                <ol>
+                    <li>
+                        Create an 'if statement' to look for the phrase 'forty hounds' in the testun_1 column.
+                        <br>
+                        <div class="codingBox">
+                            <pre>
+                                <code>
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"forty hounds"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">20</span>]:            
+                                </code>
+                            </pre>
+                        </div>
+                    </li>
+                    <br>
+                    <li>
+                        Print out the contents of the first name and surname columns to give us the full name of the accused.
+                        <br>
+                        <div class="codingBox">
+                            <pre>
+                                <code>
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"forty hounds"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">20</span>]:
+            <span class="purpleFont">print</span>(<span class="greenFont">"Full name of one owner of forty hounds:"</span>, record[<span class="brownFont">3</span>], record[<span class="brownFont">4</span>])
+                                </code>
+                            </pre>
+                        </div>    
+                    </li>
+                    <br>
+                    <li>
+                        The results of your search should give you the answers in your shell/terminal window when you run this program. Remember, as this is all historical records, it can often be incomplete.
+                    </li>
+                </ol>
+            </div>
+            <div id="a6" style="display: none;">
+                <strong>Answer</strong>
+                <p>This exercise illustrates how historical and real-world data can often be incomplete. There are 4 allegations of nuisance involving forty hounds barking through the night. However, only three of the accused names are complete: Henry William, Maurice Stephens and Richard Tudor. The fourth has the Tudor surname but we do not know if this was a second accusation raised against Richard or another person with the same surname.</p>
+            </div>
+            <button class="revealButton" onclick="(reveal('h6'))">Hints</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('w6'))">Walk-through</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('a6'))">Answer</button>
+        </div>
+        <a onclick="reveal('fullAnswer1')"><h3 style="cursor: pointer;">Click here to see the full program</h3></a>
+        <!--<button class="largeRevealButton" onclick="reveal('fullAnswer1')">Click here to see the full program</button>-->    
+        <div id="fullAnswer1" style="display: none;">
+            <p>If you have documented and commented out each of previous exercises as you've worked through this the code should look like this:</p>
+            <div class="codingBox">
+                <pre>
+                    <code>
+    nutmeg_counter = <span class="brownFont">0</span>
+
+    <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records:
+        <span class="grayFont">#Excercise 1 -----</span>
+        <span class="grayFont">#if "nutmeg" in record[20] or"Nutmeg" in record[20]:</span>
+            <span class="grayFont">#nutmeg_counter += 1</span>
+            <span class="grayFont">#print(nutmeg_counter, record[20])</span>
+        <span class="grayFont">#-----</span>
+        <span class="grayFont">#Excercise 2 -----</span>
+        <span class="grayFont">#if "2050" in record[10]:</span>
+            <span class="grayFont">#print("Crime listed against 2050:", record[20])</span>
+        <span class="grayFont">#-----
+        #Excercise 3 -----
+        #if "pickle" in record[20]:
+            #print("Full name of pickle wielder:", record[3], record[4])
+        #-----
+        #Excercise 4 -----
+        #if "King's special pardon" in record[19]: 
+            #print("The King's special pardon was given to the prson found guilty of:", record[20])  
+        #-----
+        #Excercise 5 -----
+        #if "Rescue" in record[20] and "gaol" in record[20]:
+            #print("Occurence of jail-break:", record[20]) 
+        #-----
+        #Excercise 6 -----</span>
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"forty hounds"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">20</span>]:
+            <span class="purpleFont">print</span>(<span class="greenFont">"Full name of one owner of forty hounds:"</span>, record[<span class="brownFont">3</span>], record[<span class="brownFont">4</span>])
+        <span class="grayFont">#-----</span>
+    
+    <span class="grayFont">#Excercise 1 -----</span>
+    <span class="grayFont">#print("Total references to nutmeg:", nutmeg_counter)</span>
+    <span class="grayFont">#-----</span>
+                    </code>
+                </pre>
+            </div>
+        </div>
+        <p class="lineBreak"></p>
+    </div>
+    <div id="section3" style="display: none;">
+        <h2>Counting</h2>
+        <p>We've already looked at creating our own counters in Python - adding one to a variable each time a requirement is met. For example, in exercise 1 we added a counter for the number of times "nutmeg" appeared in one of the data columns.</p>
+        <p>However, what if we wanted to find out which name/crime/verdict/sentence is most common? At this stage in our Python programming skills this would involve determining all the possible answers and then doing a count for each.</p>
+        <p>Don't worry - we will not be asking you to do this. Instead, we're going to introduce a new tool to our programs which can do it all for us. This new tool is a set of instructions provided by a counter package which can be retrieved and imported from a library called 'collections.'</p>
+        <p><strong>Example walk-through</strong></p>
+        <p>First, we need to import this new tool - best place to add this line is at the start of the program (where we are already importing the csv library):</p>
+        <div class="codingBox">
+            <pre>
+                <code>    
+    <span class="purpleFont"><strong>from</strong></span> collections <span class="purpleFont"><strong>import</strong></span> Counter    
+                </code>
+            </pre>
+        </div>
+        <p>We can now continue our program underneath the last exercise.</p>
+        <p>Let's say we wanted to know the most common day for crimes to have been allegedly committed for this example. The first thing this new tool will need is a new list variable (called day_list) which stores all the values from a set column. In this case the one labelled dydd (day).</p>
+        <div class="codingBox">
+            <pre>
+                <code>
+    day_list = [record[<span class="brownFont">11</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records]
+                </code>
+            </pre>
+        </div>
+        <p>Notice how this new variable involves calling the relevant column from each record using the same for loop structure we've been using for our own queries.</p>
+        <p>Now we can use our new tool to store a count of each option in a variable called day_count:</p>
+        <div class="codingBox">
+            <pre>
+                <code>
+    day_list = [record[<span class="brownFont">11</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records]
+    day_count = Counter(day_list)
+                </code>
+            </pre>
+        </div>
+        <p>We can now do a new for loop to retrieve the value (content) for each record and its total number of occurrences to print only top result(s).</p>
+        For the highest occurrence:
+        <div class="codingBox">
+            <pre>
+                <code>
+    <span class="purpleFont"><strong>for</strong></span> value, count <span class="purpleFont"><strong>in</strong></span> day_count.most_common(1):
+        <span class="purpleFont">print</span>(count, <span class="greenFont">"of day"</span>, value)            
+                </code>
+            </pre>
+        </div>
+        For the top 3 results:
+        <div class="codingBox">
+            <pre>
+                <code>
+    <span class="purpleFont"><strong>for</strong></span> value, count <span class="purpleFont"><strong>in</strong></span> day_count.most_common(3):
+        <span class="purpleFont">print</span>(count, <span class="greenFont">"of day"</span>, value)            
+                </code>
+            </pre>
+        </div>
+        For the top 10 results:
+        <div class="codingBox">
+            <pre>
+                <code>
+    <span class="purpleFont"><strong>for</strong></span> value, count <span class="purpleFont"><strong>in</strong></span> day_count.most_common(10):
+        <span class="purpleFont">print</span>(count, <span class="greenFont">"of day"</span>, value)            
+                </code>
+            </pre>
+        </div>
+        <p class="lineBreak"></p>
+    </div>
+    <div id="section4" style="display: none;">
+        <h2>Counting</h2>
+        Here are some exercises designed to help you practice the use of our new counter tool.
+        <h3>Exercise 7</h3>
+        <p><strong>What is the most common first name of the accused?</strong></p>
+        <div id="h7" style="display: none;">
+            <strong>Hints</strong>
+            <ul>
+                <li>You will need to create a list variable of first names</li>
+                <br>
+                <li>The Counter tool can then be used to create a count of each item in the list.</li>
+                <br>
+                <li>A new 'for loop' for our counts to print out the most common is then needed.</li>
+            </ul>
+        </div>
+        <div id="w7" style="display: none;">
+            <strong>Walk-through</strong>
+            <ol>
+                <li>
+                    If you haven't already, import the counter tool from the collections at the start of your program - see the previous section's walk-through for how.
+                </li>
+                <br>
+                <li>
+                    Create a new list variable to store all values of our enw_cyntaf column:
+                    <br>
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    f_name_list = [record[<span class="brownFont">3</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records] 
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+                <br>
+                <li>
+                    Use our new counter tool to provide counts for this list:
+                    <br>
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    f_name_list = [record[<span class="brownFont">3</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records]
+    f_name_count = Counter(f_name_list)
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+                <br>
+                <li>
+                    We then need a for loop to return the value (name) of the most common occurrence:
+                    <br>
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    f_name_list = [record[<span class="brownFont">3</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records]
+    f_name_count = Counter(f_name_list)
+
+    <span class="purpleFont"><strong>for</strong></span> value, count <span class="purpleFont"><strong>in</strong></span> f_name_count.most_common(1):
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+                <br>
+                <li>
+                    In this new for loop, you will then need to write a print instruction to give us the answer in the shell/terminal window:
+                    <br>
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    f_name_list = [record[<span class="brownFont">3</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records]
+    f_name_count = Counter(f_name_list)
+
+    <span class="purpleFont"><strong>for</strong></span> value, count <span class="purpleFont"><strong>in</strong></span> f_name_count.most_common(1):
+        <span class="purpleFont">print</span>(<span class="greenFont">"The most common first name is:"</span>, value)
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+                <br>
+                <li>
+                    the answer should now be produced in your shell/terminal when you run the program.
+                </li>
+            </ol>
+        </div>
+        <div id="a7" style="display: none;">
+            <strong>Answer</strong>
+            <p>The most common first name of the accused in these records is 'John'.</p>
+        </div>
+        <button class="revealButton" onclick="(reveal('h7'))">Hints</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('w7'))">Walk-through</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('a7'))">Answer</button>
+        <h3>Exercise 8</h3>
+        <p><strong>What are the five most common home counties for the accused?</strong></p>        
+        <div id="h8" style="display: none;">
+            <strong>Hints</strong>
+            <ul>
+                <li>This exercise involves identifying the correct column for the information requested</li>
+                <br>
+                <li>Then, using a counting for loop to print the top 5 most common results.</li>
+            </ul>
+        </div>
+        <div id="w8" style="display: none;">
+            <strong>Walk-through</strong>
+            <ol>
+                <li>
+                    First, you will need to create the necessary list and count variables for the sir (county) column
+                    <br>
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    county_list = [record[<span class="brownFont">3</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records]
+    county_count = Counter(county_list)
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+                <li>
+                    You can now write the for loop to print the 5 highest counts
+                    <br>
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    county_list = [record[<span class="brownFont">8</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records]
+    county_count = Counter(county_list)
+
+    <span class="purpleFont"><strong>for</strong></span> value, count <span class="purpleFont"><strong>in</strong></span> county_count.most_common(<span class="brownFont">5</span>):
+        <span class="purpleFont">print</span>(<span class="greenFont">"There are"</span>, count, <span class="greenFont">"mentions of"</span>, value, <span class="greenFont">"as home county for the accused"</span>)
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+            </ol>  
+        </div>
+        <div id="a8" style="display: none;">
+            <strong>Answer</strong>
+            <p>The five most common home counties for the accused are:</p>
+            <ol>
+                <li>Glamorgan (1948)</li>
+                <li>Brecon (1514)</li>
+                <li>Carmarthen (1251)</li>
+                <li>Denbigh (1242)</li>
+                <li>Montgomery (1237)</li>
+            </ol>
+        </div>
+        <button class="revealButton" onclick="(reveal('h8'))">Hints</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('w8'))">Walk-through</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('a8'))">Answer</button>
+        <h3>Exercise 9</h3>
+        <p><strong>What are the top three crime ids and what crimes do they represent?</strong></p>
+        <div id="h9" style="display: none;">
+            <strong>Hints</strong>
+            <ul>
+                <li>First you will need to work out the top three most common crime ids.</li>
+                <br>
+                <li>Then you will need to search for these codes (one at a time) and print their matching testimonials to determine the crimes.</li>
+            </ul>
+        </div>
+        <div id="w9" style="display: none;">
+             <strong>Walk-through</strong> 
+             <ol>
+                <li>
+                    Repeat the progress of creating a count and printing the results (changing the for loop to only doing 3 results):
+                    <br>
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    crime_code_list = [record[<span class="brownFont">10</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records]
+    crime_code_count = Counter(crime_code_list)
+
+    <span class="purpleFont"><strong>for</strong></span> value, count <span class="purpleFont"><strong>in</strong></span> crime_code_count.most_common(<span class="brownFont">3</span>):
+        <span class="purpleFont">print</span>(<span class="greenFont">"There are"</span>, count, <span class="greenFont">"accusations of crime_id:"</span>, value)
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+                <br>
+                <li>
+                    When we run this new program we get the top three crime_id of: 1200, 3400, and 1460. Let's start with crime_id 1200. In the original for loop, we used for search (which you may need to reactivate if commented out by removing the hash), we need to look for crime_id "1200" and print the contents of testun_1 to work out the crime.
+                    <br>
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records:
+        <span class="grayFont">#Exercises 1-6 commented out
+        #Exercise 9 -----</span>
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"1200"</span> in record[<span class="brownFont">10</span>]:
+            <span class="purpleFont">print</span>(record[<span class="brownFont">20</span>])
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+                <br>
+                <li>
+                    This will print a long list of 1339 testimonials - which all have one thing in common: The theft of sheep.
+                </li>
+                <br>
+                <li>
+                    Change which crime_id you are looking for to 3400, and then 1460 to complete this exercise. You do not want to have all three printed in the shell/terminal as that becomes messy and makes it harder to differentiate between datasets.
+                </li>
+             </ol>      
+        </div>
+        <div id="a9" style="display: none;">
+            <strong>Answer</strong>
+            <p>The most common crime_id is 1200 which refers to sheep theft. The next most common is crime_id 3400 - breaking and entering. The next most common crime_id is 1460 - theft of food.</p>
+        </div>
+        <button class="revealButton" onclick="(reveal('h9'))">Hints</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('w9'))">Walk-through</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('a9'))">Answer</button>
+        <a onclick="reveal('fullAnswer2')"><h3 style="cursor: pointer;">Click here to see the full program</h3></a>
+        <div id="fullAnswer2" style="display: none">
+            <p>This is the complete program for this batch of exercises, excluding the CSV import.</p>
+            <div class="codingBox">
+                <pre>
+                    <code>
+    <span class="grayFont">#Exercise 7 -----</span>
+    
+    f_name_list = [record[<span class="brownFont">3</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records]
+    f_name_count = Counter(f_name_list)
+
+    <span class="purpleFont"><strong>for</strong></span> value, count <span class="purpleFont"><strong>in</strong></span> f_name_count.most_common(1):
+        <span class="purpleFont">print</span>(<span class="greenFont">"The most common first name is:"</span>, value)
+    
+    <span class="grayFont">#Exercise 8 -----</span>
+
+    county_list = [record[<span class="brownFont">8</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records]
+    county_count = Counter(county_list)
+
+    <span class="purpleFont"><strong>for</strong></span> value, count <span class="purpleFont"><strong>in</strong></span> county_count.most_common(<span class="brownFont">5</span>):
+        <span class="purpleFont">print</span>(<span class="greenFont">"There are"</span>, count, <span class="greenFont">"mentions of"</span>, value, <span class="greenFont">"as home county for the accused"</span>)
+
+    <span class="grayFont">#Exercise 9 -----</span>
+
+    crime_code_list = [record[<span class="brownFont">10</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records]
+    crime_code_count = Counter(crime_code_list)
+
+    <span class="purpleFont"><strong>for</strong></span> value, count <span class="purpleFont"><strong>in</strong></span> crime_code_count.most_common(<span class="brownFont">3</span>):
+        <span class="purpleFont">print</span>(<span class="greenFont">"There are"</span>, count, <span class="greenFont">"accusations of crime_id:"</span>, value)
+
+    <span class="grayFont">for record in crime_records:
+        if "1200" in record[10]:
+            print(record[20])
+        if "3400" in record[10]:
+            print(record[20])
+        if "1460" in record[10]:
+            print(record[20])</span>
+                    </code>
+                </pre>
+            </div>
+        </div>
+        <p class="lineBreak"></p>
+    </div>
+    <div id="section5" style="display: none;">
+        <h2>Percentages</h2>
+        <p>Now that we've practiced using a counter, we can start to introduce some mathematics to our Python program to calculate percentages for us.</p>
+        <p>Let us look at how to do this to calculate the percentage of our accused with the first name of John.</p>
+        <p>We have already created the necessary list and count variables in exercise 7 for us to start with:</p>
+        <div class="codingBox">
+            <pre>
+                <code>
+    f_name_list = [record[<span class="brownFont">3</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records]
+    f_name_count = Counter(f_name_list)
+                </code>
+            </pre>
+        </div>
+        <p>We can now add a new variable to store the total number of counts for this column:</p>
+        <div class="codingBox">
+            <pre>
+                <code>
+    total_count = <span class="purpleFont">len</span>(crime_records)
+                </code>
+            </pre>
+        </div>
+        <p>This variable is calling for the total number of crime records by measuring the length of the list.</p>
+        <p>We now need to tell the program to 'get' the total count for John and then use this value and the total count to calculate the percentage. When programming for mathematical symbols we use +, -, /, and *.</p>
+        <div class="codingBox">
+            <pre>
+                <code>
+    total_count = <span class="purpleFont">len</span>(crime_records)
+
+    percent_John = (f_name_count.get(<span class="greenFont">"John"</span>, <span class="brownFont">0</span>) / total_count) * <span class="brownFont">100</span>
+    <span class="purpleFont">print</span>(percent_John, <span class="greenFont">"% of accused have the first name of John"</span>)
+                </code>
+            </pre>
+        </div>
+        <p>The value of 0 inside the get() function is telling the program that if it fails to find what you've requested, it will turn the value of 0.</p>
+        <p>To reduce the number of decimal places (in this case down to 2) for our print command we need to make the following change:</p>
+        <div class="codingBox">
+            <pre>
+                <code>
+    total_count = <span class="purpleFont">len</span>(crime_records)
+
+    percent_John = <span class="purpleFont">round</span>((f_name_count.get(<span class="greenFont">"John"</span>, <span class="brownFont">0</span>) / total_count) * <span class="brownFont">100</span>, <span class="brownFont">2</span>)
+    <span class="purpleFont">print</span>(percent_John, <span class="greenFont">"% of accused have the first name of John"</span>)
+                </code>
+            </pre>
+        </div>
+        <p>When you run this new program, you should get the answer of 16.54% of accused have the first name of John.</p>
+        <p class="lineBreak"></p>
+    </div>
+    <div id="section6" style="display: none;">
+        <h2>Percentages</h2>
+        <p>We've put together some exercises to test the new skill of implementing the necessary code to calculate percentages.</p>
+        <h3>Exercise 10</h3>
+        <p><strong>What percentage of alleged crimes were thefts of sheep?</strong></p>
+        <div id="h10" style="display: none;">
+            <p><strong>Hints</strong></p>
+            <ul>
+                <li>You should already know the crime_id for the theft of sheep from a previous number.</li>
+                <br>
+                <li>You also already have the necessary list and count variables for crime_id.</li>
+                <br>
+                <li>If you have not already, create a variable for the total number of records and then use this to calculate the percentage requested.</li>
+                <br>
+                <li>Print this value (remember, you can use the <code>round()</code> function) to find out the answer.</li>
+            </ul>
+        </div>
+        <div id="w10" style="display: none;">
+            <p><strong>Walk-through</strong></p>
+            <ol>
+                <li>
+                    We already have the crime_id for the theft of sheep (1200), along with the list and count variables for crime_ids. The work-through in the previous section includes a total_count variable which is equal to the total number of records.
+                </li>
+                <br>
+                <li>
+                    This means we now just have to bring all those values together to calculate the percentage for this exercise. The below example includes the round(valueToRound, numberOfDecimalPlaces) function to give an answer to 2 decimal places.
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    percent_1200 = <span class="purpleFont">round</span>((crime_code_count.get(<span class="greenFont">"1200"</span>, <span class="brownFont">0</span>) / total_count) * 100, 2)
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+                <br>
+                <li>
+                    Now we just need the print command to get the answer into our shell/terminal. 
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    percent_1200 = <span class="purpleFont">round</span>((crime_code_count.get(<span class="greenFont">"1200"</span>, <span class="brownFont">0</span>) / total_count) * 100, 2)
+    <span class="purpleFont">print</span>(percent_1200, <span class="greenFont">"% of crimes involved the theft of sheep"</span>)
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+            </ol>
+        </div>
+        <div id="a10" style="display: none;">
+            <p><strong>Answer</strong></p>
+            <p>10.62% of allegations involved the theft of sheep.</p>
+        </div>
+        <button class="revealButton" onclick="(reveal('h10'))">Hints</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('w10'))">Walk-through</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('a10'))">Answer</button>
+        <h3>Exercise 11</h3>
+        <p><strong>What percentage of alleged crimes were committed by criminals in Brecon?</strong></p>
+        <div id="h11" style="display: none;">
+            <p><strong>Hints</strong></p>
+            <ul>
+                <li>For this, you will need to create new a new list and count for the correct column.</li>
+                <br>
+                <li>You already have a total count variable.</li>
+            </ul>
+        </div>
+        <div id="w11" style="display: none;">
+            <p><strong>Walk-through</strong></p>
+            <ol>
+                <li>
+                    We need to create a new list and count variable for county of crime (column lle_sir)
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    county_of_crime_list = [record[<span class="brownFont">15</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records]
+    county_of_crime_count = Counter(county_of_crime_list)    
+                            </code>
+                        </pre> 
+                    </div>
+                </li>
+                <br>
+                <li>
+                    We already have a variable for total count so, it is time to create the variable of percentage for Brecon and print the solution - ideally using the round() function.
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    county_of_crime_list = [record[<span class="brownFont">15</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records]
+    county_of_crime_count = Counter(county_of_crime_list)
+    percent_Brecon = <span class="purpleFont">round</span>((county_of_crime_count.get(<span class="greenFont">"Brecon"</span>, <span class="brownFont">0</span>) / total_count) * 100, 2)
+    <span class="purpleFont">print</span>(percent_Brecon, <span class="greenFont">"% of crimes occuring in Brecon"</span>)
+                            </code>
+                        </pre> 
+                    </div>
+                </li>
+            </ol>
+        </div>
+        <div id="a11" style="display: none;">
+            <p><strong>Answer</strong></p>
+            <p>13.04% of crimes occurred in the county of Brecon.</p>
+        </div>
+        <button class="revealButton" onclick="(reveal('h11'))">Hints</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('w11'))">Walk-through</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('a11'))">Answer</button>       
+        <h3>Exercise 12</h3>
+        <p><strong>Approximately, what percentage of accused were found guilty?</strong></p>
+        <div id="h12" style="display: none;">
+            <p><strong>Hints</strong></p>
+            <ul>
+                <li>As with many real-world datasets, this is not as simple to answer as you'd initially believe.</li>
+                <br>
+                <li>You will need to investigate the use of the word guilty within the verdict column.</li>
+                <br>
+                <li>This is an example of where the counter tool is not the best solution and so, you may want to look at using the original search and count method.</li>
+                <br>
+                <li>When referring to guilty verdicts there is <em>almost</em> always a capital G, whilst non guilty always has a lower-case g.</li>
+            </ul>
+        </div>
+        <div id="w12" style="display: none;">
+            <p><strong>Walk-through</strong></p>
+            
+            <ol>
+                <li>
+                    The verdict column of our dataset is not as clear-cut as the crime id numbers or county names. There is a lot more variation than you'd expect. To see what we're dealing with we can use the counter tool to print all counts for this column by leaving the most_common() with empty brackets.
+                    <div class="codingBox">
+                        <pre>
+                            <code>                            
+    verdict_list = [record[<span class="brownFont">18</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records]
+    verdict_count = Counter(verdict_list)
+    <span class="purpleFont"><strong>for</strong></span> value, count <span class="purpleFont"><strong>in</strong></span> verdict_count.most_common():
+        <span class="purpleFont">print</span>(<span class="greenFont">"There are"</span>, count, <span class="greenFont">"verdicts of"</span>, value)
+                            </code>
+                        </pre>
+                    </div>
+                    When you run this code, it may take some time for it to print out all the different variations of this data. Adding an additional line to print the length of the count list (<code>len(list_name)</code>), lets us see just how many possible answers there are to the verdict.
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    <span class="purpleFont">print</span>(<span class="greenFont">"There are"</span>, <span class="purpleFont">len</span>(verdict_count), <span class="greenFont">"different answers"</span>)
+                            </code>
+                        </pre>
+                    </div>
+                    There are 568 variations in the wording of the verdict. This shows that the Counter we've been using for tidier columns will not work here.
+                </li>
+                <p>Unlike earlier questions, this one uses a column that isn't tidy. The verdicts were written by many different clerks over 100 years, so the wording varies massively. Because of that, we can't rely on automated counting tools - we must decide what counts as 'Guilty' and search for it manually. This is exactly what real data scientists do: define rules, accept limitations, and work with imperfect information.</p>
+                <li>
+                    
+                    Our best approach is to create a counter variable and search for "Guilty" in the verdict column (Not guilty always uses a lower-case g whilst the Guilty verdicts are almost always capitalised). This reduces the error in a count compared to using the counter tool.
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+        guilty_counter = <span class="brownFont">0</span>
+        <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records:
+        <span class="grayFont">#Previous exercises commented out
+        #Exercise 12 -----</span>
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"Guilty"</span> in record[<span class="brownFont">18</span>]:
+            guilty_counter += <span class="brownFont">1</span>
+        <span class="purpleFont">print</span>(<span class="greenFont">"There are"</span>, guilty_counter, <span class="greenFont">"verdicts starting with 'Guilty'"</span>)
+                            </code>
+                        </pre>
+                    </div>
+                    This program provides us with 3175 records that have a verdict starting with the term Guilty. We can now use this guilty_counter variable instead of the count.get() in our percentage calculation.
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    percent_Guilty = <span class="purpleFont">round</span>((guilty_counter / total_count) * 100, 2)
+    <span class="purpleFont">print</span>(percent_Guilty, <span class="greenFont">"% of verdicts starting with the term 'Guilty'"</span>) 
+                            </code>
+                        </pre>
+                    </div>
+                    This will print out the answer in the shell/terminal window.
+                </li>
+            </ol>
+        </div>
+        <div id="a12" style="display: none;">
+            <p><strong>Answer</strong></p>
+            <p>A good approximation would be around 25%.</p>
+        </div>
+        <button class="revealButton" onclick="(reveal('h12'))">Hints</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('w12'))">Walk-through</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('a12'))">Answer</button>
+        <a onclick="reveal('fullAnswer3')"><h3 style="cursor: pointer;">Click here to see the full program</h3></a>
+        <div id="fullAnswer3" style="display: none">
+            <p>This is the complete program for this batch of exercises, excluding the CSV import.</p>
+            <div class="codingBox">
+                <pre>
+                    <code>
+    <span class="grayFont">#Exercise 10 -----</span>
+
+    total_count = <span class="purpleFont">len</span>(crime_records)
+
+    crime_code_list = [record[<span class="brownFont">10</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records]
+    crime_code_count = Counter(crime_code_list)
+
+    percent_1200 = <span class="purpleFont">round</span>((crime_code_count.get(<span class="greenFont">"1200"</span>, <span class="brownFont">0</span>) / total_count) * 100, 2)
+
+    <span class="grayFont">#Exercise 11 -----</span>
+
+    county_of_crime_list = [record[<span class="brownFont">15</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records]
+    county_of_crime_count = Counter(county_of_crime_list)
+    percent_Brecon = <span class="purpleFont">round</span>((county_of_crime_count.get(<span class="greenFont">"Brecon"</span>, <span class="brownFont">0</span>) / total_count) * 100, 2)
+    <span class="purpleFont">print</span>(percent_Brecon, <span class="greenFont">"% of crimes occuring in Brecon"</span>)
+
+    <span class="grayFont">#Exercise 12 -----</span>
+
+    verdict_list = [record[<span class="brownFont">18</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records]
+    verdict_count = Counter(verdict_list)
+    <span class="grayFont">#for value, count in verdict_count.most_common():
+        #print("There are", count, "verdicts of", value)
+    #print("There are", len(verdict_count), "different answers")</span>
+    
+    guilty_counter = <span class="brownFont">0</span>
+
+    <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records:
+    <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"Guilty"</span> in record[<span class="brownFont">18</span>]:
+        guilty_counter += <span class="brownFont">1</span>
+    <span class="grayFont">#print("There are", guilty_counter, "verdicts starting with 'Guilty'")</span>
+
+    percent_Guilty = <span class="purpleFont">round</span>((guilty_counter / total_count) * 100, 2)
+    <span class="purpleFont">print</span>(percent_Guilty, <span class="greenFont">"% of verdicts starting with the term 'Guilty'"</span>) 
+                    </code>
+                </pre>
+            </div>
+        </div>
+        <p class="lineBreak"></p>
+    </div>
+    <div id="section7" style="display: none;">
+        <h2>Sub-lists</h2>
+        <p>Sometimes, to answer a query we need to create a sub-list from the dataset. This means we're creating a smaller set of records that all match a criterion. We can then use 'for loops' to explore these instead of the full list.</p>
+        <p>This allows us to study and analyse a group within the data. This example walk-through will look to answer the question "What percentage of female accused were issued the death penalty?". This single question could be answered using an 'if statement' within our existing 'for loop':</p>
+        <div class="codingBox">
+            <pre>
+                <code>
+    <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"F"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">5</span>] <span class="purpleFont"><strong>and</strong></span> <span class="greenFont">"Death"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">19</span>]:
+                </code>
+            </pre>
+        </div>
+        <p>However, if you wish to re-use the female dataset for multiple queries, it can save time, processing and coding, and reduce errors.</p>
+        <p>To create a new sub-list in which to store our female only records, we first must create a list variable:</p>
+        <div class="codingBox">
+            <pre>
+                <code>
+    female_record = []
+                </code>
+            </pre>
+        </div>
+        <p>Then, using the for loop that explores all the records we create add a new if statement:</p>
+        <div class="codingBox">
+            <pre>
+                <code>
+    female_record = []
+
+    <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records:
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"F"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">5</span>]:</code>
+                </code>
+            </pre>
+        </div>
+        <p>Inside this we tell our program to add the record to our female_records list: </p>
+        <div class="codingBox">
+            <pre>
+                <code>
+    female_record = []
+
+    <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records:
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"F"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">5</span>]:</code>
+            female_records.append((record))
+                </code>
+            </pre>
+        </div>
+
+        <p>Now, we have a new list we can search through in a new for loop to determine death sentence count:</p>
+        <div class="codingBox">
+            <pre>
+                <code>
+    female_record = []
+
+    <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records:
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"F"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">5</span>]:</code>
+            female_records.append((record))
+
+    female_death_counter = <span class="brownFont">0</span>
+
+    <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> female_records:
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"Death"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">19</span>]:
+            female_death_counter += <span class="brownFont">1</span>
+
+    total_female_records = <span class="purpleFont">len</span>(female_records)
+    female_death_percent = <span class="purpleFont">round</span>((female_death_counter / total_female_records) * 100, 2)
+    <span class="purpleFont">print</span>(female_death_percent, <span class="greenFont">"% of accused women were sentenced to death"</span>)
+                </code>
+            </pre>
+        </div>
+        <p>This provides us with a value of 4.04% of women accused being issued the death sentence.</p>
+        <p class="lineBreak"></p>
+    </div>
+    <div id="section8" style="display: none;">
+        <h2>Sub-lists</h2>
+        <p>The below exercises are designed to practice the creation and use of sub-lists.</p>
+        <h3>Exercise 13</h3>
+        <p><strong>What are the three most common female first names for the accused?</strong></p>
+        <div id="h13" style="display: none;">
+            <p><strong>Hints</strong></p>
+            <ul>
+                <li>The example provided in the previous section demonstrated how to create the sub-list of records for all accusations against females.</li>
+                <br>
+                <li>Use this sub-list to determine the name list and counts.</li>
+            </ul>
+        </div>
+        <div id="w13" style="display: none;">
+            <p><strong>Walk-through</strong></p>
+            <ol>
+                <li>
+                    If you've not done so already, include the code provided in the example which creates the sub-list of only female accused records.
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    female_record = []
+
+    <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records:
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"F"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">5</span>]:</code>
+            female_records.append((record))
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+                <br>
+                <li>
+                    Now you can use this sub-list to create the variables to store all the first names of females into and the count variable which uses the Counter tool.
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    female_name_list = [record[<span class="brownFont">3</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> female_records]
+    female_name_count = Counter(female_name_list)
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+                <br>
+                <li>
+                    Now we can write the 'for loop' through this count to determine the top 3 results and ask to have them printed.
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    <span class="purpleFont"><strong>for</strong></span> value, count <span class="purpleFont"><strong>in</strong></span> female_name_count.most_common(3):
+        <span class="purpleFont">print</span>(<span class="greenFont">"The most common female first names:"</span>, value, <span class="greenFont">"with"</span>, count, <span class="greenFont">"listings"</span>)
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+                <br>
+                <li>
+                    This program will now print the top three female names in your shell/terminal window.
+                </li>
+            </ol>
+        </div>
+        <div id="a13" style="display: none;">
+            <p><strong>Answer</strong></p>
+            <p>The most common female names of the accused in these records are: Mary, Elizabeth, and Margaret.</p>
+        </div>
+        <button class="revealButton" onclick="(reveal('h13'))">Hints</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('w13'))">Walk-through</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('a13'))">Answer</button>
+        <h3>Exercise 14</h3>
+        <p><strong>Using a sub-list of records for crime_id 1200, approximately what percentage of these crimes were issued a transportation order?</strong></p>
+        <div id="h14" style="display: none;">
+            <p><strong>Hints</strong></p>
+            <ul>
+                <li>You will need to create a sub-list of all the records for crime_id 1200. Remember: Variable names cannot begin with numbers.</li>
+                <br>
+                <li>Then you will need to go through these records to find reference to "Transported" (and "transported") in the verdict column.</li>
+                <br>
+                <li>Use a variable to store your count in and then use this to calculate the percentage.</li>
+            </ul>
+        </div>
+        <div id="w14" style="display: none;">
+            <p><strong>Walk-through</strong></p>
+            <ol>
+                <li>
+                    First thing to do for this is to create a sub-list of all the records for the crime id of 1200.
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    crime_1200_records = []
+
+    <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records:
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"1200"</span> in record[10]:
+            crime_1200_records.append((record))                
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+                <br>
+                <li>
+                    We then need to look for all references to "Transported" or "transported" in the sentence column and store the count in a new variable:
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    transported_1200_counter = <span class="brownFont">0</span>
+    
+    <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_1200_records:
+        <span class="purpleFont"><strong>if</strong></span> "Transported" <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">19</span>] <span class="purpleFont"><strong>or</strong></span> "transported" <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">19</span>]:
+            transported_1200_counter += <span class="brownFont">1</span>        
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+                <br>
+                <li>
+                    To calculate the percentage, we now have a value for the number of times those accused of a 1200 crime were transported as part of their sentence. Next, we need the total number of records in our sub-set before we can proceed.
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    total_1200_records = <span class="purpleFont">len</span>(crime_1200_records)
+                            </code>
+                        </pre>
+                    </div> 
+                </li>
+                <br>
+                <li>
+                    Below is then how to write the percentage calculation to one decimal place and print the answer to the shell/terminal window.
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    transported_1200_percent = <span class="purpleFont">round</span>((transported_1200_counter / total_1200_records) * <span class="brownFont">100</span>, <span class="brownFont">1</span>)
+    <span class="purpleFont">print</span>(<span class="greenFont">"Approximately"</span>, transported_1200_percent, <span class="greenFont">"% of 1200 crimes resulted in transportation"</span>)
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+            </ol>
+        </div>
+        <div id="a14" style="display: none;">
+            <p><strong>Answer</strong></p>
+            <p>By searching a sub-list of 1200 crime codes for references to transportation in the sentence column you will get an answer of 6.7%</p>
+        </div>
+        <button class="revealButton" onclick="(reveal('h14'))">Hints</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('w14'))">Walk-through</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('a14'))">Answer</button>
+        <h3>Exercise 15</h3>
+        <p><strong>Compare approximate percentage of guilty verdicts between male and female accused.</strong></p>
+        <div id="h15" style="display: none;">
+            <p><strong>Hints</strong></p>
+            <ul>
+                <li>You should already have a list of all female records. Now, you will need to also get a list of male records.</li>
+                <br>
+                <li>Best practice would be to add an 'elif statement' to our 'if "F" statement' to detect "M".</li>
+                <br>
+                <li>Remember: We've already determined that the best approach the question of a guilty verdict is to search for and count occurrences of "Guilty".</li>
+            </ul>
+        </div>
+        <div id="w15" style="display: none;">
+            <p><strong>Walk-through</strong></p>
+            <ol>
+                <li>
+                    You already have the sub-list for female records, now you need one for male records. As this is real-world data, we need to consider any unknowns or exceptions within the data. You could write a new 'if statement' to create a male records list or add an elif to the creation of the female list as shown below.
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    female_record = []
+    male_record = []
+
+    <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records:
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"F"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">5</span>]:
+            female_records.append((record))
+        <span class="purpleFont"><strong>elif</strong></span> <span class="greenFont">"M"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">5</span>]:
+            male_records.append((record))
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+                <br>
+                <li>
+                    For this walk-through we chose to calculate the percentage for women found guilty first:
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    female_guilty_counter = <span class="brownFont">0</span>
+
+    <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> female_records:
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont"> "Guilty"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">18</span>]:
+            female_guilty_counter += <span class="brownFont">1</span>
+
+    female_guilty_percent = <span class="purpleFont">round</span>((female_guilty_counter / total_female_records) * <span class="brownFont">100</span>, <span class="brownFont">1</span>)
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+                <br>
+                <li>
+                    To repeat the same process with the male records you will also need to have a variable for the total number of records in the male sub-list.
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    male_guilty_counter = <span class="brownFont">0</span>
+
+    <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> male_records:
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont"> "Guilty"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">18</span>]:
+            male_guilty_counter += <span class="brownFont">1</span>
+
+    total_male_records = <span class="purpleFont">len</span>(male_records)
+    male_guilty_percent = <span class="purpleFont">round</span>((male_guilty_counter / total_male_records) * <span class="brownFont">100</span>, <span class="brownFont">1</span>)
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+                <br>
+                <li>
+                    We can now print a line comparing female guilty percentage against male.
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    <span class="purpleFont">print</span>(female_guilty_percent, <span class="greenFont">"% of women vs"</span>, male_guilty_percent, <span class="greenFont">"% of men were found Guilty"</span>)
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+            </ol>
+        </div>
+        <div id="a15" style="display: none;">
+            <p><strong>Answer</strong></p>
+            <p>Approximately, 35% of women were found guilty vs 23% of men.</p>
+        </div>
+        <button class="revealButton" onclick="(reveal('h15'))">Hints</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('w15'))">Walk-through</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('a15'))">Answer</button>
+        <h3>Exercise 16</h3>
+        <p><strong>Are the 5 most common crimes the same for men and women?</strong></p>
+        <div id="h16" style="display: none;">
+            <p><strong>Hints</strong></p>
+            <ul>
+                <li>You already have the female and male sub-lists from the previous exercises</li>
+                <br>
+                <li>You will need to use the Counter tool on both to determine the top 5 crime codes/ids.</li>
+                <br>
+                <li>Do the results match?</li>
+            </ul>
+        </div>
+        <div id="w16" style="display: none;">
+            <p><strong>Walk-through</strong></p>
+            <ol>
+                <li>
+                    We already have the necessary sub-lists for this. For this walk-through we shall start with the top 5 crime codes/ids in the female set.
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    female_crimes_list = [record[<span class="brownFont">10</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> female_records]
+    female_crimes_count = Counter(female_crimes_list)
+    
+    <span class="purpleFont"><strong>for</strong></span> value, count <span class="purpleFont"><strong>in</strong></span> female_crimes_count.most_common(<span class="brownFont">5</span>):
+        <span class="purpleFont">print</span>(<span class="greenFont">"The most common female crimes:"</span>, value, <span class="greenFont">"with"</span>, count, <span class="greenFont">"listings"</span>)
+                            </code>
+                        </pre>
+                    </div> 
+                </li>
+                <br>
+                <li>
+                    You can either take note of the results of this from your shell/terminal and then change the program to male instead or add a section for doing the same with the male data.
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    male_crimes_list = [record[<span class="brownFont">10</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> male_records]
+    male_crimes_count = Counter(male_crimes_list)
+    
+    <span class="purpleFont"><strong>for</strong></span> value, count <span class="purpleFont"><strong>in</strong></span> male_crimes_count.most_common(<span class="brownFont">5</span>):
+        <span class="purpleFont">print</span>(<span class="greenFont">"The most common male crimes:"</span>, value, <span class="greenFont">"with"</span>, count, <span class="greenFont">"listings"</span>)
+                            </code>
+                        </pre>
+                    </div> 
+                </li>
+                <br>
+                <li>
+                    Do the results match?
+                </li>
+            </ol>
+        </div>
+        <div id="a16" style="display: none;">
+            <p><strong>Answer</strong></p>
+            <p>No, the top five crimes allegedly committed by women are not the same as those for men.</p>
+            <p>The most common crime codes/ids for women were: 1500, 1490, 1460, 3400, and 1540.</p>
+            <p>The most common crime codes/ids for men were: 1200, 3400, 1460, 1160, and 1260.</p>
+            <p>Feel free to explore the data further to discover which crimes these codes refer to.</p>
+        </div>
+        <button class="revealButton" onclick="(reveal('h16'))">Hints</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('w16'))">Walk-through</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('a16'))">Answer</button>
+        <a onclick="reveal('fullAnswer4')"><h3 style="cursor: pointer;">Click here to see the full program</h3></a>
+        <div id="fullAnswer4" style="display: none">
+            <p>This is the complete program for this batch of exercises, excluding the CSV import.</p>
+            <div class="codingBox">
+                <pre>
+                    <code>
+    female_records = []
+    male_records = []
+    crime_1200_records = []
+
+    <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records:
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"F"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">5</span>]: <span class="grayFont">#for exercise 13</span>
+            female_records.append((record))
+        <span class="purpleFont"><strong>elif</strong></span> <span class="greenFont">"M"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">5</span>]: <span class="grayFont">#for exercise 15</span>
+            male_records.append((record))
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"1200"</span> in record[10]: <span class="grayFont">#for exercise 14</span>
+            crime_1200_records.append((record))  
+    
+    <span class="grayFont">#Exercise 13 -----</span>
+
+    female_name_list = [record[<span class="brownFont">3</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> female_records]
+    female_name_count = Counter(female_name_list)
+
+    <span class="purpleFont"><strong>for</strong></span> value, count <span class="purpleFont"><strong>in</strong></span> female_name_count.most_common(3):
+        <span class="purpleFont">print</span>(<span class="greenFont">"The most common female first names:"</span>, value, <span class="greenFont">"with"</span>, count, <span class="greenFont">"listings"</span>)
+        
+    <span class="grayFont">#Exercise 14 -----</span>
+
+    transported_1200_counter = <span class="brownFont">0</span>
+
+    <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_1200_records:
+        <span class="purpleFont"><strong>if</strong></span> "Transported" <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">19</span>] <span class="purpleFont"><strong>or</strong></span> "transported" <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">19</span>]:
+            transported_1200_counter += <span class="brownFont">1</span>
+
+    total_1200_records = <span class="purpleFont">len</span>(crime_1200_records)
+
+    transported_1200_percent = <span class="purpleFont">round</span>((transported_1200_counter / total_1200_records) * <span class="brownFont">100</span>, <span class="brownFont">1</span>)
+    <span class="purpleFont">print</span>(<span class="greenFont">"Approximately"</span>, transported_1200_percent, <span class="greenFont">"% of 1200 crimes resulted in transportation"</span>)
+
+    <span class="grayFont">#Exercise 15 -----</span>
+
+    female_guilty_counter = <span class="brownFont">0</span>
+
+    <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> female_records:
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont"> "Guilty"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">18</span>]:
+            female_guilty_counter += <span class="brownFont">1</span>
+
+    total_female_records = <span class="purpleFont">len</span>(female_records)
+    female_guilty_percent = <span class="purpleFont">round</span>((female_guilty_counter / total_female_records) * <span class="brownFont">100</span>, <span class="brownFont">1</span>)
+
+    male_guilty_counter = <span class="brownFont">0</span>
+
+    <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> male_records:
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont"> "Guilty"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">18</span>]:
+            male_guilty_counter += <span class="brownFont">1</span>
+
+    total_male_records = <span class="purpleFont">len</span>(male_records)
+    male_guilty_percent = <span class="purpleFont">round</span>((male_guilty_counter / total_male_records) * <span class="brownFont">100</span>, <span class="brownFont">1</span>)
+
+    <span class="purpleFont">print</span>(female_guilty_percent, <span class="greenFont">"% of women vs"</span>, male_guilty_percent, <span class="greenFont">"% of men were found Guilty"</span>)
+
+    <span class="grayFont">#Exercise 16 -----</span>
+
+    female_crimes_list = [record[<span class="brownFont">10</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> female_records]
+    female_crimes_count = Counter(female_crimes_list)
+    
+    <span class="purpleFont"><strong>for</strong></span> value, count <span class="purpleFont"><strong>in</strong></span> female_crimes_count.most_common(<span class="brownFont">5</span>):
+        <span class="purpleFont">print</span>(<span class="greenFont">"The most common female crimes:"</span>, value, <span class="greenFont">"with"</span>, count, <span class="greenFont">"listings"</span>)
+
+    male_crimes_list = [record[<span class="brownFont">10</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> male_records]
+    male_crimes_count = Counter(male_crimes_list)
+    
+    <span class="purpleFont"><strong>for</strong></span> value, count <span class="purpleFont"><strong>in</strong></span> male_crimes_count.most_common(<span class="brownFont">5</span>):
+        <span class="purpleFont">print</span>(<span class="greenFont">"The most common male crimes:"</span>, value, <span class="greenFont">"with"</span>, count, <span class="greenFont">"listings"</span>)
+            <!--CURRENT SECTION!!!!!!-->
+            <!--CURRENT SECTION!!!!!!-->
+            <!--CURRENT SECTION!!!!!!-->
+                    </code>
+                </pre>
+            </div>
+        </div>
+        <p class="lineBreak"></p>
+    </div>
+    <div id="section9" style="display: none;">
+        <h2>Summary</h2>
+        <p>This activity has explored several different ways to use Python to search and begin analysing data. Along the way, you've seen how real-world datasets can be inconsistent, incomplete, or unexpectedly complex - and how, in those situations, simpler approaches often work best.</p>
+        <p>Working with historical court records also highlighted another important aspect of real data: when we adapt a dataset to make it age-appropriate, we inevitably lose part of the full picture. In the filtered version used here, the most common offences are theft of sheep, breaking and entering, and theft of food. In the complete public record, however, the most frequent offences are assault, riot involving assault, and then theft of sheep.</p>
+        <p>Across these exercises, you've strengthened your understanding of how to transfer data into a CSV, retrieve information using Python, and apply additional tools and methods to answer specific questions, identify patterns, and generate simple statistics.</p>
+        <p>The dataset used in this activity is part of the public collections held by the National Library of Wales, and many more are available. If a particular topic interests you, try exploring another dataset and see what conclusions you can draw using the skills you've developed here.</p>
+        <p>We hope you've enjoyed this activity.</p>
+        <p class="lineBreak"></p>
+    </div>
+  </div>
+  
+  <div id="homePageButton"></div>
+</body>
+</html>
+

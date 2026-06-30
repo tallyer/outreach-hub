@@ -1,0 +1,96 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Coding Principles</title>
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/generic.css">
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/banners.css">
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/tiles.css">  
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/grids.css">
+  <script src="https://outreach-hub.aber.ac.uk/Templates/Scripts/generic.js"></script>
+  <!--collapsibles.js activated at bottom of page-->
+</heading>
+<body onload="activateJS('compSci', 'underDev')">
+  <div id="aberLogoHeader"></div>
+  <div class="lang">
+    <p><a class="langTab" href="">Cymraeg</a></p>
+  </div>
+  <div id="banner"></div>
+  <div class="heading">
+    <h1>Coding Principles</h1>
+    <p>Here you will find help with the principles of coding, with examples from a selection of programming languages.</p>
+    <p>Click on a principle below to find out more.</p>
+  </div>
+  <!--Place in alphabetical order-->
+  <button type="button" class="collapsible">If-Statements</button>
+  <div class="collapsibleContent">
+    <p>When we run programs, we may not always want them to do the same thing each time.  Instead, we might want them to be able to change their behaviour based on some conditions.  This can be done with an if-statement.</p>
+    <p>As with other programming terms, it is based on written/spoken language. Here is a sentence using the same framework as an if statement.</p>
+    <p><strong>If</strong> it is dark, then turn on a light.</p>
+    <p>The above starts with the word if, has a condition of being dark, and then an action of turning on a light.</p>
+    <p>If it isn't dark, we ignore the instruction. Same for a program - it will only follow an if instruction if the condition, in this case being dark, is true.</p>
+    <p>Now, how would we convert this sentence to a computer program?</p>
+    <ol>
+      <li>
+        <p><strong>You will need to have a way of measuring brightness:</strong> For this example, we shall use a light sensor to provide a light level value.</p>
+      </li>
+      <li>
+        <p><strong>What value you will use to indicate it is dark:</strong> In this case we shall say that any value less than or equal to 70 is dark enough to need a light.</p>      
+      </li>
+      <li>
+        <p><strong>The instruction for turning on a light:</strong> We shall have a lightbulb connected to pin 0.</p> 
+      </li>
+    </ol>
+    <p>Let us see how we could program a Micro:Bit connected to a LED - as shown in the below circuit - with this if-statement. We shall use any light sensor value less than 70 as dark.</p>
+    <center><img src="../../../ImageLibrary/Circuits/Tinkercad/Programmable-Light-Pin0.png" alt="The circuit for this example" width="40%"></center>
+    <div class="fourColumnGrid">
+      <div>
+        <!--Empty grid cell for spacing-->
+      </div>
+      <div>
+        <p>Makecode for Micro:Bit</p>
+        <img src="../../../ImageLibrary/Programming/Makecode/MicroBit/If-Statement-Example-Light.png" alt="The forever block contains an 'if light level is less than or equal to 70 then' block which then contains a 'digital write pin 0 to 1' block." width="90%">
+      </div>
+      <div>
+        <p>Tinkercad Blocks</p>
+        <img src="../../../ImageLibrary/Programming/Tinkercad/MicroBit/Blocks/If-Statement-Example-Light.png" alt="The forever block contains an 'if light level is less than or equal to 70 then' block which then contains a 'digital write pin P0 to HIGH' block." width="90%">
+      </div>
+    </div>
+    <div>
+      <center><p>Javascript</p></center>
+      <div style="margin: 0 25% 0 25%; background-color: lightgray;">
+        <pre>
+          <code>         
+  if (input.lightLevel() <= 70) {
+    pins.digitalWritePin(DigitalPin.P0, 1)
+  }
+          </code>
+        </pre>
+      </div>
+    </div>
+    <center><p>Python</p></center>
+      <div style="margin: 0 25% 0 25%; background-color: lightgray;">
+        <pre>
+          <code>
+  if input.light_Level() <= 70:
+    pins.digital_write_pin(DigitalPin.P0, 1)
+          </code>
+        </pre>
+      </div> 
+  </div>
+  <div id="homePageButton">
+    
+  </div>
+  <script src="../../../Templates/Scripts/collapsibles.js"></script>
+</body>
+</html>

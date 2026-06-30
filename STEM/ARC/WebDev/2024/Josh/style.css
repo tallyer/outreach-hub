@@ -1,0 +1,18 @@
+h1 {
+    background-color: navy;
+    color:gold;
+    }
+    body {
+    background-color:gold;
+    color:navy;
+    }
+    img {
+      border-style:solid;
+      border-color:navy;  
+     border-radius:40px;
+    }
+    h3{
+      border-color:navy;
+      border-radius:10px;
+      border-style:solid;
+    }

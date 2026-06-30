@@ -1,0 +1,92 @@
+<html>
+	<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>
+        Malay's Webpage!
+		</title>
+
+		<link rel="stylesheet" href="./styling.css">
+		<script src="./buttons.js"></script>
+
+	</head>
+	<body>
+  <body onload="checkCookie()"></body>
+	<div class="introSection">
+  Welcome to Malay's page
+  </div>
+  <br>
+  <div class="twoColumnGrid">
+    <div class="Subheading">
+    <p>
+    Who am I?
+    </p>
+    </div>
+    <div>
+   <div class="p1">
+   I am a 14 year boy who has an interest in Robotics, 3D designing and game developing. I have few other hobbies like cricket and badminton.
+   </div>
+    </div>
+    </div>
+    <br>
+    <div class="twoColumnGrid">
+    <div class="Subheading">
+   MY 3D DESIGN</div>
+    <div>
+   <div class="p1">
+   My 3d design is a vehicle called the <em> Bloodhound </em> which is inspired by the real vehicle <a href = "https://www.racecar-engineering.com/articles/the-tech-behind-the-bloodhound-ssc/">The Bloodhound.</a> It is a supercar which reaches a top speed of 628mph. I designed my model using TINKERCAD and used shapes and made them hollow to create a similar design. Here is how it looked like:</div> </div> </div>
+   <div><p> <img id="Image1" src = "https://users.aber.ac.uk/phs/arc/Images/Malay.jpg" alt= "The Bloodhound" width="100%">
+   <img id="Image2" src = "https://users.aber.ac.uk/phs/arc/Images/robot_car_e_top.png" alt= "The Bloodhound" width="100%">
+   <img id="Image3" src = "https://users.aber.ac.uk/phs/arc/Images/robot_car_e_side.png" alt= "The Bloodhound" width="100%"></p>
+   <button onClick="FrontView()">Front View</button>
+   <button onClick="SideView()">Side View</button>
+   <button onClick="TopView()">Top View</button>
+   </div>
+   <button onClick="hideShow()">About my time with ARC</button>
+    <div>
+    <div class="p1" id="collapsibleText">
+    What went well? - The texture and the design of the vehicles itself went well and the wheels' positioning went well.<br> What would I change? - I would change the colours or the front design at the front <br> What I learnt? - I learnt how to use Tinkercad and how to make more complex designs on it.
+    </div>
+    </div>
+    <br>
+    <div class="twoColumnGrid">
+    <div class="Subheading">
+    Summary
+    </div>
+     <div>
+    <div class="p1">
+    Throughout the year, my favourite session was coding the Microbit as it was simple and detailed at the same time. This is the link for <a href = "https://aberrobotics.club/en/workshops/microbit/"> Microbit Workshop</a> I have enjoyed learning Tinkercad. I have had many success like making a good Bloodhound, making a game in Microbits and doing the electronics.
+    </div>
+    </div>
+    </div>
+    <button OnClick="gotoARC()">
+    Aber Robotics Club
+    </button>
+    <div id="demo">
+    <button onClick="date()">
+    Date and Time
+    </button>
+    </div>
+    <section>
+      <h4>
+      Bubbles
+      </h4>
+    </section>
+    <script type="text/javascript">
+    function createBubble(){
+    const section = document.querySelector('section')
+    const createElement = document.createElement('span')
+    var size = Math.random() * 60;
+
+    createElement.style.width = 20 + size +'px';
+    createElement.style.height = 20 + size +'px';
+    createElement.style.left = Math.random() * innerWidth + 'px';
+    section.appendChild(createElement);
+    setTimeout(() => {
+    createElement.remove()
+    },4000)
+    }
+
+    setInterval(createBubble,50)
+    </script>
+	</body>
+</html>

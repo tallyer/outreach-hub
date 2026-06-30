@@ -1,0 +1,99 @@
+<!doctype html>
+<html>
+<heading>
+  <title>The Stochastic Frog</title>
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="A webinar entitled The Stochastic Frog in an Infinite Well: An Introduction to Random Walks">
+  <meta name="keywords" content="">
+  <meta name="author" content="Dr Kim Kenobi, edited by nar25">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The Stochastic Frog in an Infinite Well: An Introduction to Random Walks">
+  <meta name="twitter:description" content="Sir Ronald Fisher, the stochastic frog (Frogus Stokastikus) is in trouble. Stuck in an infinite well, his energy is depleted. For each minute of effort, he finds that he either climbs up one brick or falls down one brick. What can we say about his (probabilistic) plight?">
+  <meta name="twitter:image" content="https://outreach-hub.aber.ac.uk/Maths/Icons/stochastic-frog-icon.jpg">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
+  <!--Other groups including Google+-->
+  <meta itemprop='url' content=''/>
+  <meta itemprop="name" content="">
+  <meta itemprop='description' content='' />
+  <meta itemprop='image' content='' />
+
+  <link rel="stylesheet" href="../../../Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../../Templates/Styles/banners.css">
+  <link rel="stylesheet" href="../../../Templates/Styles/contentSelection.css">
+
+  <script src="../../../Templates/Scripts/generic.js"></script>
+  <script src="../../../Templates/Scripts/hints.js"></script>
+  <script>
+    MathJax = {
+      chtml: { displayAlign: 'left'}
+    }
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+</heading>
+<body>
+  <div>
+    <img class="aberLogo" src="../../../Images/AberLogo.png" width="35%">
+  </div>
+  <!--<div class="lang">
+    <p><a class="langTab" href="./testPageCy.html">Cymraeg</a></p>
+  </div>-->
+  <!--<div class="constructionBanner">
+    <p>THIS PAGE IS UNDERGOING CHANGES - PLEASE RETURN SHORTLY</p>
+  </div>-->
+  <div class="heading">
+    <h1>The Stochastic Frog in an Infinite Well: An Introduction to Random Walks</h1>
+    <p>Sir Ronald Fisher, the stochastic frog (Frogus Stokastikus) is in trouble. Stuck in an infinite well, his energy is depleted. For each minute of effort, he finds that he either climbs up one brick or falls down one brick. What can we say about his (probabilistic) plight?</p>
+    <p>The below video was originally produced as a Seren Network Masterclass organised by the <a href="https://0111.j2bloggy.com/seren/en_GB/our-hub/?doing_wp_cron=1643028002.5365819931030273437500" target="_blank" rel="nofollow noreferrer">Port Neath Talbot, Powys and Bridgend Hub</a>.</p>
+    <iframe width="700rem" height="350rem" src="https://www.youtube.com/embed/ImBWYrJCWIw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  </div>
+  <div class="exercises">
+    <h2>Exercise:</h2>
+    <p>Test your understanding of the video with the following.</p>
+    <p>1. What is the probability that the frog is at a height of 4 after 8 time steps? (i.e. what is P(H(8)=4)?)</p>
+    <p><button onclick="showOption1()">Hint:</button></p>
+    <p id="option1">
+      For this we need 6 up turns and 2 down turns so:
+      \(P(H(8)=4) = {^8 C _4} (\frac{1}{2})^6(\frac{1}{2})^2\)
+    </p>
+    <p><button onclick="showOption2()">Answer:</button></p>
+    <p id="option2">
+      \(\frac{28}{256} = \frac{7}{64}\)
+    </p>
+    <p>2. What is the probability that the frog ends up lower than he started after 6 time steps?</p>
+    <p><button onclick="showOption3()">Hint:</button></p>
+    <p id="option3">
+      We want \(P(H(6)<0) = P(H(6)=-2) + P(H(6)=-4) +P(H(6)=-6)\)
+      <br>
+      <br>
+      For -2 we need 2 up turns and 4 down. For -4 we need 1 up turn and 5 down turns. For -6 we need 6 down turns.
+      <br>
+      <br>
+      so: \(P(H(6)<0) = {^6 C _2} (\frac{1}{2})^2(\frac{1}{2})^4 + {^6 C _1} (\frac{1}{2})^1(\frac{1}{2})^5 + {^6 C _0} (\frac{1}{2})^6\)
+    </p>
+    <p><button onclick="showOption4()">Answer:</button></p>
+    <p id="option4">
+      \(\frac{15 + 6 + 1}{64} = \frac{22}{64} = \frac{11}{32}\)
+    </p>
+    <p>3. Given that the frog is at a height of 2 after 4 time steps, what is the probability that he is at a height of 3 after 7 steps?</p>
+    <p><button onclick="showOption5()">Hint:</button></p>
+    <p id="option5">
+      We are effectively moving the 0 point up to 2 and setting t=4 to t=0. This is equivalent to \(P(H(7-4)=3-2) = P(H(3)=1)\)
+    </p>
+    <p><button onclick="showOption6()">Answer:</button></p>
+    <p id="option6">
+      \(\frac{3}{8}\)
+    </p>
+  </div>
+  <div>
+    <br>
+    <p><center><button class="homeButton" onclick="goBack2()">Home</button></center></p>
+  </div>
+</body>
+</html>

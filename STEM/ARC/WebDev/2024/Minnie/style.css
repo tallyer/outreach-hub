@@ -1,0 +1,63 @@
+body {
+    background-color:black;
+      font-family: Arial, sans-serif;
+    
+    }
+    
+    pre {
+     color:white; 
+    
+      
+    }
+    h1 {
+    text-align:center;
+    color:orange;
+    }
+    h1, h2,h3, h4, h5 {
+      font-family: "Audiowide", sans-serif;
+    
+    }
+    
+    .header {
+      
+      text-transform: uppercase;
+      background-color:black;
+      padding:5px;
+    }
+    
+    .section {
+    padding: 10px;
+        background-color:black;
+        color:orange;
+     margin:10px 10px;
+     border-radius: 15px;
+     padding-bottom:40px;
+     border:2px solid orange;
+    }
+    
+    .grid-container {
+      display: grid;
+      grid: 150px / auto auto;
+      grid-gap: 10px;
+      
+    }
+    
+    button {
+      padding:10px 10px;
+      border-radius:10px;
+      color:black;
+      background-color:orange;
+      font-weight:bold;
+    }
+    
+    
+    .grid-container > div {
+      padding: 15px 15px; 
+    }
+    .section img {
+      margin:10px;
+      border-radius: 10px;
+    }
+    .wiring img {
+      margin: 0px;
+    }

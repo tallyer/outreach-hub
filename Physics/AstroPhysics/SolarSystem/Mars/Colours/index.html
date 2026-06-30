@@ -1,0 +1,383 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Colours</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
+
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../../../../Templates/Styles/grids.css">
+  <script src="../../../../../Templates/Scripts/genericV2.js"></script>
+  
+</heading>
+<body onload="activateJS('phys', 'done')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div id="mainBody"></div>
+
+  <div id="cymraeg" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" href="./index.html?cy=0">English</a></p>
+    </div>
+    <div class="heading">
+      <h1>Gweithdy Lliw</h1>
+      <p>Mae'r gweithdy hwn yn ystyried beth yw lliw, sut rydym yn gweld lliw ac anawsterau pennu lliw gwrthrychau ar arwynebau planedau eraill.</p>
+      <p>Mae hyn i gyd yn gysylltiedig &acirc r&ocircl Prifysgol Aberystwyth yn nhaith gyfredol EXOMars i'r gofod, a fydd yn cael ei lansio - gobeithio - yn 2028.</p>
+      <p>Cliciwch ar y penawdau isod i ddatgelu mwy.</p>
+    </div>
+    <a onclick="reveal('section1')"><h2>Beth yw Lliw?</h2></a>
+    <div id="section1" style="display: none;">
+      <p>Mae pob un ohonom yn gwybod fod gan wrthrychau wahanol liwiau. Pam? Beth sy'n rhoi lliw penodol i rywbeth?</p>
+      <p>Wrth inni edrych ar wrthrychau yng ngolau'r haul, rydym yn edrych arnynt gan ddefnyddio golau gwyn o'r haul.</p>
+      <p>Yr hyn sy'n arbennig am olau gwyn yw iddo gael ei ffurfio o lawer o wahanol liwiau. Gellir gweld hyn wrth i ddefnynnau dŵr yn yr awyr rannu'r golau i ffurfio enfysau naturiol. Gallwn hefyd atgynhyrchu'r effaith gan ddefnyddio prism, fel y gwelir isod.</p>
+      <img src="./Images/prism.jpg" alt="Golau gwyn yn cael ei rannu gan brism" width="60%">
+      <br>
+      <a class="fig">Ffigur 1: </a><a class="imgRef" href="https://www.vecteezy.com/free-vector/abstract">Fectorau Haniaethol gan Vecteezy</a>
+      <p>Wrth i'r golau gwyn fwrw gwrthrych, caiff rhai o'r lliwiau eu hamsugno a rhai eu hadlewyrchu. Y lliw sy'n cael ei adlewyrchu a welwn ni.</p>
+      <p>Er enghraifft: Mae p&ecirc;l goch yn adlewyrchu'r lliw coch o'r golau gwyn ac yn amsugno'r lleill i gyd.</p>
+      <p>Ond beth am ddu?</p>
+      <p>Byddwch yn gwybod, mae'n debyg nad lliw go iawn yw du, oherwydd ei fod yn amsugno'r holl olau gwyn, sy'n golygu nad oes lliwiau yn cael eu hadlewyrchu.</p>
+      <p>Mae hyn yn golygu mai diffyg golau yw du</p>
+    </div>
+    <a onclick="reveal('section2')"><h2>Newid Lliw y Golau</h2></a>
+    <div id="section2" style="display: none;">
+      <p>Ydych chi erioed wedi sylwi bod rhywbeth yn edrych yn lliw gwahanol y tu allan nag ydyw o dan oleuadau y tu mewn?</p>
+      <p>Mae'n bosib eich bod chi hefyd wedi sylwi ar newid mewn lliw yng ngolau gwahanol ystafelloedd.</p>
+      <p>Pam?</p>
+      <p>Mae goleuadau tu mewn yn wahanol i olau'r haul. Mae rhai yn fwy glas, ac eraill yn fwy melyn. O ganlyniad, mae'r ystod o liwiau y gall gwrthrych eu hamsugno a'u hadlewyrchu ychydig yn wahanol.</p>
+      <p>Gadewch inni edrych ar sut mae newidiadau lliw amlwg yn effeithio ar sut byddwn yn gweld pethau.</p>
+      <div id="colouredImage">
+        <center><img src="./Images/redBall.png" alt="P&ecirc;l goch ar bostyn du y tu allan, gyda choed yn y cefndir" width="50%">
+        <p class="fig">Ffigur 2: <a class="imgRef" href="https://commons.wikimedia.org/wiki/File:Flickr_-_Laenulfean_-_red_ball.jpg" target="_blank">Llun gan Matanya ar Flickr</a></p></center>  
+      </div>
+      <div class="eightColumnGrid">
+        <div><!--Intentionally Blank--></div>
+        <div><!--Intentionally Blank--></div>
+        <div>
+          <button class="hintButton" onclick="contentSelection('white1', 'colouredImage')">Golau Gwyn</button>
+        </div>
+        <div>
+          <button class="hintButton" onclick="contentSelection('red1', 'colouredImage')">Golau Coch</button>
+        </div>
+        <div>
+          <button class="hintButton" onclick="contentSelection('green1', 'colouredImage')">Golau Gwyrdd</button>
+        </div>
+        <div>
+          <button class="hintButton" onclick="contentSelection('blue1', 'colouredImage')">Golau Glas</button>
+        </div>
+        <div></div>
+        <div></div>
+      </div>
+      <div id="white1" style="display: none;">
+        <center><img src="./Images/redBall.png" alt="P&ecirc;l goch ar bostyn du y tu allan, gyda choed yn y cefndir" width="50%">
+        <p class="fig">Ffigur 2: <a class="imgRef" href="https://commons.wikimedia.org/wiki/File:Flickr_-_Laenulfean_-_red_ball.jpg" target="_blank">Llun gan Matanya ar Flickr</a></p></center> 
+      </div>
+      <div id="red1" style="display: none;">
+        <center><img src="./Images/redBallRed.png" alt="P&ecirc;l goch ar bostyn du y tu allan, gyda choed yn y cefndir trwy hidlydd coch" width="50%">
+        <p class="fig">Ffigur 2: <a class="imgRef" href="https://commons.wikimedia.org/wiki/File:Flickr_-_Laenulfean_-_red_ball.jpg" target="_blank">Llun gan Matanya ar Flickr</a></p></center>
+      </div>
+      <div id="green1" style="display: none;">
+        <center><img src="./Images/redBallGreen.png" alt="P&ecirc;l goch ar bostyn du y tu allan, gyda choed yn y cefndir trwy hidlydd coch" width="50%">
+        <p class="fig">Ffigur 2: <a class="imgRef" href="https://commons.wikimedia.org/wiki/File:Flickr_-_Laenulfean_-_red_ball.jpg" target="_blank">Llun gan Matanya ar Flickr</a></p></center>
+      </div>
+      <div id="blue1" style="display: none;">
+        <center><img src="./Images/redBallBlue.png" alt="P&ecirc;l goch ar bostyn du y tu allan, gyda choed yn y cefndir trwy hidlydd coch" width="50%">
+        <p class="fig">Ffigur 2: <a class="imgRef" href="https://commons.wikimedia.org/wiki/File:Flickr_-_Laenulfean_-_red_ball.jpg" target="_blank">Llun gan Matanya ar Flickr</a></p></center>
+      </div>
+      <h3>Gweithgaredd:</h3>
+      <p>Pam mae'r postyn a'r b&ecirc;l yn edrych yr un lliw mewn golau glas neu wyrdd?</p>
+      <p>Ceisiwch ganfod gwrthrychau o wahanol liw sy'n dryloyw. Edrychwch drwyddynt ac archwilio sut mae gwrthrychau o wahanol liw yn ymddangos.</p>
+    </div>
+    <a onclick="reveal('section3')"><h2>Sut rydym yn gweld lliw</h2></a>
+    <div id="section3" style="display: none;">
+      <p>Rydym newydd edrych ar sut mae lliw yn cael ei gynhyrchu trwy adlewyrchu ac amsugno gwahanol liwiau golau.</p>
+      <p>Nawr, beth am inni edrych ar sut rydym yn 'gweld' lliwiau.</p>
+      <p>A fyddech chi'n cael eich synnu pe bawn ni'n dweud wrthych chi mai tri lliw yn unig all y llygad dynol eu canfod? Mae'n wir.</p>
+      <p>Mae cymysgu lliwiau golau yn wahanol iawn i gymysgu lliwiau paent.</p>
+      <p>Mewn celf, y lliwiau sylfaenol (y mae pob lliw arall yn cael eu cymysgu ohonyn nhw) yw; coch, glas a melyn.</p>
+      <p>Mae ein llygaid yn gweld mewn tri lliw golau sylfaenol; coch, gwyrdd a glas, ac rydym yn prosesu eu cymysgu i greu'r holl liwiau y gallwn eu gweld.</p>
+      <p>Mae'r diagram isod yn enghraifft sylfaenol o sut mae'r tri lliw a welwn yn gorgyffwrdd i ffurfio lliwiau eraill</p>
+      <img src="./Images/rgbVision.jpg" alt="cylchoedd coch, gwyrdd a glas yn gorgyffwrdd i ddangos lle mae melyn, cyan a magenta yn ymddangos">
+      <p>Arhoswch funud, a ydym ni'n ceisio dweud wrthych ein bod yn gweld melyn trwy gymysgedd o goch a gwyrdd?</p>
+      <h3>Arddangosiad</h3>
+      <p>Beth am inni gynnal arbrawf i brofi hyn.</p>
+      <p>Noder: os ydych yn ddall i liwiau neu'n defnyddio sgr&icirc;n sy'n hidlo lliwiau, ni fydd yr arddangosiad hwn yn gweithio yn &ocircl ei fwriad.</p>
+      <p>Gwelir isod lun sy'n dangos lliwiau sylfaenol ac eilaidd golau.</p>
+      <p>Rydym wedi rhoi'r rhain ar gefndir gwyn. Rydym yn gwybod bod gwyn yn adlewyrchu unrhyw liw, a phob lliw, ac fe fydd, felly yn dangos i chi pa liw golau rydym yn 'sgleinio' ar y llun</p>
+      <p>Er mwyn troi'r gweithgaredd yn arbrawf, lluniwch dabl canlyniadau a fydd yn eich galluogi i ddangos pa liw y mae pob sgw&acircr yn ymddangos dan bob lliw golau.</p>
+      <p>Byddai nawr yn adeg dda i geisio rhagfarnu beth fydd yn digwydd, yn eich barn chi.</p>
+      <div id="experiment">
+        <img src="./Images/colourSquaresCy.jpg" alt="chwe sgw&acirc;r; coch, gwyrdd, glas, magenta, melyn a cyan." width="40%">
+      </div>
+      <p>Ar gyfer yr arbrawf, defnyddiwch y botymau isod i newid y golau i wylio.</p>
+      <div class="threeColumnGrid" style="width: 40%;">
+        <div>
+          <button class="hintButton" style="width: 75%;" onclick="contentSelection('red2', 'experiment')">Coch</button>
+        </div>
+        <div>
+          <button class="hintButton" style="width: 75%;" onclick="contentSelection('green2', 'experiment')">Gwyrdd</button>
+        </div>
+        <div>
+          <button class="hintButton" style="width: 75%;" onclick="contentSelection('blue2', 'experiment')">Glas</button>
+        </div>
+        <div>
+          <button class="hintButton" style="width: 75%;" onclick="contentSelection('magenta2', 'experiment')">Magenta</button>
+        </div>
+        <div>
+          <button class="hintButton" style="width: 75%;" onclick="contentSelection('yellow2', 'experiment')">Melyn</button>
+        </div>
+        <div>
+          <button class="hintButton" style="width: 75%;" onclick="contentSelection('cyan2', 'experiment')">Gwyrddlas</button>
+        </div>
+        <div><!--Intentionally Blank--></div>
+        <div>
+          <button class="hintButton" style="width: 75%;" onclick="contentSelection('white2', 'experiment')">Gwyn</button>
+        </div>      
+      </div>
+      <div id="red2" style="display: none;">
+        <img src="./Images/redSquaresCy.png" alt="chwe sgw&acirc;r ar gefndir coch; coch, du, du, coch, coch a du." width="40%">
+      </div>
+      <div id="green2" style="display: none;">
+        <img src="./Images/greenSquaresCy.png" alt="chwe sgw&acirc;r ar gefndir coch; coch, du, du, coch, coch a du." width="40%">
+      </div>
+      <div id="blue2" style="display: none;">
+        <img src="./Images/blueSquaresCy.png" alt="chwe sgw&acirc;r ar gefndir coch; coch, du, du, coch, coch a du." width="40%">
+      </div>
+      <div id="magenta2" style="display: none;">
+        <img src="./Images/magentaSquaresCy.png" alt="chwe sgw&acirc;r ar gefndir coch; coch, du, du, coch, coch a du." width="40%">
+      </div>
+      <div id="yellow2" style="display: none;">
+        <img src="./Images/yellowSquaresCy.png" alt="chwe sgw&acirc;r ar gefndir coch; coch, du, du, coch, coch a du." width="40%">
+      </div>
+      <div id="cyan2" style="display: none;">
+        <img src="./Images/cyanSquaresCy.png" alt="chwe sgw&acirc;r ar gefndir coch; coch, du, du, coch, coch a du." width="40%">
+      </div>
+      <div id="white2" style="display: none;">
+        <img src="./Images/colourSquaresCy.jpg" alt="chwe sgw&acirc;r; coch, gwyrdd, glas, magenta, melyn a cyan." width="40%">
+      </div>
+      <p>Hyderwn fod yr ymarfer hwn wedi eich helpu i ddeall sut rydym yn gweld golau.</p>
+      <p>Sut gallech chi ddefnyddio'r canlyniadau hyn i brofi ein bod yn gweld melyn trwy gymysgedd o olau coch a gwyrdd?</p>
+      <h3>Gweithgaredd Estynedig</h3>
+      <p>Er mwyn cynhyrchu'r gwahanol effeithiau golau ar gyfer y lluniau uchod, fe wnaethom ddefnyddio meddalwedd am ddim: LibreOffice Draw</p>
+      <p>Fe wnaethom gymryd y lluniau gwreiddiol a newid y golau gan ddefnyddio'r hidlyddion rgb.</p>
+      <p>Er enghraifft, er mwyn iddo edrych fel pe bai o dan olau coch, fe wnaethom leihau'r gwyrdd a'r glas i -100% a chynyddu'r coch i 100%, cyn gosod y disgleirdeb i -75%.</p>
+      <p>Gan ddefnyddio'r meddalwedd hwn, neu feddalwedd arall sy'n newid lluniau yn yr un modd, rhowch gynnig ar chwarae gyda rhai o'ch ffotograffau neu'ch lluniau chi.</p>
+      <p>Pa mor ddieithr allwch chi wneud i dirwedd edrych trwy newid y golau yn unig?</p>
+      <p>Mae pob croeso i chi rannu eich canlyniadau ag eraill trwy eu hanfon at nar25@aber.ac.uk.</p>
+      <!-- need the bitesize diagram of vision colours and overlaps -->
+      <!-- Test to see if they know which colour lights will detect certain colours -->
+      <!-- Multiple choice quiz? -->
+    </div>
+    <a onclick="reveal('section4')"><h2>Archwilio Planedau Eraill</h2></a>
+    <div id="section4" style="display: none;">
+      <p>Byddai ein byd yn edrych yn wahanol iawn pe bai'r lliw rydym yn ei gael o'r haul yn lliw arall ac eithrio gwyn.</p>
+      <p>Y broblem yw nad yw pob planed yn derbyn golau gwyn ar eu harwyneb. Mae atmosfferau'r planedau yng nghysawd yr haul yn wahanol iawn i'n hatmosffer ni a gall y rhain newid lliw'r golau.</p>
+      <p>O ganlyniad, pan fyddwn yn anfon cerbydau i blanedau eraill i dynnu lluniau &acirc chamera, a saethu fideos, mae'n bosib nad ydym yn gweld y lliwiau cywir.</p>
+      <p>Nid oes gennym wybodaeth ddigon manwl am liw y golau ar y planedau hyn er mwyn eu dileu'n llwyr ar luniau.</p>
+      <h3>Archwilio Mawrth</h3>
+      <p>Caiff lluniau NASA o arwyneb Mawrth (o'u crwydriaid) eu newid gan ddefnyddio rhagfynegiadau arbenigol ar gyfer eu lliwio.</p>
+      <p>Mae ffisegwyr ym Mhrifysgol Aberystwyth yn helpu i greu camera ar gyfer crwydryn y dyfodol (Crwydryn EXOMars Rosalind Franklin) i dynnu lluniau gwir liw arwyneb Mawrth.</p>
+      <p>Bydd hyn yn ein helpu i brofi/gwrthbrofi'r rhagfynegiadau o ran lliw a ddefnyddiwyd wrth archwilio'r arwyneb yn y gorffennol.</p>
+      <p>Gwelir isod lun o'r Crwydryn Barnes (model maint llawn o'r Rosalind Franklin) sy'n cael ei ddefnyddio ar gyfer ymchwil ym Mhrifysgol Aberystwyth</p>
+      <img src="./Images/barnesRover.jpg" alt="The Barnes Rover: Model replica o'r Rosalind Franklin" width="40%">
+      <h3>Sut mae'n gweithio?</h3>
+      <p>Mae ein hymchwilwyr wedi creu siart liwiau bach (a elwir yn darged graddnodi) i'w osod ar y crwydryn. Rydym yn gwybod yn iawn pa liwiau yw'r rhain. Felly, pan fydd y crwydryn yn cyrraedd Mawrth, gall ddefnyddio'r lliwiau hysbys hyn i hidlo'r gwahaniaethau o ran golwg a achosir gan y golau dieithr.</p>
+      <p>Dyma'r targed graddnodi lliwiau:</p>
+      <img src="./Images/calibrationTarget.jpg" alt="Targed graddnodi lliwiau PanCam EXOMars" width="40%">
+      <p class="imgRef">Llun gan: <a href="https://www.flickr.com/photos/uclmssl/47015294044/in/album-72157691332047453/">M. de la Nougerede, UCL/MSSL 2019</a>.
+    </div> 
+  </div>
+  <div id="english" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" href="./index.html?cy=1">Cymraeg</a></p>
+    </div>
+    <div class="heading">
+      <h1>Colour Workshop</h1>
+      <p>This workshop is looking at what colour is, how we see colour and the difficulties of determining the colour of objects on other planet surfaces.</p>
+      <p>All of this links in to Aberystwyth University's role in the current EXOMars space expedition which will hopefully launch in 2028.</p>
+      <p>Click on the headings below to reveal more.</p>
+    </div>
+    <a onclick="reveal('section1')"><h2>What is Colour?</h2></a>
+    <div id="section1" style="display: none;">
+      <p>We all know about how objects have different colours. Why? What makes something a certain colour?</p>
+      <p>When we look at objects in sunlight, we are looking at them using white light from the sun.</p>
+      <p>What is so special about white light is that it is made up of lots of different colours. This can be seen when water droplets in the air split the light to form natural rainbows. We can also replicate the effect using a prism, as shown below.</p>
+      <img src="./Images/prism.jpg" alt="White light being split by a prism" width="60%">
+      <br>
+      <a class="fig">Figure 1: </a><a class="imgRef" href="https://www.vecteezy.com/free-vector/abstract">Abstract Vectors by Vecteezy</a>
+      <p>When the white light hits an object, some of the colours are absorbed and some are reflected. We see the reflected colour.</p>
+      <p>For example: A red ball reflects the red colour from the white light and absorbs all the others.</p>
+      <p>But what about black?</p>
+      <p>You have probably heard that black is not really a colour, this is because it absorbs all the white light, meaning no colours are reflected.</p>
+      <p>This means that black is the absence of light</p>
+    </div>
+    <a onclick="reveal('section2')"><h2>Changing the Colour of the Light</h2></a>
+    <div id="section2" style="display: none;">
+      <p>Have you ever noticed how something looks a different colour outside than it does under indoor lights?</p>
+      <p>Perhaps you've also noticed a change in colour in different room lights.</p>
+      <p>Why is this?</p>
+      <p>Indoor lights differ from sunlight. Some are more blue, some more yellow. This means that the range of colours an object can absorb and reflect are slightly different.</p>
+      <p>Let us look at how obvious light colour changes effect how we see things.</p>
+      <div id="colouredImage">
+        <center><img src="./Images/redBall.png" alt="A red ball on a black post outside, with trees in the background" width="50%">
+        <p class="fig">Figure 1: <a class="imgRef" href="https://commons.wikimedia.org/wiki/File:Flickr_-_Laenulfean_-_red_ball.jpg" target="_blank">Image by Matanya on Flickr</a></p></center>  
+      </div>
+      <div class="eightColumnGrid">
+        <div><!--Intentionally Blank--></div>
+        <div><!--Intentionally Blank--></div>
+        <div>
+          <button class="hintButton" onclick="contentSelection('white1', 'colouredImage')">White Light</button>
+        </div>
+        <div>
+          <button class="hintButton" onclick="contentSelection('red1', 'colouredImage')">Red Light</button>
+        </div>
+        <div>
+          <button class="hintButton" onclick="contentSelection('green1', 'colouredImage')">Green Light</button>
+        </div>
+        <div>
+          <button class="hintButton" onclick="contentSelection('blue1', 'colouredImage')">Blue Light</button>
+        </div>
+        <div></div>
+        <div></div>
+      </div>
+      <div id="white1" style="display: none;">
+        <center><img src="./Images/redBall.png" alt="A red ball on a black post outside, with trees in the background" width="50%">
+        <p class="fig">Figure 2: <a class="imgRef" href="https://commons.wikimedia.org/wiki/File:Flickr_-_Laenulfean_-_red_ball.jpg" target="_blank">Image by Matanya on Flickr</a></p></center> 
+      </div>
+      <div id="red1" style="display: none;">
+        <center><img src="./Images/redBallRed.png" alt="A red ball on a black post outside, with trees in the background through a red filter" width="50%">
+        <p class="fig">Figure 2: <a class="imgRef" href="https://commons.wikimedia.org/wiki/File:Flickr_-_Laenulfean_-_red_ball.jpg" target="_blank">Image by Matanya on Flickr</a></p></center>
+      </div>
+      <div id="green1" style="display: none;">
+        <center><img src="./Images/redBallGreen.png" alt="A red ball on a black post outside, with trees in the background through a green filter" width="50%">
+        <p class="fig">Figure 2: <a class="imgRef" href="https://commons.wikimedia.org/wiki/File:Flickr_-_Laenulfean_-_red_ball.jpg" target="_blank">Image by Matanya on Flickr</a></p></center>
+      </div>
+      <div id="blue1" style="display: none;">
+        <center><img src="./Images/redBallBlue.png" alt="A red ball on a black post outside, with trees in the background through a blue filter" width="50%">
+        <p class="fig">Figure 2: <a class="imgRef" href="https://commons.wikimedia.org/wiki/File:Flickr_-_Laenulfean_-_red_ball.jpg" target="_blank">Image by Matanya on Flickr</a></p></center>
+      </div>
+      
+      <div class="item11">
+        <h3>Activity:</h3>
+        <p>Why does the post and ball look to be the same colour in blue or green light?</p>
+        <p>Try and find different coloured objects that are see-through (transparent). Look through them and explore how different coloured objects appear.</p>
+      </div>
+    </div>
+    <a onclick="reveal('section3')"><h2>How we see colour</h2></a>
+    <div id="section3" style="display: none;">
+      <p>We have now looked at how colour is produced through the reflection and absorption of different colours of light.</p>
+      <p>Now, let us look at how we 'see' colours.</p>
+      <p>Would you be surprised if we told you that the human eye has the ability to detect only three colours? It's true.</p>
+      <p>Mixing light colours is very different to mixing paint colours.</p>
+      <p>In art, the primary colours (from which all other colours are mixed) are; red, blue and yellow.</p>
+      <p>Our eyes see in three primary light colours; red, green and blue, and we process their mixing to create all the colours we can see.</p>
+      <p>The below diagram gives a basic example of how the three colours we see overlap to form others</p>
+      <img src="./Images/rgbVision.jpg" alt="red, green and blue circles overlapping to show where yellow, cyan and magenta appear">
+      <p>Wait a minute, are we trying to tell you that we see yellow through a mixture of red and green?</p>
+      <h3>Demonstration</h3>
+      <p>Let us try an experiment to prove this.</p>
+      <p>Please note: If you are colour-blind or are using a colour filtered screen, this demonstration will not work as intended.</p>
+      <p>Below is an image showing the primary and secondary colours of light.</p>
+      <p>We have put these on a white background. We know that white will reflect any and all colours, so it will show you which colour light we are 'shining' onto the image</p>
+      <p>To make this into an experiment, draw a table of results that will allow you to show what colour each square appears under each colour of light.</p>
+      <p>Now would be a good time to try and predict what you think will happen.</p>
+      <div id="experiment">
+        <img src="./Images/colourSquares.jpg" alt="six squares; red, green, blue, magenta, yellow and cyan." width="40%">
+      </div>
+      <p>For the experiment use the below buttons to change the viewing light.</p>
+      <div class="threeColumnGrid" style="width: 40%;">
+        <div>
+          <button class="hintButton" style="width: 75%;" onclick="contentSelection('red2', 'experiment')">Red</button>
+        </div>
+        <div>
+          <button class="hintButton" style="width: 75%;" onclick="contentSelection('green2', 'experiment')">Green</button>
+        </div>
+        <div>
+          <button class="hintButton" style="width: 75%;" onclick="contentSelection('blue2', 'experiment')">Blue</button>
+        </div>
+        <div>
+          <button class="hintButton" style="width: 75%;" onclick="contentSelection('magenta2', 'experiment')">Magenta</button>
+        </div>
+        <div>
+          <button class="hintButton" style="width: 75%;" onclick="contentSelection('yellow2', 'experiment')">Yellow</button>
+        </div>
+        <div>
+          <button class="hintButton" style="width: 75%;" onclick="contentSelection('cyan2', 'experiment')">Cyan</button>
+        </div>
+        <div><!--Intentionally Blank--></div>
+        <div>
+          <button class="hintButton" style="width: 75%;" onclick="contentSelection('white2', 'experiment')">White</button>
+        </div>      
+      </div>
+      <div id="red2" style="display: none;">
+        <img src="./Images/redSquares.png" alt="six squares on red background; red, black, black, red, red, and black." width="40%">
+      </div>
+      <div id="green2" style="display: none;">
+        <img src="./Images/greenSquares.png" alt="six squares on green background; black, green, black, black, green, and green." width="40%">
+      </div>
+      <div id="blue2" style="display: none;">
+        <img src="./Images/blueSquares.png" alt="six squares on blue background; black, black, blue, blue, black, and blue." width="40%">
+      </div>
+      <div id="magenta2" style="display: none;">
+        <img src="./Images/magentaSquares.png" alt="six squares on magenta background; red, black, blue, magenta, red, and blue." width="40%">
+      </div>
+      <div id="yellow2" style="display: none;">
+        <img src="./Images/yellowSquares.png" alt="six squares on yellow background; red, green, black, red, yellow, and green." width="40%">
+      </div>
+      <div id="cyan2" style="display: none;">
+        <img src="./Images/cyanSquares.png" alt="six squares on cyan background; black, green, blue, blue, green, and cyan." width="40%">
+      </div>
+      <div id="white2" style="display: none;">
+        <img src="./Images/colourSquares.jpg" alt="six squares; red, green, blue, magenta, yellow and cyan." width="40%">
+      </div>
+      <p>Hopefully this exercise has helped you understand how we see light.</p>
+      <p>How could you use these results to prove that we see yellow through the mixture of red and green light?</p>
+      <h3>Extension Activity</h3>
+      <p>To produce the different light effects for the above images we used the free software: LibreOffice Draw</p>
+      <p>We took the original images and altered the lighting using the rgb filters.</p>
+      <p>For example, to make it appear as under red light we reduced green and blue to -100% and increased red to 100%, before setting the brightness to -75%.</p>
+      <p>Using this, or another image altering software with the same ability, play with some of your own photos or images.</p>
+      <p>How alien can you make a landscape look just by altering the lighting?</p>
+      <p>Feel free to share your results with others by sending them to nar25@aber.ac.uk.</p>
+      <!-- need the bitesize diagram of vision colours and overlaps -->
+      <!-- Test to see if they know which colour lights will detect certain colours -->
+      <!-- Multiple choice quiz? -->
+    </div>
+    <a onclick="reveal('section4')"><h2>Exploring other Planets</h2></a>
+    <div id="section4" style="display: none;">
+      <p>Our world would look very different if the light we got from the sun was any colour other than white.</p>
+      <p>The problem is, not all planets get white light at their surface. For planets in our own solar system, their atmospheres are very different to ours and these can change the colour of the light.</p>
+      <p>This means that when we send vehicles to other planets to take camera images and videos, the colours we see may not be correct.</p>
+      <p>We don't know what colour the light is on these planets accurately enough to just cancel them out completely on images.</p>
+      <h3>Mars Exploration</h3>
+      <p>NASA's surface images of Mars (from their rovers) are altered using expert predictions for colouring.</p>
+      <p>Physicists at Aberystwyth University are helping to make a camera for a future rover (the Rosalind Franklin EXOMars Rover) to take pictures of the true colour of the Martian surface.</p>
+      <p>This will help prove/disprove colour predictions used for previous surface exploration.</p>
+      <p>Below is an image of the Barnes Rover (a full-size model of the Rosalind Franklin) used for research at Aberystwyth University</p>
+      <img src="./Images/barnesRover.jpg" alt="The Barnes Rover: A replica model of the Rosalind Franklin" width="40%">
+      <h3>How does it work?</h3>
+      <p>Our researchers have created a little colour-chart (called a calibration target) to fit onto the rover. We know exactly what these colours are. So when the rover reaches Mars, it can then use these known colours, to  filter out the differences in appearance caused by the alien lighting.</p>
+      <p>This is what the colour calibration target looks like:</p>
+      <img src="./Images/calibrationTarget.jpg" alt="The EXOMars PanCam colour calibration target" width="40%">
+      <p class="imgRef">Image Credit: <a href="https://www.flickr.com/photos/uclmssl/47015294044/in/album-72157691332047453/">M. de la Nougerede, UCL/MSSL 2019</a>.</p>
+    </div>
+  </div>
+  
+  <div id="homePageButton"></div>
+</body>
+</html>
+

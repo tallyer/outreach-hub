@@ -1,0 +1,198 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Heriau Mathemategol 7</title>
+  <link rel="stylesheet" href="../PuzzleSetFour/pack4Style.css">
+  <link rel="stylesheet" href="../../../Templates/Styles/generic.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>
+  <script src="../packTemplateJava.js"></script>
+  <script src="../../../Templates/Scripts/generic.js"></script>
+</heading>
+<body onload="activateJS('mathsCy', 'done')">
+  <div id="aberLogoHeader"></div>
+  <div class="lang">
+    <p><a class="langTab" href="./pack7.html">English</a></p>
+  </div>
+  <div id="banner"></div>
+  <div class="header">
+    <h1>Heriau Mathemategol 7</h1>
+  </div>
+  <br>
+      <div class="card">
+        <div class="card-header">
+          <a class="card-link" data-toggle="collapse" href="#collapseOne">
+            <h2>1: Swm Syml...<a class="descript">Rhesymeg</a></h2>
+
+        </div>
+        <div id="collapseOne" class="collapse">
+          <div class="card-body">
+            <!--Puzzle-->
+            <center>
+            <p>Beth yw'r ateb i'r swm isod</p>
+            <img src="./Nonogram1.png" alt="A Nonogram puzzle grid">
+            <br>
+            <a href="./Nonogram1.pdf">Fersiwn pdf ar gyfer argraffu</a>
+            <br>
+            <a class="accessLink" href="../Accessibility/hanjie1.xlsx">Fersiwn Excel o'r grid pos</a>
+            <p>Nonogram yw hwn (a elwir hefyd yn Hanjie, Picross, Griddler neu Pic-a-pix). I gael gwybodaeth am sut i ddatrys y math hwn o bos rhesymu, gallwch droi at <a href="https://en.wikipedia.org/wiki/Nonogram">gofnod Wicipedia ar Nonogramau</a>.</p>
+            </center>
+            <p> <button onclick="showHint1()">Awgrymiadau:</button> </p>
+            <div id="hint1">
+              <!--enter hint here-->
+              Ceir 21 rhes ar y grid ac mae blociau wedi'u lliwio ar 4 ohonynt sy'n gadael uchder o 17 sgw&acirc;r bosib mewn unrhyw golofn. Mae hyn yn golygu y gallwch lenwi pob un o'r colofnau sydd wedi'u labelu yn cynnwys 17 sgw&acirc;r ddu.
+            </div>
+            <p> <button onclick="showAnswer1()">Ateb:</button> </p>
+            <div id="answer1">
+              <!--enter answer here-->
+              <img src="./Nonogram1Answer.png" alt="">
+              <br>
+              <a class="accessLink" href="../../../ResourceLibrary/Accessibility/Maths/PuzzlePacks/hanjie1Answer.xlsx">Fersiwn Excel o'r nonogram wedi'i gwblhau</a>
+              <p>Yr ateb yw 6</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <a class="collapsed card-link" data-toggle="collapse" href="#collapseTwo">
+          <h2>2: Cymhareb Onglog<a class="descript"><!--maths skill required-->Cymarebau a Thrigonometreg Sylfaenol</a></h2>
+        </a>
+        </div>
+        <div id="collapseTwo" class="collapse">
+          <div class="card-body">
+            <!--Puzzle-->
+            <p> <img src="./triangle.png" alt="Triongl sylfaenol gyda'r tair ongl fewnol wedi eu labelu'n a, b ac c" width="30%"> </p>
+            <p>Mae onglau'r triongl uchod yn y gymhareb 5:4:3 (a:b:c)</p>
+            <p>Beth yw maint pob ongl?</p>
+            <p> <button onclick="showHint2()">Awgrymiadau:</button> </p>
+            <div id="hint2">
+              <!--enter hint here-->
+              Cofiwch reol onglau sylfaenol trionglau: cyfanswm pob ongl fewnol yw 180&deg;
+            </div>
+            <p> <button onclick="showAnswer2()">Ateb:</button> </p>
+            <div id="answer2">
+              <!--enter answer here-->
+              180 &divide; (5 + 4 + 3) = 180 &divide; 12 = 15
+              <br>
+              Felly, <em>a</em> = 5 &times; 15 = 75&deg;
+              <br>
+              <em>b</em> = 4 &times; 15 = 60&deg;
+              <br>
+              ac <em>c</em> = 3 &times; 15 = 45&deg;
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <a class="collapsed card-link" data-toggle="collapse" href="#collapseThree">
+            <h2>3: Gwers Wyddoniaeth<a class="descript">Rhifedd</a></h2>
+          </a>
+        </div>
+        <div id="collapseThree" class="collapse">
+          <div class="card-body">
+            <!--Puzzle-->
+            <p>Mae'n rhaid i'r Technegydd Labordy baratoi digon o ddeunyddiau ar gyfer arbrawf yn y dosbarth.
+              <br>
+              Bydd angen 95cm<sup>3</sup> o finegr ar bob disgybl
+              <br>
+              Mae 20 disgybl yn y dosbarth
+              <br>
+              Daw'r finegr mewn poteli 1 litr
+              <br>
+              Sawl potel finegr fydd eu hangen?
+            </p>
+            <p class="imgRef">Addaswyd o Brawf Sgiliau Proffesiynol Rhifedd yr Adran Addysg: Prawf Ymarfer 2</p>
+            <p> <button onclick="showHint3()">Awgrymiadau:</button> </p>
+            <div id="hint3">
+              <!--enter hint here-->
+              Bydd yr ateb yn rhif cyfan
+            </div>
+            <p> <button onclick="showAnswer3()">Ateb:</button> </p>
+            <div id="answer3">
+              <!--enter answer here-->
+              2, oherwydd 95 x 20 = 1900cm<sup>3</sup> a photeli 1 litr ydynt, felly ni fydd 1 botel yn ddigon, ond fe fydd 2 yn ddigon i'r dosbarth cyfan
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <a class="card-link" data-toggle="collapse" href="#collapseFour">
+            <h2>4: Cynllun Hyfforddiant<a class="descript"><!--maths skill required-->Safon Uwch: Twf Esbonyddol</a> </h2>
+          </a>
+        </div>
+        <div id="collapseFour" class="collapse">
+          <div class="card-body">
+            <!--Puzzle-->
+            <p>Mae athletwr yn cynllunio amserlen hyfforddi sy'n cynnwys rhedeg 20km yn ystod yr wythnos gyntaf; ym mhob wythnos ddilynol bydd y pellter yn cynyddu 10% ar yr wythnos flaenorol.
+              <br>
+              Ysgrifennwch fynegiad ar gyfer y pellter fydd yn cael ei redeg yn yr <em>n</em>fed wythnos yn &ocirc;l yr amserlen hon a chanfod ym mha wythnos y bydd yr athletwr yn rhedeg mwy na 100 km am y tro cyntaf.</p>
+            <p> <button onclick="showHint4()">Awgrymiadau:</button> </p>
+            <div id="hint4">
+              <!--enter hint here-->
+              Defnyddiwch fodel twf esbonyddol sylfaenol:
+            </div>
+            <p> <button onclick="showAnswer4()">Ateb:</button> </p>
+            <div id="answer4">
+              <!--enter answer here-->
+              <strong>Pellter = 20(1.1)<sup><em>n</em>-1</sup></strong>
+              <br>
+              20(1.1)<sup><em>n</em>-1</sup> > 100
+              <br>
+              (1.1)<sup><em>n</em>-1</sup> >5
+              <br>
+              Gan symud ymlaen drwy brofi a methu
+              <br>
+              (1.1)<sup>16</sup> = 4.6
+              <br>
+              (1.1)<sup>17</sup> = 5.05
+              <br>
+              Felly, <strong>wythnos 18</strong> yw'r tro cyntaf y bydd yr athletwr yn mynd y tu hwnt i 100km.
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <a class="card-link" data-toggle="collapse" href="#collapseFive">
+            <h2>5: Dehongli'r Ateb<a class="descript"><!--maths skill required-->Gweithrediadau Sylfaenol</a></h2>
+          </a>
+        </div>
+        <div id="collapseFive" class="collapse">
+          <div class="card-body">
+            <!--Puzzle-->
+            <p><strong>cwuna ganda nnhin ehutc tyurg uaeht dayac wdudg ddhae a</strong> (7)</p>
+            <p>Mae hyn yn cysylltu &acirc;'r <a href="../../../CompSci/EncryptionAndDecryption/Classic/Transposition/transposition.html">Gweithdy Seiffrau Trawsddodiad</a></p>
+            <p> <button onclick="showHint5()">Awgrymiadau:</button> </p>
+            <div id="hint5">
+              <!--enter hint here-->
+              Caiff ei amgryptio gan ddefnyddio'r Seiffr Ffens Reiliau dros 7 llinell
+            </div>
+            <p> <button onclick="showAnswer5()">Ateb:</button> </p>
+            <div id="answer5">
+              <!--enter answer here-->
+              Dyma'r neges:
+              <br>
+              <p><strong>Cant a chwech gwaith dau tynnu deuddeg a rhannu gyda dau</strong></p>
+                <br>
+                Felly, beth yw'r ateb?
+                <br>
+                <em>Cofiwch: Trefn Gweithrediadau (Rhannu, Lluosi, Adio, Tynnu)</em>
+                <br>
+                106 &times; 2 - 12 &divide; 2
+                <br>
+                = 106 &times; 2 - 6
+                <br>
+                = 212 - 6
+                <br>
+                = 206
+            </div>
+          </div>
+        </div>
+      </div>
+  <div id="homePageButton"></div>
+</body>
+</html>

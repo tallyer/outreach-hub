@@ -1,0 +1,393 @@
+<!doctype html>
+<html>
+<heading>
+  <title>P&ecirc;l Rodli</title>
+  <link rel="stylesheet" href="../../../Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../../Templates/Styles/accordions.css">
+  <link rel="stylesheet" href="../../../Templates/Styles/grids.css">
+
+  <script src="../../../Templates/Scripts/hints.js"></script>
+  <script src="../../../Templates/Scripts/generic.js"></script>
+</heading>
+<body>
+  <div>
+    <img class="aberLogo" src="../../../Images/AberLogo.png" width="35%">
+  </div>
+  <div class="lang">
+    <p><a class="langTab" href="./paddleBall.html">English</a></p>
+  </div>
+  <div class="heading">
+    <h1>Gwnewch eich g&ecirc;m P&ecirc;l Rodli eich hun yn Scratch</h1>
+    <p>Dyma arweiniad cam wrth gam i wneud g&ecirc;m p&ecirc;l rodli (sef paddle ball game yn Saesneg) yn Scratch. Gallwch fynd ati i gwblhau'r heriau (os ydych yn brofiadol iawn), ceisio gwneud yr heriau drwy ddefnyddio'r awgrymiadau (defnyddwyr canolradd), neu ddefnyddio'r tiwtorialau fideo (dechreuwyr).</p>
+  </div>
+  <div class="before">
+    <h2>Dechrau arni</h2>
+    <p>Rydych angen meddalwedd Scratch ar gyfer y gweithdy hwn. Mae hwn ar gael am ddim yn eich porwr neu fel rhaglen/cymhwysiad bwrdd gwaith. I gael gwybodaeth am y meddalwedd a'r wybodaeth berthnasol, ewch i <a href="https://scratch.mit.edu/">scratch.mit.edu</a></p>
+    <p>Os ydych yn newydd i Scratch, byddem yn eich cynghori i edrych ar y <a href="../SpaceGame/spaceGameCy.html">gweithdy g&ecirc;m ofod sylfaenol</a> yn gyntaf.</p>
+    <p>Lanlwythwch ffeil Scratch newydd a dilëwch y corlun (sprite) cath rhagosodedig er mwyn rhoi prosiect cwbl wag i chi cyn dechrau ar yr heriau.</p>
+  </div>
+  <div class="heading">
+    <h2>Strwythur G&ecirc;m Sylfaenol</h2>
+    <p>Y nod yn rhan gyntaf yr heriau yw eich helpu i ail-greu strwythur g&ecirc;m sylfaenol fel y dangosir isod.</p>
+    <iframe alt="A paddle-ball game produced using this workshop. It has a space background, blue bricks to knock out and an orange paddle to bounce the yellow ball. The top left has a score box whilst the bottom left has number of lives indicated on a red bar across the bottom of the game screen." src="https://scratch.mit.edu/projects/414396294/embed" allowtransparency="true" width="40%" height="400rem" frameborder="0" scrolling="no" allowfullscreen></iframe>
+    <p>Dewiswch gyflymder a gwasgwch y bylchwr (spacebar) i ddechrau'r demo.</p>
+  </div>
+
+    <div class="head1">
+      <h2>Her 1: Bownsio p&ecirc;l</h2>
+    </div>
+    <div class="twoColumnGrid2to1">
+    <div class="challenge1">
+      <p class="challenge">Gwnewch gorlun p&ecirc;l a fydd yn bownsio i fyny ac i lawr y sgrin yn gyson pan fyddwch yn pwyso ar y bylchwr.</p>
+      <!--Embed demonstration?-->
+      <p> <button class="hintButton" onclick="showHint1()">Awgrymiadau:</button> </p>
+      <div id="hint1">
+        <!--enter hint here-->
+        <ol>
+          <li>Rhaid gosod y bloc dechrau (starter) i'r bysell 'bylchwr' (spacebar).</li>
+          <br>
+          <li>Bydd yn rhaid i chi nodi pa gyfeiriad er mwyn i'r b&ecirc;l deithio ar i fyny yn gyntaf</li>
+          <br>
+          <li>Chwiliwch am floc a fydd yn 'bownsio' y b&ecirc;l oddi ar yr ochrau yn hytrach na gwrthdaro yn eu herbyn</li>
+          <br>
+          <li>Gwnewch yn si&wcirc;r fod y b&ecirc;l yn teithio/symud drwy'r amser</li>
+        </ol>
+        <p> <button class="hintButton" onclick="showAnswer1()">Ateb:</button> </p>
+        <div id="answer1">
+          <!--enter answer here-->
+          Isod mae'r blociau sgript angenrheidiol (yn yr un drefn &acirc; dewislen Scratch - ond bydd yn dal angen i chi feddwl sut i'w cysylltu). I gael gweld y sgript gyflawn, gweler y tiwtorial fideo gyferbyn.
+          <ul>
+            <li><a class="motion">Symud 10 cam</a></li>
+            <br>
+            <li><a class="motion">Pwyntio i gyfeiriad 0</a></li>
+            <br>
+            <li><a class="motion">Os yw ar ymyl, bowndio</a></li>
+            <br>
+            <li><a class="events">Pan fo bysell bwlch wedi ei wasgu</a></li>
+            <br>
+            <li><a class="control">Am byth</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="video1">
+      <!--Video tutorial needed here-->
+      <iframe width="100%" height="350rem" src="https://www.youtube.com/embed/Haj_iA-ht18" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </div>
+
+    <div class="head2">
+      <h2>Her 2: Gwneud padl</h2>
+    </div>
+    <div class="twoColumnGrid2to1">
+    <div class="challenge2">
+      <p class="challenge">Dewch i greu padl sy'n teithio i'r chwith ac i'r dde, yn dilyn y llygoden, yn ymyl gwaelod yn sgrin</p>
+      <p> <button class="hintButton" onclick="showHint2()">Awgrymiadau:</button> </p>
+      <div id="hint2">
+        <!--enter hint here-->
+        <ol>
+          <li>Bydd yn rhaid i chi gael gwerth penodol ar gyfer yr 'y' (y safle fyny/lawr)</li>
+          <br>
+          <li>Mae newidyn 'x llygoden', lle mai 'x' yw'r safle chwith/dde...</li>
+          <br>
+          <li>Efallai y bydd angen i chi hefyd stopio unrhyw gylchdroi gan y padl hefyd</li>
+        </ol>
+        <p> <button class="hintButton" onclick="showAnswer2()">Ateb:</button> </p>
+        <div id="answer2">
+          <!--enter answer here-->
+          Isod mae'r blociau sgript sydd eu hangen (yn yr un drefn &acirc; dewislen Scratch - ond bydd yn dal angen i chi feddwl sut i'w cysylltu). I gael gweld y sgript gyflawn, gweler y tiwtorial fideo gyferbyn.
+          <p>Bloc sgript ar gyfer symud</p>
+          <ul>
+            <li><a class="motion">Mynd i x: ___ y: ___</a></li>
+            <br>
+            <li><a class="events">Pan fo bysell bwlch wedi ei wasgu</a></li>
+            <br>
+            <li><a class="control">Am byth</a></li>
+            <br>
+            <li><a class="sensing">llygoden x</a></li>
+          </ul>
+          <p>Bloc sgript i stopio'r cylchdroi</p>
+          <ul>
+            <li><a class="motion">Gosod steil cylchdroi: peidio troi</a></li>
+            <br>
+            <li><a class="events">Pan fydd (faner) wedi ei glicio</a></li>
+            <br>
+            <li><a class="control">Am byth</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="video2">
+      <!--Video tutorial needed here-->
+      <iframe width="100%" height="350rem" src="https://www.youtube.com/embed/70_cYDAB-LA" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </div>
+
+    <div class="head3">
+      <h2>Her 3: Rhyngweithio rhwng y b&ecirc;l a'r padl</h2>
+    </div>
+    <div class="twoColumnGrid2to1">
+    <div class="challenge3">
+      <p class="challenge">Rhaglennu'r b&ecirc;l i 'fownsio' oddi ar y padl</p>
+      <p> <button class="hintButton" onclick="showHint3()">Awgrymiadau:</button> </p>
+      <div id="hint3">
+        <!--enter hint here-->
+        <ol>
+          <li>Rhaid i'r b&ecirc;l synhwyro cyswllt &acirc;'r padl</li>
+          <br>
+          <li>Mae'r ateb mwyaf syml yn gofyn am newid cyfeiriad addas wrth gael cyswllt (mae 190 yn gweithio'n dda)</li>
+          <br>
+          <li>I gael bownsio mwy realistig, gweler yr adran ymestyn.</li>
+        </ol>
+        <p> <button class="hintButton" onclick="showAnswer3()">Ateb:</button> </p>
+        <div id="answer3">
+          <!--enter answer here-->
+          <p>Bydd angen i chi ychwanegu'r blociau cod isod i sgript y b&ecirc;l</p>
+          <ul>
+            <li><a class="motion">Troi ______ gradd</a></li>
+            <br>
+            <li><a class="control">Os _______ yna</a></li>
+            <br>
+            <li><a class="sensing">Cyffwrdd _______ </a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="video3">
+      <!--Video tutorial needed here-->
+      <iframe width="100%" height="350rem" src="https://www.youtube.com/embed/pIYsegujA_E" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </div>
+
+    <div class="head4">
+      <h2>Her 4: Adeiladu brics</h2>
+    </div>
+    <div class="twoColumnGrid2to1">
+    <div class="challenge4">
+      <p class="challenge">Mae'r g&ecirc;m angen brics sy'n diflannu wrth gael eu taro gan y b&ecirc;l</p>
+      <p> <button class="hintButton" onclick="showHint4()">Awgrymiadau:</button> </p>
+      <div id="hint4">
+        <!--enter hint here-->
+        <ol>
+          <li>Dechreuwch drwy sgriptio un fricsen cyn dyblygu</li>
+          <br>
+          <li>Bydd angen i chi ddefnyddio blociau cod 'dangos' a 'cuddio'.</li>
+        </ol>
+        <p> <button class="hintButton" onclick="showAnswer4()">Ateb:</button> </p>
+        <div id="answer4">
+          <!--enter answer here-->
+          <p>Bydd angen i chi roi'r blociau cod isod at ei gilydd i lunio'r sgript ar gyfer bricsen</p>
+          <ul>
+            <li><a class="looks">Cuddio</a></li>
+            <br>
+            <li><a class="looks">Dangos</a></li>
+            <br>
+            <li><a class="events">Pan fydd (faner) wedi ei glicio</a></li>
+            <br>
+            <li><a class="control">Aros sgript hon</a></li>
+            <br>
+            <li><a class="control">Aros hyd at ________</a></li>
+            <br>
+            <li><a class="sensing">Cyffwrdd _______ </a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="video4">
+      <!--Video tutorial needed here-->
+      <iframe width="100%" height="350rem" src="https://www.youtube.com/embed/UpQd-wye2EQ" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </div>
+
+    <div class="head5">
+      <h2>Her 5: Sgorio</h2>
+    </div>
+    <div class="twoColumnGrid2to1">
+    <div class="challenge5">
+      <p class="challenge">Cyflwynwch system sgorio sy'n codi bob tro y mae bricsen yn cael ei 'dinistrio'. Defnyddiwch hwn hefyd i bennu diwedd y g&ecirc;m unwaith y bydd yr holl flociau wedi'u dinistrio.</p>
+      <p> <button class="hintButton" onclick="showHint5()">Awgrymiadau:</button> </p>
+      <div id="hint5">
+        <!--enter hint here-->
+        <ol>
+          <li>Bydd yn rhaid i chi greu newidyn ar gyfer 'sg&ocirc;r'</li>
+          <br>
+          <li>Gwnewch yn si&wcirc;r ei fod yn codi bob tro y caiff bricsen ei dinistrio</li>
+          <br>
+          <li>Gosodwch sg&ocirc;r uchaf sy'n gorffen y g&ecirc;m pan gaiff y fricsen olaf ei dinistrio</li>
+        </ol>
+        <p> <button class="hintButton" onclick="showAnswer5()">Ateb:</button> </p>
+        <div id="answer5">
+          <!--enter answer here-->
+          <p>Bydd yn rhaid i chi ganfod y llefydd cywir i gynnwys y blocio cod isod</p>
+          <ul>
+            <li><a class="events">Pan fydd (faner) wedi ei glicio</a></li>
+            <br>
+            <li><a class="control">Aros y sgript hon</a></li>
+            <br>
+            <li><a class="control">Aros hyd at ________</a></li>
+            <br>
+            <li><a class="operators">_____ = _____</a></li>
+            <br>
+            <li><a class="variables">Sg&ocirc;r</a></li>
+            <br>
+            <li><a class="variables">Gosod y sg&ocirc;r i 0</a></li>
+            <br>
+            <li><a class="variables">Newid y sg&ocirc;r gan ______</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="video5">
+      <!--Video tutorial needed here-->
+      <iframe width="100%" height="350rem" src="https://www.youtube.com/embed/rIF-UOQtVZY" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </div>
+
+    <div class="head6">
+      <h2>Her 6: Amrywio cyflymder y b&ecirc;l</h2>
+    </div>
+    <div class="twoColumnGrid2to1">
+    <div class="challenge6">
+      <p class="challenge">Rydym angen llithrydd newidyn (variable slider) i osod cyflymder y b&ecirc;l ar gyfer y g&ecirc;m.</p>
+      <p> <button class="hintButton" onclick="showHint6()">Awgrymiadau:</button> </p>
+      <div id="hint6">
+        <!--enter hint here-->
+        <ol>
+          <li>De-gliciwch y newidyn ar y llwyfan i gael yr opsiynau</li>
+          <br>
+          <li>Gwnewch yn si&wcirc;r wedyn fod y ffigwr hwn yn bwydo i sgript y b&ecirc;l</li>
+        </ol>
+        <p> <button class="hintButton" onclick="showAnswer6()">Ateb:</button> </p>
+        <div id="answer6">
+          <!--enter answer here-->
+          <p>Bydd angen i chi ddefnyddio'r blociau isod i gwblhau'r her hon.</p>
+          <ul>
+            <li><a class="variables">Cuddio'r newidyn ___________ </a></li>
+            <br>
+            <li><a class="variables">Cyflymder y b&ecirc;l</a></li>
+            <br>
+            <li><a class="variables">Dangos newidyn ___________ </a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="video6">
+      <!--Video tutorial needed here-->
+      <iframe width="100%" height="350rem" src="https://www.youtube.com/embed/DmCnCt0BT-M" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </div>
+
+    <div class="head7">
+      <h2>Her 7: Bywydau</h2>
+    </div>
+    <div class="twoColumnGrid2to1">
+    <div class="challenge7">
+      <p class="challenge">Dylai'r chwaraewr gael 3 bywyd. Mae angen dangos y rhain yn y gornel chwith isaf a dylid colli un bywyd bob tro mae'r b&ecirc;l yn taro gwaelod y sgrin. Dylai'r g&ecirc;m ddod i ben pan fydd pob bywyd wedi'i golli.</p>
+      <p> <button class="hintButton" onclick="showHint7()">Awgrymiadau:</button> </p>
+      <div id="hint7">
+        <!--enter hint here-->
+        <ol>
+          <li>Bydd angen i chi ddefnyddio corlun a gwisgoedd (costume) i ddangos faint o fywydau sydd ar &ocirc;l</li>
+          <br>
+          <li>Bydd angen cael newidyn newydd 'Bywydau'</li>
+          <br>
+          <li>Sut byddwch yn gwahaniaethu'r darn ar y gwaelod ar gyfer y rhaglen?</li>
+          <br>
+          <li>Angen tynnu bywyd bob tro y mae'r b&ecirc;l yn methu'r padl</li>
+          <br>
+          <li>Efallai y bydd angen ychydig o oedi cyn ailddechrau i sicrhau mai dim ond un bywyd sy'n cael ei golli bob tro.</li>
+        </ol>
+        <p> <button class="hintButton" onclick="showAnswer7()">Ateb:</button> </p>
+        <div id="answer7">
+          <!--enter answer here-->
+          <p>Bydd angen i chi ddod o hyd i gartrefi addas gyda sgriptiau i'r blociau isod:</p>
+          <ul>
+            <li><a class="looks">Newid gwisg i  _____</a></li>
+            <br>
+            <li><a class="looks">Dangos</a></li>
+            <br>
+            <li><a class="looks">Newid gwisg i _____</a></li>
+            <br>
+            <li><a class="looks">Cuddio</a></li>
+            <br>
+            <li><a class="looks">Newid gwisg i _____</a></li>
+            <br>
+            <li><a class="events">Pan fydd (faner) wedi ei glicio</a></li>
+            <br>
+            <li><a class="events">Pan fydd (faner) wedi ei glicio</a></li>
+            <br>
+            <li><a class="control">Os _____ yna</a></li>
+            <br>
+            <li><a class="control">Aros hyd at __________</a></li>
+            <br>
+            <li><a class="control">Aros ___ eiliad</a></li>
+            <br>
+            <li><a class="control">Aros y cyfan</a></li>
+            <br>
+            <li><a class="control">Am byth</a></li>
+            <br>
+            <li><a class="control">Aros hyd at __________</a></li>
+            <br>
+            <li><a class="sensing">Cyffwrdd lliw ____?</a></li>
+            <br>
+            <li><a class="operators">_____ = _____</a></li>
+            <br>
+            <li><a class="operators">_____ = _____</a></li>
+            <br>
+            <li><a class="operators">_____ = _____</a></li>
+            <br>
+            <li><a class="variables">Bywydau</a></li>
+            <br>
+            <li><a class="variables">Newid Bywydau gan -1</a></li>
+            <br>
+            <li><a class="variables">Bywydau</a></li>
+            <br>
+            <li><a class="variables">Gosod Bywydau gan 3</a></li>
+            <br>
+            <li><a class="variables">Bywydau</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="video7">
+      <!--Video tutorial needed here-->
+      <iframe width="100%" height="350rem" src="https://www.youtube.com/embed/TtMbOXL7kVs" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </div>
+  <div class="summary">
+    <h2>Cyffyrddiadau Olaf</h2>
+    <p>Ar &ocirc;l cwblhau'r sgriptiau sylfaenol ar gyfer g&ecirc;m p&ecirc;l rodli sy'n gweithio, mae'n bryd ychwanegu ychydig o gyffyrddiadau i'w gorffen a'i phersonoli.</p>
+    <p>Dyma restr o bethau y gallech ystyried eu gwneud:</p>
+    <ul>
+      <li>Newid maint y corluniau (sprites) - gallwch wneud hyn yn nhab gwisg pob corlun.</li>
+      <li>Ychwanegu rhagor o frics i newid eu lleoliad - cofiwch addasu'r sg&ocirc;r ar ddiwedd y g&ecirc;m i gyd-fynd &acirc; nifer y brics x gwerth y pwyntiau</li>
+      <li>Cael brics sydd &acirc; gwerth pwyntiau gwahanol</li>
+      <li>Bownsio'r b&ecirc;l oddi ar y brics yn hytrach na dim ond mynd drwyddynt</li>
+      <li>Ychwanegu sgriniau 'G&ecirc;m Drosodd' a 'Buddugoliaeth'</li>
+      <li>Gosod lleoliadau dechrau ar gyfer y b&ecirc;l a'r padl - atodi gorchymyn 'mynd i' ar gyfer pob bloc 'Pan fydd (faner) wedi ei glicio'</li>
+      <li>Gosod eich cefndir eich hun - gwnewch yn si&wcirc;r fod lliw'r llinell yn dal yn unigryw</li>
+      <li>Ychwanegu effeithiau sain i'r sgriptiau</li>
+    </ul>
+    <!--Sounds, visuals, game over screen, victory screen, brick layout-->
+  </div>
+  <div class="ext">
+    <h2>Gweithgareddau Ymestyn</h2>
+    <center><p class="challenge">Gwnewch i'r b&ecirc;l fownsio yn fwy realistig oddi ar y padl a'r brics.</p></center>
+    <p>Yn her 3 gwnaethom i'r b&ecirc;l 'fownsio' oddi ar y padl, y ffordd hawsaf i wneud hyn oedd newid y cyfeiriad yn &ocirc;l gwerth penodol. Nid oedd hyn yn ail-greu bownsio realistig fel yr un a welwyd pan oedd y b&ecirc;l yn taro'r ymylon. Felly sut gallwn ni gywiro hyn?</p>
+    <p>I wneud hyn bydd angen i ni newid y symudiad 'troi' a rhoi bloc 'pwyntio i gyfeiriad' yn ei le. Yna gan ddefnyddio bloc gweithredwr, gosodwch y cyfeiriad i 180 - 'cyfeiriad'.</p>
+    <p>Y broblem nawr yw y bydd y bownsio yn realistig, ond bydd y b&ecirc;l yn mynd yn sownd yn hawdd ar lwybr penodol. I gywiro hyn mae angen i ni newid y bloc fel ei fod yn darllen:</p>
+    <p><strong>Pwyntio i gyfeiriad 180 - cyfeiriad + dewis ar hap -10 i 10</strong></p>
+    <br>
+    <center><p class="challenge">Ping-Pong</p></center>
+    <p>Nawr eich bod wedi cwblhau'r gweithdy hwn i greu g&ecirc;m b&ecirc;l rodli (paddle game) eich hun, dylech allu mynd &acirc;'r hyn rydych wedi'i ddysgu a'i ddefnyddio i greu eich fersiwn eich hun o 'Pong'.</p>
+  </div>
+  <div class="share">
+    <h2>Rhannwch eich g&ecirc;m</h2>
+    <p>Os ydych yn fodlon rhannu eich fersiwn terfynol gydag eraill, beth am lanlwytho eich prosiect i <a href="https://scratch.mit.edu/">Scratch</a> ac anfon y ddolen i <a href="mailto:nar25@aber.ac.uk"> nar25@aber.ac.uk</a></p>
+  </div>
+  <div>
+    <br>
+    <p><center><button class="homeButton" onclick="goBack2Cy()">Cartref</button></center></p>
+  </div>
+</body>
+</html>

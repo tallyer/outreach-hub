@@ -19,23 +19,23 @@
   <meta property="og:site_name" content="" />
   <meta property="og:image" content="" />
 
-  <link rel="stylesheet" href="../../../Templates/Styles/generic.css">
-  <link rel="stylesheet" href="../../../Templates/Styles/tables.css">
-  <script src="https://outreach-hub.aber.ac.uk/Templates/Scripts/genericV2.js"></script>
+  <link rel="stylesheet" href="../../Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../Templates/Styles/tables.css">
+  <script src="../../Templates/Scripts/guidePages.js"></script>
   
 </heading>
-<body onload="activateJS('dataSci', 'underDev', 'guide')">
+<body onload="activateJS('dataSci', 'done', '6')">
   <div id="aberLogoHeader"></div>
   <div id="banner"></div>
   <div id="mainBody"></div>
 
   <div id="cymraeg" style="display: none;">
     <div class="lang">
-      <p><a class="langTab" href="./index.html?cy=0">English</a></p>
+      <p><a class="langTab" onclick="guideLang('0')">English</a></p>
     </div>
     <h1>Cyflwyno Python ar gyfer Gwyddor Data</h1>
     <div id="selectedContent"></div>
-    <div id="intro" style="display: none;">
+    <div id="section0" style="display: none;">
       <p>Y gweithgaredd hwn yw'r cam cyntaf wrth ddefnyddio Python i archwilio data.</p>
       <p>Byddwn yn gweithio drwy bopeth gyda'n gilydd: cyflwyno taenlen i'ch rhaglen, deall sut mae'r data yn cael ei storio ac ysgrifennu cod syml i gael gafael ar y wybodaeth sydd o ddiddordeb i chi. Mae pob enghraifft yn datblygu'n raddol o'r un flaenorol, gan eich helpu i feithrin eich hyder gam wrth gam.</p>
       <p>Drwy weithio drwy'r gweithgaredd hwn, byddwch yn dysgu:</p>
@@ -47,12 +47,9 @@
       </ul>
       <p>Cliciwch ar y botwm 'Nesaf' i gychwyn.</p>
       <p class="lineBreak"></p>
-      <div class="navBar">
-        <div></div>
-        <div><button class="largeRevealButton" onclick="navTo('div1')">Nesaf &nbsp;&nbsp;&nbsp;&nbsp;&rArr;</button></div>
-      </div>
+      
     </div>
-    <div id="div1" style="display: none;">
+    <div id="section1" style="display: none;">
       <h2>Gweithgaredd: Archebion Pecynnau STEM</h2>
       <p>Mae T&icirc;m Allgymorth STEM Cymru wedi bod yn rhedeg rhaglen newydd lle mae ysgolion yn gallu archebu pecynnau dosbarth ymarferol i gefnogi gwersi gwyddoniaeth a thechnoleg. Mae pob pecyn yn canolbwyntio ar faes gwahanol o ddysgu STEM - Electroneg, Roboteg a Gwyddoniaeth Gyffredinol.</p>
       <p>Dros yr wythnosau diwethaf, mae ysgolion wedi bod yn cyflwyno archebion, naill ai ar-lein neu wyneb yn wyneb mewn digwyddiadau cymunedol. Nawr, mae angen help ar y t&icirc;m i drefnu a dadansoddi'r wybodaeth hon er mwyn deall y galw, trefnu lefelau stoc a pharatoi danfoniadau yn y dyfodol.</p>
@@ -156,12 +153,9 @@
       <p>4. Faint o archebion a drefnwyd ar-lein o'i gymharu &acirc; wyneb yn wyneb?</p>
       <!--ANSWERS REQUIRED-->
       <p class="lineBreak"></p>
-      <div class="navBar">
-        <div><button class="largeRevealButton" onclick="navTo('intro')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Ar &ocirc;l</button></div>
-        <div><button class="largeRevealButton" onclick="navTo('div2')">Nesaf &nbsp;&nbsp;&nbsp;&nbsp;&rArr;</button></div>
-      </div>
+      
     </div>
-    <div id="div2" style="display: none;"> 
+    <div id="section2" style="display: none;"> 
       <h2>Gweithgaredd: Archebion Pecynnau STEM</h2>
       <p>Nid yw rhaglen Python yn gallu cyrchu data yn ein taenlen gyfredol. Mae angen i ni felly newid y fformat i rywbeth o'r enw ffeil .csv - fformat y mae Python yn gallu ei ddarllen.</p>
       <h3>Beth yw ffeil CSV?</h3>
@@ -184,12 +178,9 @@
       <h3>Edrych ar ffeil CSV</h3>
       <p>Os ydych chi'n chwilfrydig ynghylch sut mae'r data mewn ffeil CSV yn wahanol i'r data mewn taenlen, gallwch agor eich ffeil gan ddefnyddio Notepad.</p>
       <p class="lineBreak"></p>
-      <div class="navBar">
-        <div><button class="largeRevealButton" onclick="navTo('div1')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Ar &ocirc;l</button></div>
-        <div><button class="largeRevealButton" onclick="navTo('div3')">Nesaf &nbsp;&nbsp;&nbsp;&nbsp;&rArr;</button></div>
-      </div>
+      
     </div>
-    <div id="div3" style="display: none">
+    <div id="section3" style="display: none">
       <h2>Gweithgaredd: Archebion Pecynnau STEM</h2>
       <p>Rydyn ni nawr yn mynd i edrych ar osod rhaglen Python i ddefnyddio ein ffeil CSV ond yn gyntaf, rydyn ni am drafod opsiynau meddalwedd ar gyfer ysgrifennu rhaglen Python.</p>
       <p>Os oes gennych chi feddalwedd golygu eisoes, mae croeso i chi sgrolio i lawr i waelod yr adran hon i glicio ar y botwm 'Nesaf'.</p>
@@ -224,12 +215,9 @@
       </ol>
       <p>Dewiswch yr un sy'n gweddu orau i'ch anghenion a'ch hawliau gosod chi.</p>
       <p class="lineBreak"></p>
-      <div class="navBar">
-        <div><button class="largeRevealButton" onclick="navTo('div2')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Ar &ocirc;l</button></div>
-        <div><button class="largeRevealButton" onclick="navTo('div4')">Nesaf &nbsp;&nbsp;&nbsp;&nbsp;&rArr;</button></div>
-      </div>
+      
     </div>
-    <div id="div4" style="display: none;">
+    <div id="section4" style="display: none;">
       <h2>Gweithgaredd: Archebion Pecynnau STEM</h2>
       <p>Nawr eich bod chi wedi dewis golygydd Python, mae'n amser i ni edrych ar sut i fewnforio data o ffeil CSV i'ch rhaglen.</p>
       <h3>Cychwyn rhaglen Python ar gyfer data</h3>
@@ -316,7 +304,7 @@
         <li>rhes[2] yw'r drydedd</li>
         <li>ac yn y blaen...</li>
       </ul></p>
-      <p><strong>Cyfanrif a Llinyn:</strong>Pan fydd Python yn darllen data o ffeil CSV, mae'n trin popeth fel llinyn - testun mewn dyfynodau. Ond mae rhai o'n gwerthoedd yn rhifau sydd angen eu defnyddio ar gyfer cyfrifiadu. I droi llinyn yn rhif cyfan, rydyn ni'n defnyddio int(). Dydyn ni ddim yn trosi'r sianel oherwydd ei fod yn cynnwys geiriau (“Online” neu “In_Person”), nid rhifau.</p>
+      <p><strong>Cyfanrif a Llinyn:</strong>Pan fydd Python yn darllen data o ffeil CSV, mae'n trin popeth fel llinyn - testun mewn dyfynodau. Ond mae rhai o'n gwerthoedd yn rhifau sydd angen eu defnyddio ar gyfer cyfrifiadu. I droi llinyn yn rhif cyfan, rydyn ni'n defnyddio int(). Dydyn ni ddim yn trosi'r sianel oherwydd ei fod yn cynnwys geiriau ("Online" neu "In_Person"), nid rhifau.</p>
       <strong>Cam 5: Profi</strong>
       <p>Ar hyn o bryd, dydy'r rhaglen yn dangos dim byd pan fyddwn ni'n ei rhedeg. Mae hynny oherwydd bod popeth y mae wedi'i wneud hyd yma yn digwydd yn y cefndir.</p>
       <p>Mae profi yn rhan bwysig o raglennu. Cyn i ni symud ymlaen, rydyn ni eisiau gwirio bod ein rhaglen wedi agor y ffeil yn gywir ac wedi storio'r data yn ein rhestr.</p>
@@ -392,12 +380,9 @@
       <p>Mae llawer o raglenni golygu Python yn rhoi gwybodaeth ychwanegol fel rhif llinell, awgrym o gystrawen neu'r newidyn sy'n achosi'r broblem er mwyn eich helpu i ddod o hyd i'r gwall.</p>
       <p>Mae dadfygio yn rhan arferol o raglennu. Os ydych chi'n dod ar draws gwall, darllenwch y geiriad yn araf - mae'n aml yn dweud wrthych yn union ble i edrych.</p>
       <p class="lineBreak"></p>
-      <div class="navBar">
-        <div><button class="largeRevealButton" onclick="navTo('div3')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Ar &ocirc;l</button></div>
-        <div><button class="largeRevealButton" onclick="navTo('div5')">Nesaf &nbsp;&nbsp;&nbsp;&nbsp;&rArr;</button></div>
-      </div>
+      
     </div>
-    <div id="div5" style="display: none;">
+    <div id="section5" style="display: none;">
       <h2>Gweithgaredd: Archebion Pecynnau STEM</h2>
       <p>Nawr bod eich data wedi'i storio mewn rhestr, gallwch ddolennu drwyddo i gyfrifo cyfansymiau neu ateb cwestiynau. Mae pob rhes yn cynnwys gwerthoedd un archeb, a thrwy ddefnyddio'r safle cywir (mynegai) gallwch ddewis pa golofn rydych chi am weithio arni. Bydd Python wedyn yn gwneud y gwaith adio, cyfrif neu gymharu ar eich rhan.</p>
       <h3>Enghraifft o Adfer Data</h3>
@@ -477,7 +462,7 @@
         <li>
           <p><strong>Cymharu nifer yr archebion ar-lein ac archebion wyneb yn wyneb</strong></p>
           <p>Er mwyn gallu cymharu nifer yr archebion ar-lein &acirc;'r archebion wyneb yn wyneb, mae angen i ni ddysgu sut i wirio am linynnau.</p>
-          <p>Rydyn ni'n gwybod mai dim ond dau opsiwn sydd i'r data yn y golofn hon: “Online” neu “InPerson”. Mae hyn yn golygu ein bod ni'n gallu defnyddio datganiad 'os' gydag opsiwn 'fel arall'</p>
+          <p>Rydyn ni'n gwybod mai dim ond dau opsiwn sydd i'r data yn y golofn hon: "Online" neu "InPerson". Mae hyn yn golygu ein bod ni'n gallu defnyddio datganiad 'os' gydag opsiwn 'fel arall'</p>
           <p>Bydd angen dau newidyn i storio'r cyfansymiau ar gyfer pob un a rhifydd sy'n ychwanegu un at y newidyn perthnasol.</p>
           <div class="codingBox">
             <pre>
@@ -512,7 +497,7 @@
             </pre>
           </div>        
           <!--Weakness of this if else statement...-->
-          <p>Mae'r datganiad 'os' rydyn ni wedi'i ddefnyddio yma yn gwirio ein data yn erbyn y gair “Online” yn unig, heb ailwirio ei fod yn gorfod bod yn “InPerson” os nad yw'n hynny wir. Er enghraifft, pe bai rhywun wedi camdeipio “Online” fel “online” yn y daenlen wreiddiol, nid yw hyn yn cyd-fynd &acirc;'r datganiad 'os' ac felly byddai'n cael ei gyfrif fel archeb wyneb yn wyneb.</p>
+          <p>Mae'r datganiad 'os' rydyn ni wedi'i ddefnyddio yma yn gwirio ein data yn erbyn y gair "Online" yn unig, heb ailwirio ei fod yn gorfod bod yn "InPerson" os nad yw'n hynny wir. Er enghraifft, pe bai rhywun wedi camdeipio "Online" fel "online" yn y daenlen wreiddiol, nid yw hyn yn cyd-fynd &acirc;'r datganiad 'os' ac felly byddai'n cael ei gyfrif fel archeb wyneb yn wyneb.</p>
           <p>Er mwyn sylwi ar enwau sianeli sydd wedi'u mewnbynnu'n anghywir heb ystumio'r cyfrif, gallech ddefnyddio datganiad 'os' gydag adran 'fel arall os' ac adran 'fel arall':</p>
           <div class="codingBox">
             <pre>
@@ -564,44 +549,29 @@
         </li>
       </ol>
       <p class="lineBreak"></p>
-      <div class="navBar">
-        <div><button class="largeRevealButton" onclick="navTo('div4')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Ar &ocirc;l</button></div>
-        <div><button class="largeRevealButton" onclick="navTo('div7')">Nesaf &nbsp;&nbsp;&nbsp;&nbsp;&rArr;</button></div>
-      </div>
+      
     </div>
-    <div id="div6" style="display: none;">
-      <!--This div is currently skipped over until I've finished writing it... See the python file in outreach/website/resoures/dataScience for possible solutions/approaches-->
+    <!--Below section to be written-->
+    <!--<div id="section6" style="display: none;">
       <h2>Your Turn...</h2>
       <p>In this section we will provide you with additional challenges using the same dataset. It is your decision whether to use our hints, walk-throughs and/or answers to assist.</p>
       <h3>Exercise 1</h3>
       <p><strong>How many science kits have been ordered in total?</strong></p>
-      <!--Repeating step one of our workthrough examples-->
+      
       <h3>Exercise 2</h3>
       <p><strong>Which order id has the most items</strong></p>
-      <!--Method 1: Without new column-->
-      <!--Method 2: With new column-->
       <h3>Exercise 3</h3>
       <p><strong>If electronics kits cost £45.49, science kits cost £39.26, and robotics kits cost £54.98 - How much is the most expensive order?</strong></p>
-      <!--Method 1: Without new columns-->
-      <!--Method 2: With new columns-->
-      <!--Use of the round function to correct errors caused by binary conversion failures...-->
       <h3>Exercise 4</h3>
       <p><strong>Using the same cost values, what is the average spend for each kit type?</strong></p>
-      <!--Method 1: Without new columns-->
-      <!--Method 2: With new columns-->
       <h3>Exercise 5</h3>
       <p><strong>Which in-person order id has the highest total cost?</strong></p>
-      <!--Method 1: Without new columns-->
-      <!--Method 2: With new columns-->
       <h3>Exercise 6</h3>
       <p><strong>What is the total amount spent across all orders?</strong></p>
       <p class="lineBreak"></p>
-      <div class="navBar">
-        <div><button class="largeRevealButton" onclick="navTo('div5')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Back</button></div>
-        <div><button class="largeRevealButton" onclick="navTo('div7')">Next &nbsp;&nbsp;&nbsp;&nbsp;&rArr;</button></div>
-      </div>
-    </div>
-    <div id="div7" style="display: none;">
+      
+    </div>-->
+    <div id="section6" style="display: none;">
       <h2>Crynodeb</h2>
       <p>Mae'n bosib bod y gweithgaredd hwn wedi teimlo fel troi rhywbeth cyflym a syml mewn taenlen yn broses llawer mwy cymhleth a llafurus.</p>
       <p>Ond mae yna resymau da pam mae dysgu gweithio gyda ffeiliau CSV a Python yn werth chweil:</p>
@@ -614,18 +584,16 @@
       </ol>
       <p>I grynhoi: er bod yr ymgais gyntaf yn gallu teimlo'n araf neu'n gymhleth, bydd y sgiliau rydych chi'n eu datblygu yma yn eich helpu i weithio'n hyderus gyda setiau data llawer mwy, o ran maint a chymhlethdod, yn y dyfodol.</p>
       <p class="lineBreak"></p>
-      <div class="navBar">
-        <div><button class="largeRevealButton" onclick="navTo('div5')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Ar &ocirc;l</button></div>
-      </div>
+      
     </div>
   </div>
   <div id="english" style="display: none;">
     <div class="lang">
-      <p><a class="langTab" href="./index.html?cy=1">Cymraeg</a></p>
+      <p><a class="langTab" onclick="guideLang('1')">Cymraeg</a></p>
     </div>
     <h1>Introducing Python for Data Science</h1>
     <div id="selectedContent"></div>
-    <div id="intro" style="display: none;">
+    <div id="section0" style="display: none;">
       <p>This activity is your first step into using Python to explore data.</p>
       <p>We'll work through everything together: bringing a spreadsheet into your program, understanding how the data is stored, and writing simple code to pull out the information you're interested in. Each example builds gently on the last, helping you grow your confidence as you go.</p>
       <p>By working through this activity, you'll learn how to:</p>
@@ -637,12 +605,9 @@
       </ul>
       <p>Click on the next button to get started.</p>
       <p class="lineBreak"></p>
-      <div class="navBar">
-        <div></div>
-        <div><button class="largeRevealButton" onclick="navTo('div1')">Next &nbsp;&nbsp;&nbsp;&nbsp;&rArr;</button></div>
-      </div>
+      
     </div>
-    <div id="div1" style="display: none;">
+    <div id="section1" style="display: none;">
       <h2>Work-Through: STEM Kit Orders</h2>
       <p>A Welsh STEM Outreach Team has been running a new programme where schools can order hands-on classroom kits to support science and technology lessons. Each kit focuses on a different area of STEM learning - Electronics, Robotics, and General Science.</p>
       <p>Over the past few weeks, schools have been placing orders either online or in person at community events. The team now needs help organising and analysing this information so they can understand demand, plan stock levels, and prepare future deliveries.</p>
@@ -746,12 +711,9 @@
       <p>4. How many orders were placed online vs in-person?</p>
       <!--ANSWERS REQUIRED-->
       <p class="lineBreak"></p>
-      <div class="navBar">
-        <div><button class="largeRevealButton" onclick="navTo('intro')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Back</button></div>
-        <div><button class="largeRevealButton" onclick="navTo('div2')">Next &nbsp;&nbsp;&nbsp;&nbsp;&rArr;</button></div>
-      </div>
+      
     </div>
-    <div id="div2" style="display: none;"> 
+    <div id="section2" style="display: none;"> 
       <h2>Work-Through: STEM Kit Orders</h2>
       <p>A Python program cannot access data in our current spreadsheet. So, we need to change the format into something called a .csv file - which Python can read.</p>
       <h3>What is a CSV file?</h3>
@@ -774,12 +736,9 @@
       <h3>Viewing a CSV</h3>
       <p>If you are curious about how the data in a CSV file differs from that in a spreadsheet, you can open your file using notepad.</p>
       <p class="lineBreak"></p>
-      <div class="navBar">
-        <div><button class="largeRevealButton" onclick="navTo('div1')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Back</button></div>
-        <div><button class="largeRevealButton" onclick="navTo('div3')">Next &nbsp;&nbsp;&nbsp;&nbsp;&rArr;</button></div>
-      </div>
+      
     </div>
-    <div id="div3" style="display: none">
+    <div id="section3" style="display: none">
       <h2>Work-Through: STEM Kit Orders</h2>
       <p>We are now going to look at setting up a Pyton program to use our CSV file but first, let us run through some options for software in which to write a Python program.</p>
       <p>If you already have an editor, feel free to scroll down to the bottom of this section to click on the next button.</p>
@@ -814,12 +773,9 @@
       </ol>
       <p>Please choose the one that best suits your needs and installation permissions.</p>
       <p class="lineBreak"></p>
-      <div class="navBar">
-        <div><button class="largeRevealButton" onclick="navTo('div2')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Back</button></div>
-        <div><button class="largeRevealButton" onclick="navTo('div4')">Next &nbsp;&nbsp;&nbsp;&nbsp;&rArr;</button></div>
-      </div>
+      
     </div>
-    <div id="div4" style="display: none;">
+    <div id="section4" style="display: none;">
       <h2>Work-Through: STEM Kit Orders</h2>
       <p>Now that you've chosen a Python editor, let's look at how to import data from a CSV file into your program</p>
       <h3>Starting a Python program for data</h3>
@@ -984,12 +940,9 @@
       <p>Many Python editors give additional information such as line number, suggested syntax, or the problem variable to help you locate the error.</p>
       <p>Debugging is a normal part of programming. If you get an error, read it slowly - it often tells you exactly where to look.</p>
       <p class="lineBreak"></p>
-      <div class="navBar">
-        <div><button class="largeRevealButton" onclick="navTo('div3')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Back</button></div>
-        <div><button class="largeRevealButton" onclick="navTo('div5')">Next &nbsp;&nbsp;&nbsp;&nbsp;&rArr;</button></div>
-      </div>
+      
     </div>
-    <div id="div5" style="display: none;">
+    <div id="section5" style="display: none;">
       <h2>Work-Through: STEM Kit Orders</h2>
       <p>Now that your data is stored in a list, you can loop through it to calculate totals or answer questions. Each row contains the values from one order, and by using the correct position (index) you can choose which column you want to work with. Python will then do the adding, counting, or comparing for you.</p>
       <h3>Example Data Retrieval</h3>
@@ -1156,44 +1109,33 @@
         </li>
       </ol>
       <p class="lineBreak"></p>
-      <div class="navBar">
-        <div><button class="largeRevealButton" onclick="navTo('div4')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Back</button></div>
-        <div><button class="largeRevealButton" onclick="navTo('div7')">Next &nbsp;&nbsp;&nbsp;&nbsp;&rArr;</button></div>
-      </div>
+      
     </div>
-    <div id="div6" style="display: none;">
-      <!--This div is currently skipped over until I've finished writing it... See the python file in outreach/website/resoures/dataScience for possible solutions/approaches-->
+    <!--<div id="section6" style="display: none;">
+     
       <h2>Your Turn...</h2>
       <p>In this section we will provide you with additional challenges using the same dataset. It is your decision whether to use our hints, walk-throughs and/or answers to assist.</p>
       <h3>Exercise 1</h3>
       <p><strong>How many science kits have been ordered in total?</strong></p>
-      <!--Repeating step one of our workthrough examples-->
+      
       <h3>Exercise 2</h3>
       <p><strong>Which order id has the most items</strong></p>
-      <!--Method 1: Without new column-->
-      <!--Method 2: With new column-->
+      
       <h3>Exercise 3</h3>
       <p><strong>If electronics kits cost £45.49, science kits cost £39.26, and robotics kits cost £54.98 - How much is the most expensive order?</strong></p>
-      <!--Method 1: Without new columns-->
-      <!--Method 2: With new columns-->
-      <!--Use of the round function to correct errors caused by binary conversion failures...-->
+      
       <h3>Exercise 4</h3>
       <p><strong>Using the same cost values, what is the average spend for each kit type?</strong></p>
-      <!--Method 1: Without new columns-->
-      <!--Method 2: With new columns-->
+      
       <h3>Exercise 5</h3>
       <p><strong>Which in-person order id has the highest total cost?</strong></p>
-      <!--Method 1: Without new columns-->
-      <!--Method 2: With new columns-->
+      
       <h3>Exercise 6</h3>
       <p><strong>What is the total amount spent across all orders?</strong></p>
       <p class="lineBreak"></p>
-      <div class="navBar">
-        <div><button class="largeRevealButton" onclick="navTo('div5')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Back</button></div>
-        <div><button class="largeRevealButton" onclick="navTo('div7')">Next &nbsp;&nbsp;&nbsp;&nbsp;&rArr;</button></div>
-      </div>
-    </div>
-    <div id="div7" style="display: none;">
+      
+    </div>-->
+    <div id="section6" style="display: none;">
       <h2>Summary</h2>
       <p>This activity might have felt like turning something quick and simple in a spreadsheet into a much more complex and time-consuming process.</p>
       <p>However, there are good reasons why learning to work with CSVs and Python is worthwhile:</p>
@@ -1206,9 +1148,7 @@
       </ol>
       <p>In short: Although the first attempt may feel slow or complicated, the skills you've developed here will help you work confidently with much bigger and more complex datasets in the future.</p>
       <p class="lineBreak"></p>
-      <div class="navBar">
-        <div><button class="largeRevealButton" onclick="navTo('div5')">&lArr;&nbsp;&nbsp;&nbsp;&nbsp; Back</button></div>
-      </div>
+      
     </div>
   </div>
   <div id="homePageButton"></div>

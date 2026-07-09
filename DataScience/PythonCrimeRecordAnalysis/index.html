@@ -1,7 +1,7 @@
 <!doctype html>
 <html>
 <heading>
-  <title></title>
+  <title>Crime</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!--For Search Engine Use and Attribution-->
   <meta name="description" content="">
@@ -33,8 +33,1554 @@
     <div class="lang">
       <p><a class="langTab" onclick="guideLang('0')">English</a></p>
     </div>
-    <!--Welsh content here-->
-    <p>Welsh content coming soon</p>
+    <h1>Dadansoddiad Python o drosedd a chosb yng Nghymru</h1>
+    <div id="selectedContent"></div>
+    <div id="section0" style="display: none;">
+        <p>Mae'r gweithgaredd hwn wedi'i gynllunio fel dilyniant i <a class="brandedLink" href="../IntroducingPython/index.html?cy=1">Cyflwyno Python ar gyfer Gwyddor Data</a>.</p>
+        <p>Yn y gyfres hon o heriau, byddwch yn gweithio gyda set ddata hanesyddol go iawn: cofnodion trosedd a chosb yng Nghymru o 1730 i 1830, wedi'u darparu drwy garedigrwydd Llyfrgell Genedlaethol Cymru. Mae'r cofnodion hyn yn cynnig cipolwg diddorol ar fywyd bob dydd, strwythurau cymdeithasol a system gyfiawnder y cyfnod - a byddwch yn defnyddio Python i ddatgelu patrymau sydd wedi'u cuddio ynddyn nhw.</p>
+        <p>Mae'r archif wreiddiol yn cynnwys ystod eang o droseddau, wedi'u disgrifio yn iaith y cyfnod. Ar gyfer y gweithgaredd hwn, mae'r set ddata wedi cael ei glanhau'n ofalus er mwyn i chi allu ei harchwilio'n ddiogel. Mae troseddau treisgar, graffig a rhywiol, a throseddau sensitif eraill, wedi cael eu dileu, gan adael troseddau eiddo ac economaidd di-drais, achosion niwsans ac ambell drosedd od a hynod.</p>
+        <p>Byddwch hefyd yn sylwi bod rhai cofnodion yn cynnwys cosb o farwolaeth. Mae'r cyfeiriadau hynny wedi eu cadw, oherwydd roedd cosb o'r fath yn rhan safonol o'r system gyfreithiol yn ystod y cyfnod hwn, y cyfeiriwyd ato fel y “Cod Gwaedlyd”. Mae'r term yn cyfeirio at gyfres o gyfreithiau a oedd yn pennu cosb o farwolaeth fel cosb am lawer o droseddau di-drais. Er bod y gosb yn ymddangos yn y cofnodion, nid yw'n cynnwys manylion graffig, ac mae'r wybodaeth yn cael ei chynnwys yma i'ch helpu i ddeall cyd-destun hanesyddol y data.</p>
+        <p>Gwnaethpwyd pob ymdrech i wneud y set ddata yn briodol i chi weithio arni. Fodd bynnag, mae geiriad cofnodion hanesyddol yn gallu bod yn anghyson neu'n annisgwyl, felly mae yna bob amser siawns fechan bod rhywbeth sy'n ymylu ar anaddas wedi llithro drwy'r rhwyd. Os ydych chi'n dod ar draws unrhyw beth sy'n teimlo'n anaddas neu'n anghyfforddus, gallwch fynd heibio i'r cofnod hwnnw - ac mae croeso i chi roi gwybod i ni ar <a class="brandedLink" href="mailto:allgymorth@aber.ac.uk">allgymorth@aber.ac.uk</a> er mwyn i ni allu ei dynnu o fersiynau i ddod.</p>
+        <p>Gan gadw hynny mewn cof, rydych chi'n barod i ddechrau archwilio sut mae Python yn gallu eich helpu i ddadansoddi data hanesyddol go iawn a darganfod y straeon sydd ynddo.</p>
+        <p>Rydyn ni wedi llunio set o gwestiynau cychwynnol i'ch helpu chi i feithrin hyder a dod i arfer â gweithio gyda'r set ddata. Unwaith y byddwch chi'n gyfforddus, byddwch yn rhydd i fynd ar drywydd eich syniadau, eich diddordebau a'ch cwestiynau eich hun gan ddefnyddio'r data.</p>
+        <p>Cliciwch ar y botwm 'Nesaf' i gychwyn.</p>
+        <p class="lineBreak"></p>        
+    </div>
+    <div id="section1" style="display: none;">
+        <h2>Dechrau arni</h2>
+        <h3>Cam 1:</h3>
+        <p>Yn gyntaf, byddwch angen copi o'r set ddata:</p>
+        <a href="./Crime_Punishment_Clean.csv"><button class="revealButton">Cliciwch yma i lawrlwytho'r ffeil CSV trosedd a chosb</button></a>
+        <p>Bydd angen creu ffolder newydd i arbed y set ddata ynddi. Yna, yn yr un ffolder, mae angen i chi greu ffeil Python gan ddefnyddio eich dewis o feddalwedd golygu. Bydd yr holl enghreifftiau, yr esboniadau a'r atebion sy'n cael eu cyflwyno yn cydymffurfio â fformat golygu Thonny. Mae cynlluniau lliw yn amrywio rhwng gwahanol feddalwedd golygu.</p>
+        <h3>Cam 2:</h3>
+        <p>Mewnforiwch eich ffeil CSV a lluniwch eich rhestr cofnodion yn Python. Gallwch ddewis eich enwau eich hun ar newidynnau neu <a class="brandedLink" onclick="reveal('set-up')">glicio yma i ddatgelu sut wnaethon ni eu henwi</a>. Mae angen trin yr holl ddata fel <em>llinynnau</em> - mewn geiriau eraill, peidiwch â neilltuo mathau cyfanrif ar eu cyfer fel y gwnaethon ni yn ein gweithgaredd blaenorol.</p>
+        <div id="set-up" style="display: none;">
+            <div class="codingBox" style="width:95%; overflow-x: auto;">
+                <pre>
+                    <code>
+    <span class="purpleFont"><strong>import</strong></span> csv
+    
+    crime_records = []
+    
+    <span class="purpleFont"><strong>with</strong> open</span>(<span class="greenFont">"Crime_Punishment_Clean.csv"</span>, newline=<span class="greenFont">""</span>) <span class="purpleFont"><strong>as</strong></span> file:    
+       reader = csv.reader(file)
+       <span class="purpleFont">next</span>(reader)
+    
+       <span class="purpleFont"><strong>for</strong></span> row <span class="purpleFont"><strong>in</strong></span> reader: 
+          row_id = row[<span class="brownFont">0</span>]
+          file_no = row[<span class="brownFont">1</span>]
+          doc_no = row[<span class="brownFont">2</span>]
+          f_name = row[<span class="brownFont">3</span>]
+          surname = row[<span class="brownFont">4</span>]
+          sex = row[<span class="brownFont">5</span>]
+          alias = row[<span class="brownFont">6</span>]
+          parish = row[<span class="brownFont">7</span>]
+          county = row[<span class="brownFont">8</span>]
+          status = row[<span class="brownFont">9</span>]
+          crime_id = row[<span class="brownFont">10</span>]
+          day = row[<span class="brownFont">11</span>]
+          month = row[<span class="brownFont">12</span>]
+          year = row[<span class="brownFont">13</span>]
+          parish_of_crime = row[<span class="brownFont">14</span>]
+          county_of_crime = row[<span class="brownFont">15</span>]
+          accusor = row[<span class="brownFont">16</span>]
+          plea = row[<span class="brownFont">17</span>]
+          verdict = row[<span class="brownFont">18</span>]
+          punishment = row[<span class="brownFont">19</span>]
+          testimonial_1 = row[<span class="brownFont">20</span>]
+          testimonial_2 = row[<span class="brownFont">21</span>]
+          testimonial_3 = row[<span class="brownFont">22</span>]
+          testimonial_4 = row[<span class="brownFont">23</span>]
+          testimonial_5 = row[<span class="brownFont">24</span>]
+    
+          crime_records.append((row_id, file_no, doc_no, f_name, surname, sex, alias, parish, county, status, crime_id, day, month, year, parish_of_crime, county_of_crime, accusor, plea, verdict, punishment, testimonial_1, testimonial_2, testimonial_3, testimonial_4, testimonial_5))
+                    </code>
+                </pre>
+            </div>
+        </div>
+        <p class="lineBreak"></p>
+    </div>
+    <div id="section2" style="display: none;">
+        <h2>Chwilio am ddata</h2>
+        <p>Defnyddiwch cylchoedd am  gyda datganiadau-os i ddod o hyd i wybodaeth benodol yn ein set ddata.</p>
+        <p>Rhag ofn eich bod chi wedi symud ymlaen yn syth i'r ymarferion - mae'r rhain yn profi gwybodaeth a gododd yn ein gweithgaredd <a href="../IntroducingPython/index.html">Cyflwyno Python ar gyfer Gwyddor Data</a>.</p>
+        <p>Rydyn ni wedi cynnwys yr opsiwn o weld awgrymiadau, esboniadau a/neu atebion.</p>
+        <div>
+            <h3>Ymarfer 1</h3>
+            <p><strong>Faint o droseddau honedig oedd yn ymwneud â dwyn nytmeg?</strong></p>
+            
+            <div id="h1" style="display: none;">
+                <strong>Hints:</strong>
+                <ul>
+                    <li>Mae hyn yn golygu chwilio am 'nutmeg' yn y golofn wedi'i labelu testun_1.</li>
+                    <br>
+                    <li>Bydd angen i chi greu cylch am  i fynd drwy'r holl gofnodion.</li>
+                    <br>
+                    <li>Cynhyrchwch ddatganiad os sy'n chwilio am 'nutmeg' gyda a heb briflythyren er mwyn bod yn drylwyr.</li>
+                    <br>
+                    <li>Bydd newidyn rhifo yn eich galluogi i ateb y cwestiwn hwn.</li>
+                    <br>
+                    <li>Efallai y byddwch chi am argraffu'r cofnodion hyn i ailwirio manylion y drosedd - mae'n bosib na fydd rhai cofnodion yn cyd-fynd â chyd-destun y cwestiwn.</li>
+                </ul>
+            </div>
+            <div id="w1" style="display: none;">
+                <strong>Esboniad</strong>
+                <ol>
+                    <li>
+                        Mae angen i ni nodi ym mha golofn mae angen chwilio - yn yr achos hwn, yr un sydd wedi'i labelu fel testun_1 yn y ffeil CSV. Dyma eitem rhif 20 yn ein rhestr Python (cofiwch: mae rhaglenni cyfrifiadurol yn dechrau cyfrif ar 0).
+                    </li>
+                    <br>
+                    <li>
+                        2Nawr bydd angen i ni greu cylch am  i edrych drwy'r holl gofnodion. Mae'r enghraifft isod yn defnyddio'r newidyn <code>crime_records</code> ar gyfer y data sydd wedi'i fewnforio.
+                        <br>
+                        <div class="codingBox">
+                            <pre>
+                                <code>
+        <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records:
+                                </code>
+                            </pre>
+                        </div>
+                    </li>
+                    <br>
+                    <li>
+                        Mae angen datganiad os nesaf er mwyn i chwilio am y gair 'nutmeg' neu, i fod yn drylwyr, 'Nutmeg'.
+                        <br>
+                        <div class="codingBox">
+                            <pre>
+                                <code>
+        <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records:
+            <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"nutmeg"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">20</span>] <span class="purpleFont"><strong>or</strong></span> <span class="greenFont">"Nutmeg"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">20</span>]:
+                                </code>
+                            </pre>
+                        </div>
+                    </li>
+                    <br>
+                    <li>
+                        Gallwn gynnwys rhifydd. Mae hyn yn golygu creu newidyn rhifo wedi'i osod i 0 cyn y cylch am  ac yna ychwanegu un bob tro y mae'r datganiad os yn sbarduno. Mae angen cyfarwyddyd argraffu i roi gwybod i ni beth yw'r canlyniad. 
+                        <div class="codingBox">
+                            <pre>
+                                <code>
+        nutmeg_counter = <span class="brownFont">0</span>
+
+        <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records:
+            <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"nutmeg"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">20</span>] <span class="purpleFont"><strong>or</strong></span> <span class="greenFont">"Nutmeg"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">20</span>]:
+                nutmeg_counter += <span class="brownFont">1</span>
+
+        <span class="purpleFont">print</span>(<span class="greenFont">"Total references to nutmeg:"</span>, nutmeg_counter)
+                                </code>
+                            </pre>
+                        </div>
+                        <br>
+                        Dylai'r ateb a argraffwyd yn y gragen ddarllen fel <code>Cyfanswm cyfeiriadau at nytmeg: 7</code>
+                    </li>
+                    <br>
+                    <li>
+                        Gan nad ydyn ni'n gwybod beth yn union yw'r cyfeiriad at nytmeg, mae'n arfer da i ni edrych arnyn nhw ein hunain. Felly, mae angen i ni ychwanegu llinell sy'n argraffu pob un o'r cofnodion hyn i'w darllen. Yn yr enghraifft hon, rydyn ni wedi argraffu'r cyfrif hefyd er mwyn dangos dechrau pob cofnod. Gallwn ddileu'r llinell hon wedyn (neu guddio sylw ati drwy roi # cyn y cyfarwyddyd).
+                        <div class="codingBox">
+                            <pre>
+                                <code>
+        nutmeg_counter = <span class="brownFont">0</span>
+
+        <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records:
+            <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"nutmeg"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">20</span>] <span class="purpleFont"><strong>or</strong></span> <span class="greenFont">"Nutmeg"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">20</span>]:
+                nutmeg_counter += <span class="brownFont">1</span>
+                <span class="purpleFont">print</span>(nutmeg_counter, record[<span class="brownFont">20</span>])
+
+        <span class="purpleFont">print</span>(<span class="greenFont">"Total references to nutmeg:"</span>, nutmeg_counter)
+                                </code>
+                            </pre>
+                        </div>
+                        <br>
+                        Mae edrych ar y canlyniadau hyn yn ein helpu i wahaniaethu rhwng lladradau nytmeg a lladradau gratwyr nytmeg.
+                    </li>
+                </ol>
+            </div>
+            <div id="a1" style="display: none;">
+                <strong>Ateb:</strong>
+                <p>Mae 7 cyfeiriad at nytmeg yn y testunau. Mae pedwar yn ymwneud â dwyn gratwyr nytmeg. Mae hyn yn golygu mai'r ateb yw 3.</p>
+
+
+            </div>
+            <button class="revealButton" onclick="(reveal('h1'))">Awgrymiadau</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('w1'))">Esboniad</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('a1'))">Ateb</button>
+        </div>
+        <div>
+            <h3>Ymarfer 2</h3>
+            <p><strong>Allwch chi benderfynu ar y drosedd gyda'r rhif_trosedd (crime_id) 2050?</strong></p>
+            <div id="h2" style="display: none;">
+                <strong>Awgrymiadau</strong>
+                <ul>
+                    <li>Mae hyn yn golygu chwilio am '2050' yn y golofn gyda'r label rhif_trosedd.</li>
+                    <br>
+                    <li>Wedyn bydd angen i ni argraffu'r disgrifiadau o'r troseddau yn y golofn gyda'r label testun_1.</li>
+                    <br>
+                    <li>Defnyddiwch y canlyniadau i bennu'r drosedd.</li>
+                </ul>
+            </div>
+            <div id="w2" style="display: none;">
+                <strong>Esboniad</strong>
+                <ol>
+                    <li>
+                        Mae cylch am  eisoes ar gael i fynd drwy'r cofnodion o ymarfer 1 - does dim angen i ni greu un newydd, ond mae angen cynnwys datganiad os wedi'i ddiweddaru ynddo.
+                    </li>
+                    <br>
+                    <li>
+                        Bydd angen i ni ychwanegu'r datganiad os canlynol i ddod o hyd i'r cofnodion rhifau trosedd perthnasol:
+                        <br>
+                        <div class="codingBox">
+                            <pre>
+                                <code>
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"2050"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">10</span>]:
+                                </code>
+                            </pre>
+                        </div>
+                    </li>
+                    <br>
+                    <li>
+                        Yna mae angen i ni argraffu cynnwys y golofn destun gyntaf ar gyfer pob digwyddiad.
+                        <br>
+                        <div class="codingBox">
+                            <pre>
+                                <code>
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"2050"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">10</span>]:
+            <span class="purpleFont">print</span>(<span class="greenFont">"Crime listed against 2050:"</span>, record[<span class="brownFont">20</span>])
+                                </code>
+                            </pre>
+                        </div>            
+                    </li>
+                    <br>
+                    <li>
+                        Dyma sut ddylai'r cod edrych nawr:
+                        <br>
+                        <div class="codingBox">
+                            <pre>
+                                <code>
+        nutmeg_counter = <span class="brownFont">0</span>
+
+        <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records:
+            <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"nutmeg"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">20</span>] <span class="purpleFont"><strong>or</strong></span> <span class="greenFont">"Nutmeg"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">20</span>]:
+                nutmeg_counter += <span class="brownFont">1</span>
+                <span class="grayFont">#print(nutmeg_counter, record[20])</span>
+            <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"2050"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">10</span>]:
+                <span class="purpleFont">print</span>(<span class="greenFont">"Crime listed against 2050:"</span>, record[<span class="brownFont">20</span>])
+            
+
+        <span class="purpleFont">print</span>(<span class="greenFont">"Total references to nutmeg:"</span>, nutmeg_counter)
+                                </code>
+                            </pre>
+                        </div>
+                    </li>
+                    <br>
+                    <li>
+                        Darllenwch y negeseuon sy'n cael eu hargraffu i nodi pa drosedd sy'n gysylltiedig â rhif trosedd 2050.
+                    </li>
+                </ol>
+            </div>
+            <div id="a2" style="display: none;">
+                <strong>Ateb</strong>
+                <p>CMae trosedd 2050 yn cyfeirio at dri achos o gneifio defaid anghyfreithlon - cneifio dafad sy'n eiddo i rywun arall a dwyn y gwlân.</p>
+            </div>
+            <button class="revealButton" onclick="(reveal('h2'))">Awgrymiadau</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('w2'))">Esboniad</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('a2'))">Ateb</button>
+        </div>
+        <div>
+            <h3>Ymarfer 3</h3>
+            <p><strong>Beth yw enw llawn y fenyw a gafodd ei chyhuddo o ddefnyddio 'pickle' fel arf? </strong></p>
+            <div id="h3" style="display: none;">
+                <strong>Awgrymiadau</strong>
+                <ul>
+                    <li>Bydd angen i chi chwilio am y gair 'pickle' yn y golofn testun_1.</li>
+                    <br>
+                    <li>Yna, bydd angen i chi argraffu'r enw cyntaf a'r cyfenw.</li>
+                    <br>
+                    <li>Cofiwch: Wrth i chi greu eich cod, gwnewch yn siŵr bod digon o fanylion yn y llinellau sydd angen eu hargraffu i sicrhau eu bod nhw'n cael eu dewis a/neu 'guddio' y llinellau amherthnasol gan ddefnyddio symbol # ar ddechrau'r llinell.</li>
+                </ul>
+            </div>
+            <div id="w3" style="display: none;">
+                <strong>Esboniad</strong>
+                <ol>
+                    <li>
+                        Os ydych chi am eisiau cuddio'r ymarfer blaenorol o'ch cod, bydd angen i chi dynnu'r datganiad os yn ei gyfanrwydd cyfan gan nad oes modd dileu cod gweithredol a'i adael yn wag.
+                    </li>
+                    <br>
+                    <li>
+                        Mae hefyd yn arfer da iawn i <em>gofnodi</em> eich cod. Mae hynny'n golygu atodi sylwadau ychwanegol (gan ddefnyddio symbolau #) i'ch cod i ganiatáu i chi ac eraill ddeall beth mae pob adran yn ei wneud. Dyma enghraifft o sut rydyn ni wedi cofnodi'r cod hyd yn hyn:
+                        <br>
+                        <div class="codingBox">
+                            <pre>
+                                <code>
+    nutmeg_counter = <span class="brownFont">0</span>
+
+        <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records:
+            <span class="grayFont">#Excercise 1 -----</span>
+            <span class="grayFont">#if "nutmeg" in record[20] or"Nutmeg" in record[20]:</span>
+                <span class="grayFont">#nutmeg_counter += 1</span>
+                <span class="grayFont">#print(nutmeg_counter, record[20])</span>
+            <span class="grayFont">#-----</span>
+            <span class="grayFont">#Excercise 2 -----</span>
+            <span class="grayFont">#if "2050" in record[10]:</span>
+                <span class="grayFont">#print("Crime listed against 2050:", record[20])</span>
+            <span class="grayFont">#-----</span>
+        
+        <span class="grayFont">#Excercise 1 -----</span>
+        <span class="grayFont">#print("Total references to nutmeg:", nutmeg_counter)</span>
+        <span class="grayFont">#-----</span>
+                                </code>
+                            </pre>
+                        </div>
+                    </li>
+                    <br>
+                    <li>
+                        Bydd angen datganiad os y tu mewn i'r cylch am  i chwilio am y gair 'pickle' yn y golofn gyda'r label testun_1.
+                        <br>
+                        <div class="codingBox">
+                            <pre>
+                                <code>
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"pickle"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">20</span>]:
+            
+                                </code>
+                            </pre>
+                        </div>
+                    </li>
+                    <br>
+                    <li>
+                        Gan ddefnyddio cyfarwyddyd argraffu, gallwch wneud i'ch rhaglen ddangos yr enw cyntaf a'r cyfenw o'r colofnau perthnasol.
+                        <br>
+                        <div class="codingBox">
+                            <pre>
+                                <code>
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"pickle"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">20</span>]:
+            <span class="purpleFont">print</span>(<span class="greenFont">"Full name of pickle wielder:"</span>, record[<span class="brownFont">3</span>], record[<span class="brownFont">4</span>])
+                                </code>
+                            </pre>
+                        </div>
+                    </li>
+                    <br>
+                    <li>
+                        Dylai hynny argraffu'r ateb yn eich cragen/terfynell pan fydd y rhaglen yn cael ei rhedeg.
+                    </li>
+                </ol>
+            </div>
+            <div id="a3" style="display: none;">
+                <strong>Ateb</strong>
+                <p>Enw'r fenyw a oedd yn wynebu honiad iddi ddefnyddio 'pickle' i anafu ceffyl yw: Jane Richards.</p>
+            </div>
+            <button class="revealButton" onclick="(reveal('h3'))">Awgrymiadau</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('w3'))">Esboniad</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('a3'))">Ateb</button>
+        </div>
+        <div>
+            <h3>Ymarfer 4</h3>
+            <p><strong>Am ba drosedd wnaeth rhywun osgoi'r gosb eithaf yn dilyn pardwn arbennig gan y Brenin?</strong></p>
+            <div id="h4" style="display: none;">
+                <strong>Awgrymiadau</strong>
+                <ul>
+                    <li>Dim ond un cofnod sy'n cynnwys y geiriad penodol "King's special pardon" yn y golofn gyda'r label cosb.</li>
+                    <br>
+                    <li>Fel gydag ymarferion blaenorol, mae modd adnabod y drosedd drwy argraffu'r golofn testun_1.</li>
+                    <br>
+                    <li>Cofiwch: Er mwyn cadw eich cod yn daclus ac yn hawdd cyfeirio ato, cofnodwch bopeth wrth fynd.</li>
+                </ul>
+            </div>
+            <div id="w4" style="display: none;">
+                <strong>Esboniad</strong>
+                <ol>
+                    <li>
+                        Gadewch i ni ychwanegu datganiad os newydd i'n cylch am  i chwilio am yr ymadrodd “King's special pardon” yn y golofn cosb.
+                        <br>
+                        <div class="codingBox">
+                            <pre>
+                                <code>
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"King's special pardon"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">19</span>]:            
+                                </code>
+                            </pre>
+                        </div>
+                    </li>
+                    <br>
+                    <li>
+                        Nawr, argraffwch gynnwys y golofn testun_1 ar gyfer y drosedd hon.
+                        <br>
+                        <div class="codingBox">
+                            <pre>
+                                <code>
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"King's special pardon"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">19</span>]: 
+            <span class="purpleFont">print</span>(<span class="greenFont">"The King's special pardon was given to the prson found guilty of:"</span>, record[<span class="brownFont">20</span>])       
+                                </code>
+                            </pre>
+                        </div>
+                    </li>
+                    <br>
+                    <li>
+                        Pan fyddwch chi'n rhedeg y rhaglen, dylech nawr weld y drosedd yn ffenestr eich cragen/terfynell.
+                    </li>
+                </ol>
+            </div>
+            <div id="a4" style="display: none;">
+                <strong>Ateb</strong>
+                <p>Dyfarnwyd pardwn arbennig y Brenin i berson a gafwyd yn euog o'r drosedd 'Coining' - sef creu darnau arian ffug.</p>
+            </div>
+            <button class="revealButton" onclick="(reveal('h4'))">Awgrymiadau</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('w4'))">Esboniad</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('a4'))">Ateb</button>
+        </div>
+        <div>
+            <h3>Ymarfer 5</h3>
+            <p><strong>Mae yna nifer o achosion lle mae rhywun yn cael ei gyhuddo o 'Rescue' rhywun. Faint o bobl gafodd eu hachub o'r 'gaol' (yr hen sillafiad Saesneg o 'jail'?)</strong></p>
+            <div id="h5" style="display: none;">
+                <strong>Awgrymiadau</strong>
+                <ul>
+                    <li>Bydd angen i chi feddwl beth yw'r allweddeiriau i chwilio amdanyn nhw yn y golofn testun_1.</li>
+                    <br>
+                    <li>Yna, bydd angen mynd drwy bob cofnod i gadarnhau nifer y bobl a gafodd eu hachub - mae ailadrodd yn bosib oherwydd bod rhai cofnodion yn cyfeirio at sawl person.</li>
+                </ul>
+            </div>
+            <div id="w5" style="display: none;">
+                <strong>Esboniad</strong>
+                <ol>
+                    <li>
+                        Yn gyntaf, bydd angen nodi'r allweddeiriau i'w cynnwys wrth chwilio yn y golofn testun_1. Y geiriau hyn yw: 'Rescue' a 'gaol'.
+                    </li>
+                    <br>
+                    <li>
+                        Bydd angen creu datganiad os sy'n chwilio am y ddau air hyn:
+                        <br>
+                        <div class="codingBox">
+                            <pre>
+                                <code>
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"Rescue"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">20</span>] <span class="purpleFont"><strong>and</strong></span> <span class="greenFont">"gaol"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">20</span>]:
+            
+                                </code>
+                            </pre>
+                        </div>
+                    </li>
+                    <br>
+                    <li>
+                        Yna bydd angen i chi argraffu'r manylion llawn o'r golofn testun_1 ar gyfer y digwyddiadau hyn.
+                        <br>
+                        <div class="codingBox">
+                            <pre>
+                                <code>
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"Rescue"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">20</span>] <span class="purpleFont"><strong>and</strong></span> <span class="greenFont">"gaol"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">20</span>]:
+            <span class="purpleFont">print</span>(<span class="greenFont">"Occurence of jail-break:"</span>, record[<span class="brownFont">20</span>])  
+                                </code>
+                            </pre>
+                        </div>
+                    </li>
+                    <br>
+                    <li>
+                        Darllenwch drwy'r wybodaeth y mae'r rhaglen yn ei darparu yn eich cragen/terfynell er mwyn nodi nifer y bobl sy'n cael eu hachub o'r carchar neu'n llwyddo i osgoi carchar.
+                    </li>
+                </ol>
+            </div>
+            <div id="a5" style="display: none;">
+                <strong>Ateb</strong>
+                <p>Mae 6 trosedd honedig o achub o'r carchar/osgoi carchar. Fodd bynnag, oherwydd bod sawl unigolyn yn wynebu'r un cyhuddiad am rai o'r troseddau hyn, mae'r dystiolaeth yn dangos mai dim ond tri pherson gwahanol a ddihangodd o'r carchar.</p>
+            </div>
+            <button class="revealButton" onclick="(reveal('h5'))">Awgrymiadau</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('w5'))">Esboniad</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('a5'))">Ateb</button>
+        </div>
+        <div>
+            <h3>Ymarfer 6</h3>
+            <p><strong>Beth yw enwau llawn perchnogion deugain helgi a arweiniodd at gŵyn o niwsans?</strong></p>
+            <div id="h6" style="display: none;">
+                <strong>Awgrymiadau</strong>
+                <ul>
+                    <li>Mae'r un strwythur i'r cwestiwn hwn, ac mae'n cynnwys chwilio'r un colofnau â'r rhai yn achos y 'pickle'.</li>
+                </ul>
+            </div>
+            <div id="w6" style="display: none;">
+                <strong>Esboniad</strong>
+                <ol>
+                    <li>
+                        Mae angen creu datganiad os i chwilio am yr ymadrodd 'forty hounds' yn y golofn testun_1.
+                        <br>
+                        <div class="codingBox">
+                            <pre>
+                                <code>
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"forty hounds"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">20</span>]:            
+                                </code>
+                            </pre>
+                        </div>
+                    </li>
+                    <br>
+                    <li>
+                        Argraffwch gynnwys y colofnau enw cyntaf a chyfenw i roi enw llawn y rhai sy'n cael eu cyhuddo.
+                        <br>
+                        <div class="codingBox">
+                            <pre>
+                                <code>
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"forty hounds"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">20</span>]:
+            <span class="purpleFont">print</span>(<span class="greenFont">"Full name of one owner of forty hounds:"</span>, record[<span class="brownFont">3</span>], record[<span class="brownFont">4</span>])
+                                </code>
+                            </pre>
+                        </div>    
+                    </li>
+                    <br>
+                    <li>
+                        Dylai canlyniadau eich chwiliad roi'r atebion i chi yn ffenest eich cragen/terfynell pan fyddwch chi'n rhedeg y rhaglen hon. Cofiwch, gan mai cofnodion hanesyddol yw'r rhain i gyd, maen nhw'n aml yn gallu bod yn anghyflawn.
+                    </li>
+                </ol>
+            </div>
+            <div id="a6" style="display: none;">
+                <strong>Ateb</strong>
+                <p>Mae'r ymarfer hwn yn dangos sut mae data hanesyddol a data go iawn yn aml yn anghyflawn. Mae 4 honiad o niwsans sy'n ymwneud â deugain o helgwn yn cyfarth drwy'r nos. Fodd bynnag, dim ond tri o enwau'r bobl a gyhuddwyd sy'n gyflawn: Henry William, Maurice Stephens a Richard Tudor. Tudor yw cyfenw'r pedwerydd hefyd, ond mae'n amhosib dweud os mai ail gyhuddiad yn erbyn Richard yw hwn, neu gyhuddiad yn erbyn person arall gyda'r un cyfenw.</p>
+            </div>
+            <button class="revealButton" onclick="(reveal('h6'))">Awgrymiadau</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('w6'))">Esboniad</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('a6'))">Ateb</button>
+        </div>
+        <a onclick="reveal('fullAnswer1')"><h3 style="cursor: pointer;">Cliciwch yma i weld y rhaglen lawn</h3></a>
+        <!--<button class="largeRevealButton" onclick="reveal('fullAnswer1')">Click here to see the full program</button>-->    
+        <div id="fullAnswer1" style="display: none;">
+            <p>Os ydych chi wedi dogfennu a rhoi sylwadau ar bob un o'r ymarferion blaenorol wrth i chi weithio drwy hyn, dylai'r cod edrych fel hyn:</p>
+            <div class="codingBox">
+                <pre>
+                    <code>
+    nutmeg_counter = <span class="brownFont">0</span>
+
+    <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records:
+        <span class="grayFont">#Excercise 1 -----</span>
+        <span class="grayFont">#if "nutmeg" in record[20] or"Nutmeg" in record[20]:</span>
+            <span class="grayFont">#nutmeg_counter += 1</span>
+            <span class="grayFont">#print(nutmeg_counter, record[20])</span>
+        <span class="grayFont">#-----</span>
+        <span class="grayFont">#Excercise 2 -----</span>
+        <span class="grayFont">#if "2050" in record[10]:</span>
+            <span class="grayFont">#print("Crime listed against 2050:", record[20])</span>
+        <span class="grayFont">#-----
+        #Excercise 3 -----
+        #if "pickle" in record[20]:
+            #print("Full name of pickle wielder:", record[3], record[4])
+        #-----
+        #Excercise 4 -----
+        #if "King's special pardon" in record[19]: 
+            #print("The King's special pardon was given to the prson found guilty of:", record[20])  
+        #-----
+        #Excercise 5 -----
+        #if "Rescue" in record[20] and "gaol" in record[20]:
+            #print("Occurence of jail-break:", record[20]) 
+        #-----
+        #Excercise 6 -----</span>
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"forty hounds"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">20</span>]:
+            <span class="purpleFont">print</span>(<span class="greenFont">"Full name of one owner of forty hounds:"</span>, record[<span class="brownFont">3</span>], record[<span class="brownFont">4</span>])
+        <span class="grayFont">#-----</span>
+    
+    <span class="grayFont">#Excercise 1 -----</span>
+    <span class="grayFont">#print("Total references to nutmeg:", nutmeg_counter)</span>
+    <span class="grayFont">#-----</span>
+                    </code>
+                </pre>
+            </div>
+        </div>
+        <p class="lineBreak"></p>
+    </div>
+    <div id="section3" style="display: none;">
+        <h2>Cyfrif</h2>
+        <p>Rydyn ni eisoes wedi edrych ar greu ein rhifyddion ein hunain yn Python - ychwanegu un at newidyn bob tro y mae gofyniad yn cael ei fodloni. Er enghraifft, yn ymarfer 1 ychwanegwyd rhifydd ar gyfer y nifer o weithiau yr ymddangosodd “nutmeg” yn un o'r colofnau data.</p>
+        <p>Fodd bynnag, beth pe baen ni eisiau darganfod pa enw/trosedd/dedfryd/cosb sydd fwyaf cyffredin? Ar y cam hwn yn ein sgiliau rhaglennu Python, byddai hynny'n ymwneud â phennu'r holl atebion posib ac yna cyfrif pob un.</p>
+        <p>Peidiwch â phoeni - dydyn ni ddim am ofyn i chi wneud hynny. Yn lle hynny, rydyn ni'n mynd i gyflwyno adnodd newydd i'n rhaglenni sy'n gallu gwneud y cyfan i ni. Cyfres o gyfarwyddiadau gan becyn cyfrif yw'r adnodd newydd, ac mae'n bosib ei adfer a'i fewnforio o lyfrgell o'r enw 'collections'.</p>
+        <p><strong>Enghraifft o esboniad</strong></p>
+        <p>Yn gyntaf, mae angen i ni fewnforio'r adnodd newydd hwn - y lle gorau i ychwanegu'r llinell hon yw ar ddechrau'r rhaglen (lle rydyn ni eisoes yn mewnforio'r llyfrgell csv):</p>
+        <div class="codingBox">
+            <pre>
+                <code>    
+    <span class="purpleFont"><strong>from</strong></span> collections <span class="purpleFont"><strong>import</strong></span> Counter    
+                </code>
+            </pre>
+        </div>
+        <p>Nawr, gallwn barhau â'n rhaglen o dan yr ymarfer diwethaf.</p>
+        <p>Ar gyfer yr enghraifft hon, dychmygwch ein bod ni eisiau gwybod beth oedd y diwrnod mwyaf cyffredin i droseddau gael eu cyflawni. Y peth cyntaf fydd ei angen ar yr adnodd newydd hwn yw newidyn rhestr newydd (o'r enw day_list) sy'n storio'r holl werthoedd o golofn benodol. Yn yr achos hwn, yr un gyda'r label dydd.</p>
+        <div class="codingBox">
+            <pre>
+                <code>
+    day_list = [record[<span class="brownFont">11</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records]
+                </code>
+            </pre>
+        </div>
+        <p>Sylwch sut mae'r newidyn newydd hwn yn cynnwys galw'r golofn berthnasol o bob cofnod gan ddefnyddio'r un strwythur cylch am  yr ydym wedi bod yn ei ddefnyddio ar gyfer ein hymholiadau ein hunain.</p>
+        <p>Nawr, gallwn ddefnyddio ein hadnodd newydd i storio cyfrif pob opsiwn mewn newidyn o'r enw day_count:</p>
+        <div class="codingBox">
+            <pre>
+                <code>
+    day_list = [record[<span class="brownFont">11</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records]
+    day_count = Counter(day_list)
+                </code>
+            </pre>
+        </div>
+        <p>Wedyn gallwn greu cylch am  newydd i adfer y gwerth (cynnwys) ar gyfer pob cofnod a sawl gwaith mae wedi ddigwydd er mwyn argraffu'r canlyniadau mwyaf cyffredin yn unig.</p>
+        Am y digwyddiad mwyaf cyffredin:
+        <div class="codingBox">
+            <pre>
+                <code>
+    <span class="purpleFont"><strong>for</strong></span> value, count <span class="purpleFont"><strong>in</strong></span> day_count.most_common(1):
+        <span class="purpleFont">print</span>(count, <span class="greenFont">"of day"</span>, value)            
+                </code>
+            </pre>
+        </div>
+        Am y 3 chanlyniad mwyaf cyffredin:
+        <div class="codingBox">
+            <pre>
+                <code>
+    <span class="purpleFont"><strong>for</strong></span> value, count <span class="purpleFont"><strong>in</strong></span> day_count.most_common(3):
+        <span class="purpleFont">print</span>(count, <span class="greenFont">"of day"</span>, value)            
+                </code>
+            </pre>
+        </div>
+        Am y 10 canlyniad mwyaf cyffredin:
+        <div class="codingBox">
+            <pre>
+                <code>
+    <span class="purpleFont"><strong>for</strong></span> value, count <span class="purpleFont"><strong>in</strong></span> day_count.most_common(10):
+        <span class="purpleFont">print</span>(count, <span class="greenFont">"of day"</span>, value)            
+                </code>
+            </pre>
+        </div>
+        <p class="lineBreak"></p>
+    </div>
+    <div id="section4" style="display: none;">
+        <h2>Cyfrif</h2>
+        Dyma ymarferion sydd wedi'u creu i'ch helpu i ymarfer defnyddio'r adnodd rhifo newydd.
+        <h3>Ymarfer 7</h3>
+        <p><strong>Beth yw'r enw cyntaf mwyaf cyffredin ymhlith y sawl sy'n cael eu cyhuddo?</strong></p>
+        <div id="h7" style="display: none;">
+            <strong>Awgrymiadau</strong>
+            <ul>
+                <li>Bydd angen i chi greu newidyn rhestr o enwau cyntaf.</li>
+                <br>
+                <li>Yna mae modd defnyddio'r adnodd rhifo i greu cyfrif o bob eitem yn y rhestr.</li>
+                <br>
+                <li>Nesaf, mae angen cylch am  newydd i argraffu'r enwau mwyaf cyffredin.</li>
+            </ul>
+        </div>
+        <div id="w7" style="display: none;">
+            <strong>Esboniad</strong>
+            <ol>
+                <li>
+                    Os nad ydych chi wedi gwneud hynny eisoes, mewnforiwch yr 'counter tool' o'r 'collections' ar ddechrau eich rhaglen - mae esboniad o'r broses yn yr adran flaenorol.
+                </li>
+                <br>
+                <li>
+                    Mae angen creu newidyn rhestr newydd i storio holl werthoedd y golofn enw_cyntaf:
+                    <br>
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    f_name_list = [record[<span class="brownFont">3</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records] 
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+                <br>
+                <li>
+                    Defnyddiwch ein hadnodd rhifo newydd i ddarparu cyfrifiadau ar gyfer y rhestr hon:
+                    <br>
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    f_name_list = [record[<span class="brownFont">3</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records]
+    f_name_count = Counter(f_name_list)
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+                <br>
+                <li>
+                    Yna mae angen cylch am  i gynhyrchu gwerth (enw) y digwyddiad mwyaf cyffredin:
+                    <br>
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    f_name_list = [record[<span class="brownFont">3</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records]
+    f_name_count = Counter(f_name_list)
+
+    <span class="purpleFont"><strong>for</strong></span> value, count <span class="purpleFont"><strong>in</strong></span> f_name_count.most_common(1):
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+                <br>
+                <li>
+                    Yn y cylch am  newydd hon, bydd angen i chi ysgrifennu cyfarwyddyd argraffu er mwyn i'r ateb ymddangos yn ffenestr y gragen/terfynell:
+                    <br>
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    f_name_list = [record[<span class="brownFont">3</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records]
+    f_name_count = Counter(f_name_list)
+
+    <span class="purpleFont"><strong>for</strong></span> value, count <span class="purpleFont"><strong>in</strong></span> f_name_count.most_common(1):
+        <span class="purpleFont">print</span>(<span class="greenFont">"The most common first name is:"</span>, value)
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+                <br>
+                <li>
+                    Nawr, dylai'r ateb ymddangos yn eich cragen/terfynell pan fyddwch chi'n rhedeg y rhaglen.
+                </li>
+            </ol>
+        </div>
+        <div id="a7" style="display: none;">
+            <strong>Ateb</strong>
+            <p>Enw cyntaf mwyaf cyffredin y sawl sy'n wynebu cyhuddiadau yn y cofnodion hyn yw 'John'.</p>
+        </div>
+        <button class="revealButton" onclick="(reveal('h7'))">Awgrymiadau</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('w7'))">Esboniad</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('a7'))">Ateb</button>
+        <h3>Ymarfer 8</h3>
+        <p><strong>Beth yw pum sir fwyaf cyffredin cartrefi'r sawl sy'n cael eu cyhuddo?</strong></p>        
+        <div id="h8" style="display: none;">
+            <strong>Hints</strong>
+            <ul>
+                <li>Mae'r ymarfer hwn yn ymwneud â nodi'r golofn gywir ar gyfer chwilio am y wybodaeth dan sylw.</li>
+                <br>
+                <li>Yna, defnyddiwch cylch am  cyfrif i argraffu'r 5 canlyniad mwyaf cyffredin.</li>
+            </ul>
+        </div>
+        <div id="w8" style="display: none;">
+            <strong>Esboniad</strong>
+            <ol>
+                <li>
+                    Yn gyntaf, bydd angen i chi greu'r newidynnau rhestr a chyfrif angenrheidiol ar gyfer y golofn sir. 
+                    <br>
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    county_list = [record[<span class="brownFont">3</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records]
+    county_count = Counter(county_list)
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+                <li>
+                    Gallwch nawr ysgrifennu'r cylch am  i argraffu'r 5 cyfrif uchaf.
+                    <br>
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    county_list = [record[<span class="brownFont">8</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records]
+    county_count = Counter(county_list)
+
+    <span class="purpleFont"><strong>for</strong></span> value, count <span class="purpleFont"><strong>in</strong></span> county_count.most_common(<span class="brownFont">5</span>):
+        <span class="purpleFont">print</span>(<span class="greenFont">"There are"</span>, count, <span class="greenFont">"mentions of"</span>, value, <span class="greenFont">"as home county for the accused"</span>)
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+            </ol>  
+        </div>
+        <div id="a8" style="display: none;">
+            <strong>Ateb</strong>
+            <p>Pum sir fwyaf cyffredin cartrefi'r sawl sy'n cael eu cyhuddo yw:</p>
+            <ol>
+                <li>Sir Forgannwg (1948)</li>
+                <li>Sir Frycheiniog (1514)</li>
+                <li>Sir Gaerfyrddin (1251)</li>
+                <li>Sir Ddinbych (1242)</li>
+                <li>Sir Drefaldwyn (1237)</li>
+            </ol>
+        </div>
+        <button class="revealButton" onclick="(reveal('h8'))">Awgrymiadau</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('w8'))">Esboniad</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('a8'))">Ateb</button>
+        <h3>Ymarfer 9</h3>
+        <p><strong>Beth yw'r tri rhif trosedd mwyaf cyffredin a pha droseddau maen nhw'n eu cynrychioli?</strong></p>
+        <div id="h9" style="display: none;">
+            <strong>Awgrymiadau</strong>
+            <ul>
+                <li>Yn gyntaf, bydd angen i chi ddarganfod y tri rhif trosedd mwyaf cyffredin.</li>
+                <br>
+                <li>Yna bydd angen i chi chwilio am y codau hynny (un ar y tro) ac argraffu eu testunau cyfatebol i benderfynu ar y troseddau.</li>
+            </ul>
+        </div>
+        <div id="w9" style="display: none;">
+             <strong>Esboniad</strong> 
+             <ol>
+                <li>
+                    Ailadroddwch y broses o greu cyfrif ac argraffu'r canlyniadau (gan newid y cylch am  i gynhyrchu 3 canlyniad yn unig):
+                    <br>
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    crime_code_list = [record[<span class="brownFont">10</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records]
+    crime_code_count = Counter(crime_code_list)
+
+    <span class="purpleFont"><strong>for</strong></span> value, count <span class="purpleFont"><strong>in</strong></span> crime_code_count.most_common(<span class="brownFont">3</span>):
+        <span class="purpleFont">print</span>(<span class="greenFont">"There are"</span>, count, <span class="greenFont">"accusations of crime_id:"</span>, value)
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+                <br>
+                <li>
+                    Pan fyddwn ni'n rhedeg y rhaglen newydd hon, rydyn ni'n canfod y tri rhif trosedd mwyaf cyffredin: 1200, 3400 a 1460. Gadewch i ni ddechrau gyda rhif trosedd 1200. Yn y cylch am  wreiddiol a ddefnyddiwyd ar gyfer chwilio (mae'n bosib y bydd angen ei rhoi ar waith o'r newydd os yw wedi ei 'chuddio' drwy ddileu'r symbol #), mae angen i ni chwilio am rhif_trosedd “1200” ac argraffu cynnwys testun_1 i ddarganfod y drosedd.
+                    <br>
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records:
+        <span class="grayFont">#Exercises 1-6 commented out
+        #Exercise 9 -----</span>
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"1200"</span> in record[<span class="brownFont">10</span>]:
+            <span class="purpleFont">print</span>(record[<span class="brownFont">20</span>])
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+                <br>
+                <li>
+                    Bydd hyn yn argraffu rhestr hir o 1339 o destunau - ac mae un peth yn gyffredin iddyn nhw'i gyd: dwyn defaid.
+                </li>
+                <br>
+                <li>
+                    Newidiwch y rhif_trosedd er mwyn chwilio am 3400, ac yna gwneud yr un peth ar gyfer 1460, i gwblhau'r ymarfer hwn. Mae'n werth osgoi argraffu'r tri chanlyniad yn y gragen/terfynell gan fod hynny'n edrych yn flêr ac yn ei gwneud hi'n anoddach gwahaniaethu rhwng setiau data.
+                </li>
+             </ol>      
+        </div>
+        <div id="a9" style="display: none;">
+            <strong>Ateb</strong>
+            <p>Y rhif_trosedd mwyaf cyffredin yw 1200, sy'n cyfeirio at ddwyn defaid. Yr ail rif_trosedd mwyaf cyffredin yw 3400 - torri i mewn i eiddo. Y trydydd rhif_trosedd mwyaf cyffredin yw 1460 - dwyn bwyd.</p>
+        </div>
+        <button class="revealButton" onclick="(reveal('h9'))">Awgrymiadau</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('w9'))">Esboniad</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('a9'))">Ateb</button>
+        <a onclick="reveal('fullAnswer2')"><h3 style="cursor: pointer;">Cliciwch yma i weld y rhaglen lawn</h3></a>
+        <div id="fullAnswer2" style="display: none">
+            <p>Dyma'r rhaglen gyflawn ar gyfer y swp hwn o ymarferion, heb gynnwys y mewnforio CSV.</p>
+            <div class="codingBox">
+                <pre>
+                    <code>
+    <span class="grayFont">#Exercise 7 -----</span>
+    
+    f_name_list = [record[<span class="brownFont">3</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records]
+    f_name_count = Counter(f_name_list)
+
+    <span class="purpleFont"><strong>for</strong></span> value, count <span class="purpleFont"><strong>in</strong></span> f_name_count.most_common(1):
+        <span class="purpleFont">print</span>(<span class="greenFont">"The most common first name is:"</span>, value)
+    
+    <span class="grayFont">#Exercise 8 -----</span>
+
+    county_list = [record[<span class="brownFont">8</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records]
+    county_count = Counter(county_list)
+
+    <span class="purpleFont"><strong>for</strong></span> value, count <span class="purpleFont"><strong>in</strong></span> county_count.most_common(<span class="brownFont">5</span>):
+        <span class="purpleFont">print</span>(<span class="greenFont">"There are"</span>, count, <span class="greenFont">"mentions of"</span>, value, <span class="greenFont">"as home county for the accused"</span>)
+
+    <span class="grayFont">#Exercise 9 -----</span>
+
+    crime_code_list = [record[<span class="brownFont">10</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records]
+    crime_code_count = Counter(crime_code_list)
+
+    <span class="purpleFont"><strong>for</strong></span> value, count <span class="purpleFont"><strong>in</strong></span> crime_code_count.most_common(<span class="brownFont">3</span>):
+        <span class="purpleFont">print</span>(<span class="greenFont">"There are"</span>, count, <span class="greenFont">"accusations of crime_id:"</span>, value)
+
+    <span class="grayFont">for record in crime_records:
+        if "1200" in record[10]:
+            print(record[20])
+        if "3400" in record[10]:
+            print(record[20])
+        if "1460" in record[10]:
+            print(record[20])</span>
+                    </code>
+                </pre>
+            </div>
+        </div>
+        <p class="lineBreak"></p>
+    </div>
+    <div id="section5" style="display: none;">
+        <h2>Canrannau</h2>
+        <p>Nawr ein bod wedi ymarfer defnyddio rhifydd, gallwn ddechrau cyflwyno rhywfaint o fathemateg i'n rhaglen Python i gyfrifo canrannau i ni.</p>
+        <p>Rydyn ni am edrych ar sut i wneud hyn i gyfrifo canran y sawl a gyhuddwyd sydd â'r enw cyntaf John.</p>
+        <p>Rydyn ni eisoes wedi creu'r newidynnau rhestr a chyfrif angenrheidiol yn ymarfer 7 er mwyn i ni allu dechrau arni:</p>
+        <div class="codingBox">
+            <pre>
+                <code>
+    f_name_list = [record[<span class="brownFont">3</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records]
+    f_name_count = Counter(f_name_list)
+                </code>
+            </pre>
+        </div>
+        <p>Nawr, gallwn ychwanegu newidyn newydd i storio cyfanswm y cyfrif ar gyfer y golofn hon:</p>
+        <div class="codingBox">
+            <pre>
+                <code>
+    total_count = <span class="purpleFont">len</span>(crime_records)
+                </code>
+            </pre>
+        </div>
+        <p>Mae'r newidyn hwn yn galw am gyfanswm nifer y cofnodion o droseddau drwy fesur hyd y rhestr.</p>
+        <p>Mae angen i ni nawr ddweud wrth y rhaglen i 'get' cyfanswm y cyfrif ar gyfer John ac yna defnyddio'r gwerth hwn a chyfanswm y cyfrif i gyfrifo'r ganran. Wrth raglennu ar gyfer symbolau mathemategol, rydyn ni'n defnyddio +, -, /, a *.</p>
+        <div class="codingBox">
+            <pre>
+                <code>
+    total_count = <span class="purpleFont">len</span>(crime_records)
+
+    percent_John = (f_name_count.get(<span class="greenFont">"John"</span>, <span class="brownFont">0</span>) / total_count) * <span class="brownFont">100</span>
+    <span class="purpleFont">print</span>(percent_John, <span class="greenFont">"% of accused have the first name of John"</span>)
+                </code>
+            </pre>
+        </div>
+        <p>Mae gwerth 0 yn y swyddogaeth get() yn dweud wrth y rhaglen i droi gwerth o 0 os nad yw'n dod o hyd i'r hyn rydych chi wedi gofyn amdano.</p>
+        <p>Er mwyn lleihau nifer y lleoedd degol (i lawr i 2 yn yr achos hwn) ar gyfer ein gorchymyn argraffu, mae angen i ni wneud y newid canlynol:</p>
+        <div class="codingBox">
+            <pre>
+                <code>
+    total_count = <span class="purpleFont">len</span>(crime_records)
+
+    percent_John = <span class="purpleFont">round</span>((f_name_count.get(<span class="greenFont">"John"</span>, <span class="brownFont">0</span>) / total_count) * <span class="brownFont">100</span>, <span class="brownFont">2</span>)
+    <span class="purpleFont">print</span>(percent_John, <span class="greenFont">"% of accused have the first name of John"</span>)
+                </code>
+            </pre>
+        </div>
+        <p>Pan fyddwch chi'n rhedeg y rhaglen newydd hon, dylech gael 16.54% fel ateb i'r ganran o'r sawl a gyhuddwyd sydd â'r enw cyntaf John.</p>
+        <p class="lineBreak"></p>
+    </div>
+    <div id="section6" style="display: none;">
+        <h2>Canrannau</h2>
+        <p>Rydyn ni wedi llunio ymarferion i brofi'r sgil newydd o roi'r cod angenrheidiol ar waith i gyfrifo canrannau.</p>
+        <h3>Ymarfer 10</h3>
+        <p><strong>Pa ganran o droseddau honedig oedd achosion o ddwyn defaid?</strong></p>
+        <div id="h10" style="display: none;">
+            <p><strong>Awgrymiadau</strong></p>
+            <ul>
+                <li>Dylech eisoes fod yn gwybod y rhif_trosedd ar gyfer dwyn defaid o ymarfer blaenorol.</li>
+                <br>
+                <li>Mae'r newidynnau rhestr a chyfrif angenrheidiol ar gyfer rhif_trosedd ar waith gennych chi hefyd.</li>
+                <br>
+                <li>Os nad ydych chi wedi gwneud hynny eisoes, crëwch newidyn ar gyfer cyfanswm nifer y cofnodion a defnyddio hwnnw i gyfrifo'r ganran y gofynnwyd amdani.</li>
+                <br>
+                <li>Argraffwch y gwerth hwn - cofiwch fod modd i chi ddefnyddio'r swyddogaeth <code>round()</code> - i ddarganfod yr ateb.</li>
+            </ul>
+        </div>
+        <div id="w10" style="display: none;">
+            <p><strong>Esboniad</strong></p>
+            <ol>
+                <li>
+                    Mae'r rhif_trosedd ar gyfer dwyn defaid (1200) yn gyfarwydd i ni eisoes, ynghyd â'r newidynnau rhestr a chyfrif ar gyfer y golofn rhif_trosedd. Mae'r esboniad yn yr adran flaenorol yn cynnwys newidyn total_count sy'n hafal i gyfanswm nifer y cofnodion.
+                </li>
+                <br>
+                <li>
+                    Mae hyn yn golygu mai'r cyfan sydd angen i ni ei wneud yw dod â'r holl werthoedd hynny at ei gilydd i gyfrifo'r ganran ar gyfer yr ymarfer hwn. Mae'r enghraifft isod yn cynnwys y swyddogaeth round(valueToRound, numberOfDecimalPlaces) i roi ateb i 2 le degol.
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    percent_1200 = <span class="purpleFont">round</span>((crime_code_count.get(<span class="greenFont">"1200"</span>, <span class="brownFont">0</span>) / total_count) * 100, 2)
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+                <br>
+                <li>
+                    Y cyfan sydd ar ôl i'w wneud yw defnyddio'r gorchymyn argraffu i symud yr ateb i'r gragen/terfynell.
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    percent_1200 = <span class="purpleFont">round</span>((crime_code_count.get(<span class="greenFont">"1200"</span>, <span class="brownFont">0</span>) / total_count) * 100, 2)
+    <span class="purpleFont">print</span>(percent_1200, <span class="greenFont">"% of crimes involved the theft of sheep"</span>)
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+            </ol>
+        </div>
+        <div id="a10" style="display: none;">
+            <p><strong>Ateb</strong></p>
+            <p>Roedd 10.62% o'r honiadau yn ymwneud â dwyn defaid.</p>
+        </div>
+        <button class="revealButton" onclick="(reveal('h10'))">Awgrymiadau</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('w10'))">Esboniad</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('a10'))">Ateb</button>
+        <h3>Ymarfer 11</h3>
+        <p><strong>Pa ganran o droseddau honedig a gyflawnwyd gan droseddwyr yn Sir Frycheiniog?</strong></p>
+        <div id="h11" style="display: none;">
+            <p><strong>Awgrymiadau</strong></p>
+            <ul>
+                <li>Ar gyfer hyn, bydd angen i chi greu rhestr newydd a chyfrif newydd ar gyfer y golofn gywir.</li>
+                <br>
+                <li>Mae newidyn cyfanswm cyfrif ar waith gennych chi'n barod.</li>
+            </ul>
+        </div>
+        <div id="w11" style="display: none;">
+            <p><strong>Esboniad</strong></p>
+            <ol>
+                <li>
+                    Mae angen i ni greu rhestr newydd a newidyn cyfrif newydd ar gyfer sir y drosedd (colofn lle_sir)
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    county_of_crime_list = [record[<span class="brownFont">15</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records]
+    county_of_crime_count = Counter(county_of_crime_list)    
+                            </code>
+                        </pre> 
+                    </div>
+                </li>
+                <br>
+                <li>
+                    Mae gennym eisoes newidyn cyfanswm cyfrif ar waith felly mae'n bryd creu'r newidyn canran ar gyfer Sir Frycheiniog ac argraffu'r ateb - yn ddelfrydol gan ddefnyddio'r swyddogaeth round().
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    county_of_crime_list = [record[<span class="brownFont">15</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records]
+    county_of_crime_count = Counter(county_of_crime_list)
+    percent_Brecon = <span class="purpleFont">round</span>((county_of_crime_count.get(<span class="greenFont">"Brecon"</span>, <span class="brownFont">0</span>) / total_count) * 100, 2)
+    <span class="purpleFont">print</span>(percent_Brecon, <span class="greenFont">"% of crimes occuring in Brecon"</span>)
+                            </code>
+                        </pre> 
+                    </div>
+                </li>
+            </ol>
+        </div>
+        <div id="a11" style="display: none;">
+            <p><strong>Ateb</strong></p>
+            <p>Digwyddodd 13.04% o'r troseddau yn Sir Frycheiniog.</p>
+        </div>
+        <button class="revealButton" onclick="(reveal('h11'))">Awgrymiadau</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('w11'))">Esboniad</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('a11'))">Ateb</button>       
+        <h3>Ymarfer 12</h3>
+        <p><strong>Yn fras, pa ganran o'r sawl a wynebodd gyhuddiadau a gafwyd yn euog?</strong></p>
+        <div id="h12" style="display: none;">
+            <p><strong>Awgrymiadau</strong></p>
+            <ul>
+                <li>Fel gyda llawer o setiau data yn y byd go iawn, mae'n anoddach ateb y cwestiwn hwn nag y mae'n ymddangos ar yr olwg gyntaf.</li>
+                <br>
+                <li>Bydd angen i chi edrych yn fanylach ar y defnydd o'r gair euog yn y golofn dedfryd.</li>
+                <br>
+                <li>Mae hon yn enghraifft lle nad defnyddio'r adnodd rhifo yw'r ateb gorau. O'r herwydd, mae'n syniad da i chi ystyried defnyddio'r dull chwilio a chyfrif gwreiddiol.</li>
+                <br>
+                <li>Wrth gyfeirio at ddyfarniadau euog, mae priflythyren yn 'Guilty'  <em>bron</em> bob amser, ac 'g' fach yn 'not guilty' bob tro.</li>
+            </ul>
+        </div>
+        <div id="w12" style="display: none;">
+            <p><strong>Esboniad</strong></p>
+            
+            <ol>
+                <li>
+                    Mae colofn dedfryd y set ddata yn llai eglur na'r golofn rhifau trosedd neu enwau siroedd. Mae llawer mwy o amrywiaeth nag y byddech chi'n ei ddisgwyl. I gael syniad gwell o'r hyn sy'n ein hwynebu, gallwn ddefnyddio'r adnodd rhifo i argraffu pob cyfrif ar gyfer y golofn hon drwy adael cromfachau gwag yn y gorchymyn most_common(). 
+                    <div class="codingBox">
+                        <pre>
+                            <code>                            
+    verdict_list = [record[<span class="brownFont">18</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records]
+    verdict_count = Counter(verdict_list)
+    <span class="purpleFont"><strong>for</strong></span> value, count <span class="purpleFont"><strong>in</strong></span> verdict_count.most_common():
+        <span class="purpleFont">print</span>(<span class="greenFont">"There are"</span>, count, <span class="greenFont">"verdicts of"</span>, value)
+                            </code>
+                        </pre>
+                    </div>
+                    Pan fyddwch chi'n rhedeg y cod hwn, mae'n debygol o gymryd peth amser i argraffu'r holl wahanol amrywiadau o'r data hwn. Mae cynnwys llinell ychwanegol i argraffu'r rhestr gyfrif ar ei hyd (<code>len(list_name)</code>), yn dangos faint o atebion posib sydd yn y golofn dedfryd.
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    <span class="purpleFont">print</span>(<span class="greenFont">"There are"</span>, <span class="purpleFont">len</span>(verdict_count), <span class="greenFont">"different answers"</span>)
+                            </code>
+                        </pre>
+                    </div>
+                    Mae 568 o amrywiadau yng ngeiriad y ddedfryd. Mae hyn yn dangos na fydd yr adnodd rhifo ar gyfer colofnau taclusach yn gweithio yma.
+                </li>
+                <p>Yn wahanol i gwestiynau cynharach, mae'r cwestiwn hwn yn defnyddio colofn nad yw'n daclus. Cofnodwyd y dedfrydau gan lawer o glercod gwahanol dros 100 mlynedd, felly mae'r geiriad yn amrywio'n sylweddol. Oherwydd hynny, mae'n anodd dibynnu ar adnoddau rhifo awtomataidd - mae'n rhaid i ni benderfynu beth sy'n cyfrif fel 'euog' a chwilio â'n llygaid ein hun. Dyma'n union mae gwyddonwyr data go iawn yn ei wneud: diffinio rheolau, derbyn cyfyngiadau a gweithio gyda gwybodaeth amherffaith.</p>
+                <li>
+                    
+                    Y dull gorau yw creu newidyn rhifo a chwilio am “Guilty” yn y golofn dedfryd (Mae 'Not guilty' bob amser yn defnyddio 'g' fach tra bod dyfarniad “Guilty” bron yn ddieithriad yn defnyddio prif lythyren). Mae hyn yn lleihau'r gwallau cyfrif o'i gymharu â defnyddio'r adnodd rhifo.
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+        guilty_counter = <span class="brownFont">0</span>
+        <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records:
+        <span class="grayFont">#Previous exercises commented out
+        #Exercise 12 -----</span>
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"Guilty"</span> in record[<span class="brownFont">18</span>]:
+            guilty_counter += <span class="brownFont">1</span>
+        <span class="purpleFont">print</span>(<span class="greenFont">"There are"</span>, guilty_counter, <span class="greenFont">"verdicts starting with 'Guilty'"</span>)
+                            </code>
+                        </pre>
+                    </div>
+                    Mae'r rhaglen hon yn cynhyrchu 3175 o gofnodion gyda dedfryd sy'n dechrau gyda'r term 'Guilty'. Gallwn nawr ddefnyddio'r newidyn guilty_counter yn lle'r count.get() wrth gyfrifo'r ganran.
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    percent_Guilty = <span class="purpleFont">round</span>((guilty_counter / total_count) * 100, 2)
+    <span class="purpleFont">print</span>(percent_Guilty, <span class="greenFont">"% of verdicts starting with the term 'Guilty'"</span>) 
+                            </code>
+                        </pre>
+                    </div>
+                    Bydd hyn yn argraffu'r ateb yn ffenestr y gragen/terfynell.
+                </li>
+            </ol>
+        </div>
+        <div id="a12" style="display: none;">
+            <p><strong>Ateb</strong></p>
+            <p>Byddai oddeutu 25% yn frasamcan da.</p>
+        </div>
+        <button class="revealButton" onclick="(reveal('h12'))">Awgrymiadau</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('w12'))">Esboniad</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('a12'))">Ateb</button>
+        <a onclick="reveal('fullAnswer3')"><h3 style="cursor: pointer;">Cliciwch yma i weld y rhaglen lawn</h3></a>
+        <div id="fullAnswer3" style="display: none">
+            <p>Dyma'r rhaglen gyflawn ar gyfer y swp hwn o ymarferion, heb gynnwys y mewnforio CSV.</p>
+            <div class="codingBox">
+                <pre>
+                    <code>
+    <span class="grayFont">#Exercise 10 -----</span>
+
+    total_count = <span class="purpleFont">len</span>(crime_records)
+
+    crime_code_list = [record[<span class="brownFont">10</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records]
+    crime_code_count = Counter(crime_code_list)
+
+    percent_1200 = <span class="purpleFont">round</span>((crime_code_count.get(<span class="greenFont">"1200"</span>, <span class="brownFont">0</span>) / total_count) * 100, 2)
+
+    <span class="grayFont">#Exercise 11 -----</span>
+
+    county_of_crime_list = [record[<span class="brownFont">15</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records]
+    county_of_crime_count = Counter(county_of_crime_list)
+    percent_Brecon = <span class="purpleFont">round</span>((county_of_crime_count.get(<span class="greenFont">"Brecon"</span>, <span class="brownFont">0</span>) / total_count) * 100, 2)
+    <span class="purpleFont">print</span>(percent_Brecon, <span class="greenFont">"% of crimes occuring in Brecon"</span>)
+
+    <span class="grayFont">#Exercise 12 -----</span>
+
+    verdict_list = [record[<span class="brownFont">18</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records]
+    verdict_count = Counter(verdict_list)
+    <span class="grayFont">#for value, count in verdict_count.most_common():
+        #print("There are", count, "verdicts of", value)
+    #print("There are", len(verdict_count), "different answers")</span>
+    
+    guilty_counter = <span class="brownFont">0</span>
+
+    <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records:
+    <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"Guilty"</span> in record[<span class="brownFont">18</span>]:
+        guilty_counter += <span class="brownFont">1</span>
+    <span class="grayFont">#print("There are", guilty_counter, "verdicts starting with 'Guilty'")</span>
+
+    percent_Guilty = <span class="purpleFont">round</span>((guilty_counter / total_count) * 100, 2)
+    <span class="purpleFont">print</span>(percent_Guilty, <span class="greenFont">"% of verdicts starting with the term 'Guilty'"</span>) 
+                    </code>
+                </pre>
+            </div>
+        </div>
+        <p class="lineBreak"></p>
+    </div>
+    <div id="section7" style="display: none;">
+        <h2>Is-restrau</h2>
+        <p>Weithiau, er mwyn ateb ymholiad, mae angen i ni greu is-restr o'r set ddata. Mae hyn yn golygu creu set lai o gofnodion sydd i gyd yn bodloni maen prawf penodol. Mae'n bosib wedyn i ni ddefnyddio dolennau ailadrodd i archwilio'r rhain yn hytrach na'r rhestr lawn.</p>
+        <p>Mae hynny'n ein galluogi ni i astudio a dadansoddi grŵp o fewn y data. Bydd esboniad yr enghraifft hon yn ceisio ateb y cwestiwn “Pa ganran o'r menywod a gyhuddwyd gafodd ddedfryd o'r gosb eithaf?”. Mae modd ateb y cwestiwn unigol hwn gan ddefnyddio datganiad os mewn cylch am  sydd ar waith eisoes:</p>
+        <div class="codingBox">
+            <pre>
+                <code>
+    <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"F"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">5</span>] <span class="purpleFont"><strong>and</strong></span> <span class="greenFont">"Death"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">19</span>]:
+                </code>
+            </pre>
+        </div>
+        <p>Fodd bynnag, os ydych chi eisiau ailddefnyddio'r set ddata menywod ar gyfer nifer o wahanol ymholiadau, byddai creu is-restr yn arbed amser, prosesu a chodio, heb sôn am leihau gwallau.</p>
+        <p>Er mwyn creu is-restr newydd i storio cofnodion menywod yn unig, mae'n rhaid i ni greu newidyn rhestr yn gyntaf:</p>
+        <div class="codingBox">
+            <pre>
+                <code>
+    female_record = []
+                </code>
+            </pre>
+        </div>
+        <p>Yna, gan ddefnyddio'r cylch am  sy'n archwilio'r holl gofnodion, rydyn ni'n creu datganiad os newydd:</p>
+        <div class="codingBox">
+            <pre>
+                <code>
+    female_record = []
+
+    <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records:
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"F"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">5</span>]:</code>
+                </code>
+            </pre>
+        </div>
+        <p>Yn hwnnw, rydyn ni'n rhoi cyfarwyddyd i'n rhaglen i ychwanegu'r cofnod at ein rhestr female_records: </p>
+        <div class="codingBox">
+            <pre>
+                <code>
+    female_record = []
+
+    <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records:
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"F"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">5</span>]:</code>
+            female_records.append((record))
+                </code>
+            </pre>
+        </div>
+
+        <p>Nawr, mae rhestr newydd ar gael i chwilio drwyddi mewn cylch am  newydd i gyfrif cosb marwolaeth: </p>
+        <div class="codingBox">
+            <pre>
+                <code>
+    female_record = []
+
+    <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records:
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"F"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">5</span>]:</code>
+            female_records.append((record))
+
+    female_death_counter = <span class="brownFont">0</span>
+
+    <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> female_records:
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"Death"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">19</span>]:
+            female_death_counter += <span class="brownFont">1</span>
+
+    total_female_records = <span class="purpleFont">len</span>(female_records)
+    female_death_percent = <span class="purpleFont">round</span>((female_death_counter / total_female_records) * 100, 2)
+    <span class="purpleFont">print</span>(female_death_percent, <span class="greenFont">"% of accused women were sentenced to death"</span>)
+                </code>
+            </pre>
+        </div>
+        <p>Mae hynny'n darparu gwerth o 4.04% o fenywod a gyhuddwyd yn derbyn cosb marwolaeth.</p>
+        <p class="lineBreak"></p>
+    </div>
+    <div id="section8" style="display: none;">
+        <h2>Is-restrau</h2>
+        <p>Mae'r ymarferion isod wedi'u creu er mwyn i chi ymarfer creu a defnyddio is-restrau.</p>
+        <h3>Exercise 13</h3>
+        <p><strong>Beth yw'r tri enw cyntaf mwyaf cyffredin ar gyfer menywod a wynebodd gyhuddiadau?</strong></p>
+        <div id="h13" style="display: none;">
+            <p><strong>Awgrymiadau</strong></p>
+            <ul>
+                <li>Roedd yr enghraifft yn yr adran flaenorol yn dangos sut i greu is-restr o gofnodion ar gyfer pob menyw a wynebodd gyhuddiadau.</li>
+                <br>
+                <li>Defnyddiwch yr is-restr hon i benderfynu ar y rhestr enwau a'r cyfrif.</li>
+            </ul>
+        </div>
+        <div id="w13" style="display: none;">
+            <p><strong>Esboniad</strong></p>
+            <ol>
+                <li>
+                    Os nad ydych chi wedi gwneud hynny eisoes, cynhwyswch y cod a ddarparwyd yn yr enghraifft i greu is-restr o gofnodion o gyhuddiadau yn erbyn menywod yn unig.
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    female_record = []
+
+    <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records:
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"F"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">5</span>]:</code>
+            female_records.append((record))
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+                <br>
+                <li>
+                    Nawr, gallwch ddefnyddio'r is-restr hon i greu'r newidynnau i storio holl enwau cyntaf y menywod a'r newidyn cyfrif sy'n defnyddio'r adnodd rhifo.
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    female_name_list = [record[<span class="brownFont">3</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> female_records]
+    female_name_count = Counter(female_name_list)
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+                <br>
+                <li>
+                    Bellach, gallwn greu'r cylch am  drwy'r cyfrif hwn i bennu'r 3 canlyniad mwyaf cyffredin a gofyn am eu hargraffu.
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    <span class="purpleFont"><strong>for</strong></span> value, count <span class="purpleFont"><strong>in</strong></span> female_name_count.most_common(3):
+        <span class="purpleFont">print</span>(<span class="greenFont">"The most common female first names:"</span>, value, <span class="greenFont">"with"</span>, count, <span class="greenFont">"listings"</span>)
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+                <br>
+                <li>
+                    Bydd y rhaglen hon nawr yn argraffu'r tri enw benywaidd mwyaf cyffredin yn ffenestr y gragen/terfynell.
+                </li>
+            </ol>
+        </div>
+        <div id="a13" style="display: none;">
+            <p><strong>Ateb</strong></p>
+            <p>Enwau benywaidd mwyaf cyffredin y menywod a gyhuddwyd yn y cofnodion hyn yw: Mary, Elizabeth a Margaret.</p>
+        </div>
+        <button class="revealButton" onclick="(reveal('h13'))">Awgrymiadau</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('w13'))">Esboniad</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('a13'))">Ateb</button>
+        <h3>Ymarfer 14</h3>
+        <p><strong>BGan ddefnyddio is-restr o gofnodion ar gyfer rhif_trosedd 1200, tua pa ganran o'r troseddau hyn oedd yn destun alltudiaeth fel cosb?</strong></p>
+        <div id="h14" style="display: none;">
+            <p><strong>Hints</strong></p>
+            <ul>
+                <li>Bydd angen i chi greu is-restr o'r holl gofnodion ar gyfer rhif_trosedd 1200. Cofiwch: ni all enwau newidynnau gychwyn gyda rhif.</li>
+                <br>
+                <li>Yna bydd angen i chi fynd drwy'r cofnodion hyn i ddod o hyd i gyfeiriad at “Transported” (a “transported”) yn y golofn dedfryd.</li>
+                <br>
+                <li>Defnyddiwch newidyn i storio'ch cyfrif ac yna defnyddio hwnnw i gyfrifo'r ganran.</li>
+            </ul>
+        </div>
+        <div id="w14" style="display: none;">
+            <p><strong>Esboniad</strong></p>
+            <ol>
+                <li>
+                    Y cam cyntaf yw creu is-restr o'r holl gofnodion ar gyfer rhif­_trosedd 1200.
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    crime_1200_records = []
+
+    <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records:
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"1200"</span> in record[10]:
+            crime_1200_records.append((record))                
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+                <br>
+                <li>
+                    Yna mae angen chwilio am bob cyfeiriad at “Transported” neu “transported” yn y golofn cosb a storio'r cyfrif mewn newidyn newydd:
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    transported_1200_counter = <span class="brownFont">0</span>
+    
+    <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_1200_records:
+        <span class="purpleFont"><strong>if</strong></span> "Transported" <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">19</span>] <span class="purpleFont"><strong>or</strong></span> "transported" <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">19</span>]:
+            transported_1200_counter += <span class="brownFont">1</span>        
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+                <br>
+                <li>
+                    I gyfrifo'r ganran, mae gwerth ar gael bellach ar gyfer y nifer o weithiau y cafodd y rhai a gyhuddwyd o drosedd 1200 eu halltudio fel rhan o'u cosb. Nesaf, mae angen cyfanswm nifer y cofnodion yn yr is-set cyn i ni allu mynd ymlaen.
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    total_1200_records = <span class="purpleFont">len</span>(crime_1200_records)
+                            </code>
+                        </pre>
+                    </div> 
+                </li>
+                <br>
+                <li>
+                    Isod, gallwch weld sut i ysgrifennu'r cyfrifiad canran i un lle degol ac argraffu'r ateb yn ffenestr y gragen/terfynell.
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    transported_1200_percent = <span class="purpleFont">round</span>((transported_1200_counter / total_1200_records) * <span class="brownFont">100</span>, <span class="brownFont">1</span>)
+    <span class="purpleFont">print</span>(<span class="greenFont">"Approximately"</span>, transported_1200_percent, <span class="greenFont">"% of 1200 crimes resulted in transportation"</span>)
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+            </ol>
+        </div>
+        <div id="a14" style="display: none;">
+            <p><strong>Ateb</strong></p>
+            <p>Drwy chwilio is-restr o rifau trosedd 1200 am gyfeiriadau at alltudio yn y golofn cosb, cewch ateb o 6.7%.</p>
+        </div>
+        <button class="revealButton" onclick="(reveal('h14'))">Awgrymiadau</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('w14'))">Esboniad</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('a14'))">Ateb</button>
+        <h3>Ymarfer 15</h3>
+        <p><strong>Cymharwch ganran fras y dedfrydau euog rhwng dynion a menywod a oedd yn wynebu cyhuddiadau.</strong></p>
+        <div id="h15" style="display: none;">
+            <p><strong>Awgrymiadau</strong></p>
+            <ul>
+                <li>Dylai bod gennych chi restr o'r holl gofnodion yn cynnwys menywod yn unig eisoes. Nawr, bydd angen i chi hefyd greu rhestr o gofnodion sy'n cynnwys dynion yn unig.</li>
+                <br>
+                <li>Yr arfer gorau fyddai ychwanegu datganiad fel arall os at y datganiad os a ddefnyddiwyd i ganfod cofnodion yn cynnwys menywod fel ei fod yn canfod dynion.</li>
+                <br>
+                <li>Cofiwch: rydyn ni eisoes wedi penderfynu mai'r dull gorau o fynd i'r afael â chanfod dedfrydau euog yw drwy chwilio am y gair “Guilty” a chyfri'r achosion.</li>
+            </ul>
+        </div>
+        <div id="w15" style="display: none;">
+            <p><strong>Walk-through</strong></p>
+            <ol>
+                <li>
+                    Mae is-restr ar gyfer cofnodion menywod gennych chi eisoes, ac mae bellach angen un ar gyfer cofnodion dynion. Gan mai data byd go iawn yw hwn, mae angen i ni ystyried unrhyw wybodaeth anhysbys neu eithriadau o fewn y data. Gallech ysgrifennu datganiad os newydd i greu rhestr o gofnodion dynion neu ychwanegu datganiad fel arall os at drefn creu'r rhestr o fenywod, fel sy'n cael ei ddangos isod.
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    female_record = []
+    male_record = []
+
+    <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records:
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"F"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">5</span>]:
+            female_records.append((record))
+        <span class="purpleFont"><strong>elif</strong></span> <span class="greenFont">"M"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">5</span>]:
+            male_records.append((record))
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+                <br>
+                <li>
+                    Ar gyfer yr esboniad hwn, dewiswyd cyfrifo'r ganran o fenywod a gafwyd yn euog yn gyntaf:
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    female_guilty_counter = <span class="brownFont">0</span>
+
+    <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> female_records:
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont"> "Guilty"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">18</span>]:
+            female_guilty_counter += <span class="brownFont">1</span>
+
+    female_guilty_percent = <span class="purpleFont">round</span>((female_guilty_counter / total_female_records) * <span class="brownFont">100</span>, <span class="brownFont">1</span>)
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+                <br>
+                <li>
+                    Er mwyn ailadrodd yr un broses gyda chofnodion y dynion, bydd angen i chi hefyd gael newidyn ar gyfer cyfanswm nifer y cofnodion yn yr is-restr o ddynion.
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    male_guilty_counter = <span class="brownFont">0</span>
+
+    <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> male_records:
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont"> "Guilty"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">18</span>]:
+            male_guilty_counter += <span class="brownFont">1</span>
+
+    total_male_records = <span class="purpleFont">len</span>(male_records)
+    male_guilty_percent = <span class="purpleFont">round</span>((male_guilty_counter / total_male_records) * <span class="brownFont">100</span>, <span class="brownFont">1</span>)
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+                <br>
+                <li>
+                    Gallwn nawr argraffu llinell sy'n cymharu canran menywod euog a dynion euog.
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    <span class="purpleFont">print</span>(female_guilty_percent, <span class="greenFont">"% of women vs"</span>, male_guilty_percent, <span class="greenFont">"% of men were found Guilty"</span>)
+                            </code>
+                        </pre>
+                    </div>
+                </li>
+            </ol>
+        </div>
+        <div id="a15" style="display: none;">
+            <p><strong>Ateb</strong></p>
+            <p>Yn fras, cafwyd 35% o fenywod yn euog o gymharu â 23% o ddynion.</p>
+        </div>
+        <button class="revealButton" onclick="(reveal('h15'))">Awgrymiadau</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('w15'))">Esboniad</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('a15'))">Ateb</button>
+        <h3>Ymarfer 16</h3>
+        <p><strong>A yw'r 5 trosedd mwyaf cyffredin yr un peth i ddynion a menywod?</strong></p>
+        <div id="h16" style="display: none;">
+            <p><strong>Awgrymiadau</strong></p>
+            <ul>
+                <li>Mae'r is-restrau menywod a dynion gennych chi'n barod o'r ymarferion blaenorol.</li>
+                <br>
+                <li>Bydd angen i chi ddefnyddio'r adnodd rhifo ar y ddau i bennu'r 5 cod/rhif trosedd mwyaf cyffredin.</li>
+                <br>
+                <li>Ydy'r canlyniadau'n cyfateb?</li>
+            </ul>
+        </div>
+        <div id="w16" style="display: none;">
+            <p><strong>Esboniad</strong></p>
+            <ol>
+                <li>
+                    Mae'r is-restrau angenrheidiol ar gyfer hyn ar gael i ni eisoes. Ar gyfer yr esboniad hwn, byddwn yn dechrau gyda'r 5 cod/rhif trosedd mwyaf cyffredin yn y set fenywaidd.
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    female_crimes_list = [record[<span class="brownFont">10</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> female_records]
+    female_crimes_count = Counter(female_crimes_list)
+    
+    <span class="purpleFont"><strong>for</strong></span> value, count <span class="purpleFont"><strong>in</strong></span> female_crimes_count.most_common(<span class="brownFont">5</span>):
+        <span class="purpleFont">print</span>(<span class="greenFont">"The most common female crimes:"</span>, value, <span class="greenFont">"with"</span>, count, <span class="greenFont">"listings"</span>)
+                            </code>
+                        </pre>
+                    </div> 
+                </li>
+                <br>
+                <li>
+                    Gallwch naill ai nodi'r canlyniadau o'ch cragen/terfynell ac yna newid y rhaglen i ganolbwyntio ar ddynion, neu ychwanegu adran ar gyfer gwneud yr un peth gyda'r data gwrywaidd.
+                    <div class="codingBox">
+                        <pre>
+                            <code>
+    male_crimes_list = [record[<span class="brownFont">10</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> male_records]
+    male_crimes_count = Counter(male_crimes_list)
+    
+    <span class="purpleFont"><strong>for</strong></span> value, count <span class="purpleFont"><strong>in</strong></span> male_crimes_count.most_common(<span class="brownFont">5</span>):
+        <span class="purpleFont">print</span>(<span class="greenFont">"The most common male crimes:"</span>, value, <span class="greenFont">"with"</span>, count, <span class="greenFont">"listings"</span>)
+                            </code>
+                        </pre>
+                    </div> 
+                </li>
+                <br>
+                <li>
+                    Ydy'r canlyniadau'n cyfateb?
+                </li>
+            </ol>
+        </div>
+        <div id="a16" style="display: none;">
+            <p><strong>Ateb</strong></p>
+            <p>Na, dydy'r pum trosedd fwyaf cyffredin yr honnir eu bod wedi'u cyflawni gan fenywod ddim yr un fath â'r rhai i ddynion.</p>
+            <p>Y codau/rhifedd trosedd mwyaf cyffredin ar gyfer menywod oedd: 1500, 1490, 1460, 3400 a 1540.</p>
+            <p>Y codau/rhifau trosedd mwyaf cyffredin ar gyfer dynion oedd: 1200, 3400, 1460, 1160 a 1260.</p>
+            <p>Mae croeso i chi archwilio'r data ymhellach i ddarganfod at ba droseddau y mae'r codau hyn yn cyfeirio.</p>
+        </div>
+        <button class="revealButton" onclick="(reveal('h16'))">Awgrymiadau</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('w16'))">Esboniad</button>&nbsp;&nbsp;&nbsp;<button class="revealButton" onclick="(reveal('a16'))">Ateb</button>
+        <a onclick="reveal('fullAnswer4')"><h3 style="cursor: pointer;">Cliciwch yma i weld y rhaglen lawn</h3></a>
+        <div id="fullAnswer4" style="display: none">
+            <p>Dyma'r rhaglen gyflawn ar gyfer y swp hwn o ymarferion, heb gynnwys y mewnforio CSV.</p>
+            <div class="codingBox">
+                <pre>
+                    <code>
+    female_records = []
+    male_records = []
+    crime_1200_records = []
+
+    <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_records:
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"F"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">5</span>]: <span class="grayFont">#for exercise 13</span>
+            female_records.append((record))
+        <span class="purpleFont"><strong>elif</strong></span> <span class="greenFont">"M"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">5</span>]: <span class="grayFont">#for exercise 15</span>
+            male_records.append((record))
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont">"1200"</span> in record[10]: <span class="grayFont">#for exercise 14</span>
+            crime_1200_records.append((record))  
+    
+    <span class="grayFont">#Exercise 13 -----</span>
+
+    female_name_list = [record[<span class="brownFont">3</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> female_records]
+    female_name_count = Counter(female_name_list)
+
+    <span class="purpleFont"><strong>for</strong></span> value, count <span class="purpleFont"><strong>in</strong></span> female_name_count.most_common(3):
+        <span class="purpleFont">print</span>(<span class="greenFont">"The most common female first names:"</span>, value, <span class="greenFont">"with"</span>, count, <span class="greenFont">"listings"</span>)
+        
+    <span class="grayFont">#Exercise 14 -----</span>
+
+    transported_1200_counter = <span class="brownFont">0</span>
+
+    <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> crime_1200_records:
+        <span class="purpleFont"><strong>if</strong></span> "Transported" <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">19</span>] <span class="purpleFont"><strong>or</strong></span> "transported" <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">19</span>]:
+            transported_1200_counter += <span class="brownFont">1</span>
+
+    total_1200_records = <span class="purpleFont">len</span>(crime_1200_records)
+
+    transported_1200_percent = <span class="purpleFont">round</span>((transported_1200_counter / total_1200_records) * <span class="brownFont">100</span>, <span class="brownFont">1</span>)
+    <span class="purpleFont">print</span>(<span class="greenFont">"Approximately"</span>, transported_1200_percent, <span class="greenFont">"% of 1200 crimes resulted in transportation"</span>)
+
+    <span class="grayFont">#Exercise 15 -----</span>
+
+    female_guilty_counter = <span class="brownFont">0</span>
+
+    <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> female_records:
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont"> "Guilty"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">18</span>]:
+            female_guilty_counter += <span class="brownFont">1</span>
+
+    total_female_records = <span class="purpleFont">len</span>(female_records)
+    female_guilty_percent = <span class="purpleFont">round</span>((female_guilty_counter / total_female_records) * <span class="brownFont">100</span>, <span class="brownFont">1</span>)
+
+    male_guilty_counter = <span class="brownFont">0</span>
+
+    <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> male_records:
+        <span class="purpleFont"><strong>if</strong></span> <span class="greenFont"> "Guilty"</span> <span class="purpleFont"><strong>in</strong></span> record[<span class="brownFont">18</span>]:
+            male_guilty_counter += <span class="brownFont">1</span>
+
+    total_male_records = <span class="purpleFont">len</span>(male_records)
+    male_guilty_percent = <span class="purpleFont">round</span>((male_guilty_counter / total_male_records) * <span class="brownFont">100</span>, <span class="brownFont">1</span>)
+
+    <span class="purpleFont">print</span>(female_guilty_percent, <span class="greenFont">"% of women vs"</span>, male_guilty_percent, <span class="greenFont">"% of men were found Guilty"</span>)
+
+    <span class="grayFont">#Exercise 16 -----</span>
+
+    female_crimes_list = [record[<span class="brownFont">10</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> female_records]
+    female_crimes_count = Counter(female_crimes_list)
+    
+    <span class="purpleFont"><strong>for</strong></span> value, count <span class="purpleFont"><strong>in</strong></span> female_crimes_count.most_common(<span class="brownFont">5</span>):
+        <span class="purpleFont">print</span>(<span class="greenFont">"The most common female crimes:"</span>, value, <span class="greenFont">"with"</span>, count, <span class="greenFont">"listings"</span>)
+
+    male_crimes_list = [record[<span class="brownFont">10</span>] <span class="purpleFont"><strong>for</strong></span> record <span class="purpleFont"><strong>in</strong></span> male_records]
+    male_crimes_count = Counter(male_crimes_list)
+    
+    <span class="purpleFont"><strong>for</strong></span> value, count <span class="purpleFont"><strong>in</strong></span> male_crimes_count.most_common(<span class="brownFont">5</span>):
+        <span class="purpleFont">print</span>(<span class="greenFont">"The most common male crimes:"</span>, value, <span class="greenFont">"with"</span>, count, <span class="greenFont">"listings"</span>)
+            <!--CURRENT SECTION!!!!!!-->
+            <!--CURRENT SECTION!!!!!!-->
+            <!--CURRENT SECTION!!!!!!-->
+                    </code>
+                </pre>
+            </div>
+        </div>
+        <p class="lineBreak"></p>
+    </div>
+    <div id="section9" style="display: none;">
+        <h2>Crynodeb</h2>
+        <p>Mae'r gweithgaredd hwn wedi edrych ar sawl ffordd wahanol o ddefnyddio Python i chwilio a dechrau dadansoddi data. Yn ystod y daith, rydych chi wedi gweld sut mae setiau data byd go iawn yn gallu bod yn anghyson, yn anghyflawn neu'n annisgwyl o gymhleth - a sut, yn y sefyllfaoedd hynny, mai'r dulliau symlach sy'n aml yn gweithio orau.</p>
+        <p>Mae gweithio gyda chofnodion llys hanesyddol hefyd wedi tynnu sylw at agwedd bwysig arall ar ddata go iawn: pan fyddwn ni'n addasu set ddata i'w gwneud yn briodol i oedran, mae'n anochel ei bod yn colli rhan o'r darlun llawn. Yn y fersiwn ddiwygiedig sydd ar waith yma, y troseddau mwyaf cyffredin yw dwyn defaid, torri i mewn i eiddo a dwyn bwyd. Yn y cofnod cyhoeddus cyflawn, fodd bynnag, y troseddau mwyaf cyffredin yw ymosod, cythrwfl sy'n cynnwys ymosod, ac yna dwyn defaid.</p>
+        <p>Drwy'r ymarferion hyn, rydych chi wedi gwella eich dealltwriaeth o sut i drosglwyddo data i ffeil CSV, adfer gwybodaeth gan ddefnyddio Python, a defnyddio adnoddau a dulliau ychwanegol i ateb cwestiynau penodol, adnabod patrymau a chynhyrchu ystadegau syml.</p>
+        <p>Mae'r set ddata sy'n cael ei defnyddio yn y gweithgaredd hwn yn rhan o'r casgliadau cyhoeddus o dan ofal Llyfrgell Genedlaethol Cymru, ac mae llawer mwy ar gael. Os oes gennych chi ddiddordeb mewn pwnc penodol, rhowch gynnig ar archwilio set ddata arall a gweld pa gasgliadau sy'n bosib i'w llunio gan ddefnyddio'r sgiliau rydych chi wedi'u datblygu yma.</p>
+        <p>Gobeithio i chi fwynhau'r gweithgaredd hwn.</p>
+        <p class="lineBreak"></p>
+    </div>
   </div>
   <div id="english" style="display: none;">
     <div class="lang">

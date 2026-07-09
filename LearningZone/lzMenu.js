@@ -68,6 +68,8 @@ function createMenu(topic, all)
         createTile('whatIsDataSci', 'tileAreaGrid');
         createTile('graphs', 'tileAreaGrid');
         createTile('cVc', 'tileAreaGrid');
+        createTile('introPython', 'tileAreaGrid');
+        createTile('pythonCrimes', 'tileAreaGrid');
     }
     else if (topic === "engAll")
     {

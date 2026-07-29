@@ -41,6 +41,7 @@ function createMenu(topic, all)
         createTile('patchwork', 'tileAreaGrid');
         createTile('paddleBall', 'tileAreaGrid');
         createTile('intro2ArdC', 'tileAreaGrid');
+        createTile('exomarsGame', 'tileAreaGrid');
     }
     else if (topic === "crypto")
     {

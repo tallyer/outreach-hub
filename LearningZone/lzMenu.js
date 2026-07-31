@@ -27,6 +27,10 @@ function createMenu(topic, all)
         createTile('blender', 'tileAreaGrid');
         createTile('3dBenefits', 'tileAreaGrid');
     }
+    else if (topic === "ai")
+    {
+        createTile('responsUsage', 'tileAreaGrid');
+    }
     else if (topic === "bioinfo")
     {
         createTile('genomeGame', 'tileAreaGrid');

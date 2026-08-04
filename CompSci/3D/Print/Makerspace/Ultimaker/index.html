@@ -24,7 +24,8 @@
   <script src="../../../../../Templates/Scripts/guidePages.js"></script>
   
 </heading>
-<body onload="activateJS('compSci', 'underDev', '8')">
+<body onload="activateJS('compSci', 'done', '8')">
+  <!--Listed as 'done' but some sections still need content-->
   <div id="aberLogoHeader"></div>
   <div id="banner"></div>
   <div id="mainBody"></div>
@@ -527,6 +528,9 @@
           </div>
         </div>          
       </div>
+      <br>
+      <br>
+      <center><button class="largeRevealButton" onclick="navTo('jumpTo', '0')">Return to Index</button></center>
       <p class="lineBreak"></p>
       <div id="midAirPrint" style="display: none;">
         <h3>Extrusion stopping during the print</h3>
@@ -536,7 +540,7 @@
         <ul>
           <li><p>Ran out of Filament: Start again with a new filament, making sure you have enough (your slicer software should provide an estimate of length/weight needed).</p></li>
           <li><p>Tangled Filament: Unload the filament, untangle the reel and reload.</p></li>
-          <li><p>Snapped Filament: Unload the filament and remove all sections before before reloading, or changing to a new one. Check to see if the reel is brittle - if so, remove it from circulation and place it in a filament bag with silica gel to help dry it out. </p></li>
+          <li><p>Snapped Filament: Unload the filament and remove all sections before reloading, or changing to a new one. Check to see if the reel is brittle - if so, remove it from circulation and place it in a filament bag with silica gel to help dry it out. </p></li>
           <li><p>Blocked Nozzle: It is rare for a print to stop midway due to a nozzle blockage (unless you're using glitter PLA - which can cause blockages at any point in a print), but in almost all scenarios a nozzle blockage develops. This is because filament ends up stuck in the hot-end for a period of time, baking/burning it.</p></li>
         </ul>
       </div>
@@ -544,19 +548,44 @@
         <h3>Warped Prints</h3>
         <p>This is a common issue with printing - edges curling and/or layers failing to stick together.</p>
         <p>It is also one of the harder issues to isolate the cause of.</p>
-        <!--Room temp/drafts-->
-        <!--Supports-->
-        <!--Bed Level-->
+        <p>Here are the reasons we've witnessed for this on the Ultimaker.</p>
+        <ul>
+          <li><p>Room Temperature: Needs to be warm without any draft to improve adhesion.</p></li>
+          <li><p>Incorrect Supports: Prints with little contact on the bed need additional support such as a brim.</p></li>
+          <li><p>Bed Not Level: If the printer bed has not been correctly levelled it prevents even bed adhesion.</p></li>
+          <li><p>Incorrect Bed Level: If the bed height is off it affects the adhesion of the first level. Should be the same distance as the thickness of a piece of paper.</p></li>
+          <li><p>Warped Glass Bed Plate: This can happen but very rarely and only after years of use. Only solution is to replace.</p></li>
+        </ul>
       </div>
       <div id="supportIssues" style="display: none;">
-        <!--Break easily-->
-        <!--Air-gaps-->
+        <h3>Support Issues</h3>
+        <p>It is always good practice to try and minimise the amount of support required during the slicing proces.</p>
+        <p>First, there is the issue of supports failing.</p>
+        <p>Here are the reasons we've witnessed for this on the Ultimaker.</p>
+        <ul>
+          <li><p>Wrong Support Type: There are a number of different support types and densities available during slicing.</p></li>
+          <li><p>Lack of a Brim: Support structures are weaker by design, therefore need additional adhesion aid.</p></li>
+          <li><p>Too Weak: Need to increase the support density during slicing.</p></li>
+          <li><p>Incorrect Bed-level/Height: As with any printing issues, the bed-level/height has an impact on success rates.</p></li>
+        </ul>
+        <p>Secondly, there is the issue of supports being too good...</p>
+        <p>This means that the scaffolding becomes very hard to separate from the print.</p>
+        <p>To resolve this, you need to increase the 'air-gap' between the support and the print within the slicer. 0.2mm is generally a good starting point.</p>
       </div>
       <div id="printFails" style="display: none;">
-        <!--Layer Shifting-->
-        <!--lack of supports-->
-        <!--Bad positioning-->
-        <!--Wrong .gcode-->
+        <h3>Print Fails</h3>
+        <p>There are so many different ways that a print may fail other than those already covered. We've included those experienced so far with this printer below.</p>
+        <p><strong>Horizontal shift between layers</strong></p>
+        <p>If the print is knocked on the bed the nozzle will continue to print in the original location creating a shift between the layers.</p>
+        <p><strong>Failed Bridging</strong></p>
+        <p>If a print has any angle over 50&deg; it will need supports. Complex prints will need additional support using the 'everywhere' option instead of 'buildplate only' in the slicer.</p>
+        <p><strong>Bad Positioning</strong></p>
+        <p>We've had prints fail due to bad positioning where the orientation is not appropriate. For example small cylinders should be printed on their flat end with a brim, not the curved edges.</p>
+        <p><strong>Wrong Gcode</strong></p>
+        <p>It is really important to ensure you have the correct printer selected in the slicer during processing. Gcode differs between models as well as brands - they include the calibration for the printer. If sliced for the wrong printer, there can be a mix of different failures.</p>
+        <p>Just look at the two printers in the Makerspace, they both use gcode but one needs calibration to move the print bed along the y-axis, whilst the other moves the print bed on the z-axis.</p>
+        <p><strong>Bird Nest</strong></p>
+        <p>This happens when left to extrude with either a corrupt gcode file or during a filament change. This is why we ask you stay to ensure the print begins as expected. Also, don't get yourself locked out of the Makerspace during a filament change (if you do, please notify us on Discord).</p>
       </div>
     </div>
     <div id="section7" style="display: none;">
@@ -567,6 +596,10 @@
         <p>Instructions coming soon</p>
         <!--Once you start....-->
       </div>
+      <div id="feederCleans">
+        <h3>Unblocking the nozzle</h3>
+        <p>Instructions coming soon</p>
+      </div>
       <div id="buildPlate">
         <h3>Removing/Replacing the build-plate</h3>
         <p>Instructions coming soon</p>
@@ -574,23 +607,32 @@
       <div id="nozzleChange">
         <h3>Changing/Replacing the nozzle</h3>
         <p>Instructions coming soon</p>
-      </div>
-      <div id="feederCleans">
-
-      </div>
+      </div>      
       <div id="screenIssues">
-        
+        <h3>Screen Issues</h3>
+        <p>Instructions coming soon</p>
+      </div>
+      <div id="hotendAssembly">
+        <h3>Printhead Assembly</h3>
+        <p>Instructions coming soon</p>
       </div>
       <div id="replacements">
+        <h3>Replacement Parts</h3>
+        <p>Details coming soon</p>
         <!--Nozzles link to bed level-->
         <!--Heat-blocks link to bed level-->
         <!--Filaments-->
         <!--Build-Plate link to bed level-->
       </div>
+      <center><button class="largeRevealButton" onclick="navTo('jumpTo', '0')">Return to Index</button></center>
+      <p class="lineBreak"></p>
     </div>
     <div id="section8" style="display: none;">
       <h2>Still Stuck?</h2>
-      <p>Content coming soon</p>
+      <p>Please contact us via our Makerspace Discord server (QR code in Makerspace) or email Hannah Dee and/or Tally Roberts.</p>
+      <p>We shall then add the issue and solution to this guide.</p>
+      <center><button class="largeRevealButton" onclick="navTo('jumpTo', '0')">Return to Index</button></center>
+      <p class="lineBreak"></p>
     </div>
     
   </div>

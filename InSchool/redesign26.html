@@ -23,7 +23,7 @@
   <script src="https://outreach-hub.aber.ac.uk/Templates/Scripts/genericV2.js"></script>
   
 </heading>
-<body onload="activateJS(dept, 'underDev')">
+<body onload="activateJS('homePage', 'underDev')">
   <div id="aberLogoHeader"></div>
   <div id="banner"></div>
   <div id="mainBody"></div>
@@ -38,10 +38,113 @@
     <div class="lang">
       <p><a class="langTab" href="./index.html?cy=1">Cymraeg</a></p>
     </div>
-    <h1>Outreach Activities</h1>
-    <p>We offer a wide range of different educational sessions for children of all ages.</p>
-    <p>If you are looking for sessions regarding UCAS applications, personal statements, and/or degree scheme talks - please .</p>
-  </div>
+    <div>
+        <h1>Outreach Activities</h1>
+        <p>We offer a wide range of different educational sessions for children of all ages.</p>
+        <p>Click on any of the headings below to find out what is available for each stage of the curriculum</p>
+    </div>
+    <div>
+        <a onclick="reveal('sect1')" style="cursor: pointer;"><h2>KS1</h2></a>
+        <div id="sect1" style="display: none;">
+            <p>Here are some examples of sessions provided.</p>
+            <ul>
+                <li><p><strong>Junior Coding:</strong> A session introducing basic coding using Scratch Jr.</p></li>
+                <li><p><strong>What is a Robot?:</strong> Recognising that robots come in different shapes and sizes.</p></li>
+                <li><p><strong>Monster Lab:</strong> Creating their own monsters and then determining suitable environments and diets.</p></li>
+            </ul>
+            <p>Contact us on <a href="mailto:outreach@aber.ac.uk">outreach@aber.ac.uk</a> for more information.</p>
+        </div>
+    </div>
+    <div>
+        <a onclick="reveal('sect2')" style="cursor: pointer;"><h2>KS2</h2></a>
+        <div id="sect2" style="display: none;">
+            <p>Here are some examples of sessions provided.</p>
+            <ul>
+                <li><p><strong>Introduction to BBC Micro:Bits:</strong> Learning how to use Makecode to program Micro:Bits.</p></li>
+                <li><p><strong>Lander Challenge:</strong> Designing and building a safe way to drop a Micro:Bit. Uses real-time data collection to measure success.</p></li>
+                <li><p><strong>Monster Lab:</strong> Creating their own monsters and then determining suitable environments and diets.</p></li>
+                <li><p><strong>Wind Turbine Challenge:</strong> Learning about wind turbines, then engineering their own. A testing rig allows learners to measure their success.</p></li>
+                <li><p><strong>Additional Micro:Bit Activities:</strong> We've developed a range of different activities including milk carton robots, line following robots, autonomated greenhouses, and remote control vehicles.</p></li>
+                <li><p><strong>Rockets:</strong> Learning about rockets before creating their own for launch using an air pressure cannon.</p></li>
+                <li><p><strong>Scratch Animation:</strong> From storyboards to full animations using Scratch software.</p></li>
+                <li><p><strong>What is a Robot?:</strong> Breaking misconceptions and helping understand what makes a robot more than just a computer.</p></li>
+            </ul>
+            <p>Contact us on <a href="mailto:outreach@aber.ac.uk">outreach@aber.ac.uk</a> for more information.</p>
+        </div>
+    </div>
+    <div>
+        <a onclick="reveal('sect3')" style="cursor: pointer;"><h2>KS3</h2></a>
+        <div id="sect3" style="display: none;">
+            <p>Here are some examples of sessions provided.</p>
+            <ul>
+                <li><p><strong>Self-driving Robots:</strong> Using Micro:Bits and robot units to understand the complexity of creating self-driving cars.</p></li>
+                <li><p><strong>Lander Challenge:</strong> Designing and building a safe way to drop a Micro:Bit. Uses real-time data collection to measure success.</p></li>
+                <li><p><strong>DNA Alien:</strong> Introducing the concepts of genetic coding and the level of combinatorics required.</p></li>
+                <li><p><strong>Wind Turbine Challenge:</strong> Learning about wind turbines, then engineering their own. A testing rig allows learners to measure their success.</p></li>
+                <li><p><strong>Introduction to Electronics:</strong> Creating programmable Micro:Bit circuits involving input and output.</p></li>
+                <li><p><strong>Science of Colours:</strong> How light and colour affect what we see.</p></li>
+                <li><p><strong>Scratch Animation:</strong> From storyboards to full animations using Scratch software.</p></li>
+            </ul>
+            <p>Contact us on <a href="mailto:outreach@aber.ac.uk">outreach@aber.ac.uk</a> for more information.</p>
+        </div>
+    </div>
+    <div>
+        <a onclick="reveal('sect4')" style="cursor: pointer;"><h2>GCSE</h2></a>
+        <div id="sect4" style="display: none;">
+            <p><strong>Subject Specific:</strong></p>
+            <p>Academic workshops, available in a variety of different subjects, delivered by Aberystwyth University experts, conducted face-to-face or virtually.</p>
+            <p>The full list and how to book can be found on the university's <a class="brandedLink" href="https://www.aber.ac.uk/en/study-with-us/ug-studies/hub/aberworkshops/" target="_blank">AberWorkshops page</a></p>
+            <p>Here are some examples of sessions provided.</p>
+            <p><strong>General Sessions:</strong></p>
+            <p>We also provide a selection of GCSE appropriate activities that do not require prior knowledge of the subject. Some examples are given below.</p>
+            <ul>
+                <li><p><strong>Self-driving Robots:</strong> Using Micro:Bits and robot units to understand the complexity of creating self-driving cars.</p></li>
+                <li><p><strong>Lander Challenge:</strong> Designing and building a safe way to drop a Micro:Bit. Uses real-time data collection to measure success.</p></li>
+                <li><p><strong>Introduction to Bioinformatics:</strong> Introducing the concepts of genetic coding and the level of combinatorics requiring data science techniques to analyse.</p></li>
+                <li><p><strong>Wind Turbine Challenge:</strong> Learning about wind turbines, then engineering their own. A testing rig allows learners to measure their success.</p></li>
+                <li><p><strong>Introduction to Electronics:</strong> Creating programmable Micro:Bit circuits involving input and output.</p></li>
+                <li><p><strong>Sensor Circus:</strong> Identifying sensors and other devices through testing.</p></li>
+                <li><p><strong>The Colour of Mars:</strong> The complexity of determining the true colour of objects on Mars.</p></li>
+                <li><p><strong>Cryptography Challenge:</strong> Introducing both classic and modern encryption systems.</p></li>
+                <li><p><strong>Does AI Exist:</strong> An interactive debate on whether Artificial Intelligence really exists.</p></li>
+                <li><p><strong>Cost Vs Benefit of AI:</strong> Looking at and beyond LLMs (ChatGPT, Claude, Copilot, Gemini) and whether they are worth the cost.</p></li>
+                <li><p><strong>Python Analysis of Welsh Crime & Punishment:</strong> How to use Python to retreive relevant information from a large real-world dataset.</p></li>
+                <li><p><strong>Curious Mathematics:</strong> Investigating M&ouml;bius strips and/or non-transitive dice.</p></li>
+            </ul>
+            <p>Contact us on <a href="mailto:outreach@aber.ac.uk">outreach@aber.ac.uk</a> for more information.</p>
+        </div>
+    </div>
+    <div>
+        
+    </div>
+    <div>
+        <a onclick="reveal('sect5')"  style="cursor: pointer;"><h2>A-Level</h2></a>
+        <div id="sect5" style="display: none;">
+            <p><strong>Applying to University:</strong></p>
+            <p>If you are looking for sessions regarding UCAS applications, personal statements, and/or degree scheme talks - please email <a class="brandedLink" href="mailto:student-recruitment@aber.ac.uk">student-recruitment@aber.ac.uk</a>.</p>
+            <p><strong>Subject Specific:</strong></p>
+            <p>Academic workshops, available in a variety of different subjects, delivered by Aberystwyth University experts, conducted face-to-face or virtually.</p>
+            <p>The full list and how to book can be found on the university's <a class="brandedLink" href="https://www.aber.ac.uk/en/study-with-us/ug-studies/hub/aberworkshops/" target="_blank">AberWorkshops page</a></p>
+            <p><strong>General Sessions:</strong></p>
+            <p>We also provide a selection of A-Level appropriate activities that do not require prior knowledge of the subject. Here are some examples:</p>
+            <ul>
+                <li><p><strong>The Colour of Mars:</strong> The complexity of determining the true colour of objects on Mars.</p></li>
+                <li><p><strong>Cryptography Challenge:</strong> Introducing both classic and modern encryption systems.</p></li>
+                <li><p><strong>Does AI Exist:</strong> An interactive debate on whether Artificial Intelligence really exists.</p></li>
+                <li><p><strong>Cost Vs Benefit of AI:</strong> Looking at and beyond LLMs (ChatGPT, Claude, Copilot, Gemini) and whether they are worth the cost.</p></li>
+                <li><p><strong>Curious Mathematics:</strong> Investigating M&ouml;bius strips and/or non-transitive dice.</p></li>
+            </ul>            
+        </div>
+        
+    </div>
+    <div>
+        <h2>Cannot find what you're looking for...</h2>
+        <p>Please, do not hesitate to contact <a class="brandedLink" href="mailto:outreach@aber.ac.uk">outreach@aber.ac.uk</a>.</p>
+        <p>We design sessions/resources around curriculum, projects, topics, current affairs, and most importantly - what educators tell us they need.</p>
+    </div>
+    
+    
+</div>
   
   <div id="homePageButton"></div>
 </body>

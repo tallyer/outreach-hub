@@ -13,6 +13,7 @@ function insertContent(newContent, idName)
 {document.getElementById(idName).innerHTML = newContent;}
 
 /*For moving hidden content to visible divs */
+/*REMEMBER: This creates a copy of the source!*/
 function contentSelection(what, where) 
 {document.getElementById(where).innerHTML = document.getElementById(what).innerHTML;}
 

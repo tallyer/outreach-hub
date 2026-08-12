@@ -77,9 +77,7 @@ function activateJS(page, status, extra)
   if (deptMenu != undefined && extra != 'lz2') {
     contentSelection(deptMenu, 'menuArea');
   }
-  else if (extra === 'lz2' ){
-      deptMenu = 'new';
-    }
+
 
   /*Visible only when the correct param included*/
   if (who === 'me') {
@@ -257,8 +255,11 @@ function activateJS(page, status, extra)
     hide('subjectMenu'); 
     createMenu(dept+"All"); //function defined in lz.js         
   }
-  if (extra ==="lz2") {
+  if (extra ==="lz2" && deptMenu != undefined) {
     deptSelect(deptMenu);
+  }
+  else if (extra === "lz2"){
+    deptSelect('new');
   }
   
 

@@ -1,0 +1,22 @@
+.mTT {
+    grid-area: mTT;
+}
+.mTI {
+    grid-area: mTI;
+}
+.mTD {
+    grid-area: mTD;
+}
+.mTG {
+    display: grid;
+    width: 100%;
+    grid-gap: 1%;
+    grid-template-areas:
+    'mTT mTT mTT mTT'
+    'mTI mTD mTD mTD';
+    grid-template-columns: 24% 24% 24% 24%;
+}
+.mTG:Hover {
+  background-color: #ffcc00;
+  border-radius: 2rem;
+}

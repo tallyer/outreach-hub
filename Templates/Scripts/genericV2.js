@@ -4,7 +4,9 @@ var cy = urlParams.get('cy');
 var deptMenu = urlParams.get('deptMenu');
 var who = urlParams.get('its');
 var dept = urlParams.get('dept');
-var puzzle = urlParams.get('puzzle')
+var puzzle = urlParams.get('puzzle');
+var topic = urlParams.get('topic');
+var level = urlParams.get('level');
 
 /*For page generation*/
 function insertContent(newContent, idName)
@@ -72,9 +74,12 @@ function activateJS(page, status, extra)
   }
 
   /*Decides which menu to display as default*/
-  if (deptMenu != undefined) {
+  if (deptMenu != undefined && extra != 'lz2') {
     contentSelection(deptMenu, 'menuArea');
   }
+  else if (extra === 'lz2' ){
+      deptMenu = 'new';
+    }
 
   /*Visible only when the correct param included*/
   if (who === 'me') {
@@ -252,6 +257,10 @@ function activateJS(page, status, extra)
     hide('subjectMenu'); 
     createMenu(dept+"All"); //function defined in lz.js         
   }
+  if (extra ==="lz2") {
+    deptSelect(deptMenu);
+  }
+  
 
  
   /*Special page additions*/

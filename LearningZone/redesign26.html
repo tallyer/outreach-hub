@@ -1,0 +1,75 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Learning Zone</title>
+
+  <link rel="stylesheet" href="../Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../Templates/Styles/grids.css">
+  <link rel="stylesheet" href="./lzMenu26.css">
+  <script src="../Templates/Scripts/genericV2.js"></script>
+  <script src="./lzMenu26.js"></script>
+
+</heading>
+<body onload="activateJS('homePage', 'underDev', 'lz2')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div id="mainBody"></div>
+
+  <div id="cymraeg" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" href="./redesign26.html?cy=0">English</a></p>
+    </div>
+    <!--Welsh content here-->
+  </div>
+  <div id="english" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" href="./redesign26.html?cy=1">Cymraeg</a></p>
+    </div>
+    <h1>Learning Zone</h1>
+    <div class="twoColumnGrid1to3">
+        <div>
+            <div id="subjectMenu" style="display: block;">
+                <br>
+                <a href="./redesign26.html?cy=0&deptMenu=business"><button type="button" class="sideMenuLink">Business</button></a>
+                <a href="./redesign26.html?cy=0&deptMenu=compSci"><button type="button" class="sideMenuLink">Computer Science</button></a>
+                <button type="button" class="sideMenuLink">Data Science</button>
+                <button type="button" class="sideMenuLink">Engineering</button>
+                <button type="button" class="sideMenuLink">Mathematics</button>
+                <button type="button" class="sideMenuLink">Physics</button>
+            </div>
+            <div id="topicMenu"></div>
+            <div id="levelMenu"></div>
+        </div>
+        <div id="tileArea"></div>
+    </div>
+    <div id="storageSpace" style="display: none;">
+      <!--Business-->
+      <div id="aLevelSeries" class="menuTile business" style="display: none;">
+        <div class="mTG">
+          <div class="mTT"><h3>A-Level Series</h3></div>  
+          <div class="mTI"><img width="95%" src="https://outreach-hub.aber.ac.uk/Archive/Business/Images/A-LevelSeriesTile.png" alt=""></div>
+          <div class="mTD"><p>Welcome to Aberystwyth Business School's Video Lecture Series. These lectures are in-line with the A-level Business Studies Curriculum across the UK.</p></div>
+        </div>             
+      </div>
+      <div id="businessGloss" class="menuTile business" style="display: none;">
+        <div class="mTG">
+          <div class="mTT"><h3>Glossary of Business Terms</h3></div>  
+          <div class="mTI"><img width="95%" src="https://outreach-hub.aber.ac.uk/Archive/Business/Images/Glossary-Icon.jpg" alt=""></div>
+          <div class="mTD"><p>Glossary of Business Terms</p></div>
+        </div>             
+      </div>
+      <!--CompSci-->
+      <div id="3DRobot" class="menuTile compSci" style="display: none;">
+        <div class="mTG">
+          <div class="mTT"><h3>Designing a Robot in Tinkercad</h3></div>  
+          <div class="mTI"><img width="95%" src="https://outreach-hub.aber.ac.uk/CompSci/Icons/Tinkercad-Robot-Icon.jpg" alt=""></div>
+          <div class="mTD"><p>This is a video workshop for beginners in 3D designing. We use Tinkercad as a free in-browser starter platform for learning to create 3d models.</p></div>
+        </div>             
+      </div>
+    </div>
+  </div>
+  
+  <div id="homePageButton"></div>
+</body>
+</html>
+

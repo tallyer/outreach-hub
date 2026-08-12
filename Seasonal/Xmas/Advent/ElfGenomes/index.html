@@ -183,12 +183,88 @@
       <br>
       <a class="lineBreak"></a>
       <br>
-      <div style="text-align: right; margin-right: 1rem;">
-        <button type="button" class="revealButton" onclick="reveal('answer')">Reveal answer...</button>
-        <div id="answer" style="display: none;">
-          <p><strong style="font-weight: bolder;">AGGTG</strong></p>
-        </div>
+      <div class="threeColumnGrid">
+        <div><button type="button" class="revealButton" onclick="contentSelection('hints', 'helpSection')">Hints</button></div>
+        <div><button type="button" class="revealButton" onclick="contentSelection('walkThru', 'helpSection')">Walk-through</button></div>
+        <div><button type="button" class="revealButton" onclick="contentSelection('answer', 'helpSection')">Answer</button></div>
       </div>
+      <div id="helpSection">
+
+      </div>
+      <div id="hints" style="display: none;">
+        <h3>Hints</h3>
+        <ol>
+          <li><p>Below are the five features that change: 
+            <ul>
+              <li><strong>Skin Colour</strong>: White, green, blue, or brown.</li>
+              <br>
+              <li><strong>Blush Pattern/Face Markings</strong>: Freckles, spirals, circles, or stripes.</li>
+              <br>
+              <li><strong>Eye Colour</strong>: Blue, yellow, black, or green.</li>
+              <br>
+              <li><strong>Hair Colour</strong>: Blue, white, black, or red</li>
+              <br>
+              <li><strong>Eyebrow colour</strong>: Silver, purple, blue, or black.</li>
+            </ul>
+          </p></li>
+          <li><p>You will first need to work out what each part of the code controls and then find the matching traits/genome for the mystery elf.</p></li>
+          <li><p>Start by looking at the elves with genomes that share only one of the code letters (ie. AATA<strong>T</strong> and CCAG<strong>T</strong> or CCC<strong>G</strong>G and TAG<strong>G</strong>A).</p></li>
+          <li><p>There is one trait that the mystery elf has which is not shared with any others - this means one part of the genome is unique.</p></li>
+        </ol>
+        <p class="lineBreak"></p>
+      </div>
+      <div id="walkThru" style="display: none;">
+        <h3>Walk-through</h3>
+        <ol>
+          <li><p>You need to identify the five traits that change and all four possible versions (one for each of the letters of A, C, G. and T).</p>
+          <p>Below are the five features that change: 
+            <ul>
+              <li><strong>Skin Colour</strong>: White, green, blue, or brown.</li>
+              <br>
+              <li><strong>Blush Pattern/Face Markings</strong>: Freckles, spirals, circles, or stripes.</li>
+              <br>
+              <li><strong>Eye Colour</strong>: Blue, yellow, black, or green.</li>
+              <br>
+              <li><strong>Hair Colour</strong>: Blue, white, black, or red</li>
+              <br>
+              <li><strong>Eyebrow colour</strong>: Silver, purple, blue, or black.</li>
+            </ul></p>
+          </li>
+          <li><p>The elves with the genomes of AATA<strong>T</strong> and CCAG<strong>T</strong> - as highlighted, share one section of code. Therefore, they must have one trait in common - their blush pattern/facial markings. This tells us that the fifth letter of the code controls this trait.</p></li>
+          <li><p>The elves with the genomes of CCC<strong>G</strong>G and TAG<strong>G</strong>A - again, share one section of code. This tells us that the fourth letter determines the colour of their eyebrows.</li>
+          <li><p>To calculate what the third letter controls we can look at the elves with the genomes of CCCGG and TGCAA. The only trait they share is hair colour.</p></li>
+          <li><p>By looking at the elves with genomes of TAGGA and TGCAA we can identify which trait the first letter controls. They may share two sections of code, but we already know that the fifth letter controls the blush pattern/face markings.</p></li>
+          <li><p>This means the second letter must control the fifth listed trait.</p></li>
+          <li><p>Now, you have identified which trait each section of the code controls.</p></li>
+          <li><p>So, to write the genome for the mystery elf we need to match the code sections with other elves that share the same trait.</p>
+            <p>However, the mystery elf is the only one with black eyebrows - there is no-one to match it against. Instead, it must have a letter different to all the rest.</p>
+            <ul class="noDotList">
+              <li><strong>First letter</strong>: <em>Eye Colour</em> - A</li>
+              <li><strong>Second Letter</strong>: <em>Skin Colour</em> - G</li>
+              <li><strong>Third Letter</strong>: <em>Hair Colour</em> - G</li>
+              <li><strong>Fourth Letter</strong>: <em>Eyebrow Colour</em> - T</li>
+              <li><strong>Fifth Letter</strong>: <em>Blush Pattern</em> - G</li>
+            </ul>
+          </li>
+        </ol>
+        
+        <p></p>
+        <p class="lineBreak"></p>
+      </div>    
+      <div id="answer" style="display: none;">
+        <h3>Answer</h3>
+        <ul class="noDotList">
+              <li><strong>First letter</strong>: <em>Eye Colour</em> - A</li>
+              <li><strong>Second Letter</strong>: <em>Skin Colour</em> - G</li>
+              <li><strong>Third Letter</strong>: <em>Hair Colour</em> - G</li>
+              <li><strong>Fourth Letter</strong>: <em>Eyebrow Colour</em> - T</li>
+              <li><strong>Fifth Letter</strong>: <em>Blush Pattern</em> - G</li>
+            </ul>
+        
+
+        <p class="lineBreak"></p>
+      </div>
+      
       
       
     </div>

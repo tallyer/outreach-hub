@@ -64,7 +64,7 @@ function deptSelect(dept, topic)
         if (topic != undefined){
            document.getElementById(topic+"Button").classList.add("selectedButton"); 
         }
-        else if (dept === "compSci"){
+        else {
             document.getElementById(dept+"AllButton").classList.add("selectedButton");
         }
     }

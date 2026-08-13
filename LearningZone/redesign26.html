@@ -33,7 +33,9 @@
                 <br>
                 <br>
                 <a href="./redesign26.html?cy=0&deptMenu=business"><button id="businessButton" type="button" class="sideMenuLink">Business</button></a>
-                <div id="businessTopicMenu" style="display: none;"></div>
+                <div id="businessTopicMenu" style="display: none;">
+                  <a href="./redesign26.html?cy=0&deptMenu=business"><button id="businessAllButton" class="topicMenuButton bottomWhite">All</button></a>
+                </div>
                 <a href="./redesign26.html?cy=0&deptMenu=compSci"><button id="compSciButton" type="button" class="sideMenuLink">Computer Science</button></a>
                 <div id="compSciTopicMenu" style="display: none;">
                   <a href="./redesign26.html?cy=0&deptMenu=compSci"><button id="compSciAllButton" class="topicMenuButton">All</button></a>
@@ -45,15 +47,36 @@
                   <a href="./redesign26.html?cy=0&deptMenu=compSci&topic=robotics"><button id="roboticsButton" class="topicMenuButton bottomWhite">Robotics</button></a>
                 </div>
                 <a href="./redesign26.html?cy=0&deptMenu=dataSci"><button id="dataSciButton" type="button" class="sideMenuLink">Data Science</button></a>
-                <div id="dataSciTopicMenu" style="display: none;"></div>
+                <div id="dataSciTopicMenu" style="display: none;">
+                  <a href="./redesign26.html?cy=0&deptMenu=dataSci"><button id="dataSciAllButton" class="topicMenuButton bottomWhite">All</button></a>
+                </div>
                 <a href="./redesign26.html?cy=0&deptMenu=engineering"><button id="engineeringButton" type="button" class="sideMenuLink">Engineering</button></a>
-                <div id="engineeringTopicMenu" style="display: none;"></div>
+                <div id="engineeringTopicMenu" style="display: none;">
+                  <a href="./redesign26.html?cy=0&deptMenu=engineering"><button id="engineeringAllButton" class="topicMenuButton">All</button></a>
+                  <a href="./redesign26.html?cy=0&deptMenu=engineering&topic=electronics"><button id="electronicsButton" class="topicMenuButton">Electronics</button></a>
+                  <a href="./redesign26.html?cy=0&deptMenu=engineering&topic=sustainability"><button id="sustainabilityButton" class="topicMenuButton bottomWhite">Sustainability</button></a>
+                  
+                </div>
                 <a href="./redesign26.html?cy=0&deptMenu=lifeSci"><button id="lifeSciButton" type="button" class="sideMenuLink">Life Sciences</button></a>
-                <div id="lifeSciTopicMenu" style="display: none;"></div>
+                <div id="lifeSciTopicMenu" style="display: none;">
+                  <a href="./redesign26.html?cy=0&deptMenu=lifeSci"><button id="lifeSciAllButton" class="topicMenuButton bottomWhite">All</button></a>
+                </div>
                 <a href="./redesign26.html?cy=0&deptMenu=maths"><button id="mathsButton" type="button" class="sideMenuLink">Mathematics</button></a>
-                <div id="mathsTopicMenu" style="display: none;"></div>
+                <div id="mathsTopicMenu" style="display: none;">
+                  <a href="./redesign26.html?cy=0&deptMenu=maths"><button id="mathsAllButton" class="topicMenuButton">All</button></a>
+                  <a href="./redesign26.html?cy=0&deptMenu=maths&topic=everyday"><button id="everydayButton" class="topicMenuButton">Everyday</button></a>
+                  <a href="./redesign26.html?cy=0&deptMenu=maths&topic=probability"><button id="probabilityButton" class="topicMenuButton">Probability</button></a>
+                  <a href="./redesign26.html?cy=0&deptMenu=maths&topic=applied"><button id="appliedButton" class="topicMenuButton">Applied</button></a>
+                  <a href="./redesign26.html?cy=0&deptMenu=maths&topic=investigations"><button id="investigationsButton" class="topicMenuButton">Investigations</button></a>
+                  <a href="./redesign26.html?cy=0&deptMenu=maths&topic=puzzles"><button id="puzzlesButton" class="topicMenuButton bottomWhite">Puzzles</button></a>
+                </div>
                 <a href="./redesign26.html?cy=0&deptMenu=physics"><button id="physicsButton" type="button" class="sideMenuLink">Physics</button></a>
-                <div id="physicsTopicMenu" style="display: none;"></div>
+                <div id="physicsTopicMenu" style="display: none;">
+                  <a href="./redesign26.html?cy=0&deptMenu=physics"><button id="physicsAllButton" class="topicMenuButton">All</button></a>
+                  <a href="./redesign26.html?cy=0&deptMenu=physics&topic=astrophysics"><button id="astrophysicsButton" class="topicMenuButton">Astrophysics</button></a>
+                  <a href="./redesign26.html?cy=0&deptMenu=physics&topic=materials"><button id="materialsButton" class="topicMenuButton">Materials</button></a>
+                  <a href="./redesign26.html?cy=0&deptMenu=physics&topic=other-Physics"><button id="other-PhysicsButton" class="topicMenuButton">Other Physics</button></a>
+                </div>
             </div>
             <div id="topicMenu"></div>
             <div id="levelMenu"></div>
@@ -347,7 +370,7 @@
         </a>
       </div>
       <!--Sustainable Energy-->
-      <div id="arbedEngi" class="menuTile engineering sustainable physics" style="display: none;">
+      <div id="arbedEngi" class="menuTile engineering sustainability physics" style="display: none;">
         <a class="menuTileLink" href="https://outreach-hub.aber.ac.uk/Physics/Eisteddfod/arbrofion.html" target="_blank">
         <div class="mTG">
           <div class="mTT"><h3>Arbed Egni: Adeiladu Cell Solar</h3></div>  
@@ -390,7 +413,7 @@
         </div>             
         </a>
       </div>
-      <div id="diceCombos" class="menuTile maths probability investigation ks3" style="display: none;">
+      <div id="diceCombos" class="menuTile maths probability investigations ks3" style="display: none;">
         <a class="menuTileLink" href="https://outreach-hub.aber.ac.uk/Maths/DiceGames/diceCombo.html" target="_blank">
         <div class="mTG">
           <div class="mTT"><h3>Investigating Dice Combinations</h3></div>  
@@ -399,7 +422,7 @@
         </div>             
         </a>
       </div>
-      <div id="diceDuels" class="menuTile maths probability investigation ks3" style="display: none;">
+      <div id="diceDuels" class="menuTile maths probability investigations ks3" style="display: none;">
         <a class="menuTileLink" href="https://outreach-hub.aber.ac.uk/Maths/Probability/DiceDuelling/index.html" target="_blank">
         <div class="mTG">
           <div class="mTT"><h3>Dice Duelling</h3></div>  
@@ -455,7 +478,7 @@
         </a>
       </div>
       <!--Investigations-->
-      <div id="mobiusStrips" class="menuTile maths investigation geometry" style="display: none;">
+      <div id="mobiusStrips" class="menuTile maths investigations geometry" style="display: none;">
         <a class="menuTileLink" href="https://outreach-hub.aber.ac.uk/Maths/FunMaths/mobiusStrips.html" target="_blank">
         <div class="mTG">
           <div class="mTT"><h3>M&ouml;bius Strips</h3></div>  
@@ -465,7 +488,7 @@
         </a>
       </div>
       <!--Need a new link for the mathematics playground as it was hosted on the dcs-->
-      <!--<div id="mathsPlayground" class="menuTile maths investigation gcse aLevel" style="display: none;">
+      <!--<div id="mathsPlayground" class="menuTile maths investigations gcse aLevel" style="display: none;">
         <a class="menuTileLink" href="https://mathematicsplayground.dcs.aber.ac.uk/" target="_blank">
         <div class="mTG">
           <div class="mTT"><h3>Mathematics Playground</h3></div>  
@@ -476,7 +499,7 @@
       </div>-->
       
       <!--Puzzles-->
-      <div id="pp1" class="menuTile maths puzzle" style="display: none;">
+      <div id="pp1" class="menuTile maths puzzles" style="display: none;">
         <a class="menuTileLink" href="https://outreach-hub.aber.ac.uk/Maths/MathsChallenge/PuzzleSetOne/pack1.html" target="_blank">
         <div class="mTG">
           <div class="mTT"><h3>Puzzle Pack 1</h3></div>  
@@ -485,7 +508,7 @@
         </div>             
         </a>
       </div>
-      <div id="pp2" class="menuTile maths puzzle" style="display: none;">
+      <div id="pp2" class="menuTile maths puzzles" style="display: none;">
         <a class="menuTileLink" href="https://outreach-hub.aber.ac.uk/Maths/MathsChallenge/PuzzleSetTwo/pack2.html" target="_blank">
         <div class="mTG">
           <div class="mTT"><h3>Puzzle Pack 2</h3></div>  
@@ -494,7 +517,7 @@
         </div>             
         </a>
       </div>
-      <div id="pp3" class="menuTile maths puzzle" style="display: none;">
+      <div id="pp3" class="menuTile maths puzzles" style="display: none;">
         <a class="menuTileLink" href="https://outreach-hub.aber.ac.uk/Maths/MathsChallenge/PuzzleSetThree/pack3.html" target="_blank">
         <div class="mTG">
           <div class="mTT"><h3>Puzzle Pack 3</h3></div>  
@@ -503,7 +526,7 @@
         </div>             
         </a>
       </div>
-      <div id="pp4" class="menuTile maths puzzle" style="display: none;">
+      <div id="pp4" class="menuTile maths puzzles" style="display: none;">
         <a class="menuTileLink" href="https://outreach-hub.aber.ac.uk/Maths/MathsChallenge/PuzzleSetFour/pack4.html" target="_blank">
         <div class="mTG">
           <div class="mTT"><h3>Puzzle Pack 4</h3></div>  
@@ -512,7 +535,7 @@
         </div>             
         </a>
       </div>
-      <div id="pp5" class="menuTile maths puzzle" style="display: none;">
+      <div id="pp5" class="menuTile maths puzzles" style="display: none;">
         <a class="menuTileLink" href="https://outreach-hub.aber.ac.uk/Maths/MathsChallenge/PuzzleSetFive/pack5.html" target="_blank">
         <div class="mTG">
           <div class="mTT"><h3>Puzzle Pack 5</h3></div>  
@@ -521,7 +544,7 @@
         </div>             
         </a>
       </div>
-      <div id="pp6" class="menuTile maths puzzle" style="display: none;">
+      <div id="pp6" class="menuTile maths puzzles" style="display: none;">
         <a class="menuTileLink" href="https://outreach-hub.aber.ac.uk/Maths/MathsChallenge/PuzzleSetSix/pack6.html" target="_blank">
         <div class="mTG">
           <div class="mTT"><h3>Puzzle Pack 6</h3></div>  
@@ -530,7 +553,7 @@
         </div>             
         </a>
       </div>
-      <div id="pp7" class="menuTile maths puzzle" style="display: none;">
+      <div id="pp7" class="menuTile maths puzzles" style="display: none;">
         <a class="menuTileLink" href="https://outreach-hub.aber.ac.uk/Maths/MathsChallenge/PP7/pack7.html" target="_blank">
         <div class="mTG">
           <div class="mTT"><h3>Puzzle Pack 7</h3></div>  
@@ -539,7 +562,7 @@
         </div>             
         </a>
       </div>
-      <div id="pp8" class="menuTile maths puzzle" style="display: none;">
+      <div id="pp8" class="menuTile maths puzzles" style="display: none;">
         <a class="menuTileLink" href="https://outreach-hub.aber.ac.uk/Maths/MathsChallenge/PP8/pack8.html" target="_blank">
         <div class="mTG">
           <div class="mTT"><h3>Puzzle Pack 8</h3></div>  
@@ -606,7 +629,7 @@
         </a>
       </div>
       <!--Material Physics-->
-      <div id="coalVdiamond" class="menuTile physics materialPhys" style="display: none;">
+      <div id="coalVdiamond" class="menuTile physics materials" style="display: none;">
         <a class="menuTileLink" href="https://outreach-hub.aber.ac.uk/Physics/MaterialsPhysics/Diamonds/DiamondProperties/coalVsDiamond.html" target="_blank">
         <div class="mTG">
           <div class="mTT"><h3>Coal Vs Diamond</h3></div>  
@@ -615,7 +638,7 @@
         </div>             
         </a>
       </div>
-      <div id="carbonConstructs" class="menuTile physics materialPhys" style="display: none;">
+      <div id="carbonConstructs" class="menuTile physics materials" style="display: none;">
         <a class="menuTileLink" href="https://outreach-hub.aber.ac.uk/Physics/MaterialsPhysics/Diamonds/diamonds.html" target="_blank">
         <div class="mTG">
           <div class="mTT"><h3>Carbon Constructs</h3></div>  
@@ -625,7 +648,7 @@
         </a>
       </div>
       <!--Other-->
-      <div id="ynYrArdd" class="menuTile physics otherPhys" style="display: none;">
+      <div id="ynYrArdd" class="menuTile physics other-Physics" style="display: none;">
         <a class="menuTileLink" href="https://outreach-hub.aber.ac.uk/Physics/Eisteddfod/arbrofion.html" target="_blank">
         <div class="mTG">
           <div class="mTT"><h3>Cyfres: Arbrawf yn yr Ardd</h3></div>  
@@ -634,7 +657,7 @@
         </div>             
         </a>
       </div>
-      <div id="colours" class="menuTile physics otherPhys astrophysics" style="display: none;">
+      <div id="colours" class="menuTile physics other-Physics astrophysics" style="display: none;">
         <a class="menuTileLink" href="https://outreach-hub.aber.ac.uk/Physics/AstroPhysics/SolarSystem/Mars/Colours/index.html" target="_blank">
         <div class="mTG">
           <div class="mTT"><h3>Science of Colour</h3></div>  
@@ -643,7 +666,7 @@
         </div>             
         </a>
       </div>
-      <div id="physClimateWeb" class="menuTile physics otherPhys astrophysics" style="display: none;">
+      <div id="physClimateWeb" class="menuTile physics other-Physics astrophysics" style="display: none;">
         <a class="menuTileLink" href="https://www.aber.ac.uk/en/study-with-us/ug-studies/hub/aberystwyth-climate/#physics:-climate-change" target="_blank">
         <div class="mTG">
           <div class="mTT"><h3>Physics Webinar: Climate Change</h3></div>  

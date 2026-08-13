@@ -39,7 +39,7 @@ function deptSelect(dept, topic)
     
     if (topic != undefined){
         var topicHeading = capitalise(topic);
-        insertContent("<h2 id=\'tileHeading\'>"+heading+": "+topicHeading+"</h2>", "tileArea");
+        insertContent("<h2 id=\'tileHeading\'>"+heading+": "+topicHeading+"</h2><p>Click on an activity's description below to get started.</p>", "tileArea");
         /*The below needed the added div of #mainBody due to page generation creating a copy of the relevant language section - duplicating all relevant tiles.*/
         document.querySelectorAll('#mainBody .menuTile').forEach(menuTile => {
             if (menuTile.classList.contains(dept) && menuTile.classList.contains(topic)) {
@@ -48,7 +48,7 @@ function deptSelect(dept, topic)
         });        
     }
     else {
-        insertContent("<h2 id=\'tileHeading\'>"+heading+"</h2>", "tileArea");
+        insertContent("<h2 id=\'tileHeading\'>"+heading+"</h2><p>Click on an activity's description below to get started.</p>", "tileArea");
         /*The below needed the added div of #mainBody due to page generation creating a copy of the relevant language section - duplicating all relevant tiles.*/
         document.querySelectorAll('#mainBody .menuTile').forEach(menuTile => {
             if (menuTile.classList.contains(dept)) {

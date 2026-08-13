@@ -257,7 +257,7 @@ function activateJS(page, status, extra)
     createMenu(dept+"All"); //function defined in lz.js         
   }
   if (extra ==="lz2" && deptMenu != undefined) {
-    deptSelect(deptMenu);
+    deptSelect(deptMenu, topic);
   }
   else if (extra === "lz2"){
     deptSelect('new');

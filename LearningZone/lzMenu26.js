@@ -1,13 +1,72 @@
-function deptSelect(dept)
+function deptSelect(dept, topic)
 {
     clearContent('tileArea');
-    console.log(document.querySelectorAll('.menuTile'));
-    /*The below needed the added div of #mainBody due to page generation creating a copy of the relevant language section - duplicating all relevant tiles.*/
-    document.querySelectorAll('#mainBody .menuTile').forEach(menuTile => {
-        if (menuTile.classList.contains(dept)) {
-            moveContent(menuTile.id, 'tileArea');
-        }
+    document.querySelectorAll('.selectedButton').forEach(el => {
+        el.classList.remove('selectedButton');
     });
+    if (dept === "business")
+    {
+        var heading = "Business";
+    }
+    else if (dept === "compSci")
+    {
+        var heading = "Computer Science";
+    }
+    else if (dept === "dataSci")
+    {
+        var heading = "Data Science";
+    }
+    else if (dept === "engineering")
+    {
+        var heading = "Engineering";
+    }
+    else if (dept === "lifeSci")
+    {
+        var heading = "Life Sciences";
+    }
+    else if (dept === "maths")
+    {
+        var heading = "Mathematics";
+    }
+    else if (dept === "physics")
+    {
+        var heading = "Physics";
+    }
+    else
+    {
+        var heading = "New!";
+    }
+    
+    if (topic != undefined){
+        var topicHeading = capitalise(topic);
+        insertContent("<h2 id=\'tileHeading\'>"+heading+": "+topicHeading+"</h2>", "tileArea");
+        /*The below needed the added div of #mainBody due to page generation creating a copy of the relevant language section - duplicating all relevant tiles.*/
+        document.querySelectorAll('#mainBody .menuTile').forEach(menuTile => {
+            if (menuTile.classList.contains(dept) && menuTile.classList.contains(topic)) {
+                moveContent(menuTile.id, 'tileArea');
+            }
+        });        
+    }
+    else {
+        insertContent("<h2 id=\'tileHeading\'>"+heading+"</h2>", "tileArea");
+        /*The below needed the added div of #mainBody due to page generation creating a copy of the relevant language section - duplicating all relevant tiles.*/
+        document.querySelectorAll('#mainBody .menuTile').forEach(menuTile => {
+            if (menuTile.classList.contains(dept)) {
+                moveContent(menuTile.id, 'tileArea');
+            }
+        });
+    }
+    if (dept != "new"){
+        /*this if-statement is needed because there is no "newButton"*/
+        document.getElementById(dept+"Button").classList.add("selectedButton");
+        reveal(dept+"TopicMenu");
+        if (topic != undefined){
+           document.getElementById(topic+"Button").classList.add("selectedButton"); 
+        }
+    }
+    
+
+    
 }
 function clearContent(where)
 {
@@ -16,4 +75,9 @@ function clearContent(where)
 function moveContent(whatID, whereID)
 {
     document.getElementById(whereID).innerHTML += document.getElementById(whatID).innerHTML;
+}
+/*A function to capitalise the first letter of a single word variable name*/
+function capitalise(word)
+{
+    return word.charAt(0).toUpperCase() + word.slice(1);
 }

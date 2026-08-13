@@ -4,42 +4,69 @@ function deptSelect(dept, topic)
     document.querySelectorAll('.selectedButton').forEach(el => {
         el.classList.remove('selectedButton');
     });
-    if (dept === "business")
-    {
-        var heading = "Business";
+    /*This is creating the heading variables for each subject*/
+    if (cy === '1'){
+        if (dept === "gwyddor-Data"){
+            var heading = "Gwyddor Data";
+        }
+        else if (dept === "gwyddorau-Bywyd"){
+            var heading = "Gwyddorau Bywyd"
+        }
+        else if (dept === "newydd"){
+            var heading = "Newydd!"
+        }
+        else if (dept != undefined){
+            var heading = capitalise(dept);
+        }
+        else {
+            var heading = "Newydd!";
+        }
     }
-    else if (dept === "compSci")
-    {
-        var heading = "Computer Science";
+    else {
+        if (dept === "business")
+        {
+            var heading = "Business";
+        }
+        else if (dept === "compSci")
+        {
+            var heading = "Computer Science";
+        }
+        else if (dept === "dataSci")
+        {
+            var heading = "Data Science";
+        }
+        else if (dept === "engineering")
+        {
+            var heading = "Engineering";
+        }
+        else if (dept === "lifeSci")
+        {
+            var heading = "Life Sciences";
+        }
+        else if (dept === "maths")
+        {
+            var heading = "Mathematics";
+        }
+        else if (dept === "physics")
+        {
+            var heading = "Physics";
+        }
+        else
+        {
+            var heading = "New!";
+        }
     }
-    else if (dept === "dataSci")
-    {
-        var heading = "Data Science";
-    }
-    else if (dept === "engineering")
-    {
-        var heading = "Engineering";
-    }
-    else if (dept === "lifeSci")
-    {
-        var heading = "Life Sciences";
-    }
-    else if (dept === "maths")
-    {
-        var heading = "Mathematics";
-    }
-    else if (dept === "physics")
-    {
-        var heading = "Physics";
-    }
-    else
-    {
-        var heading = "New!";
-    }
+    
     
     if (topic != undefined){
         var topicHeading = capitalise(topic);
-        insertContent("<h2 id=\'tileHeading\'>"+heading+": "+topicHeading+"</h2><p>Use the search options on the left and then select an activity by clicking on its description.</p>", "tileArea");
+        if (cy === '1'){
+            insertContent("<h2 id=\'tileHeading\'>"+heading+": "+topicHeading+"</h2><p>Defnyddiwch yr opsiynau chwilio ar y chwith ac yna dewiswch weithgaredd drwy glicio ar ei ddisgrifiad.</p>", "tileArea");
+        }
+        else {
+            insertContent("<h2 id=\'tileHeading\'>"+heading+": "+topicHeading+"</h2><p>Use the search options on the left and then select an activity by clicking on its description.</p>", "tileArea");
+        }
+        
         /*The below needed the added div of #mainBody due to page generation creating a copy of the relevant language section - duplicating all relevant tiles.*/
         document.querySelectorAll('#mainBody .menuTile').forEach(menuTile => {
             if (menuTile.classList.contains(dept) && menuTile.classList.contains(topic)) {
@@ -48,7 +75,12 @@ function deptSelect(dept, topic)
         });        
     }
     else {
-        insertContent("<h2 id=\'tileHeading\'>"+heading+"</h2><p>Use the search options on the left and then select an activity by clicking on its description.</p>", "tileArea");
+        if (cy === '1'){
+            insertContent("<h2 id=\'tileHeading\'>"+heading+"</h2><p>Defnyddiwch yr opsiynau chwilio ar y chwith ac yna dewiswch weithgaredd drwy glicio ar ei ddisgrifiad.</p>", "tileArea");
+        }
+        else {
+            insertContent("<h2 id=\'tileHeading\'>"+heading+"</h2><p>Use the search options on the left and then select an activity by clicking on its description.</p>", "tileArea");
+        }
         /*The below needed the added div of #mainBody due to page generation creating a copy of the relevant language section - duplicating all relevant tiles.*/
         document.querySelectorAll('#mainBody .menuTile').forEach(menuTile => {
             if (menuTile.classList.contains(dept)) {

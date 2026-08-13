@@ -260,7 +260,13 @@ function activateJS(page, status, extra)
     deptSelect(deptMenu, topic);
   }
   else if (extra === "lz2"){
-    deptSelect('new');
+    if (cy === '1'){
+      deptSelect('newydd');
+    }
+    else {
+      deptSelect('new');
+    }
+    
   }
   
 

@@ -55,6 +55,7 @@ function deptSelect(dept, topic)
                 moveContent(menuTile.id, 'tileArea');
             }
         });
+        
     }
     if (dept != "new"){
         /*this if-statement is needed because there is no "newButton"*/
@@ -62,6 +63,9 @@ function deptSelect(dept, topic)
         reveal(dept+"TopicMenu");
         if (topic != undefined){
            document.getElementById(topic+"Button").classList.add("selectedButton"); 
+        }
+        else if (dept === "compSci"){
+            document.getElementById(dept+"AllButton").classList.add("selectedButton");
         }
     }
     

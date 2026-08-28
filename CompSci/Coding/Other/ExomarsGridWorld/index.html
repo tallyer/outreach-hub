@@ -69,7 +69,7 @@
               </ul>
             </p>
           </li>
-          <li><p><strong>Enfys</strong>: A laser spectrometer, built at Aberystwyth University, which can be pointed at a rock and tell us what it is made of.</p></li>
+          <li><p><strong>Enfys</strong>: A laser spectrometer, built at Aberystwyth University, which can be pointed at a rock to tell us what it is made of.</p></li>
         </ol>
         <p>Here is an image of the rig mounted on the <em>Rosalind Franklin's</em> mast:</p>
         <img width="75%" src="./Images/exomarsMast.png" alt="">
@@ -85,7 +85,7 @@
       <p>Instead, we will upload a series of commands each day after checking the results of the previous program and planning accordingly.</p>
       <p>The biggest challenge is that robots (including rovers) are computers and computers are really, really stupid.</p>
       <p>We must give them clear and detailed instructions about everything. If we miss one thing, the robot will not be able to deal with it.</p>
-      <p>AI systems are not yet able to help with this as they are trained using existing information.</p>
+      <p>AI systems are not yet able to help with this as they are trained using existing information and sometimes go wrong in unpredictable ways.</p>
       <p class="lineBreak"></p>
     </div>
     <div id="section2" style="display: none;">
@@ -123,7 +123,7 @@
         <p><code>left</code> or <code>turnleft</code> - turns the robot left by 90&deg;</p>
         <p><code>right</code> or <code>turnright</code> - turns the robot right by 90&deg;</p>
         <p><code>scan</code> - scans for life-forms</p>
-        <p><code>print "text"</code> - prints whatever the message inside the quotations says in the robot output.</p>
+        <p><code>print "text"</code> - prints the message inside the quotation marks to the robot output</p>
         <p><code>stop</code> - terminates (ends/stops) the program</p>
         <p>Below is an example program you can copy to help learn the basic controls.</p>
         <div class="codingBox">
@@ -195,7 +195,7 @@
       </div>
       <a onclick="reveal('sect04')" style="cursor: pointer;"><h3>If statements</h3></a>
       <div id="sect04" style="display: none;">
-        <p>If statements are used to tell the robot to only do something <em>if</em> a condition is met.</p>
+        <p>If statements are used to tell the robot to do something only  <em>if</em> a condition is met</p>
         <p><code>if <em>condition</em></code> - starts an if statement</p>
         <p><code>endif</code> - ends the if statement.</p>
         <p>Here is an example of using an if statement for you to test. This is an infinite loop so you will need to use the 'Stop Program' button in the Program Control.</p>
@@ -219,16 +219,16 @@
         <p><code>blocked</code> - the square in front is either outside the grid or contains an obstacle.</p>
         <p><code>facingscanned</code> - the square in front has already been scanned.</p>
         <p><code>onscanned</code> - the square that the robot is in has already been scanned.</p>
-        <p><code>movingright</code> - the robot is turning right.</p>
-        <p><code>movingleft</code> - the robot is turning left.</p>
+        <p><code>movingright</code> - the robot is moving right on the grid.</p>
+        <p><code>movingleft</code> - the robot is moving left on the grid.</p>
         <p><code>movingup</code> - the robot is moving up the grid.</p>
         <p><code>movingdown</code> - the robot is moving down the grid.</p>
         <p><code>allscanned</code> - all squares have been scanned.</p>
-      </div>
+      </div>      
       <a onclick="reveal('sect05')" style="cursor: pointer;"><h3>If-else statements</h3></a>
       <div id="sect05" style="display: none">
         <p>An if-else statement allows us to command the robot to do one thing if it meets a condition and something else if it doesn't.</p>
-        <p><code>else</code> - can be used in an if statement to give instructions if a condition is not met.</p>
+        <p><code>else</code> - can be used in an if statement to give instructions if none of the other conditions are met.</p>
         <p>Here is an example for you to test.</p>
         <div class="codingBox">
           <pre>
@@ -243,6 +243,22 @@
             </code>
           </pre>
         </div>
+      </div>
+      <a onclick="reveal('sect11')" style="cursor: pointer;"><h3>Opposite Conditions</h3></a>
+      <div id="sect11" style="display: none;">
+        <p><code>not</code> - can be used in an if statement to to give instructions if a condition is not met.</p>
+        <p>Here is an example for you to test.</p>
+        <pre>
+          <code>
+  begin
+    if not blocked
+      right
+    else
+      forward
+    endif
+  end
+          </code>
+        </pre>
       </div>
       <a onclick="reveal('sect06')" style="cursor: pointer;"><h3>If-else-if statements</h3></a>
       <div id="sect06" style="display: none;">

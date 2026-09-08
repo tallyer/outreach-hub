@@ -65,7 +65,13 @@ function activateJS(page, status, totalSections, homePage = "", extraLogo = "")
         {
             if (homePage === "maySeren")
             {
-                if (cy === '1') {contentSelection('cymraeg', 'mainBody'); homeButtonText = "Heriau Mai"}else {contentSelection('english', 'mainBody'); homeButtonText = "May Challenges"; cy = 0;}
+                if (cy === '1') {contentSelection('cymraeg', 'mainBody'); homeButtonText = "Heriau Mai"}
+                else {contentSelection('english', 'mainBody'); homeButtonText = "May Challenges"; cy = 0;}
+            }
+            else if (homePage === "octSeren")
+            {
+                if (cy === '1') {contentSelection('cymraeg', 'mainBody'); homeButtonText = "Heriau Hydref"}
+                else {contentSelection('english', 'mainBody'); homeButtonText = "May Challenges"; cy = 0;}
             }
         }
     else

@@ -160,30 +160,36 @@
   <div id="homePageButton"></div>
  <script>
 function checkPotionAnswers() {
-  // Select all number inputs inside your table
-  const inputs = document.querySelectorAll('.numberInputTable input');
+  // Target inputs directly inside tbody cells to ensure we only get user input boxes
+  const inputs = Array.from(document.querySelectorAll('#selectedContent .numberInputTable tbody input'));
+  
   let allFilled = true;
   let allCorrect = true;
 
   inputs.forEach(input => {
-    // Reading value or fallback to getAttribute('value') if pre-filled
-    const userVal = input.value !== "" ? input.value.trim() : (input.getAttribute('value') || "").trim();
+    // Read the current live value directly
+    const userVal = input.value ? input.value.toString().trim() : '';
     const targetAnswer = input.getAttribute('data-answer');
 
-    // 1. Reset class styles on each check
-    input.classList.remove('input-correct', 'input-incorrect');
+    // Reset styles
+    input.style.borderColor = '';
+    input.style.backgroundColor = '';
 
-    // 2. Check if field is empty
-    if (userVal === "") {
+    // Check if truly empty
+    if (userVal === '') {
       allFilled = false;
       return;
     }
 
-    // 3. Compare user input against correct answer
+    // Compare numerically
     if (parseFloat(userVal) === parseFloat(targetAnswer)) {
-      input.classList.add('input-correct');
+      input.style.border = 'solid 5px #00ff00';
+      input.style.backgroundColor = '#242753';
+      input.style.color = 'white';
     } else {
-      input.classList.add('input-incorrect');
+      input.style.border = 'solid 5px #ff0000';
+      input.style.backgroundColor = '#242753';
+      input.style.color = 'white';
       allCorrect = false;
     }
   });
@@ -192,13 +198,19 @@ function checkPotionAnswers() {
 
   if (!allFilled) {
     feedback.textContent = "Please fill in all the blank fields before checking!";
-    feedback.style.color = "#eccc68";
+    feedback.style.color = "black";
   } else if (allCorrect) {
     feedback.textContent = "Great job! All unit costs and profits are correct.";
-    feedback.style.color = "#2ed573";
+    feedback.style.color = "black";
+    feedback.style.backgroundColor = '#00ff00';
+    feedback.style.padding = '1rem';
+    feedback.style.borderRadius = '1rem';
   } else {
     feedback.textContent = "Some answers need another look. Check the red highlighted boxes!";
-    feedback.style.color = "#ff4757";
+    feedback.style.color = "black";
+    feedback.style.backgroundColor = 'red';
+    feedback.style.padding = '1rem';
+    feedback.style.borderRadius = '1rem';
   }
 }
 </script>

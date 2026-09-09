@@ -29,18 +29,8 @@
   text-align: center;
   border: 1px solid #242753;
   background-color: #ffcc00;
-  color: #fff;
+  color: black;
   border-radius: 4px;
-}
-/* Feedback State Colors */
-.numberInputTable input.correct {
-  border-color: #2ed573 !important;
-  background-color: #112a1f !important;
-}
-
-.numberInputTable input.incorrect {
-  border-color: #ff4757 !important;
-  background-color: #2a1118 !important;
 }
 
 /* Validation Button & Message */
@@ -49,29 +39,10 @@
   text-align: center;
 }
 
-#check-answers-btn {
-  background-color: #c9a050;
-  color: #1a1a2e;
-  border: none;
-  padding: 10px 20px;
-  font-weight: bold;
-  border-radius: 6px;
-  cursor: pointer;
-  font-size: 1rem;
-}
-
-#check-answers-btn:hover {
-  background-color: #e5b869;
-}
-
 #feedback-message {
   margin-top: 10px;
   font-weight: bold;
 }
-
-.feedback-success { color: #2ed573; }
-.feedback-error { color: #ff4757; }
-.feedback-warning { color: #eccc68; }
 
 /*Overflow container for screenwidth width - scroll bar*/
 .table-container {

@@ -160,29 +160,30 @@
   <div id="homePageButton"></div>
  <script>
 function checkPotionAnswers() {
-  // Target all input elements inside the potion table
+  // Select all number inputs inside your table
   const inputs = document.querySelectorAll('.numberInputTable input');
   let allFilled = true;
   let allCorrect = true;
 
   inputs.forEach(input => {
-    const rawVal = input.value.trim();
+    // Reading value or fallback to getAttribute('value') if pre-filled
+    const userVal = input.value !== "" ? input.value.trim() : (input.getAttribute('value') || "").trim();
     const targetAnswer = input.getAttribute('data-answer');
 
-    // 1. Check if empty
-    if (rawVal === '') {
+    // 1. Reset class styles on each check
+    input.classList.remove('input-correct', 'input-incorrect');
+
+    // 2. Check if field is empty
+    if (userVal === "") {
       allFilled = false;
-      input.style.borderColor = '#555';
       return;
     }
 
-    // 2. Compare numeric values
-    if (parseFloat(rawVal) === parseFloat(targetAnswer)) {
-      input.style.borderColor = '#2ed573';
-      input.style.backgroundColor = '#112a1f';
+    // 3. Compare user input against correct answer
+    if (parseFloat(userVal) === parseFloat(targetAnswer)) {
+      input.classList.add('input-correct');
     } else {
-      input.style.borderColor = '#ff4757';
-      input.style.backgroundColor = '#2a1118';
+      input.classList.add('input-incorrect');
       allCorrect = false;
     }
   });

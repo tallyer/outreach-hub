@@ -1,37 +1,54 @@
-
 function checkPotionAnswers() {
-  const inputs = document.querySelectorAll('.numberInputTable input[type="number"]');
+  // Target inputs directly inside tbody cells to ensure we only get user input boxes
+  const inputs = Array.from(document.querySelectorAll('#selectedContent .numberInputTable tbody input'));
+  
+  let allFilled = true;
   let allCorrect = true;
-  let filledCount = 0;
 
   inputs.forEach(input => {
-    const userAnswer = parseFloat(input.value.trim());
-    const correctAnswer = parseFloat(input.getAttribute('data-answer'));
+    // Read the current live value directly
+    const userVal = input.value ? input.value.toString().trim() : '';
+    const targetAnswer = input.getAttribute('data-answer');
 
-    if (input.value.trim() === '') {
-      input.classList.remove('correct', 'incorrect');
-      allCorrect = false;
-    } else if (userAnswer === correctAnswer) {
-      input.classList.add('correct');
-      input.classList.remove('incorrect');
-      filledCount++;
+    // Reset styles
+    input.style.borderColor = '';
+    input.style.backgroundColor = '';
+
+    // Check if truly empty
+    if (userVal === '') {
+      allFilled = false;
+      return;
+    }
+
+    // Compare numerically
+    if (parseFloat(userVal) === parseFloat(targetAnswer)) {
+      input.style.border = 'solid 5px #00ff00';
+      input.style.backgroundColor = '#242753';
+      input.style.color = 'white';
     } else {
-      input.classList.add('incorrect');
-      input.classList.remove('correct');
+      input.style.border = 'solid 5px #ff0000';
+      input.style.backgroundColor = '#242753';
+      input.style.color = 'white';
       allCorrect = false;
-      filledCount++;
     }
   });
 
   const feedback = document.getElementById('feedback-message');
-  if (filledCount < inputs.length) {
+
+  if (!allFilled) {
     feedback.textContent = "Please fill in all the blank fields before checking!";
-    feedback.className = "feedback-warning";
+    feedback.style.color = "black";
   } else if (allCorrect) {
     feedback.textContent = "Great job! All unit costs and profits are correct.";
-    feedback.className = "feedback-success";
+    feedback.style.color = "black";
+    feedback.style.backgroundColor = '#00ff00';
+    feedback.style.padding = '1rem';
+    feedback.style.borderRadius = '1rem';
   } else {
     feedback.textContent = "Some answers need another look. Check the red highlighted boxes!";
-    feedback.className = "feedback-error";
+    feedback.style.color = "black";
+    feedback.style.backgroundColor = 'red';
+    feedback.style.padding = '1rem';
+    feedback.style.borderRadius = '1rem';
   }
 }

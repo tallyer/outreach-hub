@@ -96,7 +96,7 @@
       <p>Sells for: 22 gold.</p>
       <h2>Challenge 1</h2>
       <section class="task-container">
-        <p>Calculate the unit cost of each ingredient, the total cost to brew each potion, and the final profit made per sale.</p>
+        <p>Complete the below table by calculating the unit cost of each ingredient, the total cost to brew each potion, and the final profit made per sale.</p>
         <center><table class="results numberInputTable">
           <thead>
             <tr>
@@ -139,81 +139,252 @@
         <p id="feedback-message"></p>
       </div>
       </section>
-      
+      <p>Once you've completed this challenge, please note down the answers as they will not be saved here and you will need them for the next section.</p>  
       <p class="lineBreak"></p>
-      <!--Using costs and price to determine profit using basic arithmetic with some ratios-->
     </div>
     <div id="section2" style="display: none;">
       <h2>Filling Customer Orders</h2>
-      <!--Developing confidence in profit calculations by determining cost and profit for set orders.-->
+      <p>The guild has received the following orders:</p>
+      <p><strong>Lord Malakor the Vampire</strong> is hosting an exclusive late-night gala in his dimly lit castle and needs 8 Night Vision potions so his non-vampire guests can see the buffet in total darkness. </p>
+      <p><strong>The Pumpkin King's Phantom Guard</strong> need 6 Ghost Walk Potions to slip through locked gates and stone walls during the annual Midnight Haunt parade.</p>
+      <p><strong>Griselda the Coven High Priestess</strong> wishes to instantly teleport across the magic market to gather rare midnight ingredients before sales close, her shopping will require 5 Shadow Step Potions.</p>
+      <p><strong>Ignis the Mischievious Gargoyle</strong> is looking to purchase 4 Dragon's Breath Potions to put on an unforgettable fiery performance atop the old castle ruins for Halloween night.</p>
+      <h3>Remember:</h3>
+      <p>The suppliers sell ingredients in packs:</p>
+      <table class="results">
+        <tr>
+          <th>Ingredient</th>
+          <th>Pack Size</th>
+          <th>Cost</th>
+        </tr>
+        <tr>
+          <td>Moonflower Petals</td>
+          <td>5 petals</td>
+          <td>15 gold</td>
+        </tr>
+        <tr>
+          <td>Bat Wings</td>
+          <td>4 wings</td>
+          <td>20 gold</td>
+        </tr>
+        <tr>
+          <td>Spider Silk Bundles</td>
+          <td>2 bundles</td>
+          <td>8 gold</td>
+        </tr>
+      </table>
+      <h2>Challenge 2</h2>
+      <p>Work out the following:</p>
+      <ol>
+        <li>
+          <p>How many Moonflower Petals, Bat Wings, and Spider Silk Bundles are needed to complete all orders.</p>
+        </li>
+        <li>
+          <p>How many packs of each ingredient must be purchased.</p>
+        </li>
+        <li>
+          <p>The total cost of ingredients.</p>
+        </li>
+        <li>
+          <p>The total income from completing these orders.</p>
+        </li>
+        <li>
+          <p>The overall profit made by the guild.</p>
+        </li>
+        <li>
+          <p>Which ingredients, if any, will be left over?</p>
+        </li>
+      </ol>
+      <div id="c2">
+        <p>
+          <button class="revealButton" onclick="contentSelection('c2Answers', 'c2')">Reveal Answers</button>
+        </p>
+      </div>
+      <div id="c2Answers" style="display: none;">
+        <h3>Answers</h3>
+        <ol>
+          <li><strong>Ingredients Needed:</strong> 41 Petals, 30 Bat Wings, 13 Silk Bundles</li>
+          <br>
+          <li><strong>Packs Required:</strong> 9 Packs of Petals, 8 Packs of Wings, 7 Packs of Silk</li>
+          <br>
+          <li><strong>Total Cost:</strong> 135g + 160g + 56g = <strong>351 gold</strong></li>
+          <br>
+          <li><strong>Total Income:</strong> 120g + 150g + 110g + 112g = <strong>492 gold</strong></li>
+          <br>
+          <li><strong>Overall Profit:</strong> 492g - 351g = <strong>141 gold</strong></li>
+          <br>
+          <li><strong>Leftovers:</strong> 4 Petals, 2 Bat Wings, 1 Silk Bundle</li>
+        </ol>
+      </div>
+      <p class="lineBreak"></p>
     </div>
     <div id="section3" style="display: none;">
       <h2>Supply Issues</h2>
-      <!--This is where we start to introduce the concept of ingredient restrictions-->
+      <p>One of the boxes, containing one of each pack of ingredients, fell from the express delivery broomstick into the bay after a swarm of bats overwhelmed the courier.</p>
+      <p>The festival orders remain unchanged:
+        <ul>
+          <li>8 Night Vision Potions</li>
+          <li>6 Ghost Walk Potions</li>
+          <li>5 Shadow Step Potions</li>
+          <li>4 Dragon's Breath Potions</li>
+        </ul>
+      </p>
+      <p>Unfortunately, the guild has only received 36 Moonflower Petals, 26 Bat Wings, and 11 Spider Silk Bundles.</p>
+      <p>The Guild Master sighs.</p>
+      <center><p><em>"We cannot brew every potion that has been ordered. We must decide which orders to reduce."</em></p></center>
+      <h2>Challenge 3</h2>
+      <p>What is the maximum profit the guild can still make with the limited ingredients available?</p>
+      <p>Things to consider:</p>
+      <ul>
+        <li>Which potions should still be brewed?</li>
+        <li>Which order(s) should be reduced?</li>
+        <li>How many of each potion can be produced?</li>
+      </ul>
+      <p>Hint: <em>Which potions give the highest profit margin for the ingredients they use?</em></p>
+      <div id="c3">
+        <p>
+          <button class="revealButton" onclick="contentSelection('c3Answers', 'c3')">Show Walk-through</button>
+        </p>
+      </div>
+      <div id="c3Answers" style="display: none;">
+        <p><strong>Step 1: Recall the Potion Profit Margins</strong></p>
+        <ul>
+          <li>Night Vision Potion: 4g profit</li>
+          <li>Dragon's Breath Potion: 12g profit</li>
+          <li>Ghost Walk Potion: 7g profit</li>
+          <li>Shadow Step Potion: 9g profit</li>
+        </ul>
+        <p>Key Rule: Protect high-profit potions (Dragon's Breath & Shadow Step) and make cuts to low-profit potions first (Night Vision and Ghost Walk).</p>
+        <p><strong>Step 2: Identify Shortages</strong></p>
+        <table class="results">
+          <tr>
+            <th>Ingredient</th>
+            <th>Required</th>
+            <th>Delivered</th>
+            <th>Shortage</th>
+          </tr>
+          <tr>
+            <td>Moonflower Petals</td>
+            <td>41</td>
+            <td>36</td>
+            <td>-5</td>
+          </tr>
+          <tr>
+            <td>Bat Wings</td>
+            <td>30</td>
+            <td>26</td>
+            <td>-4</td>
+          </tr>
+          <tr>
+            <td>Spider Silk Bundles</td>
+            <td>13</td>
+            <td>11</td>
+            <td>-2</td>
+          </tr>
+        </table>
+        <p><strong>Step 3: Eliminate Shortages Step-by-Step</strong></p>
+        <p>Start cuts with the lowest-profit potions to save ingredients while keeping lost profit as small as possible:</p>
+        <ol>
+          <li>
+            <p>
+              Cut 2 Night Vision Potions:
+              <ul class="noDotList">
+                <li>Frees: 4 Petals, 2 Wings.</li>
+                <li>Remaining Shortages: 1 Petal, 2 Wings, 2 Silk.</li>
+                <li>Profit lost: 2 &times; 4g &equals; 8g</li>
+              </ul>
+            </p>
+          </li>
+          <li>
+            <p>
+              Cut 1 Ghost Walk Potion:
+              <ul class="noDotList">
+                <li>Frees: 1 Petal, 3 Wings.</li>
+                <li>Remaining Shortages: 2 Silk.</li>
+                <li>Profit lost: 1 &times; 7g &equals; 7g</li>
+              </ul>
+            </p>
+          </li>
+          <li>
+            <p>
+              Cut 1 Dragon's Breath Potion:
+              <ul class="noDotList">
+                <li>Frees: 1 Petal, 1 Wing, and 2 Silk.</li>
+                <li>Remaining Shortages: None.</li>
+                <li>Profit lost: 1 &times; 12g &equals; 12g</li>
+              </ul>
+              <br>
+              Note: Dropping 1 Dragon's Breath loses 12g profit vs. dropping 2 Shadow Step Potions which would lose 2 &times; 9g &equals; 18g profit to save the 2 Silk.
+            </p>
+          </li>
+        </ol>
+        <p><strong>Step 4: Final Answer Summary</strong></p>
+        <ul>
+          <li>
+            <p>Adjusted Potion Quantities:</p>
+            <ul class="noDotList">
+              <li>Night Vision: 6 potions (cut 2)</li>
+              <li>Ghost Walk: 5 potions (cut 1)</li>
+              <li>Shadow Step: 5 potions (uncut!)</li>
+              <li>Dragon's Breath: 3 potions (cut 1)</li>
+            </ul>
+          </li>
+          <li>
+            <p>Ingredients Spend:</p>
+            <ul class="noDotList">
+              <li>Petals: 35 used (7 packs) &equals; 105g</li>
+              <li>Wings: 24 used (6 packs) &equals; 120g</li>
+              <li>Silk: 11 used (6 Packs) &equals; 48g</li>
+              <li><em>Total Ingredient Cost: 273g</em></li>
+            </ul>
+          </li>
+          <li>
+            <p>Revenue & Profit:</p>
+            <ul class="noDotList">
+              <li>Total Income: (6 &times; 15) &plus; (5 &times; 25) &plus; (5 &times; 22) &plus; (3 &times; 28) &equals; 409g</li>
+              <li><strong>Maximum Profit: 409g &minus; 273g &equals; 136g</strong></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+      <p class="lineBreak"></p>
     </div>
     <div id="section4" style="display: none;">
-      <h2>The Guild Master's Challenge</h2>
-      <!--Optimal usage challenge-->
+      <h2>The Guild Master's Ultimate Challenge</h2>
+      <p>The Guild Master studies the inventory ledger before making an announcement:</p>
+      <center><p><em>"The festival orders no longer matter. We have one goal now: <stong>Make as much profit as possible</stong>."</em></p></center>
+      <p>Forget the customer orders from Challenge 3. Using only the salvaged stock from the delivery disaster, find the single best combination of potions to brew that maximizes total shop profit.</p>
+      <p><strong>Your Available Stock:</strong></p>
+      <ul>
+        <li>36 Moonflower Petals</li>
+        <li>26 Bat Wings</li>
+        <li>11 Spider Silk Bundles</li>
+      </ul>
+      <h2>Challenge 4</h2>
+      <p>Determine:</p>
+      <ol>
+        <li>How many of each potion should be brewed.</li>
+        <br>
+        <li>Whether every ingredient should be used.</li>
+        <br>
+        <li>Which ingredient becomes the limiting factor.</li>
+        <br>
+        <li>The maximum profit the guild can make.</li>
+      </ol>
+      <p>You may use tables, trial and improvement, logical reasoning and/or algebra.</p>
+      <h3>Extension: Guild Master's Questions</h3>
+      <p>Once you have found your solution, consider:</p>
+      <ul>
+        <li><p>Is there more than one combination that gives the same maximum profit?</p></li>
+        <li><p>Is it better to use every ingredient, or leave some unused?</p></li>
+        <li><p>Which ingredient is most valuable to the guild?</p></li>
+      </ul>
+      <p class="lineBreak"></p>
     </div>
   </div>
   
   <div id="homePageButton"></div>
- <script>
-function checkPotionAnswers() {
-  // Target inputs directly inside tbody cells to ensure we only get user input boxes
-  const inputs = Array.from(document.querySelectorAll('#selectedContent .numberInputTable tbody input'));
-  
-  let allFilled = true;
-  let allCorrect = true;
-
-  inputs.forEach(input => {
-    // Read the current live value directly
-    const userVal = input.value ? input.value.toString().trim() : '';
-    const targetAnswer = input.getAttribute('data-answer');
-
-    // Reset styles
-    input.style.borderColor = '';
-    input.style.backgroundColor = '';
-
-    // Check if truly empty
-    if (userVal === '') {
-      allFilled = false;
-      return;
-    }
-
-    // Compare numerically
-    if (parseFloat(userVal) === parseFloat(targetAnswer)) {
-      input.style.border = 'solid 5px #00ff00';
-      input.style.backgroundColor = '#242753';
-      input.style.color = 'white';
-    } else {
-      input.style.border = 'solid 5px #ff0000';
-      input.style.backgroundColor = '#242753';
-      input.style.color = 'white';
-      allCorrect = false;
-    }
-  });
-
-  const feedback = document.getElementById('feedback-message');
-
-  if (!allFilled) {
-    feedback.textContent = "Please fill in all the blank fields before checking!";
-    feedback.style.color = "black";
-  } else if (allCorrect) {
-    feedback.textContent = "Great job! All unit costs and profits are correct.";
-    feedback.style.color = "black";
-    feedback.style.backgroundColor = '#00ff00';
-    feedback.style.padding = '1rem';
-    feedback.style.borderRadius = '1rem';
-  } else {
-    feedback.textContent = "Some answers need another look. Check the red highlighted boxes!";
-    feedback.style.color = "black";
-    feedback.style.backgroundColor = 'red';
-    feedback.style.padding = '1rem';
-    feedback.style.borderRadius = '1rem';
-  }
-}
-</script>
+ <script src="./answerCheck.js"></script>
 </body>
 </html>
 

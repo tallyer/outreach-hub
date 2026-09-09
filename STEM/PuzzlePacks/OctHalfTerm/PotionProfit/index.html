@@ -21,7 +21,9 @@
 
   <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/generic.css">
   <link rel="stylesheet" href="../../../../Templates/Styles/grids.css">
+  <link rel="stylesheet" href="../../../../Templates/Styles/tables.css">
   <script src="../../../../Templates/Scripts/guidePages.js"></script>
+  
   
 </heading>
 <body onload="activateJS('stem', 'underDev', '4', 'octSeren', 'seren')">
@@ -49,7 +51,96 @@
       <p class="lineBreak"></p>
     </div>
     <div id="section1" style="display: none;">
-      <h2>Determining Profit</h2>
+      <h2>Ingredients and Potions</h2>
+      <p>To prove your worth to the Alchemy Guild, you've been assigned a starter workbench and a strict quota. Master these basic ingredients to turn a profit before you're trusted with the grand apothecary.</p>
+      <h3>Purchasing Ingredients</h3>
+      <p>The below table shows the cost per ingredient pack for those available to you.</p>
+      <table class="results">
+        <tr>
+          <th>Ingredient</th>
+          <th>Pack Size</th>
+          <th>Cost</th>
+        </tr>
+        <tr>
+          <td>Moonflower Petals</td>
+          <td>5 petals</td>
+          <td>15 gold</td>
+        </tr>
+        <tr>
+          <td>Bat Wings</td>
+          <td>4 wings</td>
+          <td>20 gold</td>
+        </tr>
+        <tr>
+          <td>Spider Silk Bundles</td>
+          <td>2 bundles</td>
+          <td>8 gold</td>
+        </tr>
+      </table>
+      <h3>Potion Recipes</h3>
+      <p><strong>Night Vision Potion</strong></p>
+      <p><em>A luminous blue brew that lets the drinker see through the darkest dungeons and night skies.</em></p>
+      <p>Preparation: Gently steep 2 Moonflower Petals in moonlight, then whisk in 1 crushed Bat Wing until the potion glows.</p>
+      <p>Sells for: 15 gold.</p>
+      <p><strong>Dragon's Breath Potion</strong></p>
+      <p><em>A crackling, fiery orange draught that grants temporary flame immunity and fiery breath.</em></p>
+      <p>Preparation: Weave 2 Spider Silk Bundles around 1 Bat Wing, simmer with 1 Moonflower Petal, and stir until it sparks.</p>
+      <p>Sells for: 28 gold.</p>
+      <p><strong>Ghost Walk Potion</strong></p>
+      <p><em>A shimmering silver tonic that allows the drinker to step phase through solid walls unnoticed.</em></p>
+      <p>Preparation: Grind 3 Bat Wings into a fine dust and infuse with 1 ground Moonflower Petal over a low blue flame.</p>
+      <p>Sells for: 25 gold.</p>
+      <p><strong>Shadow Step Potion</strong></p>
+      <p><em>A wispy, smoke-like elixir designed for instant short-range teleportation between shadows.</em></p>
+      <p>Preparation: Bind 1 Spider Silk Bundle tightly around 3 bruised Moonflower Petals before dissolving in cold water.</p>
+      <p>Sells for: 22 gold.</p>
+      <h2>Challenge 1</h2>
+      <section class="task-container">
+        <p>Calculate the unit cost of each ingredient, the total cost to brew each potion, and the final profit made per sale.</p>
+        <center><table class="results numberInputTable">
+          <thead>
+            <tr>
+              <th>Potion</th>
+              <th>Ingredients Cost (gold)</th>
+              <th>Sale Price (gold)</th>
+              <th>Profit (gold)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Night Vision Potion</td>
+              <td><input type="number" placeholder="Cost" data-answer="11"></td>
+              <td>15</td>
+              <td><input type="number" placeholder="Profit" data-answer="4"></td>
+            </tr>
+            <tr>
+              <td>Dragon's Breath Potion</td>
+              <td><input type="number" placeholder="Cost" data-answer="16"></td>
+              <td>28</td>
+              <td><input type="number" placeholder="Profit" data-answer="12"></td>
+            </tr>
+            <tr>
+              <td>Ghost Walk Potion</td>
+              <td><input type="number" placeholder="Cost" data-answer="18"></td>
+              <td>25</td>
+              <td><input type="number" placeholder="Profit" data-answer="7"></td>
+            </tr>
+            <tr>
+              <td>Shadow Step Potion</td>
+              <td><input type="number" placeholder="Cost" data-answer="13"></td>
+              <td>22</td>
+              <td><input type="number" placeholder="Profit" data-answer="9"></td>
+            </tr>
+          </tbody>
+        </table></center>
+        <br>
+        <div class="validation-container">
+        <center><button id="check-answers-btn" class="revealButton" onclick="checkPotionAnswers()">Check Answers</button></center>
+        <p id="feedback-message"></p>
+      </div>
+      </section>
+      
+      <p class="lineBreak"></p>
       <!--Using costs and price to determine profit using basic arithmetic with some ratios-->
     </div>
     <div id="section2" style="display: none;">
@@ -67,6 +158,49 @@
   </div>
   
   <div id="homePageButton"></div>
+ <script>
+function checkPotionAnswers() {
+  // Target all input elements inside the potion table
+  const inputs = document.querySelectorAll('.numberInputTable input');
+  let allFilled = true;
+  let allCorrect = true;
+
+  inputs.forEach(input => {
+    const rawVal = input.value.trim();
+    const targetAnswer = input.getAttribute('data-answer');
+
+    // 1. Check if empty
+    if (rawVal === '') {
+      allFilled = false;
+      input.style.borderColor = '#555';
+      return;
+    }
+
+    // 2. Compare numeric values
+    if (parseFloat(rawVal) === parseFloat(targetAnswer)) {
+      input.style.borderColor = '#2ed573';
+      input.style.backgroundColor = '#112a1f';
+    } else {
+      input.style.borderColor = '#ff4757';
+      input.style.backgroundColor = '#2a1118';
+      allCorrect = false;
+    }
+  });
+
+  const feedback = document.getElementById('feedback-message');
+
+  if (!allFilled) {
+    feedback.textContent = "Please fill in all the blank fields before checking!";
+    feedback.style.color = "#eccc68";
+  } else if (allCorrect) {
+    feedback.textContent = "Great job! All unit costs and profits are correct.";
+    feedback.style.color = "#2ed573";
+  } else {
+    feedback.textContent = "Some answers need another look. Check the red highlighted boxes!";
+    feedback.style.color = "#ff4757";
+  }
+}
+</script>
 </body>
 </html>
 

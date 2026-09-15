@@ -1002,6 +1002,22 @@ table {
   background-color: #ffcc00;
   color: #242753;
 }
+/*For regular sized buttons inside grids*/
+.gridButton {
+  background-color: #242753;
+  color: #ffcc00;
+  width: 90%;
+  padding-top: .5vw;
+  padding-bottom: .5vw;
+  border-radius: .5rem;
+  font-weight: bold;
+  font-size: calc(0.75vw + 0.5rem);
+  cursor: pointer;
+}
+.gridButton:hover {
+  background-color: #ffcc00;
+  color: #242753;
+}
 
 /*JS related classes*/
 .hiddenContent {

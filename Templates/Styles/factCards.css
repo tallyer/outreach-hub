@@ -1,0 +1,27 @@
+/*This is simply the fact card design not the carousal version used with the May Migration Mystery*/
+.factCard {
+    margin-left: 10%;
+    width: 80%;
+    border: solid black 3px;
+    border-radius: 2rem;
+    background-color: rgb(246, 242, 236);
+}
+.factTitle {
+    font-weight: 900;
+    font-size: calc(2vw + 2rem);
+    margin-left: 5%;
+}
+.latinName {
+    font-style: italic;
+    margin-left: 5%;
+}
+.theFacts {
+    margin: 5%;
+    padding: 2%;
+    background-color: white;
+    border-radius: 1rem;
+}
+.factCardImg {
+    width: 80%;
+    margin-left: 10%;
+}

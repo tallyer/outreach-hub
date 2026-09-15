@@ -19,9 +19,12 @@
   <meta property="og:site_name" content="" />
   <meta property="og:image" content="" />
 
-  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../../../Templates/Styles/generic.css">
   <link rel="stylesheet" href="../../../../Templates/Styles/grids.css">
+  <link rel="stylesheet" href="../../../../Templates/Styles/factCards.css">
+  <link rel="stylesheet" href="../../../../Templates/Styles/tables.css">
   <script src="../../../../Templates/Scripts/guidePages.js"></script>
+  <script src="./tables.js"></script>
   
 </heading>
 <body onload="activateJS('stem', 'underDev', '7', 'octSeren', 'seren')">
@@ -51,14 +54,523 @@
     </div>
     <div id="section1" style="display: none;">
       <h2>First Impressions</h2>
-      <!--Give a list of creatures and get learners to consider the order they would place them in-->
+      <p>Before investigating the evidence, choose the <strong>three creatures you think are most dangerous to humans</strong> from the below list.</p>
+      <p>Don't look up any information yet. Just trust your instincts.</p>
+      <div class="fourColumnGrid">
+        <div></div>
+        <div>
+          <p><strong>Shark</strong></p>
+        </div>
+        <div>
+          <p><strong>Wolf</strong></p>
+        </div>
+        <div></div>
+        <div></div>
+        <div>
+          <p><strong>Snake</strong></p>
+        </div>
+        <div>
+          <p><strong>Hippopotamus</strong></p>
+        </div>
+        <div></div>
+        <div></div>
+        <div>
+          <p><strong>Spider</strong></p>
+        </div>
+        <div>
+          <p><strong>Jellyfish</strong></p>
+        </div>
+        <div></div>
+        <div></div>
+        <div>
+          <p><strong>Crocodile / Alligator</strong></p>
+        </div>
+        <div>
+          <p><strong>Scorpion</strong></p>
+        </div>
+        <div></div>
+        <div></div>
+        <div>
+          <p><strong>Lion</strong></p>
+        </div>
+        <div>
+          <p><strong>Bear</strong></p>
+        </div>
+        <div></div>
+      </div>
+      <p>Consider your choices, why those three?</p>
+      <p>Which creature on this list do you think causes the most human deaths each year?</p>
+      <p>What influenced your decision?</p>
+      <p><strong>Do you think the world's deadliest creature is on this list?</strong></p>
+      <p class="lineBreak"></p>
     </div>
     <div id="section2" style="display: none;">
       <h2>Creature Fact-Files</h2>
-      <!--Using the same styling as the May migration mystery activity to create fact cards for each creature-->
+      <p><strong>Before you begin:</strong> This activity contains images of animals, parasites and other creatures that some people may find frightening or unpleasant. Remember that the aim of this activity is to explore how our perceptions of danger compare with the evidence.</p>
+      <p>We have created fact files for all these creatures and more. Select an animal to view more.</p>
+      <div class="fourColumnGrid">
+        <div><button class="gridButton" onclick="contentSelection('sharkFactFile', 'selectedFactFile')">Shark</button></div>
+        <div><button class="gridButton" onclick="contentSelection('wolfFactFile', 'selectedFactFile')">Wolf</button></div>
+        <div><button class="gridButton" onclick="contentSelection('mosquitoFactFile', 'selectedFactFile')">Mosquito</button></div>
+        <div><button class="gridButton" onclick="contentSelection('snakeFactFile', 'selectedFactFile')">Snake</button></div>
+        <div><button class="gridButton" onclick="contentSelection('tapewormFactFile', 'selectedFactFile')">Tapeworm</button></div>
+        <div><button class="gridButton" onclick="contentSelection('hippoFactFile', 'selectedFactFile')">Hippopotamus</button></div>
+        <div><button class="gridButton" onclick="contentSelection('humanFactFile', 'selectedFactFile')">Human</button></div>
+        <div><button class="gridButton" onclick="contentSelection('spiderFactFile', 'selectedFactFile')">Spider</button></div>
+        <div><button class="gridButton" onclick="contentSelection('snailFactFile', 'selectedFactFile')">Freshwater Snail</button></div>
+        <div><button class="gridButton" onclick="contentSelection('jellyFactFile', 'selectedFactFile')">Jellyfish</button></div>
+        <div><button class="gridButton" onclick="contentSelection('dogFactFile', 'selectedFactFile')">Dog</button></div>
+        <div><button class="gridButton" onclick="contentSelection('crocFactFile', 'selectedFactFile')">Crocodile / Alligator</button></div>
+        <div><button class="gridButton" onclick="contentSelection('elephantFactFile', 'selectedFactFile')">Elephant</button></div>
+        <div><button class="gridButton" onclick="contentSelection('scorpionFactFile', 'selectedFactFile')">Scorpion</button></div>
+        <div><button class="gridButton" onclick="contentSelection('kissBugFactFile', 'selectedFactFile')">Assassin Bug</button></div>
+        <div><button class="gridButton" onclick="contentSelection('lionFactFile', 'selectedFactFile')">Lion</button></div>
+        <div><button class="gridButton" onclick="contentSelection('buzzFactFile', 'selectedFactFile')">Bees / Wasps / Hornets</button></div>
+        <div><button class="gridButton" onclick="contentSelection('bearFactFile', 'selectedFactFile')">Bear</button></div>
+        <div><button class="gridButton" onclick="contentSelection('tsetseFactFile', 'selectedFactFile')">Tsetse Fly</button></div>
+        <div><button class="gridButton" onclick="contentSelection('roundwormFactFile', 'selectedFactFile')">Roundworm</button></div>
+      </div>
+      <h2>Selected Fact File:</h2>
+      <div id="selectedFactFile">
+        <p>No animal selected yet.</p>
+      </div>
+      <div id="mosquitoFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Gambiae Mosquito</span>
+          <br>
+          <span class="latinName">Anopheles gambiae</span></p>
+          <img class="factCardImg" src="./Images/Mosquito.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Habitat:</strong> Tropical regions of Africa, especially near standing water where larvae develop.</p>
+            <p><strong>Why can it be dangerous to humans?</strong> This mosquito feeds on blood and can transmit disease-causing parasites from one person to another.</p>
+            <p><strong>Did you know?</strong> Only female mosquitoes bite humans because they need extra nutrients to produce eggs.</p>
+          </div>
+        </div>
+      </div>
+      <div id="humanFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Modern Human</span>
+          <br>
+          <span class="latinName">Homo sapiens</span></p>
+          <img class="factCardImg" src="./Images/Human.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Habitat:</strong> Found on every continent and in almost every type of environment on Earth.</p>
+            <p><strong>Why can it be dangerous to humans?</strong> Humans can deliberately or accidentally harm other humans through conflict, unsafe behaviour, or the spread of disease.</p>
+            <p><strong>Did you know?</strong> Humans are the only living species known to have permanently settled every continent, from deserts and rainforests to the polar regions.</p>
+          </div>
+        </div>
+      </div>
+      <div id="snakeFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Saw-Scaled Viper</span>
+          <br>
+          <span class="latinName">Echis carinatus</span></p>
+          <img class="factCardImg" src="./Images/Snake.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Habitat:</strong> Dry grasslands, deserts and scrublands across Africa, the Middle East and South Asia.</p>
+            <p><strong>Why can it be dangerous to humans?</strong> Its venom can cause serious damage to body tissues and interfere with blood clotting.</p>
+            <p><strong>Did you know?</strong> When threatened, it rubs its scales together to produce a rasping warning sound.</p>
+          </div>
+        </div>
+      </div>
+      <div id="dogFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Domestic Dog</span>
+          <br>
+          <span class="latinName">Canis lupus familiaris</span></p>
+          <img class="factCardImg" src="./Images/Dog.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Habitat:</strong> Lives alongside humans all over the world.</p>
+            <p><strong>Why can it be dangerous to humans?</strong> Dogs can cause serious injuries through bites and can also act as carriers of diseases in some parts of the world.</p>
+            <p><strong>Did you know?</strong> Dogs were among the first animals domesticated by humans.</p>
+          </div>
+        </div>
+      </div>
+      <div id="snailFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Biomphalaria Snail</span>
+          <br>
+          <span class="latinName">Biomphalaria glabrata</span></p>
+          <img class="factCardImg" src="./Images/Snail.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Habitat:</strong> Freshwater habitats in tropical regions, particularly lakes, ponds and slow-moving rivers in Africa and South America.</p>
+            <p><strong>Why can it be dangerous to humans?</strong> These freshwater snails play an important role in the life cycle of parasites that can infect humans.</p>
+            <p><strong>Did you know?</strong> Some parasites must spend part of their life cycle inside a Biomphalaria snail before they can infect their next host.</p>
+          </div>
+        </div>
+      </div>
+      <div id="kissBugFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Kissing Bug</span>
+          <br>
+          <span class="latinName">Rhodnius prolixus</span></p>
+          <img class="factCardImg" src="./Images/KissBug.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Habitat:</strong> Found across parts of the Americas, often sheltering in cracks and crevices.</p>
+            <p><strong>Why can it be dangerous to humans?</strong> These insects feed on blood and can transmit disease-causing parasites.</p>
+            <p><strong>Did you know?</strong> Kissing bugs earned their name because they often bite people around the mouth or eyes while they sleep.</p>
+          </div>
+        </div>
+      </div>
+      <div id="tsetseFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Savanna Tsetse Fly</span>
+          <br>
+          <span class="latinName">Glossina morsitans</span></p>
+          <img class="factCardImg" src="./Images/Tsetse.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Habitat:</strong> Grasslands and savannas of sub-Saharan Africa.</p>
+            <p><strong>Why can it be dangerous to humans?</strong> Feeds on blood and can transmit parasites between hosts.</p>
+            <p><strong>Did you know?</strong> Both male and female tsetse flies feed on blood.</p>
+          </div>
+        </div>
+      </div>
+      <div id="scorpionFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Deathstalker</span>
+          <br>
+          <span class="latinName">Leiurus quinquestriatus</span></p>
+          <img class="factCardImg" src="./Images/Scorpion.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Habitat:</strong> Deserts and arid regions of North Africa and the Middle East.</p>
+            <p><strong>Why can it be dangerous to humans?</strong> Its sting delivers venom that can affect the nervous system and cause serious symptoms.</p>
+            <p><strong>Did you know?</strong> It is one of the most venomous scorpions in the world.</p>
+          </div>
+        </div>
+      </div>
+      <div id="roundwormFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Human Giant Roundworm</span>
+          <br>
+          <span class="latinName">Ascaris lumbricoides</span></p>
+          <img class="factCardImg" src="./Images/Roundworm.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Habitat:</strong> Lives in the human intestine and is most common in areas where parasite eggs can spread through contaminated soil, water or food.</p>
+            <p><strong>Why can it be dangerous to humans?</strong> Large numbers of worms can interfere with digestion, absorb nutrients intended for their host, and sometimes block parts of the digestive system.</p>
+            <p><strong>Did you know?</strong> A single female roundworm can produce up to 200,000 eggs in a single day.</p>
+          </div>
+        </div>
+      </div>
+      <div id="tapewormFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Pork Tapeworm</span>
+          <br>
+          <span class="latinName">Taenia solium</span></p>
+          <img class="factCardImg" src="./Images/Tapeworm.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Habitat:</strong> Lives inside the digestive systems of humans and pigs.</p>
+            <p><strong>Why can it be dangerous to humans?</strong> This parasite can absorb nutrients from its host and may cause illness if its larvae spread to other parts of the body.</p>
+            <p><strong>Did you know?</strong> Adult tapeworms can grow several metres long.</p>
+          </div>
+        </div>
+      </div>
+      <div id="crocFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Nile Crocodile</span>
+          <br>
+          <span class="latinName">Croocodylus niloticus</span></p>
+          <img class="factCardImg" src="./Images/Croc.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Habitat:</strong> Rivers, lakes and wetlands throughout much of Africa.</p>
+            <p><strong>Why can it be dangerous to humans?</strong> An ambush predator with powerful jaws capable of capturing large prey near the water's edge.</p>
+            <p><strong>Did you know?</strong> Crocodiles can remain almost completely submerged while watching their surroundings.</p>
+          </div>
+        </div>
+      </div>
+      <div id="elephantFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">African Bush Elephant</span>
+          <br>
+          <span class="latinName">Loxodonta africana</span></p>
+          <img class="factCardImg" src="./Images/Elephant.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Habitat:</strong> Savannas, forests and grasslands across Africa.</p>
+            <p><strong>Why can it be dangerous to humans?</strong> Elephants are extremely strong and may charge when threatened or protecting their young.</p>
+            <p><strong>Did you know?</strong> They can communicate using low-frequency sounds that travel long distances.</p>
+          </div>
+        </div>
+      </div>
+      <div id="hippoFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Common Hippopotamus</span>
+          <br>
+          <span class="latinName">Hippopotamus amphibius</span></p>
+          <img class="factCardImg" src="./Images/Hippo.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Habitat:</strong> Rivers, lakes and wetlands across sub-Saharan Africa.</p>
+            <p><strong>Why can it be dangerous to humans?</strong> Hippos are highly territorial and can charge at surprising speed when they feel threatened.</p>
+            <p><strong>Did you know?</strong> Despite their bulky appearance, hippos can run faster than most humans.</p>
+          </div>
+        </div>
+      </div>
+      <div id="lionFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">African Lion</span>
+          <br>
+          <span class="latinName">Panthera leo</span></p>
+          <img class="factCardImg" src="./Images/Lion.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Habitat:</strong> Savannas, grasslands and open woodlands in Africa.</p>
+            <p><strong>Why can it be dangerous to humans?</strong> Lions are powerful predators equipped with sharp claws, strong jaws and cooperative hunting behaviours.</p>
+            <p><strong>Did you know?</strong> Lionesses usually perform most of the hunting for a pride.</p>
+          </div>
+        </div>
+      </div>
+      <div id="wolfFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Grey Wolf</span>
+          <br>
+          <span class="latinName">Canis lupus</span></p>
+          <img class="factCardImg" src="./Images/Wolf.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Habitat:</strong> Forests, grasslands, tundra and mountains across North America, Europe and Asia.</p>
+            <p><strong>Why can it be dangerous to humans?</strong> Wolves are skilled pack hunters capable of bringing down prey much larger than themselves. Wild wolves generally avoid humans but can be dangerous if threatened.</p>
+            <p><strong>Did you know?</strong> A wolf pack is usually made up of a family group led by the parents and their offspring.</p>
+          </div>
+        </div>
+      </div>
+      <div id="bearFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Grizzly Bear</span>
+          <br>
+          <span class="latinName">Ursus arctos horribilis</span></p>
+          <img class="factCardImg" src="./Images/Bear.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Habitat:</strong> Forests, mountains and tundra regions of North America.</p>
+            <p><strong>Why can it be dangerous to humans?</strong> Large size, immense strength and protective behaviour can make encounters hazardous.</p>
+            <p><strong>Did you know?</strong> Grizzly bears can run much faster than most people expect.</p>
+          </div>
+        </div>
+      </div>
+      <div id="spiderFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Sydney Funnel-Web Spider</span>
+          <br>
+          <span class="latinName">Atrax robustus</span></p>
+          <img class="factCardImg" src="./Images/Spider.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Habitat:</strong> Forests and suburban areas around Sydney, Australia.</p>
+            <p><strong>Why can it be dangerous to humans?</strong> Its venom affects the nervous system and can cause severe symptoms if untreated.</p>
+            <p><strong>Did you know?</strong> Males are generally considered more dangerous than females.</p>
+          </div>
+        </div>
+      </div>
+      <div id="buzzFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Western Honeybee</span>
+          <br>
+          <span class="latinName">Apis mellifera</span></p>
+          <img class="factCardImg" src="./Images/Bee.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Habitat:</strong> Found on every continent except Antarctica.</p>
+            <p><strong>Why can it be dangerous to humans?</strong> Bee stings can cause pain and, in some people, severe allergic reactions.</p>
+            <p><strong>Did you know?</strong> A worker honeybee communicates food locations through a special "waggle dance".</p>
+          </div>
+        </div>
+      </div>
+      <div id="jellyFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Australian Box Jellyfish</span>
+          <br>
+          <span class="latinName">Chironex fleckeri</span></p>
+          <img class="factCardImg" src="./Images/Jellyfish.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Habitat:</strong> Warm coastal waters around northern Australia and nearby regions.</p>
+            <p><strong>Why can it be dangerous to humans?</strong> Its tentacles contain venom that can affect the heart, nervous system and skin.</p>
+            <p><strong>Did you know?</strong> A single jellyfish may have dozens of tentacles, each covered in thousands of stinging cells.</p>
+          </div>
+        </div>
+      </div>
+      <div id="sharkFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Great White Shark</span>
+          <br>
+          <span class="latinName">Carcharodon carcharias</span></p>
+          <img class="factCardImg" src="./Images/Shark.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Habitat:</strong> Found in coastal and offshore waters around the world, particularly in temperate and subtropical oceans.</p>
+            <p><strong>Why can it be dangerous to humans?</strong> Great white sharks are large marine predators with powerful jaws and rows of sharp teeth capable of inflicting serious injuries.</p>
+            <p><strong>Did you know?</strong> Great White Sharks can detect tiny electrical signals produced by other animals.</p>
+          </div>
+        </div>
+      </div>
+      <h2>Exercise:</h2>
+      <p>Work through each Creature Fact File and make notes about anything that surprises you.</p>
+      <p>As you read, think about:</p>
+      <ul>
+        <li>Which creatures seem genuinely dangerous to humans?</li>
+        <li>Which creatures might be dangerous in ways you did not expect?</li>
+        <li>Are there any creatures that seem less dangerous than their reputation suggests?</li>
+      </ul>
+      <p>Once you are ready, return to the three creatures you selected previously as the top three most dangerous to humans.</p>
+      <p><strong>Do you still agree with your choices?</strong></p>
+      <p class="lineBreak"></p>
     </div>
     <div id="section3" style="display: none;">
-      <h2>What Makes Something Deadly?</h2>
+      <h2>The Missing Piece</h2>
+      <p>You have now explored the evidence and may even have changed some of your predictions.</p>
+      <p>But there is still a missing piece of information.</p>
+      <p>The fact files tell you how each creature can affect humans, but they don't tell you <strong>how often</strong> those effects occur.</p>
+      <p>A creature might have sharp teeth, powerful venom or incredible strength, but does that automatically make it one of the deadliest creatures on Earth?</p>
+      <p>To answer that question, scientists need data.</p>
+      <p>In this section, you'll investigate real-world evidence about the impact different creatures have on human populations and discover whether your predictions were correct.</p>
+      <p>Will the deadliest creatures be the ones you expected?</p>
+      <p>It's time to find out.</p>
+      <h3>Fatality Rankings</h3>
+      <p>Here are the list of animals again. This time, when you click on them it will reveal there ranking in our fatalities table below.</p>
+      <div class="fourColumnGrid">
+        <div><button class="gridButton" onclick="revealRow('sharkRank')">Shark</button></div>
+        <div><button class="gridButton" onclick="revealRow('wolfRank')">Wolf</button></div>
+        <div><button class="gridButton" onclick="revealRow('mosquitoRank')">Mosquito</button></div>
+        <div><button class="gridButton" onclick="revealRow('snakeRank')">Snake</button></div>
+        <div><button class="gridButton" onclick="revealRow('tapewormRank')">Tapeworm</button></div>
+        <div><button class="gridButton" onclick="revealRow('hippoRank')">Hippopotamus</button></div>
+        <div><button class="gridButton" onclick="revealRow('humanRank')">Human</button></div>
+        <div><button class="gridButton" onclick="revealRow('spiderRank')">Spider</button></div>
+        <div><button class="gridButton" onclick="revealRow('snailRank')">Freshwater Snail</button></div>
+        <div><button class="gridButton" onclick="revealRow('jellyRank')">Jellyfish</button></div>
+        <div><button class="gridButton" onclick="revealRow('dogRank')">Dog</button></div>
+        <div><button class="gridButton" onclick="revealRow('crocRank')">Crocodile / Alligator</button></div>
+        <div><button class="gridButton" onclick="revealRow('elephantRank')">Elephant</button></div>
+        <div><button class="gridButton" onclick="revealRow('scorpionRank')">Scorpion</button></div>
+        <div><button class="gridButton" onclick="revealRow('assBugRank')">Assassin Bug</button></div>
+        <div><button class="gridButton" onclick="revealRow('lionRank')">Lion</button></div>
+        <div><button class="gridButton" onclick="revealRow('beeRank')">Bees / Wasps / Hornets</button></div>
+        <div><button class="gridButton" onclick="revealRow('bearRank')">Bear</button></div>
+        <div><button class="gridButton" onclick="revealRow('tsetseRank')">Tsetse Fly</button></div>
+        <div><button class="gridButton" onclick="revealRow('roundwormRank')">Roundworm</button></div>
+      </div>
+      <p></p>
+      <center><table class="results">
+        <tr>
+          <th>Ranking</th>
+          <th>Creature</th>
+          <th>Estimated Human Fatalities (2023-2024*)</th>
+          <th>Main Cause of Fatalities</th>
+        </tr>
+        <tr id="mosquitoRank" style="display: none;">
+          <td>1</td>
+          <td>Mosquito</td>
+          <td>760,000</td>
+          <td>Malaria and other viral diseases</td>  
+        </tr>
+        <tr id="humanRank" style="display: none;">
+          <td>2</td>
+          <td>Human</td>
+          <td>600,000</td>
+          <td>Violence and conflict</td>  
+        </tr>
+        <tr id="snakeRank" style="display: none;">
+          <td>3</td>
+          <td>Snake</td>
+          <td>100,000</td>
+          <td>Venomous bites</td>  
+        </tr>
+        <tr id="dogRank" style="display: none;">
+          <td>4</td>
+          <td>Dog</td>
+          <td>40,000</td>
+          <td>Rabies virus infection</td>  
+        </tr>
+        <tr id="snailRank" style="display: none;">
+          <td>5</td>
+          <td>Freshwater Snail</td>
+          <td>14,000</td>
+          <td>Parasitic flatworm disease</td>  
+        </tr>
+        <tr id="assBugRank" style="display: none;">
+          <td>6</td>
+          <td>Assassin Bug</td>
+          <td>8,000</td>
+          <td>Chagas disease parasite</td>  
+        </tr>
+        <tr id="roundwormRank" style="display: none;">
+          <td>7</td>
+          <td>Roundworm</td>
+          <td>4,000</td>
+          <td>Intestinal infection and blockages</td>  
+        </tr>
+        <tr id="scorpionRank" style="display: none;">
+          <td>8</td>
+          <td>Scorpion</td>
+          <td>3,000</td>
+          <td>Venomous stings</td>  
+        </tr>
+        <tr id="tapewormRank" style="display: none;">
+          <td>9</td>
+          <td>Tapeworm</td>
+          <td>2,000</td>
+          <td>Brain and tissue cyst infection</td>  
+        </tr>
+        <tr id="tsetseRank" style="display: none;">
+          <td>10</td>
+          <td>Tsetse Fly</td>
+          <td>1,500</td>
+          <td>Sleeping sickness parasite</td>  
+        </tr>
+        <tr id="crocRank" style="display: none;">
+          <td>11</td>
+          <td>Crocodiles / Alligators</td>
+          <td>1,000</td>
+          <td>Ambush attacks</td>  
+        </tr>
+        <tr id="elephantRank" style="display: none;">
+          <td>11</td>
+          <td>Elephant</td>
+          <td>1,000</td>
+          <td>Trampling and conflict</td>  
+        </tr>
+        <tr id="hippoRank" style="display: none;">
+          <td>13</td>
+          <td>Hippopotamus</td>
+          <td>500</td>
+          <td>Defensive territorial attacks</td>  
+        </tr>
+        <tr id="beeRank" style="display: none;">
+          <td>13</td>
+          <td>Bees / Wasps / Hornets</td>
+          <td>500</td>
+          <td>Severe allergic reactions</td>  
+        </tr>
+        <tr id="lionRank" style="display: none;">
+          <td>15</td>
+          <td>Lion</td>
+          <td>300</td>
+          <td>Predation and territorial attacks</td>  
+        </tr>
+        <tr id="jellyRank" style="display: none;">
+          <td>16</td>
+          <td>Jellyfish</td>
+          <td>100</td>
+          <td>Venomous stings</td>  
+        </tr>
+        <tr id="spiderRank" style="display: none;">
+          <td>17</td>
+          <td>Spider</td>
+          <td>50</td>
+          <td>Venomous Bites</td>  
+        </tr>
+        <tr id="bearRank" style="display: none;">
+          <td>18</td>
+          <td>Bear</td>
+          <td>20</td>
+          <td>Defensive strikes and maulings</td>  
+        </tr>
+        <tr id="sharkRank" style="display: none;">
+          <td>19</td>
+          <td>Shark</td>
+          <td>6</td>
+          <td>Exploratory bites</td>  
+        </tr>
+        <tr id="wolfRank" style="display: none;">
+          <td>20</td>
+          <td>Wolf</td>
+          <td>5</td>
+          <td>Defensive or pack attacks</td>  
+        </tr>
+      </table></center>
+      <p>*<em>As published by Our World in Data using the latest 2023/2024 Institute for Health Metrics and Evaluation (IHME) Global Burden of Disease reports and updated World Health Organization (WHO) epidemiological estimates.</em></p>
+      <p class="lineBreak"></p>
     </div>
     <div id="section4" style="display: none;">
       <h2>Fear vs Reality</h2>

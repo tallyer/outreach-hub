@@ -87,8 +87,8 @@ h4
   padding-left: 5%;
   padding-top: 10px;
   padding-bottom: 10px;
-  width: 50%;
-  font-size: 1vw;
+  width: 40%;
+  font-size: calc(1vw + 0.4rem);
 }
 
 table {

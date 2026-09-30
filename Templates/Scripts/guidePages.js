@@ -84,6 +84,9 @@ function activateJS(page, status, totalSections, homePage = "", extraLogo = "")
         if (homePage === "maySeren"){
             insertContent("<br>\n\<p><center><button class='largeRevealButton' onclick=goBack('maySerenHome')>"+ homeButtonText +"</button></center></p>", "homePageButton");
         }
+        if (homePage === "maySeren"){
+            insertContent("<br>\n\<p><center><button class='largeRevealButton' onclick=goBack('octSerenHome')>"+ homeButtonText +"</button></center></p>", "homePageButton");
+        }
     }
     else
     {
@@ -144,6 +147,7 @@ function navTo(direction, location) {
 /*Used to generate home buttons in activateJS() function*/
 function goBack(location) {
     if (location === "maySerenHome"){window.location.href = "https://outreach-hub.aber.ac.uk/STEM/PuzzlePacks/MayHalfTerm/index.html?cy=" + cy}
+    else if (location === "octSerenHome"){window.location.href = "https://outreach-hub.aber.ac.uk/STEM/PuzzlePacks/OctHalfTerm/index.html?cy=" + cy}
     else
     {
         /*Converting page id to match lz dept id*/

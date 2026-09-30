@@ -84,7 +84,7 @@ function activateJS(page, status, totalSections, homePage = "", extraLogo = "")
         if (homePage === "maySeren"){
             insertContent("<br>\n\<p><center><button class='largeRevealButton' onclick=goBack('maySerenHome')>"+ homeButtonText +"</button></center></p>", "homePageButton");
         }
-        if (homePage === "maySeren"){
+        if (homePage === "octSeren"){
             insertContent("<br>\n\<p><center><button class='largeRevealButton' onclick=goBack('octSerenHome')>"+ homeButtonText +"</button></center></p>", "homePageButton");
         }
     }

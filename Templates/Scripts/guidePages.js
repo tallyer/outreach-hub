@@ -71,7 +71,7 @@ function activateJS(page, status, totalSections, homePage = "", extraLogo = "")
             else if (homePage === "octSeren")
             {
                 if (cy === '1') {contentSelection('cymraeg', 'mainBody'); homeButtonText = "Heriau Hydref"}
-                else {contentSelection('english', 'mainBody'); homeButtonText = "May Challenges"; cy = 0;}
+                else {contentSelection('english', 'mainBody'); homeButtonText = "October Challenges"; cy = 0;}
             }
         }
     else

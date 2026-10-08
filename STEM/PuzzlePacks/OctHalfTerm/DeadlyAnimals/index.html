@@ -36,7 +36,680 @@
     <div class="lang">
       <p><a class="langTab" href="./index.html?cy=0">English</a></p>
     </div>
-    <!--Welsh content here-->
+    <h1>Y Creaduriaid Mwyaf Marwol: Ofn neu Ffaith</h1>
+    <div id="selectedContent"></div>
+    <div id="section0" style="display: none;">
+      <p>Siarcod. Nadroedd. Crocodeilod.</p>
+      <p>Mae'r anifeiliaid hyn yn aml yn ymddangos mewn ffilmiau, llyfrau a straeon newyddion fel rhai o greaduriaid mwyaf peryglus y byd.</p>
+      <p>Ond ai'r anifeiliaid sy'n codi ofn arnom ni yw'r rhai sy'n fwyaf tebygol o'n niweidio ni?</p>
+      <p>Yn y gweithgaredd hwn, byddwch chi'n ymchwilio i gasgliad o greaduriaid o bob rhan o'r byd, yn archwilio'r dystiolaeth, ac yn darganfod a ydy'r ffordd maen nhw'n edrych yn cyd-fynd &acirc;'r realiti.</p>
+      <p>Erbyn diwedd y gweithgaredd, byddwch chi'n creu eich <strong>Mynegai Creaduriaid Mwyaf Marwol</strong> eich hun ac yn penderfynu pa greaduriaid sydd wir yn haeddu eu lle ar frig y tabl.</p>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section1" style="display: none;">
+      <h2>Argraffiadau Cyntaf</h2>
+      <p>Cyn ymchwilio i'r dystiolaeth, dewiswch y <strong>tri chreadur sy'n fwyaf peryglus i bobl yn eich barn chi</strong> o'r rhestr isod.</p>
+      <p>Peidiwch &acirc; chwilio am unrhyw wybodaeth eto. Defnyddiwch eich greddf.</p>
+      <div class="fourColumnGrid">
+        <div></div>
+        <div>
+          <p><strong>Siarc</strong></p>
+        </div>
+        <div>
+          <p><strong>Blaidd</strong></p>
+        </div>
+        <div></div>
+        <div></div>
+        <div>
+          <p><strong>Neidr</strong></p>
+        </div>
+        <div>
+          <p><strong>Hipopotamws</strong></p>
+        </div>
+        <div></div>
+        <div></div>
+        <div>
+          <p><strong>Corryn</strong></p>
+        </div>
+        <div>
+          <p><strong>Slefren</strong></p>
+        </div>
+        <div></div>
+        <div></div>
+        <div>
+          <p><strong>Crocodeil / Aligator</strong></p>
+        </div>
+        <div>
+          <p><strong>Sgorpion</strong></p>
+        </div>
+        <div></div>
+        <div></div>
+        <div>
+          <p><strong>Llew</strong></p>
+        </div>
+        <div>
+          <p><strong>Arth</strong></p>
+        </div>
+        <div></div>
+      </div>
+      <p>Ystyriwch eich dewisiadau. Pam y tri hyn?</p>
+      <p>Pa greadur ar y rhestr hon sy'n achosi'r nifer mwyaf o farwolaethau pobl bob blwyddyn yn eich barn chi?</p>
+      <p>Beth wnaeth ddylanwadu ar eich penderfyniad?</p>
+      <p><strong>Ydych chi'n credu bod creadur mwyaf marwol y byd ar y rhestr hon?</strong></p>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section2" style="display: none;">
+      <h2>Ffeiliau Ffeithiau am Greaduriaid</h2>
+      <p><strong>Cyn i chi ddechrau:</strong> Mae'r gweithgaredd hwn yn cynnwys delweddau o anifeiliaid, parasitiaid a chreaduriaid eraill a all fod yn annifyr i rai pobl, neu godi ofn arnyn nhw. Cofiwch mai nod y gweithgaredd hwn yw archwilio sut mae ein canfyddiadau o berygl yn cymharu &acirc;'r dystiolaeth.</p>
+      <p>Rydyn ni wedi creu ffeil ffeithiau am yr holl greaduriaid hyn a mwy. Dewiswch anifail i ddysgu mwy.</p>
+      <div class="fourColumnGrid">
+        <div><button class="gridButton" onclick="contentSelection('sharkFactFile', 'selectedFactFile')">Siarc</button></div>
+        <div><button class="gridButton" onclick="contentSelection('wolfFactFile', 'selectedFactFile')">Blaidd</button></div>
+        <div><button class="gridButton" onclick="contentSelection('mosquitoFactFile', 'selectedFactFile')">Mosgito</button></div>
+        <div><button class="gridButton" onclick="contentSelection('snakeFactFile', 'selectedFactFile')">Neidr</button></div>
+        <div><button class="gridButton" onclick="contentSelection('tapewormFactFile', 'selectedFactFile')">Llyngyren</button></div>
+        <div><button class="gridButton" onclick="contentSelection('hippoFactFile', 'selectedFactFile')">Hipopotamws</button></div>
+        <div><button class="gridButton" onclick="contentSelection('humanFactFile', 'selectedFactFile')">Person</button></div>
+        <div><button class="gridButton" onclick="contentSelection('spiderFactFile', 'selectedFactFile')">Corryn</button></div>
+        <div><button class="gridButton" onclick="contentSelection('snailFactFile', 'selectedFactFile')">Malwen D&wcirc;r Croyw</button></div>
+        <div><button class="gridButton" onclick="contentSelection('jellyFactFile', 'selectedFactFile')">Slefren</button></div>
+        <div><button class="gridButton" onclick="contentSelection('dogFactFile', 'selectedFactFile')">Ci</button></div>
+        <div><button class="gridButton" onclick="contentSelection('crocFactFile', 'selectedFactFile')">Crocodeil / Aligator</button></div>
+        <div><button class="gridButton" onclick="contentSelection('elephantFactFile', 'selectedFactFile')">Eliffant</button></div>
+        <div><button class="gridButton" onclick="contentSelection('scorpionFactFile', 'selectedFactFile')">Sgorpion</button></div>
+        <div><button class="gridButton" onclick="contentSelection('kissBugFactFile', 'selectedFactFile')">Chwilen Lofruddiog</button></div>
+        <div><button class="gridButton" onclick="contentSelection('lionFactFile', 'selectedFactFile')">Llew</button></div>
+        <div><button class="gridButton" onclick="contentSelection('buzzFactFile', 'selectedFactFile')">Gwenyn / Gwenyn Meirch / Cacwn</button></div>
+        <div><button class="gridButton" onclick="contentSelection('bearFactFile', 'selectedFactFile')">Arth</button></div>
+        <div><button class="gridButton" onclick="contentSelection('tsetseFactFile', 'selectedFactFile')">Pryf Tsetse</button></div>
+        <div><button class="gridButton" onclick="contentSelection('roundwormFactFile', 'selectedFactFile')">Llyngyren Fain</button></div>
+      </div>
+      <h2>Ffeil Ffeithiau a Ddewiswyd:</h2>
+      <div id="selectedFactFile">
+        <p>Dim anifail wedi'i ddewis eto.</p>
+      </div>      
+      <div id="mosquitoFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Mosgito <em>Gambiae</em></span>
+          <br>
+          <span class="latinName">Anopheles gambiae</span></p>
+          <img class="factCardImg" src="./Images/Mosquito.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Cynefin:</strong> Ardaloedd trofannol Affrica, yn enwedig ger d&wcirc;r llonydd lle mae larf&acirc;u yn datblygu.</p>
+            <p><strong>Pam y gall fod yn beryglus i bobl?</strong> Mae'r mosgito hwn yn bwydo ar waed a gall drosglwyddo parasitiaid sy'n achosi clefydau o un person i'r llall.</p>
+            <p><strong>Oeddech chi'n gwybod?</strong> Dim ond mosgitos benywaidd sy'n cnoi pobl oherwydd bod angen maetholion ychwanegol arnyn nhw i gynhyrchu wyau.</p>
+          </div>
+        </div>
+      </div>
+      <div id="humanFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Pobl Fodern</span>
+          <br>
+          <span class="latinName">Homo sapiens</span></p>
+          <img class="factCardImg" src="./Images/Human.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Cynefin:</strong> Maen nhw i'w cael ar bob cyfandir ac ym mhob math o amgylchedd ar y Ddaear fwy neu lai.</p>
+            <p><strong>Pam y gall fod yn beryglus i bobl?</strong> Gall pobl niweidio pobl eraill yn fwriadol neu'n ddamweiniol drwy wrthdaro, ymddygiad anniogel, neu drwy ledaenu clefydau.</p>
+            <p><strong>Oeddech chi'n gwybod?</strong> Pobl yw'r unig rywogaeth fyw rydyn ni'n gwybod amdani sydd wedi ymsefydlu'n barhaol ar bob cyfandir, o anialdiroedd a choedwigoedd glaw i'r ardaloedd pegynol.</p>
+          </div>
+        </div>
+      </div>
+      <div id="snakeFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Gwiber Cennau Llif</span>
+          <br>
+          <span class="latinName">Echis carinatus</span></p>
+          <img class="factCardImg" src="./Images/Snake.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Cynefin:</strong> Glaswelltiroedd sych, anialdiroedd a phrysgdiroedd ar draws Affrica, y Dwyrain Canol a De Asia.</p>
+            <p><strong>Pam y gall fod yn beryglus i bobl?</strong> Gall ei fenwm achosi niwed difrifol i feinweoedd y corff ac ymyrryd &acirc; gallu tolchennu'r gwaed.</p>
+            <p><strong>Oeddech chi'n gwybod?</strong> Pan mae o dan fygythiad, mae'n rhwbio ei chennau gyda'i gilydd i greu s&wcirc;n rhybuddio cras.</p>
+          </div>
+        </div>
+      </div>
+      <div id="dogFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Ci Domestig</span>
+          <br>
+          <span class="latinName">Canis lupus familiaris</span></p>
+          <img class="factCardImg" src="./Images/Dog.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Cynefin:</strong> Mae'n byw ochr yn ochr &acirc; phobl ar draws y byd.</p>
+            <p><strong>Pam y gall fod yn beryglus i bobl?</strong> Gall c&wcirc;n achosi anafiadau difrifol drwy gnoi a gallan nhw hefyd gludo clefydau mewn rhannau o'r byd.</p>
+            <p><strong>Oeddech chi'n gwybod?</strong> Roedd c&wcirc;n ymhlith yr anifeiliaid cyntaf i gael eu dofi gan bobl.</p>
+          </div>
+        </div>
+      </div>
+      <div id="snailFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Malwen <em>Biomphalaria</em></span>
+          <br>
+          <span class="latinName">Biomphalaria glabrata</span></p>
+          <img class="factCardImg" src="./Images/Snail.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Cynefin:</strong> Cynefinoedd d&wcirc;r croyw mewn ardaloedd trofannol, yn enwedig llynnoedd, pyllau ac afonydd sy'n llifo'n araf yn Affrica a De America.</p>
+            <p><strong>Pam y gall fod yn beryglus i bobl?</strong> Mae'r malwod d&wcirc;r croyw hyn yn chwarae r&ocirc;l bwysig yng nghylchred bywyd parasitiaid sy'n gallu heintio pobl.</p>
+            <p><strong>Oeddech chi'n gwybod?</strong> Mae'n rhaid i rai parasitiaid dreulio rhan o'u cylchred bywyd y tu mewn i falwen <em>Biomphalaria</em> cyn y gallan nhw heintio eu lletywr nesaf.</p>
+          </div>
+        </div>
+      </div>
+      <div id="kissBugFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Pry Cusan</span>
+          <br>
+          <span class="latinName">Rhodnius prolixus</span></p>
+          <img class="factCardImg" src="./Images/KissBug.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Cynefin:</strong> Mae i'w gael ar draws rhannau o wledydd America, yn aml yn cysgodi mewn craciau ac agennau.</p>
+            <p><strong>Pam y gall fod yn beryglus i bobl?</strong> Mae'r pryfed hyn yn bwydo ar waed a gallan nhw drosglwyddo parasitiaid sy'n achosi clefydau.</p>
+            <p><strong>Oeddech chi'n gwybod?</strong> Cafodd y pry cusan ei enw am ei fod yn aml yn cnoi pobl o amgylch y geg neu'r llygaid tra eu bod nhw'n cysgu.</p>
+          </div>
+        </div>
+      </div>
+      <div id="tsetseFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Pryf Tsetse y Safana</span>
+          <br>
+          <span class="latinName">Glossina morsitans</span></p>
+          <img class="factCardImg" src="./Images/Tsetse.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Cynefin:</strong> Glaswelltiroedd a safanau Affrica Is-Sahara.</p>
+            <p><strong>Pam y gall fod yn beryglus i bobl?</strong> Mae'n bwydo ar waed a gall drosglwyddo parasitiaid rhwng lletywyr.</p>
+            <p><strong>Oeddech chi'n gwybod?</strong> Mae pryfed tsetse gwrywaidd a benywaidd yn bwydo ar waed.</p>
+          </div>
+        </div>
+      </div>
+      <div id="scorpionFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Heliwr Marwol (Deathstalker)</span>
+          <br>
+          <span class="latinName">Leiurus quinquestriatus</span></p>
+          <img class="factCardImg" src="./Images/Scorpion.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Cynefin:</strong> Anialdiroedd ac ardaloedd cras yng Ngogledd Affrica a'r Dwyrain Canol.</p>
+            <p><strong>Pam y gall fod yn beryglus i bobl?</strong> Gall fenwm ei bigiad effeithio ar y system nerfol ac achosi symptomau difrifol.</p>
+            <p><strong>Oeddech chi'n gwybod?</strong> Dyma un o'r sgorpionau mwyaf fenymig yn y byd.</p>
+          </div>
+        </div>
+      </div>
+      <div id="roundwormFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Llyngyren Fain Fawr Ddynol</span>
+          <br>
+          <span class="latinName">Ascaris lumbricoides</span></p>
+          <img class="factCardImg" src="./Images/Roundworm.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Cynefin:</strong> Mae'n byw yng ngholuddion pobl ac mae'n fwyaf cyffredin mewn ardaloedd lle gall wyau parasitiaid ledaenu drwy bridd, d&wcirc;r neu fwyd wedi'i halogi.</p>
+            <p><strong>Pam y gall fod yn beryglus i bobl?</strong> Gall niferoedd mawr o lyngyr ymyrryd &acirc; threulio, amsugno maetholion a fwriadwyd ar gyfer eu lletywr, ac weithiau rhwystro rhannau o'r system dreulio.</p>
+            <p><strong>Oeddech chi'n gwybod?</strong> Gall un llyngyren fain fenywaidd gynhyrchu hyd at 200,000 o wyau mewn un diwrnod.</p>
+          </div>
+        </div>
+      </div>
+      <div id="tapewormFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Llyngyren Porc</span>
+          <br>
+          <span class="latinName">Taenia solium</span></p>
+          <img class="factCardImg" src="./Images/Tapeworm.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Cynefin:</strong> Mae'n byw y tu mewn i systemau treulio pobl a moch.</p>
+            <p><strong>Pam y gall fod yn beryglus i bobl?</strong> Gall y parasit hwn amsugno maetholion o'i letywr a gall achosi salwch os bydd ei larf&acirc;u yn ymledu i rannau eraill o'r corff.</p>
+            <p><strong>Oeddech chi'n gwybod?</strong> Gall llyngyr llawndwf fod yn sawl metr o hyd.</p>
+          </div>
+        </div>
+      </div>
+      <div id="crocFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Crocodeil y N&icirc;l</span>
+          <br>
+          <span class="latinName">Croocodylus niloticus</span></p>
+          <img class="factCardImg" src="./Images/Croc.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Cynefin:</strong> Afonydd, llynnoedd a gwlyptiroedd drwy lawer o Affrica.</p>
+            <p><strong>Pam y gall fod yn beryglus i bobl?</strong> Ysglyfaethwr cudd-ymosodol &acirc; genau pwerus sy'n gallu dal ysglyfaeth fawr wrth ymyl y d&wcirc;r.</p>
+            <p><strong>Oeddech chi'n gwybod?</strong> Gall crocodeilod aros o dan y d&wcirc;r bron yn llwyr wrth wylio eu hamgylchoedd.</p>
+          </div>
+        </div>
+      </div>
+      <div id="elephantFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Eliffant Gwylltir Affrica </span>
+          <br>
+          <span class="latinName">Loxodonta africana</span></p>
+          <img class="factCardImg" src="./Images/Elephant.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Cynefin:</strong> Safanau, coedwigoedd a glaswelltiroedd ar draws Affrica.</p>
+            <p><strong>Pam y gall fod yn beryglus i bobl?</strong> Mae eliffantod yn eithriadol o gryf a gallan nhw ymosod pan fyddan nhw o dan fygythiad neu'n amddiffyn eu hepil.</p>
+            <p><strong>Oeddech chi'n gwybod?</strong> Gallan nhw gyfathrebu drwy ddefnyddio seiniau amledd isel sy'n teithio pellteroedd hir.</p>
+          </div>
+        </div>
+      </div>
+      <div id="hippoFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Hipopotamws Cyffredin</span>
+          <br>
+          <span class="latinName">Hippopotamus amphibius</span></p>
+          <img class="factCardImg" src="./Images/Hippo.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Cynefin:</strong> Afonydd, llynnoedd a gwlyptiroedd ar draws Affrica Is-Sahara.</p>
+            <p><strong>Pam y gall fod yn beryglus i bobl?</strong> Mae hipos yn hynod diriogaethol a gallan nhw ymosod ar gyflymder syfrdanol os ydyn nhw'n teimlo eu bod o dan fygythiad.</p>
+            <p><strong>Oeddech chi'n gwybod?</strong> Er eu bod nhw'n ymddangos yn drwm, gall hipos redeg yn gyflymach na'r rhan fwyaf o bobl.</p>
+          </div>
+        </div>
+      </div>
+      <div id="lionFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Llew Affrica</span>
+          <br>
+          <span class="latinName">Panthera leo</span></p>
+          <img class="factCardImg" src="./Images/Lion.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Cynefin:</strong> Safanau, glaswelltiroedd a choetiroedd agored yn Affrica.</p>
+            <p><strong>Pam y gall fod yn beryglus i bobl?</strong> Mae llewod yn ysglyfaethwyr pwerus sydd &acirc; chrafangau miniog, genau cryf ac ymddygiadau hela fel haid.</p>
+            <p><strong>Oeddech chi'n gwybod?</strong> Mae'r llewesau fel arfer yn gwneud y rhan fwyaf o'r hela dros y gnud.</p>
+          </div>
+        </div>
+      </div>
+      <div id="wolfFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Blaidd Llwyd</span>
+          <br>
+          <span class="latinName">Canis lupus</span></p>
+          <img class="factCardImg" src="./Images/Wolf.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Cynefin:</strong> Coedwigoedd, glaswelltiroedd, twndr&acirc;u a mynyddoedd ar draws Gogledd America, Ewrop ac Asia.</p>
+            <p><strong>Pam y gall fod yn beryglus i bobl?</strong> Mae bleiddiaid yn helwyr cnud medrus sy'n gallu llorio ysglyfaeth lawer mwy na nhw eu hunain. Mae bleiddiaid gwyllt fel arfer yn osgoi pobl ond gallan nhw fod yn beryglus os ydyn nhw o dan fygythiad.</p>
+            <p><strong>Oeddech chi'n gwybod?</strong> Mae cnud o fleiddiaid fel arfer yn cynnwys gr&wcirc;p teulu sy'n cael ei arwain gan y rhieni a'u hepil.</p>
+          </div>
+        </div>
+      </div>
+      <div id="bearFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Arth Fraith</span>
+          <br>
+          <span class="latinName">Ursus arctos horribilis</span></p>
+          <img class="factCardImg" src="./Images/Bear.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Cynefin:</strong> Coedwigoedd, mynyddoedd ac ardaloedd twndra Gogledd America.</p>
+            <p><strong>Pam y gall fod yn beryglus i bobl?</strong> Gall ei maint sylweddol, ei chryfder aruthrol a'i hymddygiad amddiffynnol olygu perygl i'r sawl sy'n dod ar ei thraws.</p>
+            <p><strong>Oeddech chi'n gwybod?</strong> Gall eirth brithion redeg yn gyflymach o lawer nag y mae'r rhan fwyaf o bobl yn ei ddisgwyl.</p>
+          </div>
+        </div>
+      </div>
+      <div id="spiderFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Corryn Gwe Twmffat Sydney</span>
+          <br>
+          <span class="latinName">Atrax robustus</span></p>
+          <img class="factCardImg" src="./Images/Spider.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Cynefin:</strong> Coedwigoedd ac ardaloedd trefol o amgylch Sydney, Awstralia.</p>
+            <p><strong>Pam y gall fod yn beryglus i bobl?</strong> Mae ei fenwm yn effeithio ar y system nerfol a gall achosi symptomau difrifol heb driniaeth.</p>
+            <p><strong>Oeddech chi'n gwybod?</strong> Yn gyffredinol, mae gwrywod yn cael eu hystyried yn fwy peryglus na benywod.</p>
+          </div>
+        </div>
+      </div>
+      <div id="buzzFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Gwenynen F&ecirc;l y Gorllewin</span>
+          <br>
+          <span class="latinName">Apis mellifera</span></p>
+          <img class="factCardImg" src="./Images/Bee.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Cynefin:</strong> Gwenynen sydd i'w chael ar bob cyfandir heblaw'r Antarctig.</p>
+            <p><strong>Pam y gall fod yn beryglus i bobl?</strong> Gall pigiadau gwenyn achosi poen ac, yn achos rhai pobl, adweithiau alergaidd difrifol.</p>
+            <p><strong>Oeddech chi'n gwybod?</strong> Mae gwenynen f&ecirc;l weithgar yn gallu cyfathrebu lleoliadau bwyd drwy "ddawns siglo" arbennig.</p>
+          </div>
+        </div>
+      </div>
+      <div id="jellyFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Slefren Focs Awstralia</span>
+          <br>
+          <span class="latinName">Chironex fleckeri</span></p>
+          <img class="factCardImg" src="./Images/Jellyfish.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Cynefin:</strong> Dyfroedd arfordirol cynnes o amgylch gogledd Awstralia a'r ardaloedd cyfagos.</p>
+            <p><strong>Pam y gall fod yn beryglus i bobl?</strong> Mae ei thentaclau yn cynnwys fenwm sy'n gallu effeithio ar y galon, y system nerfol a'r croen.</p>
+            <p><strong>Oeddech chi'n gwybod?</strong> Gall un slefren fod &acirc; dwsinau o dentaclau, a phob un wedi'i orchuddio &acirc; miloedd o gelloedd colyn.</p>
+          </div>
+        </div>
+      </div>
+      <div id="sharkFactFile" style="display: none;">
+        <div class="factCard">
+          <p><span class="factTitle">Siarc Mawr Gwyn</span>
+          <br>
+          <span class="latinName">Carcharodon carcharias</span></p>
+          <img class="factCardImg" src="./Images/Shark.jpg" alt="">
+          <div class="theFacts">
+            <p><strong>Cynefin:</strong> I'w gael mewn dyfroedd arfordirol ac alltraeth o amgylch y byd, yn enwedig mewn cefnforoedd tymherus ac isdrofannol.</p>
+            <p><strong>Pam y gall fod yn beryglus i bobl?</strong> Mae siarcod mawr gwyn yn ysglyfaethwyr morol mawr &acirc; genau pwerus a rhesi o ddannedd miniog sy'n gallu achosi anafiadau difrifol.</p>
+            <p><strong>Oeddech chi'n gwybod?</strong> Gall siarcod mawr gwyn synhwyro signalau trydanol bychan sy'n cael eu cynhyrchu gan anifeiliaid eraill.</p>
+          </div>
+        </div>
+      </div>
+      <h2>Ymarfer:</h2>
+      <p>Darllenwch Ffeiliau Ffeithiau y gwahanol greaduriaid a gwnewch nodyn o unrhyw beth sy'n eich synnu chi.</p>
+      <p>Wrth i chi ddarllen, meddyliwch:</p>
+      <ul>
+        <li>Pa greaduriaid sy'n ymddangos yn wirioneddol beryglus i bobl?</li>
+        <li>Pa greaduriaid allai fod yn beryglus mewn ffyrdd nad oeddech chi'n ei disgwyl?</li>
+        <li>Mae gan rai creaduriaid enw am fod yn beryglus - ond oes yna unrhyw greaduriaid sy'n ymddangos yn llai peryglus nag y byddai rhywun yn ei feddwl?</li>
+      </ul>
+      <p>Pan fyddwch chi'n barod, ewch yn &ocirc;l i'r tri chreadur roeddech chi wedi eu dewis gynt fel y tri mwyaf peryglus i bobl.</p>
+      <p><strong>Ydych chi'n dal i gytuno &acirc;'ch dewisiadau?</strong></p>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section3" style="display: none;">
+      <h2>Y Darn Coll</h2>
+      <p>Rydych chi bellach wedi archwilio'r dystiolaeth ac efallai hyd yn oed wedi newid rhai o'ch rhagfynegiadau.</p>
+      <p>Ond mae darn o wybodaeth ar goll o hyd.</p>
+      <p>Mae'r ffeiliau ffeithiau yn dweud wrthych chi sut gall pob creadur effeithio ar bobl, ond dydyn nhw ddim yn dweud wrthych chi <strong>pa mor aml</strong> y mae'r effeithiau hyn yn digwydd.</p>
+      <p>Efallai bod gan greadur ddannedd miniog, fenwm pwerus neu gryfder anhygoel, ond ydy hynny'n awtomatig yn ei wneud yn un o'r creaduriaid mwyaf marwol ar y Ddaear?</p>
+      <p>I ateb y cwestiwn hwn, mae angen data ar wyddonwyr.</p>
+      <p>Yn y rhan hon, byddwch chi'n ymchwilio i dystiolaeth o'r byd go iawn am yr effaith y mae gwahanol greaduriaid yn ei chael ar boblogaethau dynol ac yn darganfod a oedd eich rhagfynegiadau yn gywir.</p>
+      <p>Ai'r creaduriaid mwyaf marwol fydd y rhai roeddech chi'n eu disgwyl?</p>
+      <p>Mae'n bryd i ni ddarganfod y ffeithiau.</p>
+      <h3>Sgoriau Marwolaethau</h3>
+      <p>Dyma'r rhestr o'r anifeiliaid eto. Y tro hwn, pan fyddwch chi'n clicio arnyn nhw, byddan nhw'n datgelu eu sg&ocirc;r yn ein tabl marwolaethau isod.</p>
+      <div class="fourColumnGrid">
+        <div><button class="gridButton" onclick="revealRow('sharkRank')">Siarc</button></div>
+        <div><button class="gridButton" onclick="revealRow('wolfRank')">Blaidd</button></div>
+        <div><button class="gridButton" onclick="revealRow('mosquitoRank')">Mosgito</button></div>
+        <div><button class="gridButton" onclick="revealRow('snakeRank')">Neidr</button></div>
+        <div><button class="gridButton" onclick="revealRow('tapewormRank')">Llyngyren</button></div>
+        <div><button class="gridButton" onclick="revealRow('hippoRank')">Hipopotamws</button></div>
+        <div><button class="gridButton" onclick="revealRow('humanRank')">Person</button></div>
+        <div><button class="gridButton" onclick="revealRow('spiderRank')">Corryn</button></div>
+        <div><button class="gridButton" onclick="revealRow('snailRank')">Malwen D&wcirc;r Croyw</button></div>
+        <div><button class="gridButton" onclick="revealRow('jellyRank')">Slefren</button></div>
+        <div><button class="gridButton" onclick="revealRow('dogRank')">Ci</button></div>
+        <div><button class="gridButton" onclick="revealRow('crocRank')">Crocodeil / Aligator</button></div>
+        <div><button class="gridButton" onclick="revealRow('elephantRank')">Eliffant</button></div>
+        <div><button class="gridButton" onclick="revealRow('scorpionRank')">Sgorpion</button></div>
+        <div><button class="gridButton" onclick="revealRow('assBugRank')">Chwilen Lofruddiog</button></div>
+        <div><button class="gridButton" onclick="revealRow('lionRank')">Llew</button></div>
+        <div><button class="gridButton" onclick="revealRow('beeRank')">Gwenyn / Gwenyn Meirch / Cacwn</button></div>
+        <div><button class="gridButton" onclick="revealRow('bearRank')">Arth</button></div>
+        <div><button class="gridButton" onclick="revealRow('tsetseRank')">Pryf Tsetse</button></div>
+        <div><button class="gridButton" onclick="revealRow('roundwormRank')">Llyngyren Fain</button></div>
+      </div>
+      <p></p>
+      <center><table class="results">
+        <tr>
+          <th>Sg&ocirc;r</th>
+          <th>Creadur</th>
+          <th>Amcangyfrif o nifer y Marwolaethau Dynol (2023-2024&#42;)</th>
+          <th>Prif Achos Marwolaethau:</th>
+        </tr>
+        <tr id="mosquitoRank" style="display: none;">
+          <td>1</td>
+          <td>Mosgito</td>
+          <td>760,000</td>
+          <td>Malaria a chlefydau feirysol eraill</td>  
+        </tr>
+        <tr id="humanRank" style="display: none;">
+          <td>2</td>
+          <td>Person</td>
+          <td>600,000</td>
+          <td>Trais a gwrthdaro</td>  
+        </tr>
+        <tr id="snakeRank" style="display: none;">
+          <td>3</td>
+          <td>Neidr</td>
+          <td>100,000</td>
+          <td>Cnoadau fenymig </td>  
+        </tr>
+        <tr id="dogRank" style="display: none;">
+          <td>4</td>
+          <td>Ci</td>
+          <td>40,000</td>
+          <td>Heintio &acirc; feirws y Gynddaredd</td>  
+        </tr>
+        <tr id="snailRank" style="display: none;">
+          <td>5</td>
+          <td>Malwen D&wcirc;r Croyw</td>
+          <td>14,000</td>
+          <td>Clefyd llyngyren ledog barasitig</td>  
+        </tr>
+        <tr id="assBugRank" style="display: none;">
+          <td>6</td>
+          <td>Chwilen Lofruddiog</td>
+          <td>8,000</td>
+          <td>Parasit clefyd Chagas</td>  
+        </tr>
+        <tr id="roundwormRank" style="display: none;">
+          <td>7</td>
+          <td>Llyngyren Fain</td>
+          <td>4,000</td>
+          <td>Heintiau a rhwystrau coluddol</td>  
+        </tr>
+        <tr id="scorpionRank" style="display: none;">
+          <td>8</td>
+          <td>Sgorpion</td>
+          <td>3,000</td>
+          <td>Pigiadau fenymig</td>  
+        </tr>
+        <tr id="tapewormRank" style="display: none;">
+          <td>9</td>
+          <td>Llyngyren</td>
+          <td>2,000</td>
+          <td>Heintiau cystiau meinweoedd a'r ymennydd</td>  
+        </tr>
+        <tr id="tsetseRank" style="display: none;">
+          <td>10</td>
+          <td>Pryf Tsetse</td>
+          <td>1,500</td>
+          <td>Parasit salwch cysgu</td>  
+        </tr>
+        <tr id="crocRank" style="display: none;">
+          <td>11</td>
+          <td>Crocodeil / Aligator</td>
+          <td>1,000</td>
+          <td>Cudd-ymosodiadau</td>  
+        </tr>
+        <tr id="elephantRank" style="display: none;">
+          <td>11</td>
+          <td>Eliffant</td>
+          <td>1,000</td>
+          <td>Sathru a gwrthdaro</td>  
+        </tr>
+        <tr id="hippoRank" style="display: none;">
+          <td>13</td>
+          <td>Hipopotamws</td>
+          <td>500</td>
+          <td>Ymosodiadau tiriogaethol amddiffynnol</td>  
+        </tr>
+        <tr id="beeRank" style="display: none;">
+          <td>13</td>
+          <td>Gwenyn / Gwenyn Meirch / Cacwn</td>
+          <td>500</td>
+          <td>Adweithiau alergaidd difrifol</td>  
+        </tr>
+        <tr id="lionRank" style="display: none;">
+          <td>15</td>
+          <td>Llew</td>
+          <td>300</td>
+          <td>Ymosodiadau ysglyfaethu a thiriogaethol</td>  
+        </tr>
+        <tr id="jellyRank" style="display: none;">
+          <td>16</td>
+          <td>Slefren</td>
+          <td>100</td>
+          <td>Pigiadau fenymig</td>  
+        </tr>
+        <tr id="spiderRank" style="display: none;">
+          <td>17</td>
+          <td>Corryn</td>
+          <td>50</td>
+          <td>Cnoadau fenymig</td>  
+        </tr>
+        <tr id="bearRank" style="display: none;">
+          <td>18</td>
+          <td>Arth</td>
+          <td>20</td>
+          <td>Ergydion a llarpio amddiffynnol</td>  
+        </tr>
+        <tr id="sharkRank" style="display: none;">
+          <td>19</td>
+          <td>Siarc</td>
+          <td>6</td>
+          <td>Cnoadau archwiliol</td>  
+        </tr>
+        <tr id="wolfRank" style="display: none;">
+          <td>20</td>
+          <td>Blaidd</td>
+          <td>5</td>
+          <td>Ymosodiadau cnud neu amddiffynnol</td>  
+        </tr>
+      </table></center>
+      <p>&#42;<em>Fel y cyhoeddwyd gan Our World in Data gan ddefnyddio adroddiadau diweddaraf y Sefydliad Metrigau Iechyd a Gwerthuso (IHME), Global Burden of Disease 2023/2024, ac amcangyfrifon epidemiolegol wedi'u diweddaru Sefydliad Iechyd y Byd.</em></p>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section4" style="display: none;">
+      <h2>Beth sy'n gwneud rhywbeth yn farwol?</h2>
+      <p>Efallai bod y sgoriau yn yr adran flaenorol wedi'ch synnu chi.</p>
+      <p>Mae llawer o bobl yn meddwl am greaduriaid peryglus fel ysglyfaethwyr mawr &acirc; dannedd miniog, genau pwerus neu fenwm marwol. Ond mae'r creaduriaid sy'n cael yr effaith fwyaf ar bobl yn amrywiol tu hwnt.</p>
+      <p>Er mwyn deall pam mae gan rai creaduriaid sg&ocirc;r uwch nag eraill, mae angen i ni archwilio'r ffyrdd gwahanol y gall pethau byw effeithio ar bobl.</p>
+      <h3>Ysglyfaethwyr</h3>
+      <p>Mae ysglyfaethwyr yn hela ac yn lladd anifeiliaid eraill i gael bwyd. Yn aml, mae ganddyn nhw addasiadau fel dannedd miniog, crafangau, cyflymder, cuddliw neu enau pwerus sy'n eu helpu i ddal ysglyfaeth.</p>
+      <p>Mae enghreifftiau yn y gweithgaredd hwn yn cynnwys y canlynol:</p>
+      <ul>
+        <li>Siarc Mawr Gwyn</li>
+        <li>Blaidd Llwyd</li>
+        <li>Llew Affrica</li>
+        <li>Crocodeil y N&icirc;l</li>
+      </ul>
+      <p>Mae ysglyfaethwyr yn aml yn cael eu portreadu fel y creaduriaid mwyaf peryglus ar y Ddaear. Fodd bynnag, nid pobl yw'r ysglyfaeth maen nhw'n ei ffafrio fel arfer. Mewn llawer o achosion, mae'r ymosodiadau yn digwydd oherwydd bod anifail yn teimlo ei fod o dan fygythiad, yn amddiffyn tiriogaeth, neu'n camgymryd person am rywogaeth arall.</p>
+      <p><strong>Cnoi cil:</strong> Pam mae ysglyfaethwyr yn ymddangos mor aml mewn straeon, ffilmiau ac adroddiadau newyddion am anifeiliaid peryglus?</p>
+      <h3>Creaduriaid Fenymig</h3>
+      <p>Mae anifeiliaid fenymig yn cynhyrchu tocsinau sy'n eu helpu i'w hamddiffyn eu hunain neu ddal ysglyfaeth.</p>
+      <p>Mae enghreifftiau yn cynnwys:</p>
+      <ul>
+        <li>Gwiber Cennau Llif</li>
+        <li>Corryn Gwe Twmffat Sydney</li>
+        <li>Heliwr Marwol (Deathstalker)</li>
+        <li>Slefren Focs Awstralia</li>
+      </ul>
+      <p>Mae gwahanol fenymau yn effeithio ar y corff mewn gwahanol ffyrdd. Mae rhai ohonyn nhw'n ymosod ar y system nerfol, tra bod eraill yn niweidio'r pibellau gwaed, y meinweoedd neu'r organau.</p>
+      <p>Er bod llawer o greaduriaid fenymig yn llawer llai na phobl, gall eu fenwm eu gwneud yn eithriadol o beryglus.</p>
+      <p><strong>Cnoi cil:</strong> Sut gall anifail bach fod yn fwy peryglus nag anifail llawer mwy?</p>
+      <h3>Creaduriaid sy'n Lledaenu Clefydau</h3>
+      <p>Mae rhai creaduriaid nad ydyn nhw'n gwneud pobl yn s&acirc;l yn uniongyrchol. Yn hytrach, maen nhw'n lledaenu organebau sy'n achosi clefydau.</p>
+      <p>Mae enghreifftiau yn cynnwys:</p>
+      <ul>
+        <li>Mosgito <em>Gambiae</em></li>
+        <li>Pryf Tsetse y Safana</li>
+        <li>Pry Cusan</li>
+        <li>Malwen <em>Biomphalaria</em></li>
+        <li>Ci Domestig</li>
+      </ul>
+      <p>Mae creaduriaid fector yn chwarae r&ocirc;l bwysig yng nghylchred bywyd llawer o barasitiaid a phathogenau. Hebddyn nhw, byddai llawer o glefydau yn ei chael hi'n anodd lledaenu o un lletywr i'r llall.</p>
+      <p>Fodd bynnag, gall rhai anifeiliaid hefyd ledaenu clefydau drwy gnoadau, poer, bwyd wedi'i halogi neu gysylltiad agos &acirc; phobl. Mae c&wcirc;n yn enghraifft o rywogaeth sy'n gallu trosglwyddo clefydau mewn rhannau o'r byd.</p>
+      <p><strong>Cnoi cil:</strong> Pam y gall pryfyn bychan weithiau gael effaith fwy ar iechyd pobl nag ysglyfaethwr mawr?</p>
+      <h3>Parasitiaid</h3>
+      <p>Mae parasitiaid yn byw mewn organeb arall, neu arni, ac maen nhw'n dibynnu ar eu lletywr am fwyd, cysgod neu i atgenhedlu.</p>
+      <p>Mae enghreifftiau yn cynnwys:</p>
+      <ul>
+        <li>Llyngyren Porc</li>
+        <li>Llyngyren Fain Fawr Ddynol</li>
+      </ul>
+      <p>Yn wahanol i ysglyfaethwyr, dydy parasitiaid ddim fel arfer yn lladd eu lletywyr yn gyflym. Yn hytrach, maen nhw'n goroesi drwy ecsbloetio eu lletywyr dros gyfnodau hir.</p>
+      <p>Mae llawer o barasitiaid wedi esblygu dros gylchredau bywyd cymhleth yn cynnwys nifer o letywyr ac addasiadau rhyfeddol sy'n eu helpu i oroesi a lledaenu.</p>
+      <p><strong>Cnoi cil:</strong> Pam ydych chi'n credu bod parasitiaid yn aml yn cael eu hanghofio pan mae pobl yn trafod creaduriaid peryglus?</p>
+      <h3>Anifeiliaid Amddiffynnol Mawr</h3>
+      <p>Dydy pob anifail peryglus ddim yn ysglyfaethwr.</p>
+      <p>Gall rhai anifeiliaid mawr fod yn eithriadol o beryglus pan maen nhw'n teimlo eu bod nhw o dan fygythiad, wedi'u syfrdanu, neu'n amddiffyn eu hepil.</p>
+      <p>Mae enghreifftiau yn cynnwys:</p>
+      <ul>
+        <li>Hipopotamws Cyffredin</li>
+        <li>Eliffant Gwylltir Affrica</li>
+      </ul>
+      <p>Dydy'r anifeiliaid hyn ddim yn hela pobl am fwyd, ond gall eu maint, eu cryfder a'u cyflymder olygu bod dod ar eu traws yn eithriadol o beryglus.</p>
+      <p><strong>Cnoi cil:</strong> Sut gall ymddygiad anifail amddiffynnol fod yn wahanol i ymddygiad ysglyfaethwr?</p>
+      <h3>Pobl</h3>
+      <p>Mae pobl yn wahanol i'r holl greaduriaid eraill yn y gweithgaredd hwn.</p>
+      <p>Gallwn ni addasu amgylcheddau, datblygu technoleg, teithio ar draws y byd a chyfleu gwybodaeth gymhleth.</p>
+      <p>Gall pobl effeithio ar bobl eraill yn uniongyrchol ac yn anuniongyrchol, sy'n golygu ei bod yn anodd eu cymharu &acirc;'r creaduriaid eraill yn yr ymchwiliad hwn.</p>
+      <p><strong>Cnoi cil:</strong> A ddylai pobl gael eu cynnwys yn yr un rhestr sgoriau &acirc; siarcod, parasitiaid a mosgitos, neu ydyn nhw'n perthyn i'w categori eu hunain?</p>
+      <h2>Y Darlun Mawr</h2>
+      <p>Pan mae pobl yn meddwl am greaduriaid marwol, maen nhw'n aml yn canolbwyntio ar anifeiliaid sy'n edrych yn frawychus.</p>
+      <p>Fodd bynnag, mae'r dystiolaeth yn dangos fod yna sawl gwahanol fath o berygl.</p>
+      <p>Mae rhai creaduriaid yn:</p>
+      <ul>
+        <li>Hela a lladd ysglyfaeth.</li>
+        <li>Defnyddio fenwm.</li>
+        <li>Lledaenu clefydau.</li>
+        <li>Byw fel parasitiaid.</li>
+        <li>Achosi niwed wrth amddiffyn eu hunain.</li>
+        <li>Newid amgylcheddau ac effeithio ar rywogaethau eraill.</li>
+      </ul>
+      <p>Mae deall risg yn golygu edrych y tu hwnt i sut mae rhywbeth yn edrych a chanolbwyntio ar dystiolaeth.</p>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section5" style="display: none;">
+      <h2>Mae Risg yn dibynnu ar Leoliad</h2>
+      <p>Dangosodd y sgoriau marwolaeth fod rhai creaduriaid yn cael effaith lawer mwy ar bobl nag y byddai llawer o bobl yn ei ddisgwyl.</p>
+      <p>Fodd bynnag, mae yna ffactor pwysig arall i'w ystyried.</p>
+      <p>Gall creadur ddim ond achosi risg os yw pobl yn debygol o ddod ar ei draws.</p>
+      <p>Mae hyn yn golygu y gall y creadur mwyaf marwol fod yn wahanol iawn gan ddibynnu ar ble yn y byd rydych chi'n byw.</p>
+      <h3>Cyn i chi Ddechrau</h3>
+      <p>Mae'r Ffeiliau Ffeithiau am Greaduriaid yn y gweithgaredd hwn yn canolbwyntio ar un rhywogaeth gynrychioliadol ar gyfer pob math o greadur.</p>
+      <p>Yn y rhan fwyaf o achosion, cafodd y rhywogaethau hyn eu dewis oherwydd eu bod ymhlith y rhai mwyaf peryglus, eu bod yn bwysig o safbwynt meddygol neu'n enghreifftiau adnabyddus yn eu gr&wcirc;p.</p>
+      <p>Er enghraifft:</p>
+      <ul>
+        <li>Cafodd y <strong>Mosgito <em>Gambiae</em></strong> ei ddewis am ei fod yn gludwr pwysig o falaria.</li>
+        <li>Cafodd <strong>Crocodeil y N&icirc;l</strong> ei ddewis am ein bod ni'n gwybod ei fod yn ymosod ar bobl.</li>
+        <li>Cafodd <strong>Corryn Gwe Twmffat Sydney</strong> ei ddewis am fod ei fenwm yn arwyddocaol yn feddygol.</li>
+      </ul>
+      <p>Dydy'r enghreifftiau hyn ddim yn cynrychioli pob rhywogaeth yn y gr&wcirc;p hwnnw.</p>
+      <p>Wrth gwblhau'r her hon, meddyliwch am y rhywogaeth enghreifftiol a'r math ehangach o greadur y mae'n ei gynrychioli.</p>
+      <h3>Beth ddylech chi ei ystyried?</h3>
+      <p>Wrth greu eich rhestr sgoriau, meddyliwch yn ofalus am y canlynol:</p>
+      <ul>
+        <li>Sut mae'r creadur hwn yn effeithio ar bobl?</li>
+        <li>Ydy e'n ymosod yn uniongyrchol ar bobl?</li>
+        <li>Ydy e'n defnyddio fenwm?</li>
+        <li>Ydy e'n lledaenu clefyd?</li>
+        <li>Ydy e'n gweithredu fel parasit neu letywr?</li>
+        <li>Ydy e i'w gael yn yr ardal sydd dan sylw gennych chi?</li>
+        <li>Pa mor debygol yw hi y bydd pobl yn dod ar ei draws?</li>
+        <li>Pa mor gyffredin yw'r risg yn yr ardal honno?</li>
+      </ul>
+      <p>Er enghraifft, gall <strong>Ci Domestig</strong> ledaenu'r gynddaredd mewn rhannau o'r byd. Fodd bynnag, mae'r gynddaredd yn eithriadol o brin yng Nghymru, felly gall c&wcirc;n gael eu sgorio'n wahanol yng Nghymru o gymharu &acirc; rhannau o Affrica.</p>
+      <p>Cofiwch:</p>
+      <p><strong>Dydy creadur peryglus ddim bob amser yn creu'r un lefel o risg ym mhob man.</strong></p>
+      <h3>Her 1: Cymru</h3>
+      <p>Dychmygwch eich bod chi'n asesu'r risgiau y mae pobl sy'n byw yng Nghymru yn eu hwynebu.</p>
+      <p>Cr&euml;wch eich <strong>5 Creadur Mwyaf Marwol ar gyfer Cymru.</strong>.</p>
+      <p>Esboniwch eich dewisiadau.</p>
+      <h3>Her 2: Affrica</h3>
+      <p>Dychmygwch eich bod chi'n asesu'r risgiau y mae pobl sy'n byw yn Affrica yn eu hwynebu.</p>
+      <p>Cr&euml;wch eich <strong>5 Creadur Mwyaf Marwol ar gyfer Affrica.</strong>.</p>
+      <p>Esboniwch eich dewisiadau.</p>
+      <h3>Her 3: Awstralia</h3>
+      <p>Dychmygwch eich bod chi'n asesu'r risgiau y mae pobl sy'n byw yn Awstralia yn eu hwynebu.</p>
+      <p>Cr&euml;wch eich <strong>5 Creadur Mwyaf Marwol ar gyfer Awstralia.</strong>.</p>
+      <p>Esboniwch eich dewisiadau.</p>
+      <h3>Myfyrio</h3>
+      <p>Cymharwch eich tair rhestr.</p>
+      <ul>
+        <li>Pa greaduriaid ymddangosodd mewn mwy nag un rhestr o'r 5 Creadur Mwyaf Marwol?</li>
+        <li>Pa greaduriaid ymddangosodd mewn un ardal yn unig?</li>
+        <li>Pa greadur newidiodd ei safle fwyaf?</li>
+        <li>A wnaeth unrhyw greaduriaid ddiflannu o'ch rhestrau yn gyfan gwbl?</li>
+        <li>Faint wnaeth y lleoliad ddylanwadu ar eich penderfyniadau?</li>
+      </ul>
+      <p><strong>Sylwadau i Gloi</strong></p>
+      <p>Ewch yn &ocirc;l i'ch dewis gwreiddiol ar ddechrau'r gweithgaredd hwn.</p>
+      <p>Ydy'ch syniad o beth sy'n gwneud creadur yn farwol wedi newid?</p>
+      <p>Beth ydych chi wedi'i ddysgu am y gwahaniaeth rhwng <strong>ofn</strong> a <strong>risg</strong>?</p>
+      <h3>Casgliad</h3>
+      <p>Does dim un "creadur mwyaf marwol".</p>
+      <p>Mae risg yn dibynnu ar nifer o wahanol ffactorau.</p>
+      <p>Mae gwyddonwyr yn defnyddio tystiolaeth i ddeall risg, ac mae'r dystiolaeth honno yn aml yn herio ein hargraffiadau cyntaf.</p>
+      <p class="lineBreak"></p>
+    </div>
   </div>
   <div id="english" style="display: none;">
     <div class="lang">

@@ -1,18 +1,71 @@
 <!doctype html>
 <html>
 <heading>
-  <title>Wps/Oops!</title>
+  <title>Answers</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
 
   <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/generic.css">
-  <script src="https://outreach-hub.aber.ac.uk/Templates/Scripts/generic.js"></script>
-
+  <link rel="stylesheet" href="../../../../Templates/Styles/grids.css">
+  <!--NOW NEED TO ADD A VERSION NUMBER TO CSS AND JS TO OVERCOME CACHING ISSUES. USE DATE AND CHANGE VALUE AS VERSION ID-->
+  <script src="https://outreach-hub.aber.ac.uk/Templates/Scripts/guidePages.js"></script>
+  
 </heading>
-<body onload="activateJS('index')">
-  <div id="aberLogoHeader">
-    
-  </div>
-  <div id="indexContent">
+<body onload="activateJS('stem', 'done', '0', 'octSeren', 'seren')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div id="mainBody"></div>
 
+  <div id="cymraeg" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" href="./index.html?cy=0">English</a></p>
+    </div>
+    <!--Welsh content here-->
   </div>
+  <div id="english" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" href="./index.html?cy=1">Cymraeg</a></p>
+    </div>
+    <h1>October Challenges: Answers</h1>
+    <div id="selectedContent"></div>
+    <div id="section0" style="display: none;">
+      <p>We hope you enjoyed these activities. We have provided answers for you to check against below.</p>
+      <h2>Paranormal Investigations</h2>
+      <div id="ghostAns">
+        <p><a class="hiddenLink" onclick="contentSelection('ghostAnsContent', 'ghostAns')"><button class="revealButton">Show Answer</button></p></a>
+      </div>  
+      <div id="ghostAnsContent" style="display: none;">
+        <h3>Case File 1</h3>
+        <p>The REM Pod activation is isolated evidence, whereas the lack of CCTV, thermal, and audio changes, alongside nearby electrical work and a phone mast, represent interpretations and alternative explanations.</p> 
+        <p>The evidence does not support a paranormal cause because single-sensor anomalies without corroboration usually point to environmental interference, requiring electrical logs and multi-sensor tracking to confirm.</p>
+        <h3>Case File 2</h3>
+        <p>The dropping temperature and recorded moaning are evidence, while assuming a ghost caused them is an interpretation.</p>
+        <p>While the cold area and sound are real observations, the discovery of a hidden, blocked fireplace provides a mundane environmental explanation for drafts and temperature drops, meaning further thermal monitoring and structural checks are needed.</p>
+        <h3>Case File 3</h3>
+        <p>The thermal movement, rustling, blurred camera capture, and REM Pod activation are raw evidence, whereas concluding a dark figure was a spirit is an interpretation.</p>
+        <p>The evidence points more toward local wildlife—supported by unverified animal tracks and outdoor conditions—meaning better camera traps and clearer morning tracking are required to confirm the species.</p>
+        <h3>Case File 4</h3>
+        <p>The Kinect skeletal tracking triggered by changing light levels, audio knocking, and a falling object are evidence, while linking them to a cellar ghost is an interpretation.</p>
+        <p>The lack of thermal signatures, CCTV confirmation, and the likelihood of false sensor readings from lighting shifts or rotting wooden supports causing items to fall suggest structural decay and environmental artifacts rather than paranormal activity, requiring structural checks and stable monitoring.</p>
+      </div>
+    </div>
+  </div>
+  
+  <div id="homePageButton"></div>
 </body>
 </html>
+

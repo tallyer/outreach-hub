@@ -319,6 +319,7 @@
   grid-template-columns: 24% 24% 24% 24%;
   margin-bottom: 5vw;
 }
+/*Currently used for Hub home:*/
 .facultyHomeGrid {
   display: grid;
   width: 100%;

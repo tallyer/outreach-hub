@@ -1,0 +1,54 @@
+<!doctype html>
+<html>
+<heading>
+  <title></title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
+
+  <link rel="stylesheet" href="../../Templates/Styles/generic.css">
+  <!--NOW NEED TO ADD A VERSION NUMBER TO CSS AND JS TO OVERCOME CACHING ISSUES. USE DATE AND CHANGE VALUE AS VERSION ID. For example: ?v=22.10.26.a-->
+  <script src="../../Templates/Scripts/guidePages.js"></script>
+  
+</heading>
+<body onload="activateJS('maths', 'underDev', '0', 'mathsPuzzles')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div id="mainBody"></div>
+
+  <div id="cymraeg" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" onclick="guideLang('0')">English</a></p>
+    </div>
+    <!--Welsh content here-->
+  </div>
+  <div id="english" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" onclick="guideLang('1')">Cymraeg</a></p>
+    </div>
+    <h1>Mathematics: Puzzles & Activities</h1>
+    <div id="selectedContent"></div>
+    <div id="section0" style="display: none;">
+        <h2>Error</h2>
+        <p>If you are seeing this message something went wrong.</p>
+        <p>Please return to <a href="./index.html">our puzzle menu</a> and select your activity there.</p>
+    </div>
+  </div>
+  
+  <div id="homePageButton"></div>
+</body>
+</html>
+

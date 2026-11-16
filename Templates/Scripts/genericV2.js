@@ -21,6 +21,17 @@ function contentSelection(what, where)
 function reveal(content)
 {if(document.getElementById(content).style.display === "block") {document.getElementById(content).style.display = "none"} else {document.getElementById(content).style.display = "block"}}
 
+/*For when you want to simply show a hidden section*/
+function show(content)
+{
+  document.getElementById(content).style.display = "block";
+}
+
+function clearContent(where)
+{
+    document.getElementById(where).innerHTML = "";
+}
+
 /*For Language Button on guides - TESTING */
 function guideLang(langNeeded)
 {window.location.href = "./index.html?cy=" + langNeeded + "&puzzle=" + puzzle}

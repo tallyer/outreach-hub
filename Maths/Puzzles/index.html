@@ -22,6 +22,7 @@
   <link rel="stylesheet" href="../../Templates/Styles/generic.css">
   <link rel="stylesheet" href="../../Templates/Styles/grids.css">
   <script src="../../Templates/Scripts/genericV2.js"></script>
+  <script src="../../Templates/Scripts/menuFilters.js"></script>
   
 </heading>
 <body onload="activateJS('maths', 'underDev')">
@@ -41,21 +42,107 @@
     </div>
     <h1>Puzzles</h1>
     <div class="twoColumnGrid1to3">
-      <div>
+      <div id="sideMenu">
         <br>
-        <button class="sideMenuHeader">Puzzle Type</button>
-        <button class="sideMenuLink" onclick="contentSelection('logicMenu', 'menuSelection')">Logic & Reasoning</button>
-        <button class="sideMenuLink" onclick="contentSelection('geoMenu', 'menuSelection')">Geometry</button>
-        <button class="sideMenuLink" onclick="contentSelection('numMenu', 'menuSelection')">Number</button>
-        <button class="sideMenuLink" onclick="contentSelection('algMenu', 'menuSelection')">Algebra</button>
-        <button class="sideMenuLink" onclick="contentSelection('statsMenu', 'menuSelection')">Probability & Statistics</button>
-        <button class="sideMenuLink" onclick="contentSelection('mixMenu', 'menuSelection')">Mixed</button>
+        <button class="sideMenuHeader">Select a Level</button>
+        <button id="familyButton" class="sideMenuLink" onclick="contentSelection('family', 'menuSelection'); singleFilter('family', 'menuLink', 'familyLinks'); topicMenu('topicMenu', 'familyTopics', 'sideMenu')">Family Fun</button>
+        <div id="familyTopics" class="topicMenu" style="display: none;">
+          <button id="familyAllButton" class="topicMenuButton" onclick="contentSelection('family', 'menuSelection'); singleFilter('family', 'menuLink', 'familyLinks')">All</button>
+          <button id="familylogicButton" class="topicMenuButton" onclick="contentSelection('family', 'menuSelection'); doubleFilter('family', 'logic', 'menuLink', 'familyLinks')">Logic & Reasoning</button>
+          <button id="familygeometryButton" class="topicMenuButton" onclick="contentSelection('family', 'menuSelection'); doubleFilter('family', 'geometry', 'menuLink', 'familyLinks')">Geometry</button>
+          <button id="familynumberButton" class="topicMenuButton" onclick="contentSelection('family', 'menuSelection'); doubleFilter('family', 'number', 'menuLink', 'familyLinks')">Number</button>
+          <button id="familyalgebraButton" class="topicMenuButton" onclick="contentSelection('family', 'menuSelection'); doubleFilter('family', 'algebra', 'menuLink', 'familyLinks')">Algebra</button>
+          <button id="familystatsButton" class="topicMenuButton" onclick="contentSelection('family', 'menuSelection'); doubleFilter('family', 'stats', 'menuLink', 'familyLinks')">Probability & Statistics</button>
+          <button id="familyotherButton" class="topicMenuButton" onclick="contentSelection('family', 'menuSelection'); doubleFilter('family', 'other', 'menuLink', 'familyLinks')">Other</button>
+          <a class="lineBreak"></a>
+        </div>
+        <button id="ks2Button" class="sideMenuLink" onclick="contentSelection('ks2', 'menuSelection'); singleFilter('ks2', 'menuLink', 'ks2Links'); topicMenu('topicMenu', 'ks2Topics', 'sideMenu')">Key Stage 2</button>
+        <div id="ks2Topics" class="topicMenu" style="display: none;">
+          <button id="ks2AllButton" class="topicMenuButton" onclick="contentSelection('ks2', 'menuSelection'); singleFilter('ks2', 'menuLink', 'ks2Links')">All</button>
+          <button id="ks2logicButton" class="topicMenuButton" onclick="contentSelection('ks2', 'menuSelection'); doubleFilter('ks2', 'logic', 'menuLink', 'ks2Links')">Logic & Reasoning</button>
+          <button id="ks2geometryButton" class="topicMenuButton" onclick="contentSelection('ks2', 'menuSelection'); doubleFilter('ks2', 'geometry', 'menuLink', 'ks2Links')">Geometry</button>
+          <button id="ks2numberButton" class="topicMenuButton" onclick="contentSelection('ks2', 'menuSelection'); doubleFilter('ks2', 'number', 'menuLink', 'ks2Links')">Number</button>
+          <button id="ks2algebraButton" class="topicMenuButton" onclick="contentSelection('ks2', 'menuSelection'); doubleFilter('ks2', 'algebra', 'menuLink', 'ks2Links')">Algebra</button>
+          <button id="ks2statsButton" class="topicMenuButton" onclick="contentSelection('ks2', 'menuSelection'); doubleFilter('ks2', 'stats', 'menuLink', 'ks2Links')">Probability & Statistics</button>
+          <button id="ks2otherButton" class="topicMenuButton" onclick="contentSelection('ks2', 'menuSelection'); doubleFilter('ks2', 'other', 'menuLink', 'ks2Links')">Other</button>
+          <a class="lineBreak"></a>
+        </div>
+        <button id="ks3Button" class="sideMenuLink" onclick="contentSelection('ks3', 'menuSelection'); singleFilter('ks3', 'menuLink', 'ks3Links'); topicMenu('topicMenu', 'ks3Topics', 'sideMenu')">Key Stage 3</button>
+        <div id="ks3Topics" class="topicMenu" style="display: none;">
+          <button id="ks3AllButton" class="topicMenuButton" onclick="contentSelection('ks3', 'menuSelection'); singleFilter('ks3', 'menuLink', 'ks3Links')">All</button>
+          <button id="ks3logicButton" class="topicMenuButton" onclick="contentSelection('ks3', 'menuSelection'); doubleFilter('ks3', 'logic', 'menuLink', 'ks3Links')">Logic & Reasoning</button>
+          <button id="ks3geometryButton" class="topicMenuButton" onclick="contentSelection('ks3', 'menuSelection'); doubleFilter('ks3', 'geometry', 'menuLink', 'ks3Links')">Geometry</button>
+          <button id="ks3numberButton" class="topicMenuButton" onclick="contentSelection('ks3', 'menuSelection'); doubleFilter('ks3', 'number', 'menuLink', 'ks3Links')">Number</button>
+          <button id="ks3algebraButton" class="topicMenuButton" onclick="contentSelection('ks3', 'menuSelection'); doubleFilter('ks3', 'algebra', 'menuLink', 'ks3Links')">Algebra</button>
+          <button id="ks3statsButton" class="topicMenuButton" onclick="contentSelection('ks3', 'menuSelection'); doubleFilter('ks3', 'stats', 'menuLink', 'ks3Links')">Probability & Statistics</button>
+          <button id="ks3otherButton" class="topicMenuButton" onclick="contentSelection('ks3', 'menuSelection'); doubleFilter('ks3', 'other', 'menuLink', 'ks3Links')">Other</button>
+          <a class="lineBreak"></a>
+        </div>
+        <button id="gcseButton" class="sideMenuLink" onclick="contentSelection('gcse', 'menuSelection'); singleFilter('gcse', 'menuLink', 'gcseLinks'); topicMenu('topicMenu', 'gcseTopics', 'sideMenu')">GCSE</button>
+        <div id="gcseTopics" class="topicMenu" style="display: none;">
+          <button id="gcseAllButton" class="topicMenuButton" onclick="contentSelection('gcse', 'menuSelection'); singleFilter('gcse', 'menuLink', 'gcseLinks')">All</button>
+          <button id="gcselogicButton" class="topicMenuButton" onclick="contentSelection('gcse', 'menuSelection'); doubleFilter('gcse', 'logic', 'menuLink', 'gcseLinks')">Logic & Reasoning</button>
+          <button id="gcsegeometryButton" class="topicMenuButton" onclick="contentSelection('gcse', 'menuSelection'); doubleFilter('gcse', 'geometry', 'menuLink', 'gcseLinks')">Geometry</button>
+          <button id="gcsenumberButton" class="topicMenuButton" onclick="contentSelection('gcse', 'menuSelection'); doubleFilter('gcse', 'number', 'menuLink', 'gcseLinks')">Number</button>
+          <button id="gcsealgebraButton" class="topicMenuButton" onclick="contentSelection('gcse', 'menuSelection'); doubleFilter('gcse', 'algebra', 'menuLink', 'gcseLinks')">Algebra</button>
+          <button id="gcsestatsButton" class="topicMenuButton" onclick="contentSelection('gcse', 'menuSelection'); doubleFilter('gcse', 'stats', 'menuLink', 'gcseLinks')">Probability & Statistics</button>
+          <button id="gcseotherButton" class="topicMenuButton" onclick="contentSelection('gcse', 'menuSelection'); doubleFilter('gcse', 'other', 'menuLink', 'gcseLinks')">Other</button>
+          <a class="lineBreak"></a>
+        </div>
+        <button id="aLevelButton" class="sideMenuLink" onclick="contentSelection('aLevel', 'menuSelection'); singleFilter('aLevel', 'menuLink', 'aLevelLinks'); topicMenu('topicMenu', 'aLevelTopics', 'sideMenu')">A-Level</button>
+        <div id="aLevelTopics" class="topicMenu" style="display: none;">
+          <button id="aLevelAllButton" class="topicMenuButton" onclick="contentSelection('aLevel', 'menuSelection'); singleFilter('aLevel', 'menuLink', 'aLevelLinks')">All</button>
+          <button id="aLevellogicButton" class="topicMenuButton" onclick="contentSelection('aLevel', 'menuSelection'); doubleFilter('aLevel', 'logic', 'menuLink', 'aLevelLinks')">Logic & Reasoning</button>
+          <button id="aLevelgeometryButton" class="topicMenuButton" onclick="contentSelection('aLevel', 'menuSelection'); doubleFilter('aLevel', 'geometry', 'menuLink', 'aLevelLinks')">Geometry</button>
+          <button id="aLevelnumberButton" class="topicMenuButton" onclick="contentSelection('aLevel', 'menuSelection'); doubleFilter('aLevel', 'number', 'menuLink', 'aLevelLinks')">Number</button>
+          <button id="aLevelalgebraButton" class="topicMenuButton" onclick="contentSelection('aLevel', 'menuSelection'); doubleFilter('aLevel', 'algebra', 'menuLink', 'aLevelLinks')">Algebra</button>
+          <button id="aLevelstatsButton" class="topicMenuButton" onclick="contentSelection('aLevel', 'menuSelection'); doubleFilter('aLevel', 'stats', 'menuLink', 'aLevelLinks')">Probability & Statistics</button>
+          <button id="aLevelotherButton" class="topicMenuButton" onclick="contentSelection('aLevel', 'menuSelection'); doubleFilter('aLevel', 'other', 'menuLink', 'aLevelLinks')">Other</button>
+          <a class="lineBreak"></a>
+        </div>
+        <button id="undergradButton" class="sideMenuLink" onclick="contentSelection('undergrad', 'menuSelection'); singleFilter('undergrad', 'menuLink', 'undergradLinks'); topicMenu('topicMenu', 'undergradTopics', 'sideMenu')">Undergraduate</button>
+        <div id="undergradTopics" class="topicMenu" style="display: none;">
+          <button id="undergradAllButton" class="topicMenuButton" onclick="contentSelection('undergrad', 'menuSelection'); singleFilter('undergrad', 'menuLink', 'undergradLinks')">All</button>
+          <button id="undergradlogicButton" class="topicMenuButton" onclick="contentSelection('undergrad', 'menuSelection'); doubleFilter('undergrad', 'logic', 'menuLink', 'undergradLinks')">Logic & Reasoning</button>
+          <button id="undergradgeometryButton" class="topicMenuButton" onclick="contentSelection('undergrad', 'menuSelection'); doubleFilter('undergrad', 'geometry', 'menuLink', 'undergradLinks')">Geometry</button>
+          <button id="undergradnumberButton" class="topicMenuButton" onclick="contentSelection('undergrad', 'menuSelection'); doubleFilter('undergrad', 'number', 'menuLink', 'undergradLinks')">Number</button>
+          <button id="undergradalgebraButton" class="topicMenuButton" onclick="contentSelection('undergrad', 'menuSelection'); doubleFilter('undergrad', 'algebra', 'menuLink', 'undergradLinks')">Algebra</button>
+          <button id="undergradstatsButton" class="topicMenuButton" onclick="contentSelection('undergrad', 'menuSelection'); doubleFilter('undergrad', 'stats', 'menuLink', 'undergradLinks')">Probability & Statistics</button>
+          <button id="undergradotherButton" class="topicMenuButton" onclick="contentSelection('undergrad', 'menuSelection'); doubleFilter('undergrad', 'other', 'menuLink', 'undergradLinks')">Other</button>
+          <a class="lineBreak"></a>
+        </div>
       </div>
       <div id="menuSelection">
         <h2>Selection</h2>
-        <p>Select a puzzle type to get started.</p>
+        <p>Select a level and puzzle type to get started.</p>
       </div> 
     </div>   
+    <div id="family" style="display: none">
+      <h2>Family Fun</h2>
+      <center><p>A selection of puzzles and activities for groups of people of all ages.</p></center>
+      <div id="familyLinks">
+      </div>
+    </div>
+    <div id="ks2" style="display: none;">
+      <h2>Key Stage 2</h2>
+      <div id="ks2Links"></div>
+    </div>
+    <div id="ks3" style="display: none;">
+      <h2>Key Stage 3</h2>
+      <div id="ks3Links"></div>
+    </div>
+    <div id="gcse" style="display: none;">
+      <h2>GCSE</h2>
+      <div id="gcseLinks"></div>
+    </div>
+    <div id="aLevel" style="display: none;">
+      <h2>A-Level</h2>
+      <div id="aLevelLinks"></div>
+    </div>
+    <div id="undergrad" style="display: none;">
+      <h2>Undergraduate</h2>
+      <div id="undergradLinks"></div>
+    </div>
 
     <div id="logicMenu" style="display: none;">
       <h2>Lateral Thinking</h2>

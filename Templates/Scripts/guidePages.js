@@ -73,6 +73,11 @@ function activateJS(page, status, totalSections, homePage = "", extraLogo = "")
                 if (cy === '1') {contentSelection('cymraeg', 'mainBody'); homeButtonText = "Heriau Hydref"}
                 else {contentSelection('english', 'mainBody'); homeButtonText = "October Challenges"; cy = 0;}
             }
+            else if (homePage === "mathsPuzzles")
+            {
+                if (cy === '1') {contentSelection('cymraeg', 'mainBody'); homeButtonText = "Posau Mathemateg"}
+                else {contentSelection('english', 'mainBody'); homeButtonText = "Mathematics Puzzles"; cy = 0;}
+            }
         }
     else
         {if (cy === '1') {contentSelection('cymraeg', 'mainBody'); homeButtonText = "Parth Dysgu"}
@@ -86,6 +91,9 @@ function activateJS(page, status, totalSections, homePage = "", extraLogo = "")
         }
         if (homePage === "octSeren"){
             insertContent("<br>\n\<p><center><button class='largeRevealButton' onclick=goBack('octSerenHome')>"+ homeButtonText +"</button></center></p>", "homePageButton");
+        }
+        if (homePage === "mathsPuzzles"){
+           insertContent("<br>\n\<p><center><button class='largeRevealButton' onclick=goBack('mathsPuzzles')>"+ homeButtonText +"</button></center></p>", "homePageButton"); 
         }
     }
     else
@@ -148,6 +156,7 @@ function navTo(direction, location) {
 function goBack(location) {
     if (location === "maySerenHome"){window.location.href = "https://outreach-hub.aber.ac.uk/STEM/PuzzlePacks/MayHalfTerm/index.html?cy=" + cy}
     else if (location === "octSerenHome"){window.location.href = "https://outreach-hub.aber.ac.uk/STEM/PuzzlePacks/OctHalfTerm/index.html?cy=" + cy}
+    else if (location === mathsPuzzles){window.location.href = "https://outreach-hub.aber.ac.uk/Maths/Puzzles/index.html?cy=" + cy}
     else
     {
         /*Converting page id to match lz dept id*/

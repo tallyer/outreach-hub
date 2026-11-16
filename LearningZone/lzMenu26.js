@@ -4,6 +4,7 @@ function deptSelect(dept, topic)
     document.querySelectorAll('.selectedButton').forEach(el => {
         el.classList.remove('selectedButton');
     });
+    
     /*This is creating the heading variables for each subject*/
     if (cy === '1'){
         if (dept === "gwyddor-Data"){

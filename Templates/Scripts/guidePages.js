@@ -123,6 +123,8 @@ function activateJS(page, status, totalSections, homePage = "", extraLogo = "")
     
     if (section === '0' && totalSections === '0')
         {}
+    else if (totalSections === "noNav")
+        {}
     else if (section === '0')
         {updateDiv("<div class='navBar'>" + blankDiv + nextButton + "</div>", 'selectedContent');}
     else if (section === totalSections)
@@ -156,7 +158,7 @@ function navTo(direction, location) {
 function goBack(location) {
     if (location === "maySerenHome"){window.location.href = "https://outreach-hub.aber.ac.uk/STEM/PuzzlePacks/MayHalfTerm/index.html?cy=" + cy}
     else if (location === "octSerenHome"){window.location.href = "https://outreach-hub.aber.ac.uk/STEM/PuzzlePacks/OctHalfTerm/index.html?cy=" + cy}
-    else if (location === mathsPuzzles){window.location.href = "https://outreach-hub.aber.ac.uk/Maths/Puzzles/index.html?cy=" + cy}
+    else if (location === "mathsPuzzles"){window.location.href = "https://outreach-hub.aber.ac.uk/Maths/Puzzles/index.html?cy=" + cy}
     else
     {
         /*Converting page id to match lz dept id*/

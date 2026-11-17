@@ -20,11 +20,14 @@
   <meta property="og:image" content="" />
 
   <link rel="stylesheet" href="../../Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../Templates/Styles/tables.css">
+  <link rel="stylesheet" href="./puzzleGrids.css">
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
   <!--NOW NEED TO ADD A VERSION NUMBER TO CSS AND JS TO OVERCOME CACHING ISSUES. USE DATE AND CHANGE VALUE AS VERSION ID. For example: ?v=22.10.26.a-->
   <script src="../../Templates/Scripts/guidePages.js"></script>
   
 </heading>
-<body onload="activateJS('maths', 'underDev', '0', 'mathsPuzzles')">
+<body onload="activateJS('maths', 'underDev', 'noNav', 'mathsPuzzles')">
   <div id="aberLogoHeader"></div>
   <div id="banner"></div>
   <div id="mainBody"></div>
@@ -42,9 +45,748 @@
     <h1>Mathematics: Puzzles & Activities</h1>
     <div id="selectedContent"></div>
     <div id="section0" style="display: none;">
-        <h2>Error</h2>
-        <p>If you are seeing this message something went wrong.</p>
-        <p>Please return to <a href="./index.html">our puzzle menu</a> and select your activity there.</p>
+      <h2>Error</h2>
+      <p>If you are seeing this message something went wrong.</p>
+      <p>Please return to <a href="./index.html">our puzzle menu</a> and select your activity there.</p>
+    </div>
+    <div id="section1" style="display: none;">
+      <h2>Rugby Experiment</h2>
+      <p>As an experiment, Fred asked rugby fans at the end of two different matches for volunteers to attempt a drop-kick goal. He wanted to see if being on a home field was advantageous. He made the below results tables to show the number of volunteers and their success at the end of each match.</p>
+      <p style="margin-left: 18%;"><strong>Home Team Fans</strong></p>
+      <table width="50%" class="resultsTable">
+        <tr>
+            <th>Match</th>
+            <th>Volunteers</th>
+            <th>Success Rate</th>
+        </tr>
+        <tr>
+            <td>First</td>
+            <td>100</td>
+            <td>40%</td>
+        </tr>
+        <tr>
+            <td>Second</td>
+            <td>50</td>
+            <td>10%</td>
+        </tr>
+      </table>
+      <p style="margin-left: 18%;"><strong>Away Team Fans</strong></p>
+      <table width="50%" class="resultsTable">
+        <tr>
+            <th>Match</th>
+            <th>Volunteers</th>
+            <th>Success Rate</th>
+        </tr>
+        <tr>
+            <td>First</td>
+            <td>50</td>
+            <td>44%</td>
+        </tr>
+        <tr>
+            <td>Second</td>
+            <td>100</td>
+            <td>12%</td>
+        </tr>
+      </table>
+      <p>Fred is happy to see that he was right, fans on their home field were better than the away fans. Why?</p>
+      <button onclick="reveal('hints')" class="revealButton">Hints</button>
+      <div id="hints" style="display: none;">
+          <p>You will need to work out how many fans were successful for both home and away.</p>
+          <button onclick="reveal('answer')" class="revealButton">Answer</button>
+          <div id="answer" style="display: none;">
+              <p>By looking at how many of each fan group were successful, he saw that home fans success was <sup>45</sup>&frasl;<sub>150</sub> (30%), whilst away fans success was only <sup>34</sup>&frasl;<sub>150</sub> (22.67%).</p>
+          </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section2" style="display: none;">
+      <h2>Einstein's Riddle</h2>
+      <p>This is a riddle believed to have been created by Albert Einstein when he was just a child. This challenge can be overcome purely by logic.</p>
+      <p>There are five neighbouring houses, painted five different colours. A person with a different nationality lives in each house. The five house owners each drink a certain type of beverage, play a certain sport, and keep a certain pet. No owners have the same pet, play the same sport, or drink the same beverage.</p>
+      <p> <strong>Who owns the fish?</strong> </p>
+      <p>You will need to use the following facts to work this out.</p>
+      <ol>
+          <li>The Briton lives in the red house.</li>
+          <li>The Swede keeps dogs as pets.</li>
+          <li>The Dane drinks tea.</li>
+          <li>The green house is on the left of the white house.</li>
+          <li>The owner of the green house drinks coffee.</li>
+          <li>The person who plays football rears birds.</li>
+          <li>The owner of the yellow house plays baseball.</li>
+          <li>The man living in the centre house drinks milk.</li>
+          <li>The Norwegian lives in the first house.</li>
+          <li>The man who plays volleyball lives next to the one who keeps cats.</li>
+          <li>The man who keeps the horse lives next to the man who plays baseball.</li>
+          <li>The owner who plays tennis drinks beer.</li>
+          <li>The German plays hockey.</li>
+          <li>The Norwegian lives next to the blue house.</li>
+          <li>The man who plays volleyball has a neighbour who drinks water.</li>
+      </ol>
+      <button onclick="reveal('hints')" class="revealButton">Hints</button>
+      <div id="hints" style="display: none;">
+        <p>You will need to use this <a href="../../ResourceLibrary/Maths/PuzzlePacks/PP1-Einstein-Grid.pdf" target="_blank" class="brandedLink">Logic Grid</a>. If you do not know how to use a logic grid, you can visit this <a href="https://logic.puzzlebaron.com/how-to-solve-a-logic-puzzle.php" target="_blank" class="brandedLink">logic puzzle website</a> for a tutorial</p>
+        <button onclick="reveal('answer')" class="revealButton">Answer</button>
+        <div id="answer" style="display: none;">
+          <p></p>
+          <table width="90%" class="resultsTable">
+            <tr>
+              <th></th>
+              <th>House 1</th>
+              <th>House 2</th>
+              <th>House 3</th>
+              <th>House 4</th>
+              <th>House 5</th>
+            </tr>
+            <tr>
+              <th>Nationality</th>
+              <td>Norwegian</td>
+              <td>Danish</td>
+              <td>British</td>
+              <td>German</td>
+              <td>Swedish</td>
+            </tr>
+            <tr>
+              <th>Colour</th>
+              <td>yellow</td>
+              <td>blue</td>
+              <td>red</td>
+              <td>green</td>
+              <td>white</td>
+            </tr>
+            <tr>
+              <th>Beverage</th>
+              <td>water</td>
+              <td>tea</td>
+              <td>milk</td>
+              <td>coffee</td>
+              <td>beer</td>
+            </tr>
+            <tr>
+              <th>Sport</th>
+              <td>baseball</td>
+              <td>volleyball</td>
+              <td>football</td>
+              <td>hockey</td>
+              <td>tennis</td>
+            </tr>
+            <tr>
+              <th>Pet</th>
+              <td>cat</td>
+              <td>horse</td>
+              <td>bird</td>
+              <td>fish</td>
+              <td>dog</td>
+            </tr>
+          </table>
+          <br>
+          <br>
+          <strong>So, the German owns the Fish</strong>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section3" style="display: none;">
+      <h2>What comes next?</h2>
+      <p>1, 8, 27, 64, 125 ...</p>
+      <p>What are the next two numbers in this sequence?</p>
+      <p>What number comes after 729?</p>
+      <button onclick="reveal('hints')" class="revealButton">Hints</button>
+      <div id="hints" style="display: none;">
+        <p>Think about the volume of cubes.</p>
+        <button onclick="reveal('answer')" class="revealButton">Answer</button>
+        <div id="answer" style="display: none;">
+          <p>Cubed numbers or 1<sup>3</sup>, 2<sup>3</sup>, 3<sup>3</sup>, 4<sup>3</sup>, 5<sup>3</sup>...
+          </p>
+          <p>1, 8, 27,  64, 125, <strong>216, 343,</strong> 512, 729, <strong>1000</strong></p>            
+        </div>
+      </div>      
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section4" style="display: none;">
+      <h2>What comes next?</h2>
+      <p>0, 1, 1, 2, 3, 5, 8 ...</p>
+      <p>What are the next two numbers in this sequence?</p>
+      <p>What number comes after 55?</p>
+      <button onclick="reveal('hints')" class="revealButton">Hints</button>
+      <div id="hints" style="display: none;">
+        <p>This sequence involves adding 2 numbers together</p>
+        <button onclick="reveal('answer')" class="revealButton">Answer</button>
+        <div id="answer" style="display: none;">
+          <p>This is the Fibonacci Sequence (add the last two numbers together for the next)</p>
+          <p>0, 1, 1, 2, 3, 5, 8,<strong> 13, 21,</strong> 34, 55, <strong>89</strong</p>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section5" style="display: none;">
+      <h2>What comes next?</h2>
+      <p>4, 9, 25, 49 ...</p>
+      <p>What are the next two numbers in the sequence?</p>
+      <p>What number comes after 961?</p>
+      <button onclick="reveal('hints')" class="revealButton">Hints</button>
+      <div id="hints" style="display: none;">
+        <p>This involves squares of certain numbers</p>
+        <button onclick="reveal('answer')" class="revealButton">Answer</button>
+        <div id="answer" style="display: none;">
+          <p>Squares of prime numbers:</p>
+          <p>4, 9, 25, 49,<strong> 121, 169,</strong> 289, 361, 529, 841, 961, <strong>1369</strong></p>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section6" style="display: none;">
+      <h2>The price of pizza</h2>
+      <p>Three house-mates ordered pizza. When it arrived the delivery man billed them &pound;25. The house-mates each paid &pound;10. The delivery man gave them five &pound;1 coins in change. As they couldn't divide it equally, they took &pound;1 each and tipped the delivery man &pound;2. They then realised that they had each paid a total of &pound;9 which meant they paid &pound;27 for the pizza and then tipped the delivery man &pound;2 bringing the total to &pound;29. Where did the other &pound;1 go?</p>
+      <button onclick="reveal('hints')" class="revealButton">Hints</button>
+      <div id="hints" style="display: none;">
+        <p>How many times are they including the tip in their calculation?</p>
+        <button onclick="reveal('answer')" class="revealButton">Answer</button>
+        <div id="answer" style="display: none;">
+          <p>They paid &pound;27 for the pizza <strong>and</strong> the tip. Then they received &pound;3 change making a total of &pound;30. Their reasoning is flawed because they've added the tip twice but not the change value.</p>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section7" style="display: none;">
+      <h2>Bridge Designing</h2>
+      <p>Imagine two bridges that are exactly alike except that every dimension of one bridge is twice as large as the other. Which of the two bridges would be stronger, or is their strength the same?</p>
+      <button onclick="reveal('hints')" class="revealButton">Hints</button>
+      <div id="hints" style="display: none;">
+        <p>How will the volume, and therefore the mass, change?</p>
+        <button onclick="reveal('answer')" class="revealButton">Answer</button>
+        <div id="answer" style="display: none;">
+          <p>By multiplying all dimensions by two you are causing a volume and mass increase of x8. The larger bridge would therefore collapse under its own weight.</p>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section8" style="display: none;">
+      <h2>Simple Fractions?</h2>
+      <p>If you divide forty by a half and add ten, what is the answer?</p>
+      <button onclick="reveal('ks3.7H')" class="revealButton">Hints</button>
+      <div id="ks3.7H" style="display: none;">
+        <p>Dividing something by a half is the same as doubling it.</p>
+        <p>Remember: Division is done before addition.</p>
+        <button onclick="reveal('ks2.4A')" class="revealButton">Answer</button>
+        <div id="ks3.7A" style="display: none;">
+          <p>(40 &divide; &frac12;) + 10 = 90</p>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section9" style="display: none;">
+      <h2>No time for school</h2>
+      <p>Ioan explained to his father that he would not be attending school anymore. He said he had been doing some figuring and found that he just didn't have the time for classes. He reasoned, "I sleep eight hours a day and that totals 2,920 hours or 122 days a year. Saturdays and Sundays add up to 104 days a year. If I allow three hours a day for meals, that comes to 45 days a year. The summer holidays add up to 60 days and if I allow just two hours a day for TV and recreation, this amounts to an additional 30 days. If I add all these days, they total 361 and that's not including Christmas, Easter and the other holiday's we get." What is the flaw in Ioan's reasoning?</p>
+      <button onclick="reveal('hints')" class="revealButton">Hints</button>
+      <div id="hints" style="display: none;">
+        <p>Look for where times have been counted more than once.</p>
+        <button onclick="reveal('answer')" class="revealButton">Answer</button>
+        <div id="answer" style="display: none;">
+          <p>The error in his logic is that he has counted certain activities multiple times. He didn't take into account the fact he'd already counted all meals, recreation and bed times for weekends and the summer holiday before counting them as complete days.</p>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section10" style="display: none;">
+      <h2>A mysterious note</h2>
+      <p>On clearing out her attic, Glenwyn found an old padlocked wooden crate. The lock used on it was a number combination, it needed 4 digits to open. An old, tattered piece of paper was pinned to the lid. It read:</p>
+      <center><div class="oldLetter">
+        <p>To whomever finds this box.</p>
+        <p>I, Tobius Flint, have locked away my most treasured possession in this box. Only those that know the year of my birth shall be able to open it.</p>
+        <p>Yours Sincerely</p>
+        <p>T.Flint</p>
+        <p>30<sup>th</sup> March 1964</p>
+        <br>
+        <p>
+          (-3,4)(3,-4)(-3,2)(-1,-1)(2,2)(2,4)(1,-4)(-3,-4)(3,4)(-3,0)
+          <br>
+          (1,4)(2,-4)(-2,-2)(2,-2)(-3,1)(-1,4)(0,-4)(1,-2)(2,0)(-1,0)
+          <br>
+          (-2,4)(-1,-4)(-1,2)(3,2)(-1,1)(3,0)(-3,-2)(3,-2)(1,0)(-2,2)
+          <br>
+          (0,4)(-2,-4)(-2,2)(1,2)(-3-1)(-1,-2)
+          <br>
+          (3,1)(1,-1)(-2,0)
+        </p>
+      </div></center>
+      <p><b><em>What is the four digit number to unlock this padlock?</em></b></p>
+      <button onclick="reveal('ks2.4H')" class="revealButton">Hints</button>
+      <div id="ks2.4H" style="display: none;">
+        <p>Rather than plotting co-ordinates on vertices, try colouring in squares for a clearer picture</p>
+        <button onclick="reveal('ks2.4A')" class="revealButton">Answer</button>
+        <div id="ks2.4A" style="display: none;">
+          <p>By plotting the co-ordinates into squares and colouring them according to the note you should have:</p>
+          <img src="../../ImageLibrary/Maths/RandomPuzzles/ks3-9-answer.jpg" alt="The finished grid shows the number 82 with a line both over and under it" width="30%">
+          <br>
+          <p>This number could either be the man's age or the last two digits of his date of birth. Using the date on the letter, both approaches will reward you with the answer: 1882.</p>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section11" style="display: none;">
+      <h2>Fashionable combinations</h2>
+      <p>A fashionable shirt is manufactured in adult and child versions, 3 different sizes (S,M,L), 10 different colours and comes with 3 different accessories.</p>
+      <p>Accessories are not necessary, but can be used together in any combination.</p>
+      <p><b><em>How many different choices of shirt and accessories are available?</em></b></p>
+      <button onclick="reveal('gcse.2H')" class="revealButton">Hints</button>
+      <div id="gcse.2H" style="display: none;">
+        <p>Number of accessory combinations are 8 (no accessories, one accessory (3 options), two accessories (3 combinations) and all accessories)</p>
+        <button onclick="reveal('gcse.2A')" class="revealButton">Answer</button>
+        <div id="gcse.2A" style="display: none;">
+          <p>Choose either adult or child (2 options)
+            <br>
+            Choose size (3 options)
+            <br>
+            Choose colour (10 options)
+            <br>
+            Choose accessories (8 options) (none, one of three, two of three, or all three)
+            <br>
+            So total number of combinations = 2 x 3 x 10 x 8 = 480.
+          </p>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section12" style="display: none;">
+      <h2>The crocodile challenge</h2>
+      <p><em>This maths problem is from a Scottish Highers Exam by SQA (2015, Paper 2, Q8).</em></p>
+      <p>A crocodile is stalking prey located 20 metres further upstream on the opposite bank of a river.</p>
+      <p>Crocodiles travel at different speeds on land and in water.</p>
+      <p>The time taken for the crocodile to reach its prey can be minimised if it swims to a particular point, P, <em>x</em> metres upstream on the other side of the river as shown in the diagram.</p>
+      <center><img width="75%" src="../../ImageLibrary/Maths/RandomPuzzles/Croc-Challenge.png" alt="There is a river, on the near bank, to the left, is a crocodile. On the far bank and 20 metres to the right of the crocodile, is a zebra."></center>
+      <p>The time taken, <em>T</em>, measured in tenths of a second, is given by:</p>
+      <p class="equation">\[T(x) = 5\sqrt{36 + x^2} + 4(20 - x)\]</p>
+      <ol>
+        <li>Calculate the time taken if the crocodile does not travel on land. </li>
+        <li>Calculate the time taken if the crocodile swims the shortest distance possible. </li>
+        <li>Between these two extremes there is one value of <em>x</em> which minimises the time taken. Find the value of <em>x</em> and hence calculate the minimum possible time. </li>
+      </ol>
+      <button onclick="reveal('a.1H')" class="revealButton">Hints</button>
+      <div id="a.1H" style="display: none;">
+        <p>The equation gives you the width of the river, just look for the Pythagoras equation.</p>
+        <button onclick="reveal('a.1A')" class="revealButton">Answer</button>
+        <div id="a.1A" style="display: none;">
+          <ol>
+            <li>10.4 seconds</li>
+            <br>
+            <li>11 seconds</li>
+            <br>
+            <li><em>x</em> = 8, so T = 9.8 seconds</li>
+          </ol>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section13" style="display: none;">
+      <h2>Writing Numbers</h2>
+      <p>If seven thousand, seven hundred and seven pounds is written as £7,707, how should thirteen thousand, thirteen hundred and thirteen pounds be written?</p>
+      <button class="revealButton" onclick="reveal('hint')">Hint</button>
+      <div id="hint" style="display: none;">
+        <p>The <em>thirteen hundred</em> prevents us from repeating the same number writing pattern.</p>
+        <button class="revealButton" onclick="reveal('answer')">Answer</button>
+        <div id="answer" style="display: none;">
+          <p>The correct approach: Thirteen thousand + thirteen hundred + thirteen</p>
+          <p>The answer: 13,000 + 1,300 + 13 = 14,313</p>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section14" style="display: none;">
+      <h2>Birthday Conundrum</h2>
+      <p>The day before yesterday Jasmin was nine years old. Next year she will be twelve. How is this possible?</p>
+      <button class="revealButton" onclick="reveal('hint')">Hint</button>
+      <div id="hint" style="display: none;">
+        <p>This can only be true on if her birthday falls on a specific day of the year</p>
+        <button class="revealButton" onclick="reveal('answer')">Answer</button>
+        <div id="answer" style="display: none;">
+          <p>It is the 1st January and Jasmin's birthday is on the 31st December. This means she was 9 on the 30th December, 10 on the 31st December, will be eleven at the end of this year and then 12 at the end of next.</p>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section15" style="display: none;">
+      <h2>Hexadoku</h2>
+      <p>This is a sudoku that uses the hexadecimal system of 16 characters (0,1,2,3,4,5,6,7,8,9,A,B,C,D,E,F).</p>
+      <p>The rules are the same as for a normal Sudoku, just with extra characters to include.</p>
+      <center>
+        <div>
+          <span id="block1" class="visually-hidden">Block 1</span>
+          <span id="block2" class="visually-hidden">Block 2</span>
+          <span id="block3" class="visually-hidden">Block 3</span>
+          <span id="block4" class="visually-hidden">Block 4</span>
+
+          <span id="block5" class="visually-hidden">Block 5</span>
+          <span id="block6" class="visually-hidden">Block 6</span>
+          <span id="block7" class="visually-hidden">Block 7</span>
+          <span id="block8" class="visually-hidden">Block 8</span>
+
+          <span id="block9" class="visually-hidden">Block 9</span>
+          <span id="block10" class="visually-hidden">Block 10</span>
+          <span id="block11" class="visually-hidden">Block 11</span>
+          <span id="block12" class="visually-hidden">Block 12</span>
+
+          <span id="block13" class="visually-hidden">Block 13</span>
+          <span id="block14" class="visually-hidden">Block 14</span>
+          <span id="block15" class="visually-hidden">Block 15</span>
+          <span id="block16" class="visually-hidden">Block 16</span>
+
+          <table class="hexadokuGrid" aria-label="16 by 16 hexadoku puzzle made up of 16 4x4 blocks">
+            <tr>
+              <!-- Block 1 (rows 1–4, cols 1–4) -->
+              <td aria-describedby="block1" aria-label="empty"></td>
+              <td aria-describedby="block1">8</td>
+              <td aria-describedby="block1">C</td>
+              <td aria-describedby="block1" aria-label="empty"></td>
+              <!-- Block 2 (rows 1–4, cols 5–8) -->
+              <td aria-describedby="block2">E</td>
+              <td aria-describedby="block2">1</td>
+              <td aria-describedby="block2" aria-label="empty"></td>
+              <td aria-describedby="block2" aria-label="empty"></td>
+              <!-- Block 3 (rows 1–4, cols 9–12) -->
+              <td aria-describedby="block3" aria-label="empty"></td>
+              <td aria-describedby="block3">7</td>
+              <td aria-describedby="block3">9</td>
+              <td aria-describedby="block3" aria-label="empty"></td>
+              <!-- Block 4 (rows 1–4, cols 13–16) -->
+              <td aria-describedby="block4" aria-label="empty"></td>
+              <td aria-describedby="block4" aria-label="empty"></td>
+              <td aria-describedby="block4" aria-label="empty"></td>
+              <td aria-describedby="block4" aria-label="empty"></td>
+            </tr>
+            <tr>
+              <!-- Block 1 (rows 1–4, cols 1–4) -->
+              <td aria-describedby="block1">5</td>
+              <td aria-describedby="block1">4</td>
+              <td aria-describedby="block1" aria-label="empty"></td>
+              <td aria-describedby="block1" aria-label="empty"></td>
+              <!-- Block 2 (rows 1–4, cols 5–8) -->
+              <td aria-describedby="block2" aria-label="empty"></td>
+              <td aria-describedby="block2">2</td>
+              <td aria-describedby="block2" aria-label="empty"></td>
+              <td aria-describedby="block2" aria-label="empty"></td>
+              <!-- Block 3 (rows 1–4, cols 9–12) -->
+              <td aria-describedby="block3" aria-label="empty"></td>
+              <td aria-describedby="block3" aria-label="empty"></td>
+              <td aria-describedby="block3" aria-label="empty"></td>
+              <td aria-describedby="block3" aria-label="empty"></td>
+              <!-- Block 4 (rows 1–4, cols 13–16) -->
+              <td aria-describedby="block4">0</td>
+              <td aria-describedby="block4">1</td>
+              <td aria-describedby="block4" aria-label="empty"></td>
+              <td aria-describedby="block4" aria-label="empty"></td>
+            </tr>
+            <tr>
+              <!-- Block 1 (rows 1–4, cols 1–4) -->
+              <td aria-describedby="block1">3</td>
+              <td aria-describedby="block1" aria-label="empty"></td>
+              <td aria-describedby="block1" aria-label="empty"></td>
+              <td aria-describedby="block1" aria-label="empty"></td>
+              <!-- Block 2 (rows 1–4, cols 5–8) -->
+              <td aria-describedby="block2" aria-label="empty"></td>
+              <td aria-describedby="block2" aria-label="empty"></td>
+              <td aria-describedby="block2">C</td>
+              <td aria-describedby="block2">5</td>
+              <!-- Block 3 (rows 1–4, cols 9–12) -->
+              <td aria-describedby="block3">8</td>
+              <td aria-describedby="block3" aria-label="empty"></td>
+              <td aria-describedby="block3" aria-label="empty"></td>
+              <td aria-describedby="block3">4</td>
+              <!-- Block 4 (rows 1–4, cols 13–16) -->
+              <td aria-describedby="block4" aria-label="empty"></td>
+              <td aria-describedby="block4" aria-label="empty"></td>
+              <td aria-describedby="block4" aria-label="empty"></td>
+              <td aria-describedby="block4">B</td>
+            </tr>
+            <tr>
+              <!-- Block 1 (rows 1–4, cols 1–4) -->
+              <td aria-describedby="block1">0</td>
+              <td aria-describedby="block1" aria-label="empty"></td>
+              <td aria-describedby="block1" aria-label="empty"></td>
+              <td aria-describedby="block1" aria-label="empty"></td>
+              <!-- Block 2 (rows 1–4, cols 5–8) -->
+              <td aria-describedby="block2">D</td>
+              <td aria-describedby="block2" aria-label="empty"></td>
+              <td aria-describedby="block2">7</td>
+              <td aria-describedby="block2">4</td>
+              <!-- Block 3 (rows 1–4, cols 9–12) -->
+              <td aria-describedby="block3" aria-label="empty"></td>
+              <td aria-describedby="block3" aria-label="empty"></td>
+              <td aria-describedby="block3" aria-label="empty"></td>
+              <td aria-describedby="block3">E</td>
+              <!-- Block 4 (rows 1–4, cols 13–16) -->
+              <td aria-describedby="block4">2</td>
+              <td aria-describedby="block4">C</td>
+              <td aria-describedby="block4" aria-label="empty"></td>
+              <td aria-describedby="block4">8</td>
+            </tr>
+            <tr>
+              <!-- Block 5 (rows 5-8, cols 1–4) -->
+              <td aria-describedby="block5">6</td>
+              <td aria-describedby="block5" aria-label="empty"></td>
+              <td aria-describedby="block5" aria-label="empty"></td>
+              <td aria-describedby="block5" aria-label="empty"></td>
+              <!-- Block 6 (rows 5-8, cols 5–8) -->
+              <td aria-describedby="block6" aria-label="empty"></td>
+              <td aria-describedby="block6" aria-label="empty"></td>
+              <td aria-describedby="block6">0</td>
+              <td aria-describedby="block6" aria-label="empty"></td>
+              <!-- Block 7 (rows 5-8, cols 9–12) -->
+              <td aria-describedby="block7" aria-label="empty"></td>
+              <td aria-describedby="block7">C</td>
+              <td aria-describedby="block7">B</td>
+              <td aria-describedby="block7">7</td>
+              <!-- Block 8 (rows 5-8, cols 13–16) -->
+              <td aria-describedby="block8" aria-label="empty"></td>
+              <td aria-describedby="block8" aria-label="empty"></td>
+              <td aria-describedby="block8">E</td>
+              <td aria-describedby="block8" aria-label="empty"></td>
+            </tr>
+            <tr>
+              <!-- Block 5 (rows 5-8, cols 1–4) -->
+              <td aria-describedby="block5" aria-label="empty"></td>
+              <td aria-describedby="block5">D</td>
+              <td aria-describedby="block5" aria-label="empty"></td>
+              <td aria-describedby="block5" aria-label="empty"></td>
+              <!-- Block 6 (rows 5-8, cols 5–8) -->
+              <td aria-describedby="block6" aria-label="empty"></td>
+              <td aria-describedby="block6">3</td>
+              <td aria-describedby="block6" aria-label="empty"></td>
+              <td aria-describedby="block6" aria-label="empty"></td>
+              <!-- Block 7 (rows 5-8, cols 9–12) -->
+              <td aria-describedby="block7">4</td>
+              <td aria-describedby="block7" aria-label="empty"></td>
+              <td aria-describedby="block7" aria-label="empty"></td>
+              <td aria-describedby="block7">0</td>
+              <!-- Block 8 (rows 5-8, cols 13–16) -->
+              <td aria-describedby="block8" aria-label="empty"></td>
+              <td aria-describedby="block8" aria-label="empty"></td>
+              <td aria-describedby="block8" aria-label="empty"></td>
+              <td aria-describedby="block8" aria-label="empty"></td>
+            </tr>
+            <tr>
+              <!-- Block 5 (rows 5-8, cols 1–4) -->
+              <td aria-describedby="block5">B</td>
+              <td aria-describedby="block5">A</td>
+              <td aria-describedby="block5">F</td>
+              <td aria-describedby="block5" aria-label="empty"></td>
+              <!-- Block 6 (rows 5-8, cols 5–8) -->
+              <td aria-describedby="block6">8</td>
+              <td aria-describedby="block6" aria-label="empty"></td>
+              <td aria-describedby="block6">9</td>
+              <td aria-describedby="block6" aria-label="empty"></td>
+              <!-- Block 7 (rows 5-8, cols 9–12) -->
+              <td aria-describedby="block7" aria-label="empty"></td>
+              <td aria-describedby="block7">3</td>
+              <td aria-describedby="block7" aria-label="empty"></td>
+              <td aria-describedby="block7" aria-label="empty"></td>
+              <!-- Block 8 (rows 5-8, cols 13–16) -->
+              <td aria-describedby="block8">4</td>
+              <td aria-describedby="block8" aria-label="empty"></td>
+              <td aria-describedby="block8" aria-label="empty"></td>
+              <td aria-describedby="block8">C</td>
+            </tr>
+            <tr>
+              <!-- Block 5 (rows 5-8, cols 1–4) -->
+              <td aria-describedby="block5" aria-label="empty"></td>
+              <td aria-describedby="block5">1</td>
+              <td aria-describedby="block5">0</td>
+              <td aria-describedby="block5" aria-label="empty"></td>
+              <!-- Block 6 (rows 5-8, cols 5–8) -->
+              <td aria-describedby="block6">2</td>
+              <td aria-describedby="block6" aria-label="empty"></td>
+              <td aria-describedby="block6" aria-label="empty"></td>
+              <td aria-describedby="block6" aria-label="empty"></td>
+              <!-- Block 7 (rows 5-8, cols 9–12) -->
+              <td aria-describedby="block7">D</td>
+              <td aria-describedby="block7">F</td>
+              <td aria-describedby="block7">E</td>
+              <td aria-describedby="block7">6</td>
+              <!-- Block 8 (rows 5-8, cols 13–16) -->
+              <td aria-describedby="block8" aria-label="empty"></td>
+              <td aria-describedby="block8">5</td>
+              <td aria-describedby="block8">8</td>
+              <td aria-describedby="block8" aria-label="empty"></td>
+            </tr>
+            <tr>
+              <!-- Block 9 (rows 9-12, cols 1–4) -->
+              <td aria-describedby="block9">F</td>
+              <td aria-describedby="block9">3</td>
+              <td aria-describedby="block9">A</td>
+              <td aria-describedby="block9" aria-label="empty"></td>
+              <!-- Block 10 (rows 9-12, cols 5–8) -->
+              <td aria-describedby="block10" aria-label="empty"></td>
+              <td aria-describedby="block10">B</td>
+              <td aria-describedby="block10">1</td>
+              <td aria-describedby="block10" aria-label="empty"></td>
+              <!-- Block 11 (rows 9-12, cols 9–12) -->
+              <td aria-describedby="block11" aria-label="empty"></td>
+              <td aria-describedby="block11">D</td>
+              <td aria-describedby="block11">0</td>
+              <td aria-describedby="block11" aria-label="empty"></td>
+              <!-- Block 12 (rows 9-12, cols 13–16) -->
+              <td aria-describedby="block12">9</td>
+              <td aria-describedby="block12" aria-label="empty"></td>
+              <td aria-describedby="block12" aria-label="empty"></td>
+              <td aria-describedby="block12">E</td>
+            </tr>
+            <tr>
+              <!-- Block 9 (rows 9-12, cols 1–4) -->
+              <td aria-describedby="block9">D</td>
+              <td aria-describedby="block9" aria-label="empty"></td>
+              <td aria-describedby="block9" aria-label="empty"></td>
+              <td aria-describedby="block9" aria-label="empty"></td>
+              <!-- Block 10 (rows 9-12, cols 5–8) -->
+              <td aria-describedby="block10" aria-label="empty"></td>
+              <td aria-describedby="block10" aria-label="empty"></td>
+              <td aria-describedby="block10" aria-label="empty"></td>
+              <td aria-describedby="block10">6</td>
+              <!-- Block 11 (rows 9-12, cols 9–12) -->
+              <td aria-describedby="block11" aria-label="empty"></td>
+              <td aria-describedby="block11" aria-label="empty"></td>
+              <td aria-describedby="block11" aria-label="empty"></td>
+              <td aria-describedby="block11">9</td>
+              <!-- Block 12 (rows 9-12, cols 13–16) -->
+              <td aria-describedby="block12" aria-label="empty"></td>
+              <td aria-describedby="block12">7</td>
+              <td aria-describedby="block12">0</td>
+              <td aria-describedby="block12">4</td>
+            </tr>
+            <tr>
+              <!-- Block 9 (rows 9-12, cols 1–4) -->
+              <td aria-describedby="block9">1</td>
+              <td aria-describedby="block9" aria-label="empty"></td>
+              <td aria-describedby="block9">9</td>
+              <td aria-describedby="block9" aria-label="empty"></td>
+              <!-- Block 10 (rows 9-12, cols 5–8) -->
+              <td aria-describedby="block10" aria-label="empty"></td>
+              <td aria-describedby="block10" aria-label="empty"></td>
+              <td aria-describedby="block10">D</td>
+              <td aria-describedby="block10" aria-label="empty"></td>
+              <!-- Block 11 (rows 9-12, cols 9–12) -->
+              <td aria-describedby="block11">2</td>
+              <td aria-describedby="block11" aria-label="empty"></td>
+              <td aria-describedby="block11">C</td>
+              <td aria-describedby="block11" aria-label="empty"></td>
+              <!-- Block 12 (rows 9-12, cols 13–16) -->
+              <td aria-describedby="block12">A</td>
+              <td aria-describedby="block12" aria-label="empty"></td>
+              <td aria-describedby="block12" aria-label="empty"></td>
+              <td aria-describedby="block12">6</td>
+            </tr>
+            <tr>
+              <!-- Block 9 (rows 9-12, cols 1–4) -->
+              <td aria-describedby="block9" aria-label="empty"></td>
+              <td aria-describedby="block9">5</td>
+              <td aria-describedby="block9">6</td>
+              <td aria-describedby="block9" aria-label="empty"></td>
+              <!-- Block 10 (rows 9-12, cols 5–8) -->
+              <td aria-describedby="block10">A</td>
+              <td aria-describedby="block10">0</td>
+              <td aria-describedby="block10" aria-label="empty"></td>
+              <td aria-describedby="block10" aria-label="empty"></td>
+              <!-- Block 11 (rows 9-12, cols 9–12) -->
+              <td aria-describedby="block11" aria-label="empty"></td>
+              <td aria-describedby="block11" aria-label="empty"></td>
+              <td aria-describedby="block11" aria-label="empty"></td>
+              <td aria-describedby="block11" aria-label="empty"></td>
+              <!-- Block 12 (rows 9-12, cols 13–16) -->
+              <td aria-describedby="block12" aria-label="empty"></td>
+              <td aria-describedby="block12">F</td>
+              <td aria-describedby="block12">D</td>
+              <td aria-describedby="block12">2</td>
+            </tr>
+            <tr>
+              <!-- Block 13 (rows 13-16, cols 1–4) -->
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <!-- Block 14 (rows 13-16, cols 5–8) -->
+              <td aria-describedby="block14">B</td>
+              <td aria-describedby="block14">C</td>
+              <td aria-describedby="block14" aria-label="empty"></td>
+              <td aria-describedby="block14" aria-label="empty"></td>
+              <!-- Block 15 (rows 13-16, cols 9–12) -->
+              <td aria-describedby="block15" aria-label="empty"></td>
+              <td aria-describedby="block15">4</td>
+              <td aria-describedby="block15" aria-label="empty"></td>
+              <td aria-describedby="block15">F</td>
+              <!-- Block 16 (rows 13-16, cols 13–16) -->
+              <td aria-describedby="block16" aria-label="empty"></td>
+              <td aria-describedby="block16" aria-label="empty"></td>
+              <td aria-describedby="block16">1</td>
+              <td aria-describedby="block16" aria-label="empty"></td>
+            </tr>
+            <tr>
+              <!-- Block 13 (rows 13-16, cols 1–4) -->
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <!-- Block 14 (rows 13-16, cols 5–8) -->
+              <td aria-describedby="block14">7</td>
+              <td aria-describedby="block14" aria-label="empty"></td>
+              <td aria-describedby="block14" aria-label="empty"></td>
+              <td aria-describedby="block14" aria-label="empty"></td>
+              <!-- Block 15 (rows 13-16, cols 9–12) -->
+              <td aria-describedby="block15" aria-label="empty"></td>
+              <td aria-describedby="block15">E</td>
+              <td aria-describedby="block15">5</td>
+              <td aria-describedby="block15" aria-label="empty"></td>
+              <!-- Block 16 (rows 13-16, cols 13–16) -->
+              <td aria-describedby="block16" aria-label="empty"></td>
+              <td aria-describedby="block16">2</td>
+              <td aria-describedby="block16" aria-label="empty"></td>
+              <td aria-describedby="block16">0</td>
+            </tr>
+            <tr>
+              <!-- Block 13 (rows 13-16, cols 1–4) -->
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <td aria-describedby="block13">B</td>
+              <!-- Block 14 (rows 13-16, cols 5–8) -->
+              <td aria-describedby="block14" aria-label="empty"></td>
+              <td aria-describedby="block14" aria-label="empty"></td>
+              <td aria-describedby="block14" aria-label="empty"></td>
+              <td aria-describedby="block14">E</td>
+              <!-- Block 15 (rows 13-16, cols 9–12) -->
+              <td aria-describedby="block15" aria-label="empty"></td>
+              <td aria-describedby="block15" aria-label="empty"></td>
+              <td aria-describedby="block15" aria-label="empty"></td>
+              <td aria-describedby="block15" aria-label="empty"></td>
+              <!-- Block 16 (rows 13-16, cols 13–16) -->
+              <td aria-describedby="block16">5</td>
+              <td aria-describedby="block16">3</td>
+              <td aria-describedby="block16" aria-label="empty"></td>
+              <td aria-describedby="block16">F</td>
+            </tr>
+            <tr>
+              <!-- Block 13 (rows 13-16, cols 1–4) -->
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <td aria-describedby="block13">E</td>
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <!-- Block 14 (rows 13-16, cols 5–8) -->
+              <td aria-describedby="block14" aria-label="empty"></td>
+              <td aria-describedby="block14" aria-label="empty"></td>
+              <td aria-describedby="block14">F</td>
+              <td aria-describedby="block14" aria-label="empty"></td>
+              <!-- Block 15 (rows 13-16, cols 9–12) -->
+              <td aria-describedby="block15" aria-label="empty"></td>
+              <td aria-describedby="block15" aria-label="empty"></td>
+              <td aria-describedby="block15">6</td>
+              <td aria-describedby="block15">B</td>
+              <!-- Block 16 (rows 13-16, cols 13–16) -->
+              <td aria-describedby="block16" aria-label="empty"></td>
+              <td aria-describedby="block16">9</td>
+              <td aria-describedby="block16">4</td>
+              <td aria-describedby="block16" aria-label="empty"></td>
+            </tr> 
+          </table>
+        </div>
+      </center>
+      <p class="lineBreak"></p>
     </div>
   </div>
   

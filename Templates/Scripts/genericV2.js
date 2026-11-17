@@ -32,6 +32,11 @@ function clearContent(where)
     document.getElementById(where).innerHTML = "";
 }
 
+function moveContent(whatID, whereID)
+{
+    document.getElementById(whereID).innerHTML += document.getElementById(whatID).innerHTML;
+}
+
 /*For Language Button on guides - TESTING */
 function guideLang(langNeeded)
 {window.location.href = "./index.html?cy=" + langNeeded + "&puzzle=" + puzzle}

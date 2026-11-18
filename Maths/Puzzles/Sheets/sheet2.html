@@ -1,6 +1,7 @@
 <!--Dev Notes-->
 <!--FOR BLOAT REASONS THIS PAGE 'ONLY' HOSTS PUZZLES 21 - 40-->
 <!--Section23 has an image in the answer section that needs detailed alt text-->
+<!--Section25 to be linked to any resource developed regarding computer game numeracy-->
 
 
 <!doctype html>
@@ -146,7 +147,410 @@
                 <p>150 &divide 50 = 3 with a remainder of 3.</p>
                 <p>Therefore, a minimum of three soldiers had all four injuries.</p>
             </div>
-        </div>            
+        </div>
+        <p class="lineBreak"></p>            
+    </div>
+    <div id="section25" style="display: none;">
+        <h2>Speedy Upgrade</h2>
+        <p>You are playing a game which involves building a city.</p>
+        <p>You need to upgrade your Headquarters building immediately.</p>
+        <p>However, the timer says it will take 3 days, 16 hours and 48 minutes.</p>
+        <p>The last 15 minutes of the upgrade are completely free to rush, however you can speed it up with payments of 1 gold per additional minute of rush.</p>
+        <p>Thankfully, you have some free speed-ups available to use, these are:</p>
+        <ul>
+            <p><li>12 x 1 hour construction rush</li></p>
+            <p><li>25% reduction in construction time</li></p>
+            <p><li>15 x 5 minute construction rush</li></p>
+            <p><li>50% reduction in construction time</li></p>
+        </ul>
+        <p><strong>What is the <em>least</em> amount of gold you will need to spend to complete the upgrade immediately?</strong></p>
+        <p> <button class="revealButton" onclick="reveal('hints')">Hints:</button> </p>
+        <div id="hints" style="display: none;">
+            <p>You will need to apply the percentage discounts first to maximise their effect</p>
+            <p> <button class="revealButton" onclick="reveal('answer')">Answer:</button> </p>
+            <div id="answer" style="display: none;">
+                <p>One approach:</p>
+                <p>Convert time to hours = (3x24) + 16 + (48/60) = 88.8hours</p>
+                <p>50% of 88.8 = 44.4</p>
+                <p>25% of 44.4 = 11.1</p>
+                <p>So, after percentage removal, we have 88.8 - 44.4 - 11.1 = 33.3 hours remaining</p>
+                <p>Now to deduct time boosts:</p>
+                <p>33.3hours - (12 x 1 hour boosts) - (15 x 5 minute boosts) - 15 minutes free boosts
+                <br>
+                = 33.3 - 12 - 1.25 - 0.25 = 19.8 hours = 19 hours 48 minutes</p>
+                <p>Amount of gold for boost = (19 x 60) + 48 = 1188</p>
+            </div>
+        </div>   
+        <p class="lineBreak"></p>         
+    </div>
+    <div id="section26" style="display: none;">
+        <h2>Space Launch</h2>
+        <p>A rocket is powered by three engines, each of which produces a thrust of 2000 Newtons.</p>
+        <p>The mass of the rocket and its fuel is 500kg.</p>
+        <ol>
+            <li>When the engines are fired:</li>
+            <ol type="i">
+                <li>Calculate the total thrust on the rocket</li>
+                <li>Explain why the rocket moves upwards</li>
+                <li>Calculate the resultant force on the rocket</li>
+                <li>Calculate the take-off acceleration of the rocket</li>
+            </ol>
+            <br>
+            <li>After 2 seconds, the rocket engines have used up 20kg of fuel. Assuming that the thrust of the engines is constant, calculate:</li>
+            <ol type="i">
+                <li>the mass of the rocket and fuel after 2 seconds,</li>
+                <li>the resultant force on the rocket after 2 seconds,</li>
+                <li>the acceleration of the rocket after 2 seconds.</li>
+            </ol>
+            <br>
+            <li>Assuming that the thrust of the engines is constant, explain why the acceleration of the rocket will continue to increase for as long as the engines are fired.</li>
+        </ol>
+        <br>
+        <a class="imgRef">From WJEC GCSE Higher Tier Physics Exam (Paper 2, Jan 2010)</a>
+        <p> <button class="revealButton" onclick="reveal('hints')">Hints:</button> </p>
+        <div id="hints" style="display: none;">
+            <p>Acceleration = Resultant Force &divide; Mass</p>
+            <p> <button class="revealButton" onclick="reveal('answer')">Answer:</button> </p>
+            <div id="answer" style="display: none;">
+                <ol>
+                    <li>
+                    <ol type="i">
+                        <li>3 x 2000 = 6000N</li>
+                        <li>
+                            Resultant Force is Upwards,
+                            <br>
+                            or,
+                            <br>
+                            Upwards force is greater than the downwards force.
+                        </li>
+                        <li>
+                            Using gravity = 10m/s<sup>2</sup>
+                            <br>
+                            Resultant Force = 6000N - 5000N
+                            <br>
+                        </li>
+                        <li>
+                            Using Acceleration = Resultant Force &divide; Mass:
+                            <br>
+                            Acceleration = 1000/500 = 2m/s<sup>2</sup>
+                        </li>
+                    </ol>
+                    </li>
+                    <br>
+                    <li>
+                        <ol type="i">
+                            <li>500kg - 20kg = 480kg</li>
+                            <li>6000N - 4800N = 1200N</li>
+                            <li>Acceleration = 1200N/480kg = 2.5m/s<sup>2</sup></li>
+                        </ol>
+                    </li>
+                    <br>
+                    <li>Resultant Force increases because...
+                        <ul>
+                            <li>mass decreases</li>
+                            <li>weight decreases</li>
+                            <li>air resistance decreases with height</li>
+                            <li>gravity decreases with height</li>
+                        </ul>
+                    </li>
+                </ol>
+            </div>            
+        </div>
+        <p class="lineBreak"></p>
+    </div>
+    <div id="section27" style="display: none;">
+        <h2>Snack Shop</h2>
+        <p>This chart shows the number of packets of different flavours of crisps sold by a shop.</p>
+        <table class="results">
+            <tr>
+                <th></th>
+                <th>Monday</th>
+                <th>Tuesday</th>
+                <th>Wednesday</th>
+                <th>Thursday</th>
+                <th>Friday</th>
+            </tr>
+            <tr>
+                <td>Ready Salted</td>
+                <td>3</td>
+                <td>1</td>
+                <td>2</td>
+                <td>4</td>
+                <td>0</td>
+            </tr>
+            <tr>
+                <td>Salt 'n' Vinegar</td>
+                <td>4</td>
+                <td>2</td>
+                <td>5</td>
+                <td>3</td>
+                <td>1</td>
+            </tr>
+            <tr>
+                <td>Cheese 'n' Onion</td>
+                <td>5</td>
+                <td>1</td>
+                <td>3</td>
+                <td>1</td>
+                <td>4</td>
+            </tr>
+            <tr>
+                <td>Roast Beef</td>
+                <td>3</td>
+                <td>2</td>
+                <td>6</td>
+                <td>4</td>
+                <td>1</td>
+            </tr>
+            <tr>
+                <td>Prawn</td>
+                <td>1</td>
+                <td>1</td>
+                <td>2</td>
+                <td>4</td>
+                <td>4</td>
+            </tr>
+        </table>
+        <br>
+        <ol>
+            <li><p>Which flavour(s) was the best seller on each of the days?</p></li>
+            <li><p>The shop makes the below profit on each flavour:</p>
+                <table class="results">
+                    <tr>
+                        <th>Flavour</th>
+                        <th>Profit per Packet</th>
+                    </tr>
+                    <tr>
+                        <td>Ready Salted</td>
+                        <td>2p</td>
+                    </tr>
+                    <tr>
+                        <td>Salt 'n' Vinegar</td>
+                        <td>4p</td>
+                    </tr>
+                    <tr>
+                        <td>Cheese 'n' Onion</td>
+                        <td>1p</td>
+                    </tr>
+                    <tr>
+                        <td>Roast Beef</td>
+                        <td>3p</td>
+                    </tr>
+                    <tr>
+                        <td>Prawn</td>
+                        <td>5p</td>
+                    </tr>
+                </table><p>During the week which flavour(s) gave the shopkeeper the most profit?</p>                
+            </li>
+        </ol>
+        <p><button class="revealButton" onclick="reveal('hints')">Hints:</button> </p>
+        <div id="hints" style="display: none;">
+            <p>It may help for part 2 to add a totals column to the original table</p>
+            <p><button class="revealButton" onclick="reveal('answer')">Answer:</button> </p>
+            <div id="answer" style="display: none;">
+                <ol>
+                    <li>
+                        Monday: Cheese 'n' Onion
+                        <br>
+                        Tuesday: Salt 'n' Vinegar and Roast Beef
+                        <br>
+                        Wednesday: Roast Beef
+                        <br>
+                        Thursday: Ready Salted, Roast Beef and Prawn
+                        <br>
+                        Friday: Cheese 'n' Onion and Prawn
+                    </li>
+                    <br>
+                    <li>
+                        Ready Salted Total Profit = 2p x (3 + 1 + 2 + 4 + 0) = 2p x 10 = 20p
+                        <br>
+                        <strong>Salt 'n' Vinegar Total Profit = 4p x (4 + 2 + 5 + 3 + 1) = 4p x 15 = 60p</strong>
+                        <br>
+                        Cheese 'n' Onion Total Profit = 1p x (5 + 1 + 3 + 1 + 4) = 1p x 14 = 14p
+                        <br>
+                        Roast Beef Total Profit = 3p x (3 + 2 + 6 + 4 + 1) = 3p x 16 = 48p
+                        <br>
+                        <strong>Prawn Total Profit = 5p x (1 + 1 + 2 + 4 + 4) = 5p x 12 = 60p</strong>
+                    </li>
+                </ol>
+            </div>
+        </div>
+        <p class="lineBreak"></p>
+    </div>
+    <div id="section28" style="display: none;">
+        <h2>Playing Cricket</h2>
+        <p>A batsman strikes a ball at a height of 1.5m above the ground, giving it an initial speed of 29 ms<sup>-1</sup> at an angle of 30&deg; to the horizontal.</p>
+        <ol>
+            <li>
+                <p>What is the maximum distance of the boundary from the batsman if he scores a 'six' (i.e. the ball passes over the boundary line without first bouncing)?</p>
+            </li>
+            <p>A fielder, who is capable of catching a ball at a height of 2.75m or below, goes to the boundary line.</p>
+            <li>
+                <p>What speed must the batsman give the ball if he is to hit it at the same height and elevation as before and ensure that he  will score a six and not be caught by the fielder?</p>
+            </li>
+        </ol>
+        <p><button class="revealButton" onclick="reveal('hints')">Hints:</button></p>
+        <div id="hints" style="display: none;">
+            <p>Use the 'suvat' equations. As a reminder, see the below table:</p>
+            <table class="results">
+                <tr>
+                    <th>Value</th>
+                    <th>Horizontal Motion</th>
+                    <th>Vertical Motion</th>
+                </tr>
+                <tr>
+                    <td><em>s</em></td>
+                    <td><em>x</em> = (<em>u</em> cos &prop;)<em>t</em></td>
+                    <td><em>y</em> = (<em>u</em> sin &prop;)<em>t</em> - &frac12;<em>gt</em><sup>2</sup></td>
+                </tr>
+                <tr>
+                    <td><em>u</em></td>
+                    <td><em>u</em><sub><em>x</em></sub> = <em>u</em> cos &prop;</td>
+                    <td><em>u</em><sub><em>y</em></sub> = <em>u</em> sin &prop;</td>
+                </tr>
+                <tr>
+                    <td><em>v</em></td>
+                    <td><em>v</em><sub>x</sub> = <em>u</em> cos &prop;</td>
+                    <td><em>v</em><sub>y</sub> = <em>u</em> sin &prop; - <em>gt</em></td>
+                </tr>
+                <tr>
+                    <td><em>a</em></td>
+                    <td>&#7821; = 0</td>
+                    <td><em>&yuml;</em> = -<em>g</em></td>
+                </tr>
+            </table>
+            <p><button class="revealButton" onclick="reveal('answer')">Answer:</button> </p>
+            <div id="answer" style="display: none;">
+                <ol>
+                    <li><p>75.3m</p></li>
+                    <li><p>29.9ms<sup>-1</sup></p></li>
+                </ol>
+            </div>
+        </div>
+        <p class="lineBreak"></p>
+    </div>
+    <div id="section29" style="display: none;">
+        <h2>Science Lesson</h2>
+        <p>The Lab Technician needs to prepare enough materials for a class experiment.</p>
+        <p>Each pupil will need 95cm<sup>3</sup> of vinegar</p>
+        <p>There are 20 pupils in the class</p>
+        <p>Vinegar comes in 1 litre bottles</p>
+        <p><strong>How many whole bottles of vinegar will be needed?</strong></p>
+        </p>
+        <p class="imgRef">Adapted from the Department for Education Numeracy Professional Skills Test: Practice Test 2</p>
+        <p><button class="revealButton" onclick="reveal('hints')">Hints:</button> </p>
+        <div id="hints" style="display: none;">
+            <p>The answer will be a whole number</p>
+            <p> <button class="revealButton" onclick="reveal('answer')">Answer:</button> </p>
+            <div id="answer" style="display: none;">
+                <p>2, because 95 x 20 = 1900cm<sup>3</sup> and the bottles are 1 litre bottles so 1 bottle will not be enough but 2 will cater for the whole class</p>
+            </div>
+        </div>
+        <p class="lineBreak"></p>  
+    </div>
+    <div id="section30" style="display: none;">
+        <h2>Training Plan</h2>
+        <p>An athlete plans a training schedule which involves running 20km in the first week of training; in each subsequent week the distance is to be increased by 10% over the previous week.</p>
+        <p>Write down an expression for the distance to be covered in the <em>n</em>th week according to this schedule, and find in which week the athlete would first cover more than 100km.</p>
+        <p><button class="revealButton" onclick="reveal('hints')">Hints</button></p>
+        <div id="hints" style="display: none;">
+            <p>Use the basic exponential growth model of:</p>
+            <p><em>P</em> = <em>P</em><sub>0</sub> [1 + <sup><em>x</em></sup>/<sub>100</sub>]<sup><em>t</em></sup></p>
+            <p><button class="revealButton" onclick="reveal('answer')">Answer</button></p>
+            <div id="answer" style="display: none;">
+                <p><strong>Distance = 20(1.1)<sup><em>n</em>-1</sup></strong></p>
+                <p>20(1.1)<sup><em>n</em>-1</sup> > 100</p>
+                <p>(1.1)<sup><em>n</em>-1</sup> >5</p>
+                <p>Using trial and error</p>
+                <p>(1.1)<sup>16</sup> = 4.6</p>
+                <p>(1.1)<sup>17</sup> = 5.05</p>
+                <p>so <strong>week 18</strong> is the first time the athlete will exceed 100km.</p>
+            </div>
+        </div>
+        <p class="lineBreak"></p>      
+    </div>
+    <div id="section31" style="display: none;">
+        <h2>How Tall?</h2>
+        <p>A boy wants to know how many of his class-mates are taller than him, and how many are smaller; so, after separating them into two groups, he finds that a quarter of the class are taller, two-thirds are smaller, and one boy is the same height.</p>
+        <p><strong><em>How many boys are in his class?</strong></em></p>
+        <p> <button class="revealButton" onclick="reveal('hints')">Hints:</button> </p>
+        <div id="hints" style="display: none;">
+            <p>What percentage is left over for the two boys of equal height?</p>
+            <p> <button class="revealButton" onclick="reveal('answer')">Answer:</button> </p>
+            <div id="answer" style="display: none;">
+                <p><sup>1</sup>/<sub>4</sub> + <sup>2</sup>/<sub>3</sub> = <sup>3</sup>/<sub>12</sub> + <sup>8</sup>/<sub>12</sub> = <sup>11</sup>/<sub>12</sub></p>
+                <p>This means 2 boys = <sup>1</sup>/<sub>12</sub> of the class</p>
+                <p>therefore the class has 2 x 12 = 24 boys.</p>
+            </div>
+        </div>
+        <p class="lineBreak"></p> 
+    </div>
+    <div id="section32" style="display: none;">
+        <h2>Fairground Odds</h2>
+        <p>Ffion goes to a fair. There she finds a game that involves rolling 2 balls down an inclined plane so that each ball finally settles in one of five slots and scores the number of points allocated to that slot.</p>
+        <p>The slots are allocated the following values: 2, 4, 7, 4, 2.</p>
+        <p>It is possible for both balls to settle in the same slot.</p>
+        <p>It may be assumed that each slot is equally likely to accept either ball.</p>
+        <p>The player's score is the sum of the points scored by each ball.</p>
+        <p>If it costs 10p for each game and Ffion receives back a number of pence equal to her score, how much would Ffion expect to lose or gain in 50 games?</p>
+        <p> <button class="revealButton" onclick="reveal('hints')">Hints:</button> </p>
+        <div id="hints" style="display: none;">
+            <p>To start with, you will need to calculate the probabilities for each score and the mean average score.</p>
+            <p> <button class="revealButton" onclick="reveal('answer')">Answer:</button> </p>
+            <div id="answer" style="display: none;">
+                <br>
+                <table class="results">
+                    <tr>
+                        <th>Total Score</th>
+                        <th>Probability</th>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td><sup>4</sup>/<sub>25</sub></td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td><sup>8</sup>/<sub>25</sub></td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td><sup>4</sup>/<sub>25</sub></td>
+                    </tr>
+                    <tr>
+                        <td>9</td>
+                        <td><sup>4</sup>/<sub>25</sub></td>
+                    </tr>
+                    <tr>
+                        <td>11</td>
+                        <td><sup>4</sup>/<sub>25</sub></td>
+                    </tr>
+                    <tr>
+                        <td>14</td>
+                        <td><sup>1</sup>/<sub>25</sub></td>
+                    </tr>
+              </table>
+              <p>Mean score = ((4 x 4) + (6 x 8) + (8 x 4) + (9 x 4) + (11 x 4) + (14 x 1)) &divide; 25 = 7.6</p>
+              <p>50 games at 10p each = &pound;5.00</p>
+              <p>50 games winning average of 7.6p = &pound;3.80</p>
+              <p>Total loss = &pound;5.00 - &pound;3.80 = <strong>&pound;1.20</strong></p>
+            </div>
+        </div>
+        <p class="lineBreak"></p>   
+    </div>
+    <div id="section33" style="display: none;">
+        <h2>What's the Number?</h2>
+        <p>What is the smallest prime number that is the sum of three different prime numbers?</p>
+        <p> <button class="revealButton" onclick="reveal('hints')">Hints:</button> </p>
+        <div id="hints" style="display: none;">
+            <p>One is <strong>not</strong> a prime number!</p>
+            <p> <button class="revealButton" onclick="reveal('answer')">Answer:</button> </p>
+            <div id="answer" style="display: none;">
+                <p>Prime numbers are: 2, 3, 5, 7, 11, 13, 17, 19, 23 ....</p>
+                <p>Cannot include the number 2 because this is the only even prime number meaning the answer will always be dividable by 2</p>
+                <p>So the answer is: 3 + 5 + 11 = 19</p>
+            </div>
+        </div>
+        <p class="lineBreak"></p>
     </div>
   </div>
   

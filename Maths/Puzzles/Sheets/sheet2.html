@@ -1,0 +1,156 @@
+<!--Dev Notes-->
+<!--FOR BLOAT REASONS THIS PAGE 'ONLY' HOSTS PUZZLES 21 - 40-->
+<!--Section23 has an image in the answer section that needs detailed alt text-->
+
+
+<!doctype html>
+<html>
+<heading>   
+  <title>Puzzle</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
+
+  <link rel="stylesheet" href="../../../Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../../Templates/Styles/tables.css">
+  <link rel="stylesheet" href="./puzzleGrids.css">
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <!--NOW NEED TO ADD A VERSION NUMBER TO CSS AND JS TO OVERCOME CACHING ISSUES. USE DATE AND CHANGE VALUE AS VERSION ID. For example: ?v=22.10.26.a-->
+  <script src="../../../Templates/Scripts/guidePages.js"></script>
+  
+</heading>
+<body onload="activateJS('maths', 'underDev', 'noNav', 'mathsPuzzles')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div id="mainBody"></div>
+ 
+  <div id="cymraeg" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" onclick="guideLang('0')">English</a></p>
+    </div>
+    <!--Welsh content here-->
+  </div>
+  <div id="english" style="display: none;">
+    <div class="lang">
+        <p><a class="langTab" onclick="guideLang('1')">Cymraeg</a></p>
+    </div>
+    <h1>Mathematics: Puzzles & Activities</h1>
+    <div id="selectedContent"></div>
+    <div id="section0" style="display: none;">
+      <h2>Error</h2>
+      <p>If you are seeing this message something went wrong.</p>
+      <p>Please return to <a href="./index.html">our puzzle menu</a> and select your activity there.</p>
+    </div>
+    <div id="section21" style="display: none;">
+        <h2>What Number Am I?</h2>
+        <p>I am a two digit number. I am equal to the sum of my digits multiplied by six. What number am I?</p>
+        <p><button class="revealButton" onclick="reveal('hints')">Hints:</button></p>
+        <div id="hints" style="display: none;">
+            <p>Write out the 6 times table until you find the answer that meets the criteria</p>            
+            <p><button class="revealButton" onclick="reveal('answer')">Answer:</button></p>
+            <div id="answer" style="display: none;">
+                <p>54 (5 + 4 = 9, 9 x 6 =54)</p>
+            </div>
+        </div>
+        <p class="lineBreak"></p>
+    </div>
+    <div id="section22" style="display: none;">
+        <h2>Inflation</h2>
+        <p>Prices went up by 2% in 2003, 3% in 2004 and 2.5% in 2005.</p>
+        <p>If an item cost &pound;32 at the start of 2003 what would it cost at the end of 2005?</p>
+        <p class="imgRef">From "Foundation GCSE Mathematics For WJEC: Homework Book"</p>
+        <p> <button class="revealButton" onclick="reveal('hints')">Hints:</button> </p>
+        <div id="hints" style="display: none;">
+            <p>Remember: The total from which you are calculating the percentage will change after each year.</p>
+            <p> <button class="revealButton" onclick="reveal('answer')">Answer:</button> </p>
+            <div id="answer" style="display: none;">
+                <p>Start with &pound;32</p>
+                <p>In 2003 the price goes up to:
+                <br>
+                32 + (32 &divide; 100 x 2) = &pound;32.64
+                </p>
+                <p>In 2004 the price goes up to:
+                <br>
+                32.64 + (32.64 &divide; 100 x 3) =&pound;33.62 (nearest penny)
+                </p>
+                <p>In 2005 the price goes up to:
+                <br>
+                33.62 + (33.62 &divide; 100 x 2.5) = &pound;34.46 (nearest penny)
+                </p>
+            </div>
+        </div>
+        <p class="lineBreak"></p>  
+    </div>
+    <div id="section23" style="display: none;">
+        <h2>Time Keeping</h2>
+        <p>Dafydd is late 60% of the time when it is raining and 30% of the time when it is dry. it rains on 25% of days.</p>
+        <p>Find the probability that:</p>
+        <ol type="a">
+            <li>It is raining and he is late</li>
+            <li>He is late</li>
+        </ol>
+        <p class="imgRef">Adapted from "Higher GCSE Maths" by Michael White</p>
+        <p> <button class="revealButton" onclick="reveal('hints')">Hints:</button> </p>
+        <div id="hints" style="display: none;">
+            <p>Consider using a probability tree to help with this. More information on probability tree diagrams can be found at the <a href="https://www.mathsisfun.com/data/probability-tree-diagrams.html">Maths is Fun website</a>.</p>
+            <p> <button class="revealButton" onclick="reveal('answer')">Answer:</button> </p>
+            <div id="answer" style="display: none;">
+                <p>The resultant probability tree:</p>
+                <img src="./Images/probTree.jpg" alt="probability tree" width="40%">
+                <ol type="a">
+                    <li>Raining and late
+                    <br>
+                    probability = 0.25 x 0.6 = 0.15 or 15%
+                    </li>
+                    <br>
+                    <li>Late
+                    <br>
+                    probability = (0.25 x 0.6) + (0.75 x 0.3) = 0.375 or 37.5%
+                    </li>
+                </ol>
+            </div>
+        </div>
+        <p class="lineBreak"></p>            
+    </div>
+    <div id="section24" style="display: none;">
+        <h2>Battle Scars</h2>
+        <p>A group of fifty soldiers suffered the following injuries in battle:</p>
+        <ul>
+            <li>36 lost an eye,</li>
+            <li>35 lost an ear,</li>
+            <li>40 lost a leg</li>
+            <li>42 lost an arm</li>
+        </ul>
+        <p><em>What is the minimum number of soldiers to suffer all four injuries?</em></p>
+        <p class="imgRef">Adapted from: "Einstein's Riddle" by Jeremy Stangroom</p>
+        <p> <button class="revealButton" onclick="reveal('hints')">Hints:</button> </p>
+        <div id="hints" style="display: none;">
+            <p>Consider the total number of injuries compared to the total number of soldiers.</p>
+            <p> <button class="revealButton" onclick="reveal('answer')">Answer:</button> </p>
+            <div id="answer" style="display: none;">
+                <p>Total number of injuries = 36 + 35 + 40 + 42 = 153</p>
+                <p>Total number of soldiers = 50</p>
+                <p>150 &divide 50 = 3 with a remainder of 3.</p>
+                <p>Therefore, a minimum of three soldiers had all four injuries.</p>
+            </div>
+        </div>            
+    </div>
+  </div>
+  
+  <div id="homePageButton"></div>
+</body>
+</html>
+

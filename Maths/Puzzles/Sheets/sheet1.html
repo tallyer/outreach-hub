@@ -1,7 +1,17 @@
+<!--Dev Notes-->
+<!--FOR BLOAT REASONS THIS PAGE 'ONLY' HOSTS THE FIRST 20 PUZZLES-->
+<!--section4 can be linked to Fibonacci webpage once that is completed-->
+<!--section12 has an image in the ImageLibrary that needs relocating-->
+<!--section15 needs hints and answers transferring-->
+<!--section17 had an error in the answer that will need correcting when importing the Welsh-->
+<!--section19 had an error in the answer that will need correcting when importing the Welsh-->
+<!--section20 needs some narrative!-->
+<!--Fix inconsistent line breaks at end of each section-->
+
 <!doctype html>
 <html>
-<heading>
-  <title></title>
+<heading>   
+  <title>Puzzle</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!--For Search Engine Use and Attribution-->
   <meta name="description" content="">
@@ -19,19 +29,19 @@
   <meta property="og:site_name" content="" />
   <meta property="og:image" content="" />
 
-  <link rel="stylesheet" href="../../Templates/Styles/generic.css">
-  <link rel="stylesheet" href="../../Templates/Styles/tables.css">
+  <link rel="stylesheet" href="../../../Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../../Templates/Styles/tables.css">
   <link rel="stylesheet" href="./puzzleGrids.css">
   <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
   <!--NOW NEED TO ADD A VERSION NUMBER TO CSS AND JS TO OVERCOME CACHING ISSUES. USE DATE AND CHANGE VALUE AS VERSION ID. For example: ?v=22.10.26.a-->
-  <script src="../../Templates/Scripts/guidePages.js"></script>
+  <script src="../../../Templates/Scripts/guidePages.js"></script>
   
 </heading>
 <body onload="activateJS('maths', 'underDev', 'noNav', 'mathsPuzzles')">
   <div id="aberLogoHeader"></div>
   <div id="banner"></div>
   <div id="mainBody"></div>
-
+ 
   <div id="cymraeg" style="display: none;">
     <div class="lang">
       <p><a class="langTab" onclick="guideLang('0')">English</a></p>
@@ -353,7 +363,7 @@
       <p>A crocodile is stalking prey located 20 metres further upstream on the opposite bank of a river.</p>
       <p>Crocodiles travel at different speeds on land and in water.</p>
       <p>The time taken for the crocodile to reach its prey can be minimised if it swims to a particular point, P, <em>x</em> metres upstream on the other side of the river as shown in the diagram.</p>
-      <center><img width="75%" src="../../ImageLibrary/Maths/RandomPuzzles/Croc-Challenge.png" alt="There is a river, on the near bank, to the left, is a crocodile. On the far bank and 20 metres to the right of the crocodile, is a zebra."></center>
+      <center><img width="75%" src="../../../ImageLibrary/Maths/RandomPuzzles/Croc-Challenge.png" alt="There is a river, on the near bank, to the left, is a crocodile. On the far bank and 20 metres to the right of the crocodile, is a zebra."></center>
       <p>The time taken, <em>T</em>, measured in tenths of a second, is given by:</p>
       <p class="equation">\[T(x) = 5\sqrt{36 + x^2} + 4(20 - x)\]</p>
       <ol>
@@ -787,6 +797,227 @@
         </div>
       </center>
       <p class="lineBreak"></p>
+    </div>
+    <div id="section16" style="display: none;">
+      <h2>Exploring Planet X</h2>
+      <p>A team of scientists wish to land a rover on Planet X, to explore and document its surface.</p>
+      <p>It takes the planet 88 Earth days to orbit the sun, and 176 Earth days to complete a rotation of its axis.</p>
+      <p>The rover they wish to use is solar powered. They will need to power-down during night on the planet.</p>
+      <p>This will mean the rover is only operational for 88 Earth days in a row, before powering down for 88 Earth days.</p>      
+      <p>A researcher has suggested that with the planet being so small (3,030 miles diameter), and the day so long, it might be possible to keep the rover active permanently by having it travel around the equator at a constant speed.</p>      
+      <p>This would mean the rover remains in daylight for its solar charging throughout the mission and would never need powering-down.</p>      
+      <p>How fast would the rover need to travel?</p>
+      <p><button class="revealButton" onclick="reveal('hints')">Hints</button></p>
+      <div id="hints" style="display: none;">
+        <p>Speed = distance &divide; time</p>
+        <p>The distance is the circumference of the planet</p>
+        <p>Circumference = &pi; x diameter</p>
+        <p>Time = 176 Earth days</p>
+        <p><button class="revealButton" onclick="reveal('answer')">Answer</button></p>
+        <div id="answer" style="display: none;">
+          <p>speed = distance (miles) &divide; time (hours)</p>
+          <p>speed = (&pi; x 3030) &divide; (176 x 24)</p>
+          <p>using &pi; = 3.14</p>
+          <p>speed = 9514.2 &divide; 4224</p>
+          <p><strong>speed = 2.25 mph (to 2 d.p)</strong></p>
+        </div>
+      </div>      
+    </div>
+    <div id="section17" style="display: none;">
+      <h2>Paddling Pools</h2>
+      <p>For Tomos's birthday the family unpack their two paddling pools.</p>
+      <p>Tomos's paddling pool is cylindrical. It is 60cm deep and has a diameter of 1.8m.</p>
+      <p>Steve's paddling pool is a cuboid 2m wide, 1.3m long and 80cm deep.</p>
+      <p>If Tomos fills his paddling pool completely, yet Steve only three-quarter fills his, which has the most water and by how much?</p>
+      <p><button class="revealButton" onclick="reveal('hints')">Hints</button></p>
+      <div id="hints" style="display: none;">
+        <p>The volume of a cylinder is calculated using the equation:</p>
+        <p>volume = (&pi; x radius<sup>2</sup>) x height</p>
+        <p>The volume of a cuboid is calculated using the equation:</p>
+        <p>volume = width x length x height</p>
+        <p><button class="revealButton" onclick="reveal('answer')">Answer</button></p>
+        <div id="answer" style="display: none;">
+          <p>volume of a cylinder = (&pi; x radius<sup>2</sup>) x height</p>
+          <p>radius = diameter &divide; 2</p>
+          <p>volume of Tomos's paddling pool = (&pi; x (0.9m)<sup>2</sup>) x 0.6m</p>
+          <p>volume of Tomos's paddling pool = (&pi; x 0.81) x 0.6</p>
+          <p>if we take &pi; = 3.14</p>
+          <p>volume of Tomos's paddling pool = 1.53m<sup>3</sup> (to 2 d.p)</p>
+          <p>volume of a cuboid = width x length x height</p>
+          <p>height = 3&frasl;4 of 80cm = 60cm or 0.6m</p>
+          <p>volume of Steve's paddling pool = 2m x 1.3m x 0.6m = 1.56m<sup>3</sup></p>
+          <p><strong>Steve's paddling pool has approximately 0.03m<sup>3</sup> more water in it than Tomos's</strong></p>
+        </div>
+      </div>
+      <!--<div class="card-header">
+              <a class="card-link" data-toggle="collapse" href="#collapseFour">
+                <h2>4: <a class="descript">Volume</a> </h2>
+              </a>
+            </div>
+            <div id="collapseFour" class="collapse">
+              <div class="card-body">
+                <p>
+                  For Tomos's birthday the family unpack their two paddling pools.
+                  <br>
+                  Tomos's paddling pool is cylindrical. It is 60cm deep and has a diameter of 1.8m.
+                  <br>
+                  Steve's paddling pool is a cuboid 2m wide, 1.3m long and 80cm deep.
+                  <br>
+                  If Tomos fills his paddling pool completely, yet Steve only three-quarter fills his, which has the most water and by how much?
+                  <br>
+                </p>
+                <p> <button onclick="showHint4()">Hints:</button> </p>
+                <p id="hint4">The volume of a cylinder is calculated using the equation:
+                  <br>volume = (&pi; x radius<sup>2</sup>) x height
+                  <br>
+                  <br>The volume of a cuboid is calculated using the equation:
+                  <br>volume = width x length x height</p>
+                  <p><button onclick="showAnswer4()">Answer:</button></p>
+                  <div id="answer4">
+                    <p>
+                      </div>
+                    </div>
+                  </div>
+                </div>-->
+    </div>
+    <div id="section18" style="display: none;">
+      <h2>Planetary Racing</h2>
+      <p>The Earth is 93 million miles from the sun.</p>
+      <p>This distance is called an <a class="workshopTerminology">Astronomical Unit</a> (AU).</p>
+      <p>Below is a table of the planets in our solar system, their distance from the sun and the length of their years in Earth time.</p>
+      <table class="results" width="80%">
+        <tr>
+          <th>Planet</th>
+          <th>Distance from the Sun (AU)</th>
+          <th>Year length in Earth time</th>
+        </tr>
+        <tr>
+          <td>Mercury</td>
+          <td>0.39</td>
+          <td>88 days</td>
+        </tr>
+        <tr>
+          <td>Venus</td>
+          <td>0.723</td>
+          <td>225 days</td>
+        </tr>
+        <tr>
+          <td>Earth</td>
+          <td>1</td>
+          <td>365 days</td>
+        </tr>
+        <tr>
+          <td>Mars</td>
+          <td>1.524</td>
+          <td>687 days</td>
+        </tr>
+        <tr>
+          <td>Jupiter</td>
+          <td>5.203</td>
+          <td>11.86 years</td>
+        </tr>
+        <tr>
+          <td>Saturn</td>
+          <td>9.539</td>
+          <td>29.5 years</td>
+        </tr>
+        <tr>
+          <td>Uranus</td>
+          <td>19.18</td>
+          <td>84 years</td>
+        </tr>
+        <tr>
+          <td>Neptune</td>
+          <td>30.06</td>
+          <td>165 years</td>
+        </tr>
+      </table>
+      <p>Using this information, whilst assuming all orbits are circular, which planet is moving the fastest and which is the slowest?</p>
+      <p><button class="revealButton" onclick="reveal('hints')">Hints</button></p>
+      <div id="hints" style="display: none;">
+        <p>speed = distance &divide; time.</p>
+        <p>orbit/distance = circumference = 2&pi;r (where r = distance from the sun)</p>
+        <p><button class="revealButton" onclick="reveal('answer')">Answer</button></p>
+        <div id="answer" style="display: none;">
+          <p>Using &pi; = 3.14 and year = 365 days</p>
+          <p>speed (in AU per day) = circumference &divide; time in days</p>
+          <p><strong>Mercury is the fastest planet travelling at 0.28AU a day.</strong></p>
+        </div>
+      </div>
+    </div>
+    <div id="section19" style="display: none;">
+      <h2>Fractions of Fractions</h2>
+      <p>What is the value of one-half of two-thirds of three-quarters of four-fifths of five-sixths of six-sevenths of seven-eighths of eight-ninths of nine-tenths of one thousand?</p>
+      <p><button class="revealButton" onclick="reveal('hints')">Hints</button></p>
+      <div id="hints" style="display: none;"">
+        <p>The trick is to work backwards through this problem, so start with <sup>9</sup>/<sub>10</sub> of 1000.</p>
+        <p><button class="revealButton" onclick="reveal('answer')">Answer</button></p>
+        <div id="answer" style="display: none;">
+          <p>nine-tenths of 1000 = 900</p>
+          <p>eight-ninths of 900 = 800</p>
+          <p>seven-eighths of 800 = 700</p>
+          <p>six-sevenths of 700 = 600</p>
+          <p>five-sixths of 600 = 500</p>
+          <p>four-fifths of 500 = 400</p>
+          <p>three-quarters of 400 = 300</p>
+          <p>two-thirds of 300 = 200</p>
+          <p>one-half of 200 = 100</p>
+          <p><strong>The answer is 100</strong></p>            
+        </div>
+      </div>
+    </div>
+    <div id="section20" style="display: none;">
+      <h2>Factorisation</h2>
+      <p>Find the values of <strong><em>x</em></strong> for each of the below</p>
+      <ol type="a">
+        <li>8<strong><em>x</em></strong><sup>2</sup> - <strong><em>x</em></strong> = 0</li>
+        <br>
+        <li>9<strong><em>x</em></strong><sup>2</sup> - 49 = 0</li>
+        <br>
+        <li><strong><em>x</em></strong><sup>2</sup> - 9<strong><em>x</em></strong> + 20 = 0</li>
+        <br>
+        <li><strong><em>x</em></strong><sup>2</sup> + 4<strong><em>x</em></strong> - 12 = 0</li>
+        <br>
+        <li>8<strong><em>x</em></strong><sup>2</sup> + 15 = 22<strong><em>x</em></strong></li>
+        <br>
+        <li>20<strong><em>x</em></strong><sup>2</sup> = 9 + 31<strong><em>x</em></strong></li>
+      </ol>
+      <p> <button class="revealButton" onclick="reveal('hints')">Hints:</button> </p>
+      <div id="hints" style="display: none;">
+        <p>Work-through Examples:</p>        
+        <p>Find the values of <strong><em>x</em></strong> when  3<strong><em>x</em></strong><sup>2</sup> - 2<strong><em>x</em></strong> = 0</p>
+        <p>Step 1: Factorise</p>
+        <p><strong><em>x</em></strong>(3<strong><em>x</em></strong> - 2) = 0</p>
+        <p>Step 2: Solve
+          <p><strong><em>x</em></strong> = 0 or <strong><em>x</em></strong> = <sup>2</sup>/<sub>3</sub></p>
+          <p><strong>Note:</strong> This method only works for the format a<strong><em>x</em></strong><sup>2</sup> + b<strong><em>x</em></strong> = 0. Otherwise, see below.</p>
+          <br>
+          <p>Find the values of <strong><em>x</em></strong> when 6<strong><em>x</em></strong><sup>2</sup> - 5<strong><em>x</em></strong> - 4 = 0</p>
+          <p>Step 1: Factorise</p>
+          <p>(2<strong><em>x</em></strong> + 1)(3<strong><em>x</em></strong> - 4)</p>
+          <p>Step 2: Solve</p>
+          <p>Either 2<strong><em>x</em></strong> + 1 = 0 or 3<strong><em>x</em></strong> - 4 = 0</p>
+          <p>So, <strong><em>x</em></strong> = -<sup>1</sup>/<sub>2</sub> or <strong><em>x</em></strong> = <sup>4</sup>/<sub>3</sub> </p>
+          <br>
+          <p><strong>Note:</strong> If this didn't help, please visit the <a class="pageLink" href="https://www.mathsisfun.com/algebra/factoring-quadratics.html">Maths is Fun website</a> for a more in-depth tutorial.</p>
+          <p> <button class="revealButton" onclick="reveal('answer')">Answer:</button> </p>
+          <div id="answer" style="display: none;">
+            <ol type="a">
+              <li>0 or <sup>1</sup>/<sub>8</sub></li>
+              <br>
+              <li><sup>7</sup>/<sub>3</sub> or <sup>-7</sup>/<sub>3</sub></li>
+              <br>
+              <li>4 or 5</li>
+              <br>
+              <li>2 or -6</li>
+              <br>
+              <li><sup>5</sup>/<sub>4</sub> or <sup>3</sup>/<sub>2</sub></li>
+              <br>
+              <li><sup>9</sup>/<sub>5</sub> or <sup>-1</sup>/<sub>4</sub></li>
+            </ol>
+          </div>
+        </div>        
+      </div>
     </div>
   </div>
   

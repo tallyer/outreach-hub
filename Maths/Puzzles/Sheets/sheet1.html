@@ -1,9 +1,14 @@
 <!--Dev Notes-->
 <!--FOR BLOAT REASONS THIS PAGE 'ONLY' HOSTS THE FIRST 20 PUZZLES-->
+<!--Have all the sequences from PP1 been included?-->
+<!--section0 needs Welsh translation-->
+<!--section2 lacks a Welsh logic grid and overall it would be nice to have a more accessible version full-stop-->
 <!--section4 can be linked to Fibonacci webpage once that is completed-->
+<!--section8 hints have an incomplete translation-->
+<!--section10 alt text needs translating or the image replaced-->
 <!--section12 has an image in the ImageLibrary that needs relocating-->
+<!--section13 hints and answer are not translated-->
 <!--section15 needs hints and answers transferring-->
-<!--section17 had an error in the answer that will need correcting when importing the Welsh-->
 <!--section18 only has half the answer need to add which is the slowest too-->
 <!--section19 had an error in the answer that will need correcting when importing the Welsh-->
 <!--section20 needs some narrative!-->
@@ -12,7 +17,7 @@
 <!doctype html>
 <html>
 <heading>   
-  <title>Puzzle</title>
+  <title>Pos/Puzzle</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!--For Search Engine Use and Attribution-->
   <meta name="description" content="">
@@ -47,7 +52,942 @@
     <div class="lang">
       <p><a class="langTab" onclick="guideLang('0')">English</a></p>
     </div>
-    <!--Welsh content here-->
+    <h1>Mathemateg: Posau a Gweithgareddau</h1>
+    <div id="selectedContent"></div>
+    <div id="section0" style="display: none;">
+      <h2>Error</h2>
+      <p>If you are seeing this message something went wrong.</p>
+      <p>Please return to <a href="./index.html">our puzzle menu</a> and select your activity there.</p>
+    </div>
+    <div id="section1" style="display: none;">
+      <h2>Arbrawf Rygbi</h2>
+      <p>Fel arbrawf, gofynnodd Ffred i'r cefnogwyr rygbi ar ddiwedd dwy g&ecirc;m wahanol am wirfoddolwyr i roi cynnig ar gic adlam. Roedd am weld a oedd bod ar gae'r t&icirc;m cartref o fantais. Dangosir y canlyniadau isod</p>
+      <p style="margin-left: 18%;"><strong>Cefnogwyr Cartref</strong></p>
+      <table width="50%" class="results">
+        <tr>
+            <th>G&ecirc;m</th>
+            <th>Nifer y Gwirfoddolwyr</th>
+            <th>Llwyddiant</th>
+        </tr>
+        <tr>
+            <td>Cyntaf</td>
+            <td>100</td>
+            <td>40%</td>
+        </tr>
+        <tr>
+            <td>Ail</td>
+            <td>50</td>
+            <td>10%</td>
+        </tr>
+      </table>
+      <p style="margin-left: 18%;"><strong>Cefnogwyr Oddi Cartref</strong></p>
+      <table width="50%" class="results">
+        <tr>
+            <th>G&ecirc;m</th>
+            <th>Nifer y Gwirfoddolwyr</th>
+            <th>Llwyddiant</th>
+        </tr>
+        <tr>
+            <td>Cyntaf</td>
+            <td>50</td>
+            <td>44%</td>
+        </tr>
+        <tr>
+            <td>Ail</td>
+            <td>100</td>
+            <td>12%</td>
+        </tr>
+      </table>
+      <p>Roedd Ffred yn hapus i gael ei brofi'n gywir, roedd y cefnogwyr ar gae'r t&icirc;m cartref yn well na'r cefnogwyr oddi cartref. Sut gall ef brofi hyn?</p>
+      <button onclick="reveal('hints')" class="revealButton">Awgrymiadau</button>
+      <div id="hints" style="display: none;">
+          <p>Bydd yn rhaid i chi weithio allan faint o gefnogwyr oedd yn llwyddiannus ar gyfer y cefnogwyr cartref a'r cefnogwyr oddi cartref.</p>
+          <button onclick="reveal('answer')" class="revealButton">Ateb</button>
+          <div id="answer" style="display: none;">
+              <p>Drwy edrych ar faint o bob gr&wcirc;p cefnogwyr oedd yn llwyddiannus, gwelodd fod <sup>45</sup>&frasl;<sub>150</sub> (30%), o'r cefnogwyr cartref yn llwyddiannus, ac mai dim ond <sup>34</sup>&frasl;<sub>150</sub> (22.67%) o'r cefnogwyr oddi cartref oedd yn llwyddiannus.</p>
+          </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section2" style="display: none;">
+      <h2>Pos Einstein</h2>
+      <p>Mae'n debyg fod y Albert Einstein wedi creu'r pos hwn pan oedd yn blentyn. Gellir goresgyn yr her yma trwy ddefnyddio rhesymeg yn unig.</p>
+      <p>Mae pum t&ycirc; drws nesaf i'w gilydd, sydd wedi'u paentio'n bum gwahanol liw. Mae person o genedl wahanol yn byw ym mhob t&ycirc;. Mae pum perchennog y tai yn yfed gwahanol fath o ddiod, yn chwarae math penodol o chwaraeon, ac yn cadw anifail anwes penodol. Nid oes gan yr un perchennog yr un anifail anwes, nac yn chwarae'r un math o chwaraeon, nac yn yfed yr un diod.</p>
+      <p> <strong>Pwy biau'r pysgodyn?</strong> </p>
+      <p>Bydd yn rhaid i chi ddefnyddio'r ffeithiau isod i ganfod yr ateb.</p>
+      <ol>
+          <li>Mae'r Prydeinwr yn byw yn y t&ycirc; coch.</li>
+          <li>Mae'r Swediad yn cadw c&wcirc;n yn anifeiliaid anwes.</li>
+          <li>Mae'r Daniad yn yfed te.</li>
+          <li>Mae'r t&ycirc; gwyrdd ar y chwith i'r t&ycirc; gwyn.</li>
+          <li>Mae perchennog y t&ycirc; gwyrdd yn yfed coffi.</li>
+          <li>Mae'r person sy'n chwarae p&ecirc;l-droed yn magu adar.</li>
+          <li>Mae perchennog y t&ycirc; melyn yn chwarae p&ecirc;l fas.</li>
+          <li>Mae'r dyn sy'n byw yn y t&ycirc; canol yn yfed llaeth.</li>
+          <li>Mae'r Norwyad yn byw yn y t&ycirc; cyntaf.</li>
+          <li>Mae'r dyn sy'n chwarae p&ecirc;l foli yn byw drws nesaf i'r sawl sy'n cadw cathod.</li>
+          <li>Mae'r dyn sy'n cadw'r ceffyl yn byw drws nesaf i'r dyn sy'n chwarae p&ecirc;l fas.</li>
+          <li>Mae'r perchennog sy'n chwarae tennis yn yfed cwrw.</li>
+          <li>Mae'r Almaenwr yn chwarae hoci.</li>
+          <li>Mae'r Norwyad yn byw drws nesaf i'r t&ycirc; glas.</li>
+          <li>Mae cymydog y dyn sy'n chwarae p&ecirc;l foli yn yfed d&wcirc;r.</li>
+      </ol>
+      <button onclick="reveal('hints')" class="revealButton">Awgrymiadau</button>
+      <div id="hints" style="display: none;">
+        <p>Bydd yn rhaid i chi ddefnyddio'r <a href="../../ResourceLibrary/Maths/PuzzlePacks/PP1-Einstein-Grid.pdf" target="_blank" class="brandedLink">Grid Rhesymu</a> (yn Saesneg). Os nad ydych yn gwybod sut i ddefnyddio grid rhesymu, gallwch wylio tiwtorial ar y <a href="https://logic.puzzlebaron.com/how-to-solve-a-logic-puzzle.php" target="_blank" class="brandedLink">wefan posau rhesymu</a> hon.</p>
+        <button onclick="reveal('answer')" class="revealButton">Ateb</button>
+        <div id="answer" style="display: none;">
+          <p></p>
+          <table width="90%" class="results">
+            <tr>
+              <th></th>
+              <th>T&ycirc; 1</th>
+              <th>T&ycirc; 2</th>
+              <th>T&ycirc; 3</th>
+              <th>T&ycirc; 4</th>
+              <th>T&ycirc; 5</th>
+            </tr>
+            <tr>
+              <th>Cenedligrwydd</th>
+              <td>Norwyaidd</td>
+              <td>Danaidd</td>
+              <td>Prydeinig</td>
+              <td>Almaenaidd</td>
+              <td>Swedaidd</td>
+            </tr>
+            <tr>
+              <th>Lliw</th>
+              <td>melyn</td>
+              <td>glas</td>
+              <td>coch</td>
+              <td>gwyrdd</td>
+              <td>gwyn</td>
+            </tr>
+            <tr>
+              <th>Diod</th>
+              <td>d&wcirc;r</td>
+              <td>te</td>
+              <td>llaeth</td>
+              <td>coffi</td>
+              <td>cwrw</td>
+            </tr>
+            <tr>
+              <th>Chwaraeon</th>
+              <td>p&ecirc;l fas</td>
+              <td>p&ecirc;l foli</td>
+              <td>p&ecirc;l droed</td>
+              <td>hoci</td>
+              <td>tenis</td>
+            </tr>
+            <tr>
+              <th>Anifail Anwes</th>
+              <td>cath</td>
+              <td>ceffyl</td>
+              <td>aderyn</td>
+              <td>pysgodyn</td>
+              <td>ci</td>
+            </tr>
+          </table>
+          <br>
+          <br>
+          <strong>Felly, yr Almaenwr sy'n berchen ar y Pysgodyn</strong>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section3" style="display: none;">
+      <h2>Beth ddaw nesaf?</h2>
+      <p>1, 8, 27, 64, 125 ...</p>
+      <p>Beth yw'r ddau rif nesaf yn y dilyniant hwn?</p>
+      <p>Pa rif sy'n dod ar &ocirc;l 729?</p>
+      <button onclick="reveal('hints')" class="revealButton">Awgrymiadau</button>
+      <div id="hints" style="display: none;">
+        <p>Meddyliwch am gyfaint y ciwbiau</p>
+        <button onclick="reveal('answer')" class="revealButton">Ateb</button>
+        <div id="answer" style="display: none;">
+          <p>Rhifau ciwb neu 1<sup>3</sup>, 2<sup>3</sup>, 3<sup>3</sup>, 4<sup>3</sup>, 5<sup>3</sup>...
+          </p>
+          <p>1, 8, 27,  64, 125, <strong>216, 343,</strong> 512, 729, <strong>1000</strong></p>            
+        </div>
+      </div>      
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section4" style="display: none;">
+      <h2>Beth ddaw nesaf?</h2>
+      <p>0, 1, 1, 2, 3, 5, 8 ...</p>
+      <p>Beth yw'r ddau rif nesaf yn y dilyniant hwn?</p>
+      <p>Pa rif sy'n dod ar &ocirc;l 55?</p>
+      <button onclick="reveal('hints')" class="revealButton">Awgrymiadau</button>
+      <div id="hints" style="display: none;">
+        <p>Mae'r dilyniant hwn yn cynnwys adio 2 rif at ei gilydd</p>
+        <button onclick="reveal('answer')" class="revealButton">Ateb</button>
+        <div id="answer" style="display: none;">
+          <p>Dyma'r gyfres Fibonacci (adiwch y rhifau olaf gyda'i gilydd er mwyn cael y rhif nesaf):</p>
+          <p>0, 1, 1, 2, 3, 5, 8,<strong> 13, 21,</strong> 34, 55, <strong>89</strong</p>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section5" style="display: none;">
+      <h2>Beth ddaw nesaf?</h2>
+      <p>4, 9, 25, 49 ...</p>
+      <p>Beth yw'r ddau rif nesaf yn y dilyniant hwn?</p>
+      <p>Pa rif sy'n dod ar &ocirc;l 961?</p>
+      <button onclick="reveal('hints')" class="revealButton">Awgrymiadau</button>
+      <div id="hints" style="display: none;">
+        <p>Mae'n cynnwys sgwariau rhifau penodol</p>
+        <button onclick="reveal('answer')" class="revealButton">Ateb</button>
+        <div id="answer" style="display: none;">
+          <p>Sgwariau rhifau cysefin:</p>
+          <p>4, 9, 25, 49,<strong> 121, 169,</strong> 289, 361, 529, 841, 961, <strong>1369</strong></p>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section6" style="display: none;">
+      <h2>Pos Pris y Pitsa</h2>
+      <p>Mae tri o bobl yn rhannu t&ycirc; ac maent yn archebu pitsa. Pan gyrhaeddodd, gwnaeth y dyn dosbarthu pitsas godi &pound;25 arnyn nhw amdano. Rhoddodd pob un o'r tri &pound;10 iddo. Rhoddodd y dyn dosbarthu newid iddynt, sef pum darn &pound;1. Gan nad oedden nhw'n gallu rhannu hynny'n gyfartal, fe gymerodd pawb un darn &pound;1, gan roi'r &pound;2 arall i'r dyn dosbarthu. Wedyn fe wnaethan nhw sylweddoli bod pob un ohonynt wedi talu &pound;9 i gyd am y pitsa, sy'n golygu bod y cyfanswm wedi dod i &pound;27 ac wedyn eu bod wedi rhoi tip, &pound;2, i'r dyn dosbarthu, sy'n dod i &pound;29 i gyd. I ble aeth y &pound;1 arall?</p>
+      <button onclick="reveal('hints')" class="revealButton">Awgrymiadau</button>
+      <div id="hints" style="display: none;">
+        <p>Sawl gwaith maen nhw'n cynnwys y cildwrn wrth gyfrifo?</p>
+        <button onclick="reveal('answer')" class="revealButton">Ateb</button>
+        <div id="answer" style="display: none;">
+          <p>Fe wnaethant dalu &pound;27 am y pitsa <strong>a'r tip</strong>. Yna fe gawsant newid o &pound;3 gan wneud cyfanswm o &pound;30. Mae eu rhesymu'n ddiffygiol am iddynt adio'r tip ddwywaith ond nid gwerth y newid.</p>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section7" style="display: none;">
+      <h2>Dylunio Pontydd/h2>
+      <p>Dychmygwch ddwy bont sydd union yr un fath ond bod pob dimensiwn un o'r pontydd ddwywaith mor fawr â'r llall. Pa un o'r ddwy bont fyddai'n gryfach, neu ai'r un yw eu cryfder?</p>
+      <button onclick="reveal('hints')" class="revealButton">Awgrymiadau</button>
+      <div id="hints" style="display: none;">
+        <p>Os ydych chi'n dyblu'r dimensiynau, beth fydd yr effaith ar y m&agrave;s?</p>
+        <button onclick="reveal('answer')" class="revealButton">Ateb</button>
+        <div id="answer" style="display: none;">
+          <p>Trwy luosi pob dimensiwn &acirc; dau rydych yn cynyddu'r m&agrave;s x8. Byddai'r bont fwyaf, felly yn dymchwel o dan ei phwysau ei hun.</p>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section8" style="display: none;">
+      <h2>Ffracsiynau Syml?</h2>
+      <p>Os ydych yn rhannu pedwar deg &acirc; hanner ac yn ychwanegu deg, beth yw'r ateb?</p>
+      <button onclick="reveal('ks3.7H')" class="revealButton">Awgrymiadau</button>
+      <div id="ks3.7H" style="display: none;">
+        <!--Translation Missing-->
+        <p>Dividing something by a half is the same as doubling it.</p>
+        <p>Remember: Division is done before addition.</p>
+        <button onclick="reveal('ks2.4A')" class="revealButton">Ateb</button>
+        <div id="ks3.7A" style="display: none;">
+          <p>(40 &divide; &frac12;) + 10 = 90</p>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section9" style="display: none;">
+      <h2>Dim amser i'r ysgol</h2>
+      <p>Eglurodd Ioan wrth ei dad na fyddai'n mynd i'r ysgol eto. Dywedodd ei fod wedi bod yn gwneud symiau ac nad oedd ganddo amser i fynd i'w ddosbarthiadau. Rhesymodd, "Rwy'n cysgu wyth awr y dydd ac mae hynny'n gyfanswm o 2,920 awr neu 122 diwrnod y flwyddyn. Mae cyfrif pob dydd Sadwrn a dydd Sul yn gyfanswm o 104 diwrnod y flwyddyn. Os ydw i'n neilltuo tair awr y dydd ar gyfer prydau bwyd, mae hynny'n 45 diwrnod y flwyddyn. Mae gwyliau'r haf yn 60 diwrnod ac os ydw i'n neilltuo dwy awr yn unig bob dydd ar gyfer teledu a hamdden, mae hynny'n ychwanegu 30 diwrnod arall. Os ydw i'n cyfrif yr holl ddyddiau hyn, mae'n dod i gyfanswm o 361 heb gynnwys y Nadolig, y Pasg a'r gwyliau eraill." Beth yw'r gwendid yn rhesymu Ioan?</p>
+      <button onclick="reveal('hints')" class="revealButton">Awgrymiadau</button>
+      <div id="hints" style="display: none;">
+        <p>Chwiliwch am ble mae amseroedd wedi cael eu cyfrif fwy nag unwaith.</p>
+        <button onclick="reveal('answer')" class="revealButton">Answer</button>
+        <div id="answer" style="display: none;">
+          <p>Camgymeriad rhesymeg Ioan yw ei fod wedi cyfrif rhai gweithgareddau sawl gwaith. Ni wnaeth gymryd i ystyriaeth ei fod eisoes wedi cyfrif pob pryd bwyd, amser hamdden ac amser gwely ar gyfer penwythnosau a gwyliau'r haf cyn eu cyfrif yn ddiwrnodau llawn.</p>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section10" style="display: none;">
+      <h2>Nodyn Dirgel</h2>
+      <p>Wrth glirio'r atig, daeth Glenwyn o hyd i grêt pren a chlo arno.</p>
+      <p>Cyfuniad o rifau oedd y clo a ddefnyddiwyd, ac roedd angen 4 digid i'w agor.</p>
+      <p>Roedd hen ddarn o bapur drylliog ar y clawr ac arno'r geiriau:</p>
+      <center><div class="oldLetter">
+        <p>I bwy bynnag ddaw o hyd i'r blwch hwn.</p>
+        <p>Yr wyf i, Tobius Flint, wedi cloi fy nhrysor pennaf yn y blwch hwn. Dim ond y rhai sy'n gwybod blwyddyn fy ngeni fydd yn gallu ei agor.</p>
+        <p>Yn gywir</p>
+        <p>T.Flint</p>
+        <p>Mawrth 30<sup>ain</sup> 1964</p>
+        <br>
+        <p>
+          (-3,4)(3,-4)(-3,2)(-1,-1)(2,2)(2,4)(1,-4)(-3,-4)(3,4)(-3,0)
+          <br>
+          (1,4)(2,-4)(-2,-2)(2,-2)(-3,1)(-1,4)(0,-4)(1,-2)(2,0)(-1,0)
+          <br>
+          (-2,4)(-1,-4)(-1,2)(3,2)(-1,1)(3,0)(-3,-2)(3,-2)(1,0)(-2,2)
+          <br>
+          (0,4)(-2,-4)(-2,2)(1,2)(-3-1)(-1,-2)
+          <br>
+          (3,1)(1,-1)(-2,0)
+        </p>
+      </div></center>
+      <p><b><em>Beth yw'r rhif pedwar digid sy'n angenrheidiol ar gyfer agor y clo?</em></b></p>
+      <button onclick="reveal('ks2.4H')" class="revealButton">Awgrymiadau</button>
+      <div id="ks2.4H" style="display: none;">
+        <p>Defnyddiwch bapur sgwariau ac, yn hytrach na phlotio'r cyfesurynnau ar fertigau, ceisiwch liwio'r sgwariau i mewn er mwyn cael darlun cliriach.</p>
+        <button onclick="reveal('ks2.4A')" class="revealButton">Ateb</button>
+        <div id="ks2.4A" style="display: none;">
+          <p>Trwy blotio'r cyfesurynnau mewn sgwariau a'u lliwio yn unol &acirc;'r nodyn, dylai fod gennych:</p>
+          <img src="../../ImageLibrary/Maths/RandomPuzzles/ks3-9-answer.jpg" alt="The finished grid shows the number 82 with a line both over and under it" width="30%">
+          <br>
+          <p>Gallai'r rhif hwn un ai fod yn oed y dyn neu ddau ddigid olaf ei ddyddiad geni. Trwy ddefnyddio'r dyddiad ar y llythyr, bydd y ddau ddull yn rhoi'r ateb i chi: 1882.</p>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section11" style="display: none;">
+      <h2>Cyfuniadau Ffasiynol</h2>
+      <p>Caiff crys ffasiynol ei gynhyrchu mewn fersiynau i oedolion a phlant mewn 3 maint gwahanol (bach, canolig a mawr), mewn 10 lliw gwahanol ac mae ganddo 3 o ategolion gwahanol.</p>
+      <p>Nid yw'r ategolion yn angenrheidiol ond gellir eu defnyddio gyda'i gilydd mewn unrhyw gyfuniad.</p>
+      <p><b><em>Faint o wahanol ddewisiadau o grys ac ategolion sydd ar gael?</em></b></p>
+      <button onclick="reveal('gcse.2H')" class="revealButton">Awgrymiadau</button>
+      <div id="gcse.2H" style="display: none;">
+        <p>Y nifer o gyfuniadau o ategolion yw 8 (dim ategolyn, un ategolyn (3 opsiwn), dau ategolyn (3 chyfuniad) a'r ategolion i gyd)</p>
+        <button onclick="reveal('gcse.2A')" class="revealButton">Ateb</button>
+        <div id="gcse.2A" style="display: none;">
+          <p>Dewiswch un ai oedolyn neu blentyn (2 ddewis)</p>
+          <p>Dewiswch faint (3 dewis)</p>
+          <p>Dewiswch liw (10 dewis)</p>
+          <p>Dewiswch ategolion (8 dewis) (dim, un o dri, dau o dri, neu'r tri)</p>
+          <p>Felly, cyfanswm y cyfuniadau yw = 2 x 3 x 10 x 8 = 480.</p>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section12" style="display: none;">
+      <h2>Her y Crocodeil</h2>
+      <p><em>Daw'r broblem fathemateg hon o Arholiad Uwch yr Alban gan Awdurdod Cymwysterau'r Alban (2015, Papur 2, Cwestiwn 8).</em></p>
+      <p>Mae crocodeil yn hela ysglyfaeth sydd 20 metr i fyny'r afon ar lan arall afon.</p>
+      <p>Mae crocodeilod yn teithio ar wahanol gyflymdra ar dir ac yn y d&wcirc;r.</p>
+      <p>Gellir lleihau'r amser mae'n ei gymryd i'r crocodeil gyrraedd ei ysglyfaeth os yw'n nofio at fan penodol, P, <em>x</em> metrau i fyny'r afon ar ochr arall yr afon fel sy'n cael ei ddangos yn y diagram.</p>
+      <center><img width="75%" src="../../../ImageLibrary/Maths/RandomPuzzles/Croc-Challenge.png" alt="Mae afon, ac ar y lan agosaf tua'r chwith mae crocodeil. Ar lan bellaf yr afon ac 20 metr i'r dde o'r crocodeil, mae sebra."></center>
+      <p>Mae'r amser mae'n ei gymryd, <em>T</em>, yn cael ei fesur mewn degfed ran o eiliad, ac yn cael ei roi trwy</p>
+      <p class="equation">\[T(x) = 5\sqrt{36 + x^2} + 4(20 - x)\]</p>
+      <ol>
+        <li>Gyfrifo'r amser a gymerir os nad yw'r crocodeil yn teithio ar y tir.</li>
+        <li>Cyfrifo'r amser a gymerir os yw'r crocodeil yn nofio'r pellter byrraf posibl.</li>
+        <li>Rhwng y ddau eithaf hyn, ceir un gwerth o <em>x</em> sy'n lleihau'r amser a gymerir. Canfyddwch werth <em>x</em> gan felly gyfrifo'r amser lleiaf posibl.</li>
+      </ol>
+      <button onclick="reveal('a.1H')" class="revealButton">Awgrymiadau</button>
+      <div id="a.1H" style="display: none;">
+        <p>Mae'r hafaliad yn rhoi lled yr afon i chi, chwiliwch am hafaliad Pythagoras.</p>
+        <button onclick="reveal('a.1A')" class="revealButton">Ateb</button>
+        <div id="a.1A" style="display: none;">
+          <ol>
+            <li>10.4 eiliad</li>
+            <br>
+            <li>11 eiliad</li>
+            <br>
+            <li><em>x</em> = 8, so T = 9.8 eiliad</li>
+          </ol>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section13" style="display: none;">
+      <h2>Ysgrifennu Rhifau</h2>
+      <p>Os yw saith mil, saith cant a saith o bunnoedd yn cael ei ysgrifennu fel £7,707, sut byddai un deg tri mil, un deg tri cant ac un deg tri punt yn cael ei ysgrifennu?</p>
+      <button class="revealButton" onclick="reveal('hint')">Awgrymiadau</button>
+      <div id="hint" style="display: none;">
+        <!--missing translation-->
+        <p>The <em>thirteen hundred</em> prevents us from repeating the same number writing pattern.</p>
+        <button class="revealButton" onclick="reveal('answer')">Ateb</button>
+        <div id="answer" style="display: none;">
+          <p>The correct approach: Thirteen thousand + thirteen hundred + thirteen</p>
+          <p>The answer: 13,000 + 1,300 + 13 = 14,313</p>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section14" style="display: none;">
+      <h2>Pos Pen-blwydd</h2>
+      <p>Echdoe roedd Jasmin yn naw mlwydd oed. Y flwyddyn nesaf mi fydd hi'n ddeuddeg oed. Sut mae hynny'n bosib?</p>
+      <button class="revealButton" onclick="reveal('hint')">Awgrymiadau</button>
+      <div id="hint" style="display: none;">
+        <p>Dim ond os yw ei phen-blwydd yn digwydd ar ddiwrnod penodol o'r flwyddyn y gall hyn fod yn wir.</p>
+        <button class="revealButton" onclick="reveal('answer')">Ateb</button>
+        <div id="answer" style="display: none;">
+          <p>Mae'n Ionawr 1af ac mae pen-blwydd Jasmin ar Ragfyr 31ain. Mae hyn yn golygu ei bod hi'n 9 oed ar Ragfyr 30ain, 10 oed ar Ragfyr 31ain, mi fydd yn un ar ddeg oed ddiwedd eleni ac yna'n ddeuddeg oed ddiwedd y flwyddyn nesaf.</p>
+        </div>
+      </div>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section15" style="display: none;">
+      <h2>Hecsadocw</h2>
+      <p>Swdocw sy'n defnyddio'r system hecsadegol o 16 nod yw hwn (0,1,2,3,4,5,6,7,8,9,A,B,C,D,E,F).</p>
+      <p>Mae'r rheolau yr un peth â Swdocw arferol, ond mae nodau ychwanegol i'w cynnwys.</p>
+      <center>
+        <div>
+          <span id="block1" class="visually-hidden">Block 1</span>
+          <span id="block2" class="visually-hidden">Block 2</span>
+          <span id="block3" class="visually-hidden">Block 3</span>
+          <span id="block4" class="visually-hidden">Block 4</span>
+
+          <span id="block5" class="visually-hidden">Block 5</span>
+          <span id="block6" class="visually-hidden">Block 6</span>
+          <span id="block7" class="visually-hidden">Block 7</span>
+          <span id="block8" class="visually-hidden">Block 8</span>
+
+          <span id="block9" class="visually-hidden">Block 9</span>
+          <span id="block10" class="visually-hidden">Block 10</span>
+          <span id="block11" class="visually-hidden">Block 11</span>
+          <span id="block12" class="visually-hidden">Block 12</span>
+
+          <span id="block13" class="visually-hidden">Block 13</span>
+          <span id="block14" class="visually-hidden">Block 14</span>
+          <span id="block15" class="visually-hidden">Block 15</span>
+          <span id="block16" class="visually-hidden">Block 16</span>
+
+          <table class="hexadokuGrid" aria-label="16 by 16 hexadoku puzzle made up of 16 4x4 blocks">
+            <tr>
+              <!-- Block 1 (rows 1–4, cols 1–4) -->
+              <td aria-describedby="block1" aria-label="empty"></td>
+              <td aria-describedby="block1">8</td>
+              <td aria-describedby="block1">C</td>
+              <td aria-describedby="block1" aria-label="empty"></td>
+              <!-- Block 2 (rows 1–4, cols 5–8) -->
+              <td aria-describedby="block2">E</td>
+              <td aria-describedby="block2">1</td>
+              <td aria-describedby="block2" aria-label="empty"></td>
+              <td aria-describedby="block2" aria-label="empty"></td>
+              <!-- Block 3 (rows 1–4, cols 9–12) -->
+              <td aria-describedby="block3" aria-label="empty"></td>
+              <td aria-describedby="block3">7</td>
+              <td aria-describedby="block3">9</td>
+              <td aria-describedby="block3" aria-label="empty"></td>
+              <!-- Block 4 (rows 1–4, cols 13–16) -->
+              <td aria-describedby="block4" aria-label="empty"></td>
+              <td aria-describedby="block4" aria-label="empty"></td>
+              <td aria-describedby="block4" aria-label="empty"></td>
+              <td aria-describedby="block4" aria-label="empty"></td>
+            </tr>
+            <tr>
+              <!-- Block 1 (rows 1–4, cols 1–4) -->
+              <td aria-describedby="block1">5</td>
+              <td aria-describedby="block1">4</td>
+              <td aria-describedby="block1" aria-label="empty"></td>
+              <td aria-describedby="block1" aria-label="empty"></td>
+              <!-- Block 2 (rows 1–4, cols 5–8) -->
+              <td aria-describedby="block2" aria-label="empty"></td>
+              <td aria-describedby="block2">2</td>
+              <td aria-describedby="block2" aria-label="empty"></td>
+              <td aria-describedby="block2" aria-label="empty"></td>
+              <!-- Block 3 (rows 1–4, cols 9–12) -->
+              <td aria-describedby="block3" aria-label="empty"></td>
+              <td aria-describedby="block3" aria-label="empty"></td>
+              <td aria-describedby="block3" aria-label="empty"></td>
+              <td aria-describedby="block3" aria-label="empty"></td>
+              <!-- Block 4 (rows 1–4, cols 13–16) -->
+              <td aria-describedby="block4">0</td>
+              <td aria-describedby="block4">1</td>
+              <td aria-describedby="block4" aria-label="empty"></td>
+              <td aria-describedby="block4" aria-label="empty"></td>
+            </tr>
+            <tr>
+              <!-- Block 1 (rows 1–4, cols 1–4) -->
+              <td aria-describedby="block1">3</td>
+              <td aria-describedby="block1" aria-label="empty"></td>
+              <td aria-describedby="block1" aria-label="empty"></td>
+              <td aria-describedby="block1" aria-label="empty"></td>
+              <!-- Block 2 (rows 1–4, cols 5–8) -->
+              <td aria-describedby="block2" aria-label="empty"></td>
+              <td aria-describedby="block2" aria-label="empty"></td>
+              <td aria-describedby="block2">C</td>
+              <td aria-describedby="block2">5</td>
+              <!-- Block 3 (rows 1–4, cols 9–12) -->
+              <td aria-describedby="block3">8</td>
+              <td aria-describedby="block3" aria-label="empty"></td>
+              <td aria-describedby="block3" aria-label="empty"></td>
+              <td aria-describedby="block3">4</td>
+              <!-- Block 4 (rows 1–4, cols 13–16) -->
+              <td aria-describedby="block4" aria-label="empty"></td>
+              <td aria-describedby="block4" aria-label="empty"></td>
+              <td aria-describedby="block4" aria-label="empty"></td>
+              <td aria-describedby="block4">B</td>
+            </tr>
+            <tr>
+              <!-- Block 1 (rows 1–4, cols 1–4) -->
+              <td aria-describedby="block1">0</td>
+              <td aria-describedby="block1" aria-label="empty"></td>
+              <td aria-describedby="block1" aria-label="empty"></td>
+              <td aria-describedby="block1" aria-label="empty"></td>
+              <!-- Block 2 (rows 1–4, cols 5–8) -->
+              <td aria-describedby="block2">D</td>
+              <td aria-describedby="block2" aria-label="empty"></td>
+              <td aria-describedby="block2">7</td>
+              <td aria-describedby="block2">4</td>
+              <!-- Block 3 (rows 1–4, cols 9–12) -->
+              <td aria-describedby="block3" aria-label="empty"></td>
+              <td aria-describedby="block3" aria-label="empty"></td>
+              <td aria-describedby="block3" aria-label="empty"></td>
+              <td aria-describedby="block3">E</td>
+              <!-- Block 4 (rows 1–4, cols 13–16) -->
+              <td aria-describedby="block4">2</td>
+              <td aria-describedby="block4">C</td>
+              <td aria-describedby="block4" aria-label="empty"></td>
+              <td aria-describedby="block4">8</td>
+            </tr>
+            <tr>
+              <!-- Block 5 (rows 5-8, cols 1–4) -->
+              <td aria-describedby="block5">6</td>
+              <td aria-describedby="block5" aria-label="empty"></td>
+              <td aria-describedby="block5" aria-label="empty"></td>
+              <td aria-describedby="block5" aria-label="empty"></td>
+              <!-- Block 6 (rows 5-8, cols 5–8) -->
+              <td aria-describedby="block6" aria-label="empty"></td>
+              <td aria-describedby="block6" aria-label="empty"></td>
+              <td aria-describedby="block6">0</td>
+              <td aria-describedby="block6" aria-label="empty"></td>
+              <!-- Block 7 (rows 5-8, cols 9–12) -->
+              <td aria-describedby="block7" aria-label="empty"></td>
+              <td aria-describedby="block7">C</td>
+              <td aria-describedby="block7">B</td>
+              <td aria-describedby="block7">7</td>
+              <!-- Block 8 (rows 5-8, cols 13–16) -->
+              <td aria-describedby="block8" aria-label="empty"></td>
+              <td aria-describedby="block8" aria-label="empty"></td>
+              <td aria-describedby="block8">E</td>
+              <td aria-describedby="block8" aria-label="empty"></td>
+            </tr>
+            <tr>
+              <!-- Block 5 (rows 5-8, cols 1–4) -->
+              <td aria-describedby="block5" aria-label="empty"></td>
+              <td aria-describedby="block5">D</td>
+              <td aria-describedby="block5" aria-label="empty"></td>
+              <td aria-describedby="block5" aria-label="empty"></td>
+              <!-- Block 6 (rows 5-8, cols 5–8) -->
+              <td aria-describedby="block6" aria-label="empty"></td>
+              <td aria-describedby="block6">3</td>
+              <td aria-describedby="block6" aria-label="empty"></td>
+              <td aria-describedby="block6" aria-label="empty"></td>
+              <!-- Block 7 (rows 5-8, cols 9–12) -->
+              <td aria-describedby="block7">4</td>
+              <td aria-describedby="block7" aria-label="empty"></td>
+              <td aria-describedby="block7" aria-label="empty"></td>
+              <td aria-describedby="block7">0</td>
+              <!-- Block 8 (rows 5-8, cols 13–16) -->
+              <td aria-describedby="block8" aria-label="empty"></td>
+              <td aria-describedby="block8" aria-label="empty"></td>
+              <td aria-describedby="block8" aria-label="empty"></td>
+              <td aria-describedby="block8" aria-label="empty"></td>
+            </tr>
+            <tr>
+              <!-- Block 5 (rows 5-8, cols 1–4) -->
+              <td aria-describedby="block5">B</td>
+              <td aria-describedby="block5">A</td>
+              <td aria-describedby="block5">F</td>
+              <td aria-describedby="block5" aria-label="empty"></td>
+              <!-- Block 6 (rows 5-8, cols 5–8) -->
+              <td aria-describedby="block6">8</td>
+              <td aria-describedby="block6" aria-label="empty"></td>
+              <td aria-describedby="block6">9</td>
+              <td aria-describedby="block6" aria-label="empty"></td>
+              <!-- Block 7 (rows 5-8, cols 9–12) -->
+              <td aria-describedby="block7" aria-label="empty"></td>
+              <td aria-describedby="block7">3</td>
+              <td aria-describedby="block7" aria-label="empty"></td>
+              <td aria-describedby="block7" aria-label="empty"></td>
+              <!-- Block 8 (rows 5-8, cols 13–16) -->
+              <td aria-describedby="block8">4</td>
+              <td aria-describedby="block8" aria-label="empty"></td>
+              <td aria-describedby="block8" aria-label="empty"></td>
+              <td aria-describedby="block8">C</td>
+            </tr>
+            <tr>
+              <!-- Block 5 (rows 5-8, cols 1–4) -->
+              <td aria-describedby="block5" aria-label="empty"></td>
+              <td aria-describedby="block5">1</td>
+              <td aria-describedby="block5">0</td>
+              <td aria-describedby="block5" aria-label="empty"></td>
+              <!-- Block 6 (rows 5-8, cols 5–8) -->
+              <td aria-describedby="block6">2</td>
+              <td aria-describedby="block6" aria-label="empty"></td>
+              <td aria-describedby="block6" aria-label="empty"></td>
+              <td aria-describedby="block6" aria-label="empty"></td>
+              <!-- Block 7 (rows 5-8, cols 9–12) -->
+              <td aria-describedby="block7">D</td>
+              <td aria-describedby="block7">F</td>
+              <td aria-describedby="block7">E</td>
+              <td aria-describedby="block7">6</td>
+              <!-- Block 8 (rows 5-8, cols 13–16) -->
+              <td aria-describedby="block8" aria-label="empty"></td>
+              <td aria-describedby="block8">5</td>
+              <td aria-describedby="block8">8</td>
+              <td aria-describedby="block8" aria-label="empty"></td>
+            </tr>
+            <tr>
+              <!-- Block 9 (rows 9-12, cols 1–4) -->
+              <td aria-describedby="block9">F</td>
+              <td aria-describedby="block9">3</td>
+              <td aria-describedby="block9">A</td>
+              <td aria-describedby="block9" aria-label="empty"></td>
+              <!-- Block 10 (rows 9-12, cols 5–8) -->
+              <td aria-describedby="block10" aria-label="empty"></td>
+              <td aria-describedby="block10">B</td>
+              <td aria-describedby="block10">1</td>
+              <td aria-describedby="block10" aria-label="empty"></td>
+              <!-- Block 11 (rows 9-12, cols 9–12) -->
+              <td aria-describedby="block11" aria-label="empty"></td>
+              <td aria-describedby="block11">D</td>
+              <td aria-describedby="block11">0</td>
+              <td aria-describedby="block11" aria-label="empty"></td>
+              <!-- Block 12 (rows 9-12, cols 13–16) -->
+              <td aria-describedby="block12">9</td>
+              <td aria-describedby="block12" aria-label="empty"></td>
+              <td aria-describedby="block12" aria-label="empty"></td>
+              <td aria-describedby="block12">E</td>
+            </tr>
+            <tr>
+              <!-- Block 9 (rows 9-12, cols 1–4) -->
+              <td aria-describedby="block9">D</td>
+              <td aria-describedby="block9" aria-label="empty"></td>
+              <td aria-describedby="block9" aria-label="empty"></td>
+              <td aria-describedby="block9" aria-label="empty"></td>
+              <!-- Block 10 (rows 9-12, cols 5–8) -->
+              <td aria-describedby="block10" aria-label="empty"></td>
+              <td aria-describedby="block10" aria-label="empty"></td>
+              <td aria-describedby="block10" aria-label="empty"></td>
+              <td aria-describedby="block10">6</td>
+              <!-- Block 11 (rows 9-12, cols 9–12) -->
+              <td aria-describedby="block11" aria-label="empty"></td>
+              <td aria-describedby="block11" aria-label="empty"></td>
+              <td aria-describedby="block11" aria-label="empty"></td>
+              <td aria-describedby="block11">9</td>
+              <!-- Block 12 (rows 9-12, cols 13–16) -->
+              <td aria-describedby="block12" aria-label="empty"></td>
+              <td aria-describedby="block12">7</td>
+              <td aria-describedby="block12">0</td>
+              <td aria-describedby="block12">4</td>
+            </tr>
+            <tr>
+              <!-- Block 9 (rows 9-12, cols 1–4) -->
+              <td aria-describedby="block9">1</td>
+              <td aria-describedby="block9" aria-label="empty"></td>
+              <td aria-describedby="block9">9</td>
+              <td aria-describedby="block9" aria-label="empty"></td>
+              <!-- Block 10 (rows 9-12, cols 5–8) -->
+              <td aria-describedby="block10" aria-label="empty"></td>
+              <td aria-describedby="block10" aria-label="empty"></td>
+              <td aria-describedby="block10">D</td>
+              <td aria-describedby="block10" aria-label="empty"></td>
+              <!-- Block 11 (rows 9-12, cols 9–12) -->
+              <td aria-describedby="block11">2</td>
+              <td aria-describedby="block11" aria-label="empty"></td>
+              <td aria-describedby="block11">C</td>
+              <td aria-describedby="block11" aria-label="empty"></td>
+              <!-- Block 12 (rows 9-12, cols 13–16) -->
+              <td aria-describedby="block12">A</td>
+              <td aria-describedby="block12" aria-label="empty"></td>
+              <td aria-describedby="block12" aria-label="empty"></td>
+              <td aria-describedby="block12">6</td>
+            </tr>
+            <tr>
+              <!-- Block 9 (rows 9-12, cols 1–4) -->
+              <td aria-describedby="block9" aria-label="empty"></td>
+              <td aria-describedby="block9">5</td>
+              <td aria-describedby="block9">6</td>
+              <td aria-describedby="block9" aria-label="empty"></td>
+              <!-- Block 10 (rows 9-12, cols 5–8) -->
+              <td aria-describedby="block10">A</td>
+              <td aria-describedby="block10">0</td>
+              <td aria-describedby="block10" aria-label="empty"></td>
+              <td aria-describedby="block10" aria-label="empty"></td>
+              <!-- Block 11 (rows 9-12, cols 9–12) -->
+              <td aria-describedby="block11" aria-label="empty"></td>
+              <td aria-describedby="block11" aria-label="empty"></td>
+              <td aria-describedby="block11" aria-label="empty"></td>
+              <td aria-describedby="block11" aria-label="empty"></td>
+              <!-- Block 12 (rows 9-12, cols 13–16) -->
+              <td aria-describedby="block12" aria-label="empty"></td>
+              <td aria-describedby="block12">F</td>
+              <td aria-describedby="block12">D</td>
+              <td aria-describedby="block12">2</td>
+            </tr>
+            <tr>
+              <!-- Block 13 (rows 13-16, cols 1–4) -->
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <!-- Block 14 (rows 13-16, cols 5–8) -->
+              <td aria-describedby="block14">B</td>
+              <td aria-describedby="block14">C</td>
+              <td aria-describedby="block14" aria-label="empty"></td>
+              <td aria-describedby="block14" aria-label="empty"></td>
+              <!-- Block 15 (rows 13-16, cols 9–12) -->
+              <td aria-describedby="block15" aria-label="empty"></td>
+              <td aria-describedby="block15">4</td>
+              <td aria-describedby="block15" aria-label="empty"></td>
+              <td aria-describedby="block15">F</td>
+              <!-- Block 16 (rows 13-16, cols 13–16) -->
+              <td aria-describedby="block16" aria-label="empty"></td>
+              <td aria-describedby="block16" aria-label="empty"></td>
+              <td aria-describedby="block16">1</td>
+              <td aria-describedby="block16" aria-label="empty"></td>
+            </tr>
+            <tr>
+              <!-- Block 13 (rows 13-16, cols 1–4) -->
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <!-- Block 14 (rows 13-16, cols 5–8) -->
+              <td aria-describedby="block14">7</td>
+              <td aria-describedby="block14" aria-label="empty"></td>
+              <td aria-describedby="block14" aria-label="empty"></td>
+              <td aria-describedby="block14" aria-label="empty"></td>
+              <!-- Block 15 (rows 13-16, cols 9–12) -->
+              <td aria-describedby="block15" aria-label="empty"></td>
+              <td aria-describedby="block15">E</td>
+              <td aria-describedby="block15">5</td>
+              <td aria-describedby="block15" aria-label="empty"></td>
+              <!-- Block 16 (rows 13-16, cols 13–16) -->
+              <td aria-describedby="block16" aria-label="empty"></td>
+              <td aria-describedby="block16">2</td>
+              <td aria-describedby="block16" aria-label="empty"></td>
+              <td aria-describedby="block16">0</td>
+            </tr>
+            <tr>
+              <!-- Block 13 (rows 13-16, cols 1–4) -->
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <td aria-describedby="block13">B</td>
+              <!-- Block 14 (rows 13-16, cols 5–8) -->
+              <td aria-describedby="block14" aria-label="empty"></td>
+              <td aria-describedby="block14" aria-label="empty"></td>
+              <td aria-describedby="block14" aria-label="empty"></td>
+              <td aria-describedby="block14">E</td>
+              <!-- Block 15 (rows 13-16, cols 9–12) -->
+              <td aria-describedby="block15" aria-label="empty"></td>
+              <td aria-describedby="block15" aria-label="empty"></td>
+              <td aria-describedby="block15" aria-label="empty"></td>
+              <td aria-describedby="block15" aria-label="empty"></td>
+              <!-- Block 16 (rows 13-16, cols 13–16) -->
+              <td aria-describedby="block16">5</td>
+              <td aria-describedby="block16">3</td>
+              <td aria-describedby="block16" aria-label="empty"></td>
+              <td aria-describedby="block16">F</td>
+            </tr>
+            <tr>
+              <!-- Block 13 (rows 13-16, cols 1–4) -->
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <td aria-describedby="block13">E</td>
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <td aria-describedby="block13" aria-label="empty"></td>
+              <!-- Block 14 (rows 13-16, cols 5–8) -->
+              <td aria-describedby="block14" aria-label="empty"></td>
+              <td aria-describedby="block14" aria-label="empty"></td>
+              <td aria-describedby="block14">F</td>
+              <td aria-describedby="block14" aria-label="empty"></td>
+              <!-- Block 15 (rows 13-16, cols 9–12) -->
+              <td aria-describedby="block15" aria-label="empty"></td>
+              <td aria-describedby="block15" aria-label="empty"></td>
+              <td aria-describedby="block15">6</td>
+              <td aria-describedby="block15">B</td>
+              <!-- Block 16 (rows 13-16, cols 13–16) -->
+              <td aria-describedby="block16" aria-label="empty"></td>
+              <td aria-describedby="block16">9</td>
+              <td aria-describedby="block16">4</td>
+              <td aria-describedby="block16" aria-label="empty"></td>
+            </tr> 
+          </table>
+        </div>
+      </center>
+      <p class="lineBreak"></p>
+    </div>
+    <div id="section16" style="display: none;">
+      <h2>Archwilio Planet X</h2>
+      <p>Mae t&icirc;m o wyddonwyr yn awyddus i lanio crwydrwr ar blaned X, er mwyn archwilio a dogfennu ei harwyneb.</p>
+      <p>Mae'n cymryd 88 o ddyddiau'r Ddaear i'r blaned fynd o amgylch yr haul, a 176 o ddyddiau'r Ddaear i gylchdroi yn llawn ar ei hechel.</p>
+      <p>Bwriad gwyddonwyr yw defnyddio crwydrwr p&wcirc;er solar. Bydd angen iddynt ddiffodd y p&wcirc;er yn ystod y nos ar y blaned.</p>
+      <p>Bydd hyn yn golygu mai dim ond am 88 o ddyddiau'r Ddaear yn olynol y bydd y crwydrwr yn weithredol, cyn diffodd ei b&wcirc;er am 88 o ddyddiau'r Ddaear.</p>      
+      <p>Mae ymchwilydd wedi awgrymu y gallai fod yn bosibl, gan fod y blaned mor fach (diamedr o 3,030 milltir) i'r crwydrwr ddal i fynd yn barhaus trwy deithio o amgylch y cyhydedd ar gyflymder cyson.</p>      
+      <p>Byddai hyn yn golygu bod y crwydrwr yn aros mewn golau dydd a chael ei wefru gan yr haul trwy gydol y daith ac na fyddai angen ei ddiffodd.</p>      
+      <p>Pa mor gyflym y byddai angen i'r crwydrwr deithio?</p>
+      <p><button class="revealButton" onclick="reveal('hints')">Awgrymiadau</button></p>
+      <div id="hints" style="display: none;">
+        <p>Buanedd = pellter &divide; amser</p>
+        <p>Y pellter yw cylchedd y blaned</p>
+        <p>Cylchedd = &pi; x diamedr</p>
+        <p>Amser = 176 diwrnod Daear</p>
+        <p><button class="revealButton" onclick="reveal('answer')">Ateb</button></p>
+        <div id="answer" style="display: none;">
+          <p>buanedd = pellter (milltiroedd) &divide; time (oriau)</p>
+          <p>buanedd = (&pi; x 3030) &divide; (176 x 24)</p>
+          <p>gan defnyddio &pi; = 3.14</p>
+          <p>buanedd = 9514.2 &divide; 4224</p>
+          <p><strong>buanedd = 2.25 mya (i 2 bwynt degol)</strong></p>
+        </div>
+      </div>      
+    </div>
+    <div id="section17" style="display: none;">
+      <h2>Pyllau Padlo</h2>
+      <p>Ar gyfer pen-blwydd Tomos, mae'r teulu yn dadbacio eu dau bwll padlo.</p>
+      <p>Mae pwll padlo Tomos yn silindrog. Mae'n 60cm o ddyfnder ac mae ganddo ddiamedr o 1.8m.</p>
+      <p>Mae pwll padlo Steve yn giwboid 2m o led, 1.3m o hyd a 80cm o ddyfnder.</p>
+      <p>Os bydd Tomos yn llenwi ei bwll padlo yn llawn, a Steve yn llenwi ei un ef yn dri chwarter llawn, pa un sydd &acirc;'r mwyaf o dd&wcirc;r ac o faint?</p>
+      <p><button class="revealButton" onclick="reveal('hints')">Awgrymiadau</button></p>
+      <div id="hints" style="display: none;">
+        <p>Cyfrifir cyfaint silindr trwy ddefnyddio'r hafaliad:</p>
+        <p>cyfaint = (&pi; x radiws<sup>2</sup>) x uchder</p>
+        <p>Cyfrifir cyfaint ciwboid trwy ddefnyddio'r un hafaliad:</p>
+        <p>cyfaint = lled x hyd x uchder</p>
+        <p><button class="revealButton" onclick="reveal('answer')">Ateb</button></p>
+        <div id="answer" style="display: none;">
+          <p>cyfaint silindr = (&pi; x radiws<sup>2</sup>) x uchder</p>
+          <p>radiws = diamedr &divide; 2</p>
+          <p>cyfaint pwll padlo Tomos = (&pi; x (0.9m)<sup>2</sup>) x 0.6m</p>
+          <p>cyfaint pwll padlo Tomos = (&pi; x 0.81) x 0.6</p>
+          <p>os cymerwn &pi; = 3.14</p>
+          <p>cyfaint pwll padlo Tomos = 1.53m<sup>3</sup> (to 2 d.p)</p>
+          <p>cyfaint ciwboid = lled x hyd x uchder</p>
+          <p>uchder = 3&frasl;4 o 80cm = 60cm neu 0.6m</p>
+          <p>cyfaint pwll padlo Steve = 2m x 1.3m x 0.6m = 1.56m<sup>3</sup></p>
+          <p><strong>Mae tua 0.03m<sup>3</sup> mwy o dd&wcirc;r ym mhwll padlo Steve nag yn un Tomos</strong></p>
+        </div>
+      </div>
+      
+    </div>
+    <div id="section18" style="display: none;">
+      <h2>Ras y Planedau</h2>
+      <p>Pellter y Ddaear o'r haul yw 93 miliwn o filltiroedd</p>
+      <p>Yr enw a roddir ar y pellter hwnnw yw <a class="workshopTerminology">Uned Seryddol</a> (AU - Astronomical Unit).</p>
+      <p>Dyma dabl o'r planedau sydd yng nghysawd yr haul. Mae'n dangos eu pellter o'r haul, a pha mor hir yw eu blynyddoedd nhw yn nhermau amser y Ddaear.</p>
+      <table class="results" width="80%">
+        <tr>
+          <th>Planed</th>
+          <th>Y pellter o'r Haul - Unedau Seryddol (AU)</th>
+          <th>Hyd y flwyddyn, yn nhermau amser y Ddaear</th>
+        </tr>
+        <tr>
+          <td>Mercher</td>
+          <td>0.39</td>
+          <td>88 diwrnod</td>
+        </tr>
+        <tr>
+          <td>Gwener</td>
+          <td>0.723</td>
+          <td>225 diwrnod</td>
+        </tr>
+        <tr>
+          <td>Y Ddaear</td>
+          <td>1</td>
+          <td>365 diwrnod</td>
+        </tr>
+        <tr>
+          <td>Mawrth</td>
+          <td>1.524</td>
+          <td>687 diwrnod</td>
+        </tr>
+        <tr>
+          <td>Iau</td>
+          <td>5.203</td>
+          <td>11.86 o flynyddoedd</td>
+        </tr>
+        <tr>
+          <td>Sadwrn</td>
+          <td>9.539</td>
+          <td>29.5 o flynyddoedd</td>
+        </tr>
+        <tr>
+          <td>Wranws</td>
+          <td>19.18</td>
+          <td>84 o flynyddoedd</td>
+        </tr>
+        <tr>
+          <td>Neifion</td>
+          <td>30.06</td>
+          <td>165 o flynyddoedd</td>
+        </tr>
+      </table>
+      <p>Gan ddefnyddio'r wybodaeth hon, gan gymryd bod pob orbit yn gylchol, pa blaned sy'n symud gyflymaf, a ph'un yw'r un fwyaf araf?</p>
+      <p><button class="revealButton" onclick="reveal('hints')">Awgrymiadau</button></p>
+      <div id="hints" style="display: none;">
+        <p>buanedd = pellter &divide; amser.</p>
+        <p>orbit/pellter = cylchedd = 2&pi;r (lle mae r = pellter o'r haul)</p>
+        <p><button class="revealButton" onclick="reveal('answer')">Ateb</button></p>
+        <div id="answer" style="display: none;">
+          <p>Gan ddefnyddio &pi; = 3.14 a blwyddyn = 365 diwrnod</p>
+          <p>pellter (mewn Unedau Seryddol (Astronomical Units) fesul diwrnod) = cylchedd &divide; amser mewn diwrnodau</p>
+          <p><strong>Mercher yw'r blaned gyflymaf yn teithio 0.28 Uned Seryddol (AU) y diwrnod.</strong></p>
+        </div>
+      </div>
+    </div>
+    <div id="section19" style="display: none;">
+      <h2>Ffracsiynau o Ffracsiynau</h2>
+      <p>Beth yw gwerth hanner (1/2) o ddwy ran o dair (2/3) o dri chwarter (3/4) o bedair rhan o bump (4/5) o bum rhan o chwech (5/6) o chwe rhan o saith (6/7) o saith rhan o wyth (7/8) o wyth rhan o naw (8/9) o naw rhan o ddeg (9/10) o un fil?</p>
+      <p><button class="revealButton" onclick="reveal('hints')">Awgrymiadau</button></p>
+      <div id="hints" style="display: none;"">
+        <p>Y gamp yw gweithio tuag at yn &ocirc;l drwy'r broblem hon, felly dechreuwch gyda <sup>9</sup>/<sub>10</sub> of 1000.</p>
+        <p><button class="revealButton" onclick="reveal('answer')">Ateb</button></p>
+        <div id="answer" style="display: none;">
+          <p>naw rhan o ddeg o 1000 = 900</p>
+          <p>wyth rhan o naw o 900 = 800</p>
+          <p>saith rhan o wyth o 800 = 700</p>
+          <p>chwe rhan o saith os 700 = 600</p>
+          <p>pum rhan o chwech o 600 = 500</p>
+          <p>pedair rhan o bump o 500 = 400</p>
+          <p>tri chwarter 400 = 300</p>
+          <p>dwy ran o dair o 300 = 200</p>
+          <p>hanner 200 = 100</p>
+          <p><strong>Yr ateb yw 100</strong></p>            
+        </div>
+      </div>
+    </div>
+    <div id="section20" style="display: none;">
+      <h2>Ffactorio</h2>
+      <p>Beth yw gwerthoed <strong><em>x</em></strong> ar gyfer pob un o'r rhai isod?</p>
+      <ol type="a">
+        <li>8<strong><em>x</em></strong><sup>2</sup> - <strong><em>x</em></strong> = 0</li>
+        <br>
+        <li>9<strong><em>x</em></strong><sup>2</sup> - 49 = 0</li>
+        <br>
+        <li><strong><em>x</em></strong><sup>2</sup> - 9<strong><em>x</em></strong> + 20 = 0</li>
+        <br>
+        <li><strong><em>x</em></strong><sup>2</sup> + 4<strong><em>x</em></strong> - 12 = 0</li>
+        <br>
+        <li>8<strong><em>x</em></strong><sup>2</sup> + 15 = 22<strong><em>x</em></strong></li>
+        <br>
+        <li>20<strong><em>x</em></strong><sup>2</sup> = 9 + 31<strong><em>x</em></strong></li>
+      </ol>
+      <p> <button class="revealButton" onclick="reveal('hints')">Awgrymiadau</button> </p>
+      <div id="hints" style="display: none;">
+        <p>Enghreifftiau i weithio drwyddyn nhw:</p>        
+        <p>Canfyddwch werthoedd <strong><em>x</em></strong> pan  3<strong><em>x</em></strong><sup>2</sup> - 2<strong><em>x</em></strong> = 0</p>
+        <p>Cam 1: Factoriwch</p>
+        <p><strong><em>x</em></strong>(3<strong><em>x</em></strong> - 2) = 0</p>
+        <p>Cam 2: Datryswch</p>
+        <p><strong><em>x</em></strong> = 0 neu <strong><em>x</em></strong> = <sup>2</sup>/<sub>3</sub></p>
+        <p><strong>Noder:</strong> Mae'r dull hwn ond yn gweithio ar gyfer y fformat a<strong><em>x</em></strong><sup>2</sup> + b<strong><em>x</em></strong> = 0. Fel arall, gweler isod.</p>
+        <br>
+        <p>Canfyddwch werthoedd <strong><em>x</em></strong> pan 6<strong><em>x</em></strong><sup>2</sup> - 5<strong><em>x</em></strong> - 4 = 0</p>
+        <p>Cam 1: Factoriwch</p>
+        <p>(2<strong><em>x</em></strong> + 1)(3<strong><em>x</em></strong> - 4)</p>
+        <p>Cam 2: Datryswch</p>
+        <p>Un ai 2<strong><em>x</em></strong> + 1 = 0 neu 3<strong><em>x</em></strong> - 4 = 0</p>
+        <p>Felly, <strong><em>x</em></strong> = -<sup>1</sup>/<sub>2</sub> neu <strong><em>x</em></strong> = <sup>4</sup>/<sub>3</sub> </p>
+        <br>
+        <p><strong>Noder:</strong> Os nad oedd hyn yn eich helpu, ewch i <a class="pageLink" href="https://www.mathsisfun.com/algebra/factoring-quadratics.html">wefan Maths is Fun</a> am diwtorial mwy manwl.</p>
+        <p> <button class="revealButton" onclick="reveal('answer')">Ateb:</button> </p>
+        <div id="answer" style="display: none;">
+          <ol type="a">
+            <li>0 neu <sup>1</sup>/<sub>8</sub></li>
+            <br>
+            <li><sup>7</sup>/<sub>3</sub> neu <sup>-7</sup>/<sub>3</sub></li>
+            <br>
+            <li>4 neu 5</li>
+            <br>
+            <li>2 neu -6</li>
+            <br>
+            <li><sup>5</sup>/<sub>4</sub> neu <sup>3</sup>/<sub>2</sub></li>
+            <br>
+            <li><sup>9</sup>/<sub>5</sub> neu <sup>-1</sup>/<sub>4</sub></li>
+          </ol>
+        </div>      
+      </div>
+    </div>
   </div>
   <div id="english" style="display: none;">
     <div class="lang">
@@ -64,7 +1004,7 @@
       <h2>Rugby Experiment</h2>
       <p>As an experiment, Fred asked rugby fans at the end of two different matches for volunteers to attempt a drop-kick goal. He wanted to see if being on a home field was advantageous. He made the below results tables to show the number of volunteers and their success at the end of each match.</p>
       <p style="margin-left: 18%;"><strong>Home Team Fans</strong></p>
-      <table width="50%" class="resultsTable">
+      <table width="50%" class="results">
         <tr>
             <th>Match</th>
             <th>Volunteers</th>
@@ -82,7 +1022,7 @@
         </tr>
       </table>
       <p style="margin-left: 18%;"><strong>Away Team Fans</strong></p>
-      <table width="50%" class="resultsTable">
+      <table width="50%" class="results">
         <tr>
             <th>Match</th>
             <th>Volunteers</th>
@@ -139,7 +1079,7 @@
         <button onclick="reveal('answer')" class="revealButton">Answer</button>
         <div id="answer" style="display: none;">
           <p></p>
-          <table width="90%" class="resultsTable">
+          <table width="90%" class="results">
             <tr>
               <th></th>
               <th>House 1</th>
@@ -300,7 +1240,9 @@
     </div>
     <div id="section10" style="display: none;">
       <h2>A mysterious note</h2>
-      <p>On clearing out her attic, Glenwyn found an old padlocked wooden crate. The lock used on it was a number combination, it needed 4 digits to open. An old, tattered piece of paper was pinned to the lid. It read:</p>
+      <p>On clearing out her attic, Glenwyn found an old padlocked wooden crate.</p> 
+      <p>The lock used on it was a number combination, it needed 4 digits to open.</p> 
+      <p>An old, tattered piece of paper was pinned to the lid. It read:</p>
       <center><div class="oldLetter">
         <p>To whomever finds this box.</p>
         <p>I, Tobius Flint, have locked away my most treasured possession in this box. Only those that know the year of my birth shall be able to open it.</p>
@@ -344,16 +1286,11 @@
         <p>Number of accessory combinations are 8 (no accessories, one accessory (3 options), two accessories (3 combinations) and all accessories)</p>
         <button onclick="reveal('gcse.2A')" class="revealButton">Answer</button>
         <div id="gcse.2A" style="display: none;">
-          <p>Choose either adult or child (2 options)
-            <br>
-            Choose size (3 options)
-            <br>
-            Choose colour (10 options)
-            <br>
-            Choose accessories (8 options) (none, one of three, two of three, or all three)
-            <br>
-            So total number of combinations = 2 x 3 x 10 x 8 = 480.
-          </p>
+          <p>Choose either adult or child (2 options)</p>
+          <p>Choose size (3 options)</p>
+          <p>Choose colour (10 options)</p>
+          <p>Choose accessories (8 options) (none, one of three, two of three, or all three)</p>
+          <p>So, total number of combinations = 2 x 3 x 10 x 8 = 480.</p>
         </div>
       </div>
       <p class="lineBreak"></p>
@@ -850,36 +1787,7 @@
           <p><strong>Steve's paddling pool has approximately 0.03m<sup>3</sup> more water in it than Tomos's</strong></p>
         </div>
       </div>
-      <!--<div class="card-header">
-              <a class="card-link" data-toggle="collapse" href="#collapseFour">
-                <h2>4: <a class="descript">Volume</a> </h2>
-              </a>
-            </div>
-            <div id="collapseFour" class="collapse">
-              <div class="card-body">
-                <p>
-                  For Tomos's birthday the family unpack their two paddling pools.
-                  <br>
-                  Tomos's paddling pool is cylindrical. It is 60cm deep and has a diameter of 1.8m.
-                  <br>
-                  Steve's paddling pool is a cuboid 2m wide, 1.3m long and 80cm deep.
-                  <br>
-                  If Tomos fills his paddling pool completely, yet Steve only three-quarter fills his, which has the most water and by how much?
-                  <br>
-                </p>
-                <p> <button onclick="showHint4()">Hints:</button> </p>
-                <p id="hint4">The volume of a cylinder is calculated using the equation:
-                  <br>volume = (&pi; x radius<sup>2</sup>) x height
-                  <br>
-                  <br>The volume of a cuboid is calculated using the equation:
-                  <br>volume = width x length x height</p>
-                  <p><button onclick="showAnswer4()">Answer:</button></p>
-                  <div id="answer4">
-                    <p>
-                      </div>
-                    </div>
-                  </div>
-                </div>-->
+      
     </div>
     <div id="section18" style="display: none;">
       <h2>Planetary Racing</h2>

@@ -1,7 +1,10 @@
 <!--Dev Notes-->
 <!--FOR BLOAT REASONS THIS PAGE 'ONLY' HOSTS PUZZLES 21 - 40-->
+<!--section0 needs translating-->
 <!--Section23 has an image in the answer section that needs detailed alt text-->
+<!--Section25 missing Welsh version of answer-->
 <!--Section25 to be linked to any resource developed regarding computer game numeracy-->
+<!--Section26 missing Welsh version of answer-->
 
 
 <!doctype html>
@@ -42,7 +45,512 @@
     <div class="lang">
       <p><a class="langTab" onclick="guideLang('0')">English</a></p>
     </div>
-    <!--Welsh content here-->
+    <h1>Mathematics: Puzzles & Activities</h1>
+    <div id="selectedContent"></div>
+    <div id="section0" style="display: none;">
+      <h2>Error</h2>
+      <p>If you are seeing this message something went wrong.</p>
+      <p>Please return to <a href="./index.html">our puzzle menu</a> and select your activity there.</p>
+    </div>
+    <div id="section21" style="display: none;">
+        <h2>Pa rif ydw i</h2>
+        <p>Rydw i yn rhif dau ddigid. Rwy'n gyfartal &acirc; swm fy nigidau wedi'u lluosi &acirc; chwech. Pa rif ydw i?</p>
+        <p><button class="revealButton" onclick="reveal('hints')">Awgrymiadau</button></p>
+        <div id="hints" style="display: none;">
+            <p>Ysgrifennwch dabl 6 nes i chi ganfod yr ateb sy'n bodloni'r meini prawf</p>            
+            <p><button class="revealButton" onclick="reveal('answer')">Ateb:</button></p>
+            <div id="answer" style="display: none;">
+                <p>54 (5 + 4 = 9, 9 x 6 =54)</p>
+            </div>
+        </div>
+        <p class="lineBreak"></p>
+    </div>
+    <div id="section22" style="display: none;">
+        <h2>Chwyddiant</h2>
+        <p>Cododd prisiau 2% yn 2003, 3% yn 2004 a 2.5% yn 2005.</p>
+        <p>Os oedd eitem yn costio &pound;32 ar ddechrau 2003, beth fyddai'r gost ar ddiwedd 2005?</p>
+        <p class="imgRef">O "Foundation GCSE Mathematics For WJEC: Homework Book"</p>
+        <p> <button class="revealButton" onclick="reveal('hints')">Awgrymiadau</button> </p>
+        <div id="hints" style="display: none;">
+            <p>Cofiwch: Bydd y cyfanswm rydych yn cyfrifo'r canran ohono yn newid ar ôl pob blwyddyn.</p>
+            <p> <button class="revealButton" onclick="reveal('answer')">Ateb:</button> </p>
+            <div id="answer" style="display: none;">
+                <p>Dechreuwch gyda &pound;32</p>
+                <p>Yn 2003 mae'r pris yn mynd i fyny i:
+                <br>
+                32 + (32 &divide; 100 x 2) = &pound;32.64
+                </p>
+                <p>Yn 2004 mae'r pris yn mynd i fyny i:
+                <br>
+                32.64 + (32.64 &divide; 100 x 3) =&pound;33.62 (i'r geiniog agosaf)
+                </p>
+                <p>Yn 2005 mae'r pris yn mynd i fyny i:
+                <br>
+                33.62 + (33.62 &divide; 100 x 2.5) = &pound;34.46 (i'r geiniog agosaf)
+                </p>
+            </div>
+        </div>
+        <p class="lineBreak"></p>  
+    </div>
+    <div id="section23" style="display: none;">
+        <h2>Cadw Amser</h2>
+        <p>Mae Dafydd yn hwyr 60% o'r amser pan fo'n bwrw glaw a 30% o'r amser pan fo'n sych. Mae'n bwrw glaw ar 25% o ddiwrnodau.</p>
+        <p>Canfyddwch y tebygolrwydd:</p>
+        <ol type="a">
+            <li>Ei bod hi'n bwrw a'i fod e'n hwyr</li>
+            <li>Ei fod yn hwyr</li>
+        </ol>
+        <p class="imgRef">Addaswyd o "Higher GCSE Maths" gan Michael White</p>
+        <p> <button class="revealButton" onclick="reveal('hints')">Awgrymiadau</button> </p>
+        <div id="hints" style="display: none;">
+            <p>Ystyriwch ddefnyddio coeden debygolrwydd i'ch helpu gyda hyn. Ceir rhagor o wybodaeth am ddiagramau coed tebygolrwydd ar <a href="https://www.mathsisfun.com/data/probability-tree-diagrams.html">wefan Maths is Fun</a>.</p>
+            <p> <button class="revealButton" onclick="reveal('answer')">Ateb:</button> </p>
+            <div id="answer" style="display: none;">
+                <p>Coeden tebygolrwydd canlyniadau:</p>
+                <img src="./Images/probTreeCy.jpg" alt="Coeden tebygolrwydd" width="40%">
+                <ol type="a">
+                    <li>Bwrw glaw ac yn hwyr
+                    <br>
+                    tebygolrwydd = 0.25 x 0.6 = 0.15 or 15%
+                    </li>
+                    <br>
+                    <li>Hwyr
+                    <br>
+                    tebygolrwydd = (0.25 x 0.6) + (0.75 x 0.3) = 0.375 or 37.5%
+                    </li>
+                </ol>
+            </div>
+        </div>
+        <p class="lineBreak"></p>            
+    </div>
+    <div id="section24" style="display: none;">
+        <h2>Creithiau'r Frwydr</h2>
+        <p>Cafodd gr&wcirc;p o hanner cant o filwyr yr anafiadau canlynol mewn brwydr:</p>
+        <ul>
+            <li>Collodd 36 lygad,</li>
+            <li>Collodd 35 glust,</li>
+            <li>Collodd 40 goes,</li>
+            <li>Collodd 42 fraich</li>
+        </ul>
+        <p><em>Beth yw'r isafswm o filwyr sydd wedi cael y pedwar anaf?</em></p>
+        <p class="imgRef">Addaswyd o: "Einstein's Riddle" gan Jeremy Stangroom</p>
+        <p> <button class="revealButton" onclick="reveal('hints')">Awgrymiadau</button> </p>
+        <div id="hints" style="display: none;">
+            <p>Ystyriwch nifer yr anafiadau o'i gymharu &acirc; nifer y milwyr.</p>
+            <p> <button class="revealButton" onclick="reveal('answer')">Ateb</button> </p>
+            <div id="answer" style="display: none;">
+                <p>Cyfanswm yr anafiadau = 36 + 35 + 40 + 42 = 153</p>
+                <p>Cyfanswm y milwyr = 50</p>
+                <p>150 &divide 50 = 3 gyda gweddill o 3.</p>
+                <p>Felly, roedd lleiafswm o dri milwr wedi cael bob un o'r pedwar anaf.</p>
+            </div>
+        </div>
+        <p class="lineBreak"></p>            
+    </div>
+    <div id="section25" style="display: none;">
+        <h2>Uwchraddio Cyflym</h2>
+        <p>Rydych chi'n chwarae g&ecirc;m sy'n ymwneud ag adeiladu dinas.</p>
+        <p>Rhaid i chi uwchraddio adeilad eich Pencadlys ar unwaith.</p>
+        <p>Dywed yr amserydd y dydd yn cymryd 3 diwrnod, 16 awr a 48 munud.</p>
+        <p>Gallwch ruthro yn rhad ac am ddim ym 15 munud olaf yr uwchraddio, ond gallwch ei gyflymu gyda thaliadau o 1 darn aur fesul eiliad o ruthr ychwanegol.</p>
+        <p>Diolch i'r drefn, mae gennych rai cyflymiadau am ddim ar gael i'w defnyddio , sef:</p>
+        <ul>
+            <p><li>12 x 1 awr rhuthr adeiladu</li></p>
+            <p><li>Lleihad o 25% mewn amser adeiladu</li></p>
+            <p><li>15 x 5 munud rhuthr adeiladu</li></p>
+            <p><li>Lleihad o 50% mewn amser adeiladu</li></p>
+        </ul>
+        <p><strong>Beth yw'r swm <em>lleiaf</em> o aur fydd yn rhaid ichi ei wario i gwblhau'r uwchraddio ar unwaith?</strong></p>
+        <p> <button class="revealButton" onclick="reveal('hints')">Awgrymiadau</button> </p>
+        <div id="hints" style="display: none;">
+            <p>Bydd angen i chi ddefnyddio'r disgowntiau canran yn gyntaf er mwyn manteisio i'r eithaf ar eu heffaith.</p>
+            <p> <button class="revealButton" onclick="reveal('answer')">Ateb</button> </p>
+            <div id="answer" style="display: none;">
+                <!--No translation available yet-->
+                <p>One approach:</p>
+                <p>Convert time to hours = (3x24) + 16 + (48/60) = 88.8hours</p>
+                <p>50% of 88.8 = 44.4</p>
+                <p>25% of 44.4 = 11.1</p>
+                <p>So, after percentage removal, we have 88.8 - 44.4 - 11.1 = 33.3 hours remaining</p>
+                <p>Now to deduct time boosts:</p>
+                <p>33.3hours - (12 x 1 hour boosts) - (15 x 5 minute boosts) - 15 minutes free boosts
+                <br>
+                = 33.3 - 12 - 1.25 - 0.25 = 19.8 hours = 19 hours 48 minutes</p>
+                <p>Amount of gold for boost = (19 x 60) + 48 = 1188</p>
+            </div>
+        </div>   
+        <p class="lineBreak"></p>         
+    </div>
+    <div id="section26" style="display: none;">
+        <h2>Lansio Taith i'r Gofod</h2>
+        <p>Mae roced yn cael ei phweru gan dri pheiriant ac mae pob un o'r tri yn cynhyrchu gwthiad o 2000 Newton.</p>
+        <p>M&agrave;s y roced a'i thanwydd yw 500 kg.</p>
+        <ol>
+            <li>Pan fydd y peiriannau'n cael eu tanio:</li>
+            <ol type="i">
+                <li>Cyfrifwch gyfanswm y gwthiad ar y roced</li>
+                <li>Eglurwch pam mae'r roced yn symud tuag i fyny</li>
+                <li>Cyfrifwch y grym cydeffaith ar y roced</li>
+                <li>Cyfrifwch gyflymiad y roced wrth iddi ddechrau codi</li>
+            </ol>
+            <br>
+            <li>Ar &ocirc;l 2 eiliad, mae peiriannau'r roced wedi defnyddio 20 kg o danwydd. Gan dybio bod gwthiad y peiriannau'n gyson, cyfrifwch:</li>
+            <ol type="i">
+                <li>m&agrave;s y roced a'r tanwydd ar &ocirc;l 2 eiliad,</li>
+                <li>y grym cydeffaith ar y roced ar &ocirc;l 2 eiliad,</li>
+                <li>cyflymiad y roced ar &ocirc;l 2 eiliad.</li>
+            </ol>
+            <br>
+            <li>Gan dybio bod gwthiad y peiriannau yn gyson, eglurwch pam mae cyflymiad y roced yn parhau i gynyddu tra bod y peiriannau'n tanio.</li>
+        </ol>
+        <br>
+        <a class="imgRef">O Bapur Ffiseg Haen Uwch TGAU CBAC (Papur 2, Ion 2010)</a>
+        <p> <button class="revealButton" onclick="reveal('hints')">Awgrymiadau</button> </p>
+        <div id="hints" style="display: none;">
+            <p>Cyflymiad = Grym Canlyniadol &divide; M&agrave;s</p>
+            <p> <button class="revealButton" onclick="reveal('answer')">Answer:</button> </p>
+            <!--Answer not yet translated-->
+            <div id="answer" style="display: none;">
+                <ol>
+                    <li>
+                    <ol type="i">
+                        <li>3 x 2000 = 6000N</li>
+                        <li>
+                            Resultant Force is Upwards,
+                            <br>
+                            or,
+                            <br>
+                            Upwards force is greater than the downwards force.
+                        </li>
+                        <li>
+                            Using gravity = 10m/s<sup>2</sup>
+                            <br>
+                            Resultant Force = 6000N - 5000N
+                            <br>
+                        </li>
+                        <li>
+                            Using Acceleration = Resultant Force &divide; Mass:
+                            <br>
+                            Acceleration = 1000/500 = 2m/s<sup>2</sup>
+                        </li>
+                    </ol>
+                    </li>
+                    <br>
+                    <li>
+                        <ol type="i">
+                            <li>500kg - 20kg = 480kg</li>
+                            <li>6000N - 4800N = 1200N</li>
+                            <li>Acceleration = 1200N/480kg = 2.5m/s<sup>2</sup></li>
+                        </ol>
+                    </li>
+                    <br>
+                    <li>Resultant Force increases because...
+                        <ul>
+                            <li>mass decreases</li>
+                            <li>weight decreases</li>
+                            <li>air resistance decreases with height</li>
+                            <li>gravity decreases with height</li>
+                        </ul>
+                    </li>
+                </ol>
+            </div>            
+        </div>
+        <p class="lineBreak"></p>
+    </div>
+    <div id="section27" style="display: none;">
+        <h2>Siop Fyrbrydau</h2>
+        <p>Mae'r siart hwn yn dangos nifer y pecynnau o wahanol flasau creision sy'n cael eu gwerthu mewn siop.</p>
+        <table class="results">
+            <tr>
+                <th></th>
+                <th>Llun</th>
+                <th>Mawrth</th>
+                <th>Mercher</th>
+                <th>Iau</th>
+                <th>Gwener</th>
+            </tr>
+            <tr>
+                <td>Halen Parod</td>
+                <td>3</td>
+                <td>1</td>
+                <td>2</td>
+                <td>4</td>
+                <td>0</td>
+            </tr>
+            <tr>
+                <td>Halen a Finegr</td>
+                <td>4</td>
+                <td>2</td>
+                <td>5</td>
+                <td>3</td>
+                <td>1</td>
+            </tr>
+            <tr>
+                <td>Caws a Winwns</td>
+                <td>5</td>
+                <td>1</td>
+                <td>3</td>
+                <td>1</td>
+                <td>4</td>
+            </tr>
+            <tr>
+                <td>Eidion Rhost</td>
+                <td>3</td>
+                <td>2</td>
+                <td>6</td>
+                <td>4</td>
+                <td>1</td>
+            </tr>
+            <tr>
+                <td>Corgimwch</td>
+                <td>1</td>
+                <td>1</td>
+                <td>2</td>
+                <td>4</td>
+                <td>4</td>
+            </tr>
+        </table>
+        <br>
+        <ol>
+            <li><p>Pa flas oedd yn gwerthu orau bob diwrnod?</p></li>
+            <li><p>Mae'r siop yn gweld yr elw isod ar bob blas:</p>
+                <table class="results">
+                    <tr>
+                        <th>Blas</th>
+                        <th>Elw fesul Pecyn</th>
+                    </tr>
+                    <tr>
+                        <td>Halen Parod</td>
+                        <td>2c</td>
+                    </tr>
+                    <tr>
+                        <td>Halen a Finegr</td>
+                        <td>4c</td>
+                    </tr>
+                    <tr>
+                        <td>Caws a Winwns</td>
+                        <td>1c</td>
+                    </tr>
+                    <tr>
+                        <td>Eidion Rhost</td>
+                        <td>3c</td>
+                    </tr>
+                    <tr>
+                        <td>Corgimwch</td>
+                        <td>5c</td>
+                    </tr>
+                </table><p>Pa flas roddodd yr elw mwyaf i'r siopwr yn ystod yr wythnos?</p>                
+            </li>
+        </ol>
+        <p><button class="revealButton" onclick="reveal('hints')">Hints:</button> </p>
+        <div id="hints" style="display: none;">
+            <p>Gallai fod yn ddefnyddiol i ran 2 ychwanegu colofn gyfansymiau i'r tabl gwreiddiol.</p>
+            <p><button class="revealButton" onclick="reveal('answer')">Answer:</button> </p>
+            <div id="answer" style="display: none;">
+                <ol>
+                    <li>
+                        Llun: Caws a Winwns
+                        <br>
+                        Mawrth: Halen a Finegar ag Eidion Rhost
+                        <br>
+                        Mercher: Eidion Rhost
+                        <br>
+                        Iau: Halen Parod, Eidion Rhost, a Corgimwch
+                        <br>
+                        Gwener: Caws a Winwns a Corgimwch
+                    </li>
+                    <br>
+                    <li>
+                        Cyfanswm yr Elw Halen Parod = 2p x (3 + 1 + 2 + 4 + 0) = 2p x 10 = 20p
+                        <br>
+                        <strong>Cyfanswm yr Halen a Finegar = 4p x (4 + 2 + 5 + 3 + 1) = 4p x 15 = 60p</strong>
+                        <br>
+                        Cyfanswm yr Caws a Winwns = 1p x (5 + 1 + 3 + 1 + 4) = 1p x 14 = 14p
+                        <br>
+                        Cyfanswm yr Eidion Rhost = 3p x (3 + 2 + 6 + 4 + 1) = 3p x 16 = 48p
+                        <br>
+                        <strong>Cyfanswm yr Corgimwch = 5p x (1 + 1 + 2 + 4 + 4) = 5p x 12 = 60p</strong>
+                    </li>
+                </ol>
+            </div>
+        </div>
+        <p class="lineBreak"></p>
+    </div>
+    <div id="section28" style="display: none;">
+        <h2>Chwarae Criced</h2>
+        <p>Mae batiwr yn taro pêl ar uchder o 1.5m uwchben y tir, gan roi iddo fuanedd cychwynnol o 29 ms<sup>-1</sup> ar ongl o 30&deg; i'r llorwedd.</p>
+        <ol>
+            <li>
+                <p>Beth yw pellter uchaf posib y ffin o'r batiwr os yw'n sgorio 'chwech' (hynny yw, mae'r bêl yn mynd dros y llinell derfyn heb fownsio yn gyntaf)?</p>
+            </li>
+            <p>Mae maeswr, sy'n gallu dal pêl ar uchder o 2.75m neu'n is, yn mynd at y llinell derfyn.</p>
+            <li>
+                <p>Pa fuanedd sy'n rhaid i'r batiwr ei roi i'r bêl os yw am ei tharo ar yr un uchder a chodiad ag o'r blaen a sicrhau y bydd yn sgorio chwech heb gael ei ddal gan y maeswr?</p>
+            </li>
+        </ol>
+        <p><button class="revealButton" onclick="reveal('hints')">Awgrymiadau</button></p>
+        <div id="hints" style="display: none;">
+            <p>Defnyddiwch yr hafaliadau 'suvat'. Gweler y tabl isod er mwyn eich atgoffa:</p>
+            <table class="results">
+                <tr>
+                    <th>Gwerth</th>
+                    <th>Mudiant Llorweddol</th>
+                    <th>Mudiant Fertigol</th>
+                </tr>
+                <tr>
+                    <td><em>s</em></td>
+                    <td><em>x</em> = (<em>u</em> cos &prop;)<em>t</em></td>
+                    <td><em>y</em> = (<em>u</em> sin &prop;)<em>t</em> - &frac12;<em>gt</em><sup>2</sup></td>
+                </tr>
+                <tr>
+                    <td><em>u</em></td>
+                    <td><em>u</em><sub><em>x</em></sub> = <em>u</em> cos &prop;</td>
+                    <td><em>u</em><sub><em>y</em></sub> = <em>u</em> sin &prop;</td>
+                </tr>
+                <tr>
+                    <td><em>v</em></td>
+                    <td><em>v</em><sub>x</sub> = <em>u</em> cos &prop;</td>
+                    <td><em>v</em><sub>y</sub> = <em>u</em> sin &prop; - <em>gt</em></td>
+                </tr>
+                <tr>
+                    <td><em>a</em></td>
+                    <td>&#7821; = 0</td>
+                    <td><em>&yuml;</em> = -<em>g</em></td>
+                </tr>
+            </table>
+            <p><button class="revealButton" onclick="reveal('answer')">Answer:</button> </p>
+            <div id="answer" style="display: none;">
+                <ol>
+                    <li><p>75.3m</p></li>
+                    <li><p>29.9ms<sup>-1</sup></p></li>
+                </ol>
+            </div>
+        </div>
+        <p class="lineBreak"></p>
+    </div>
+    <div id="section29" style="display: none;">
+        <h2>Gwers Wyddoniaeth</h2>
+        <p>Mae'n rhaid i'r Technegydd Labordy baratoi digon o ddeunyddiau ar gyfer arbrawf yn y dosbarth.</p>
+        <p>Bydd angen 95cm<sup>3</sup> o finegr ar bob disgybl.</p>
+        <p>Mae 20 disgybl yn y dosbarth.</p>
+        <p>Daw'r finegr mewn poteli 1 litr.</p>
+        <p><strong>Sawl potel finegr fydd eu hangen?</strong></p>
+        </p>
+        <p class="imgRef">Addaswyd o Brawf Sgiliau Proffesiynol Rhifedd yr Adran Addysg: Prawf Ymarfer 2</p>
+        <p><button class="revealButton" onclick="reveal('hints')">Awgrymiadau</button> </p>
+        <div id="hints" style="display: none;">
+            <p>Bydd yr ateb yn rhif cyfan.</p>
+            <p> <button class="revealButton" onclick="reveal('answer')">Ateb</button> </p>
+            <div id="answer" style="display: none;">
+                <p>2, oherwydd 95 x 20 = 1900cm3 a photeli 1 litr ydynt, felly ni fydd 1 botel yn ddigon, ond fe fydd 2 yn ddigon i'r dosbarth cyfan</p>
+            </div>
+        </div>
+        <p class="lineBreak"></p>  
+    </div>
+    <div id="section30" style="display: none;">
+        <h2>Cynllun Hyfforddiant</h2>
+        <p>Mae athletwr yn cynllunio amserlen hyfforddi sy'n cynnwys rhedeg 20km yn ystod yr wythnos gyntaf; ym mhob wythnos ddilynol bydd y pellter yn cynyddu 10% ar yr wythnos flaenorol.</p>
+        <p>Ysgrifennwch fynegiad ar gyfer y pellter fydd yn cael ei redeg yn yr <em>n</em>fed wythnos yn &ocirc;l yr amserlen hon a chanfod ym mha wythnos y bydd yr athletwr yn rhedeg mwy na 100 km am y tro cyntaf.</p>
+        <p><button class="revealButton" onclick="reveal('hints')">Awgrymiadau</button></p>
+        <div id="hints" style="display: none;">
+            <p>Defnyddiwch fodel twf esbonyddol sylfaenol:</p>
+            <p><em>P</em> = <em>P</em><sub>0</sub> [1 + <sup><em>x</em></sup>/<sub>100</sub>]<sup><em>t</em></sup></p>
+            <p><button class="revealButton" onclick="reveal('answer')">Ateb</button></p>
+            <div id="answer" style="display: none;">
+                <p><strong>Pellter = 20(1.1)<sup><em>n</em>-1</sup></strong></p>
+                <p>20(1.1)<sup><em>n</em>-1</sup> > 100</p>
+                <p>(1.1)<sup><em>n</em>-1</sup> >5</p>
+                <p>Gan symud ymlaen drwy brofi a methu</p>
+                <p>(1.1)<sup>16</sup> = 4.6</p>
+                <p>(1.1)<sup>17</sup> = 5.05</p>
+                <p>felly, <strong>wythnos 18</strong> yw'r tro cyntaf y bydd yr athletwr yn mynd y tu hwnt i 100km.</p>
+            </div>
+        </div>
+        <p class="lineBreak"></p>      
+    </div>
+    <div id="section31" style="display: none;">
+        <h2>Pa mor dal?</h2>
+        <p>Mae bachgen am wybod sawl un o'i gyd-ddisgyblion sy'n dalach nag ef, a sawl un sy'n llai; felly, ar &ocirc;l eu gwahanu i ddau gr&wcirc;p, mae e'n canfod bod chwarter y dosbarth yn dalach, bod dwy ran o dair yn llai, a bod un bachgen yr un taldra ag ef.</p>
+        <p><strong><em>Sawl bachgen sydd yn ei ddosbarth?</strong></em></p>
+        <p> <button class="revealButton" onclick="reveal('hints')">Awgrymiadau</button> </p>
+        <div id="hints" style="display: none;">
+            <p>Pa ganran sy'n weddill i'r ddau fachgen sydd &acirc;'r un taldra?</p>
+            <p> <button class="revealButton" onclick="reveal('answer')">Ateb</button> </p>
+            <div id="answer" style="display: none;">
+                <p><sup>1</sup>/<sub>4</sub> + <sup>2</sup>/<sub>3</sub> = <sup>3</sup>/<sub>12</sub> + <sup>8</sup>/<sub>12</sub> = <sup>11</sup>/<sub>12</sub></p>
+                <p>Mae hyn yn golygu 2 fachgen = <sup>1</sup>/<sub>12</sub> o'r dosbarth</p>
+                <p>felly, mae gan y dosbarth 2 x 12 = 24 bachgen.</p>
+            </div>
+        </div>
+        <p class="lineBreak"></p> 
+    </div>
+    <div id="section32" style="display: none;">
+        <h2>Ods yn y ffair</h2>
+        <p>Mae Ffion yn mynd i'r ffair. Yno, mae'n dod ar draws g&ecirc;m sy'n cynnwys rholio 2 b&ecirc;l i lawr pl&acirc;n ar oledd er mwyn i bob p&ecirc;l lanio ac aros yn un o'r pum slot a sgorio'r pwyntiau sydd wedi'u pennu ar gyfer y slot.</p>
+        <p>Pennir y gwerthoedd canlynol i'r slotiau: 2, 4, 7, 4, 2.</p>
+        <p>Mae'n bosib i'r ddwy b&ecirc;l lanio ac aros yn yr un slot.</p>
+        <p>Gellir cymryd yn ganiataol bod pob slot yr un mor debygol o dderbyn y naill b&ecirc;l neu'r llall.</p>
+        <p>Sg&ocirc;r y chwaraewr yw swm y pwyntiau sy'n cael eu sgorio gan bob p&ecirc;l.</p>
+        <p>Os yw pob g&ecirc;m yn costio 10c ac mae Ffion yn derbyn yn &ocirc;l nifer o geiniogau sy'n cyfateb i'w sg&ocirc;r, faint allai Ffion ddisgwyl colli neu ennill mewn 50 g&ecirc;m?</p>
+        <p> <button class="revealButton" onclick="reveal('hints')">Awgrymiadau</button> </p>
+        <div id="hints" style="display: none;">
+            <p>I ddechrau fe fydd angen i chi gyfrif y tebygolrwydd i bob sg&ocirc;r, a chymedr y sg&ocirc;r gyfartalog.</p>
+            <p> <button class="revealButton" onclick="reveal('answer')">Ateb</button> </p>
+            <div id="answer" style="display: none;">
+                <br>
+                <table class="results">
+                    <tr>
+                        <th>Cyfanswm Sg&ocirc;r</th>
+                        <th>Tebygolrwydd</th>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td><sup>4</sup>/<sub>25</sub></td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td><sup>8</sup>/<sub>25</sub></td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td><sup>4</sup>/<sub>25</sub></td>
+                    </tr>
+                    <tr>
+                        <td>9</td>
+                        <td><sup>4</sup>/<sub>25</sub></td>
+                    </tr>
+                    <tr>
+                        <td>11</td>
+                        <td><sup>4</sup>/<sub>25</sub></td>
+                    </tr>
+                    <tr>
+                        <td>14</td>
+                        <td><sup>1</sup>/<sub>25</sub></td>
+                    </tr>
+              </table>
+              <p>Sg&ocirc;r gymedrig = ((4 x 4) + (6 x 8) + (8 x 4) + (9 x 4) + (11 x 4) + (14 x 1)) &divide; 25 = 7.6</p>
+              <p>50 g&ecirc;m yn 10c yr un = &pound;5.00</p>
+              <p>50 g&ecirc;m yn ennill cyfartaledd o 7.6c = &pound;3.80</p>
+              <p>Cyfanswm y golled = &pound;5.00 - &pound;3.80 = <strong>&pound;1.20</strong></p>
+            </div>
+        </div>
+        <p class="lineBreak"></p>   
+    </div>
+    <div id="section33" style="display: none;">
+        <h2>Beth yw'r rhif?</h2>
+        <p>Beth yw'r rhif cysefin lleiaf sydd yn swm tri gwahanol rif cysefin?</p>
+        <p> <button class="revealButton" onclick="reveal('hints')">Awgrymiadau</button> </p>
+        <div id="hints" style="display: none;">
+            <p>Nid yw un yn rhif cysefin!</p>
+            <p> <button class="revealButton" onclick="reveal('answer')">Answer:</button> </p>
+            <div id="answer" style="display: none;">
+                <p>Y rhifau cysefin yw: 2, 3, 5, 7, 11, 13, 17, 19, 23 ....</p>
+                <p>Nid yw'n gallu cynnwys y rhif 2 oherwydd dyma'r unig rif cysefin sy'n eilrif a hynny'n golygu y bydd.</p>
+                <p>Felly'r ateb yw: 3 + 5 + 11 = 19</p>
+            </div>
+        </div>
+        <p class="lineBreak"></p>
+    </div>
   </div>
   <div id="english" style="display: none;">
     <div class="lang">

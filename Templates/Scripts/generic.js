@@ -232,7 +232,7 @@ function activateJS(page, status)
   else if (page === "index") {
     insertContent(
       "<h1>Tudalen Gwall/Error Page</h1>\n\
-      <p>Wps. Nid yw'r dudalen hon yn bodoli. Ewch yn &ocirc;l i'n tudalen gartref: <a class=\"brandedLink\" href=\"https://outreach-hub.aber.ac.uk/indexCy.html\">Hwb Allgymorth</a></p>\n\
+      <p>Wps. Nid yw'r dudalen hon yn bodoli. Ewch yn &ocirc;l i'n tudalen gartref: <a class=\"brandedLink\" href=\"https://outreach-hub.aber.ac.uk/index.html?cy=1\">Hwb Allgymorth</a></p>\n\
       <p>Oops. This page does not exist. Please go back to our home page: <a class=\"brandedLink\" href=\"https://outreach-hub.aber.ac.uk/index.html\">Outreach Hub</a></p>", "indexContent");   
     }
 }

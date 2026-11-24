@@ -974,6 +974,9 @@ table {
 .topicMenuButton:hover {
     text-decoration: underline solid #242753;
 }
+.noHover:hover {
+  text-decoration: none !important;
+}
 
 /*Non-collapsibles buttons*/
 

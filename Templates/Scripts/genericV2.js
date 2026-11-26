@@ -78,8 +78,33 @@ function activateJS(page, status, extra)
       <p>THIS PAGE IS FOR INTERNAL PREVIEWING OF UPCOMING CONTENT</p>\n\
       </div>", "banner");
   }
-  
-    
+  /*Add an else if (status === "done") for a seasonal banner*/
+  else if (status === "done" && extra != "advent") {
+    if (cy === '1') {
+      insertContent(
+        "<br>\n\
+        <a class='hiddenLink' href='https://outreach-hub.aber.ac.uk/Seasonal/Xmas/Advent/index.html?cy=1'>\n\
+        <div class='xmasBanner'>\n\
+          <p>\n\
+          O'r 1<sup>af</sup> o Ragfyr: Calendr Adfent Ar-Lein\n\
+          <br>\n\
+          NADOLIG LLAWEN!\n\
+          </p>\n\
+        </div></a>", "banner")
+    }
+    else {
+      insertContent(
+      "<br>\n\
+      <a class='hiddenLink' href='https://outreach-hub.aber.ac.uk/Seasonal/Xmas/Advent/index.html'>\n\
+      <div class='xmasBanner'>\n\
+        <p>\n\
+        From the 1<sup>st</sup> of December: Online Advent Calendar\n\
+        <br>\n\
+        MERRY CHRISTMAS!\n\
+        </p>\n\
+      </div></a>", "banner")
+    }
+  }
   
 
   /*To decide default language for page*/

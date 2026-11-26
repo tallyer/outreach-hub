@@ -21,7 +21,7 @@ for (var i = 0; i < doors.length; i++){
 
     //new Date(year, month, day, hours, minutes, seconds, milliseconds);
     // NOTE: MONTHS numbered 0-11
-    doorOpen = new Date(2025, 11, doorNum, 0, 0, 0, 0);
+    doorOpen = new Date(2026, 11, doorNum, 0, 0, 0, 0);
     if(checkDate(doorOpen)) {
         door.innerHTML = door.innerHTML;
     }

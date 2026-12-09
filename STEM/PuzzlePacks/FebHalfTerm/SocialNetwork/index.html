@@ -1,0 +1,130 @@
+<!doctype html>
+<html>
+<heading>
+  <title>Social Network</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
+
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/generic.css">
+  <link rel="stylesheet" href="../../../../Templates/Styles/grids.css">
+  
+  <!--NOW NEED TO ADD A VERSION NUMBER TO CSS AND JS TO OVERCOME CACHING ISSUES. USE DATE AND CHANGE VALUE AS VERSION ID. For example: ?v=22.10.26.a-->
+  <script src="../../../../Templates/Scripts/guidePages.js"></script>
+  
+</heading>
+<body onload="activateJS('stem', 'underDev', '3', 'febSeren', 'seren')">
+  <div id="aberLogoHeader"></div>
+  <div id="banner"></div>
+  <div id="mainBody"></div>
+
+  <div id="cymraeg" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" onclick="guideLang('0')">English</a></p>
+    </div>
+    <!--Welsh content here-->
+  </div>
+  <div id="english" style="display: none;">
+    <div class="lang">
+      <p><a class="langTab" onclick="guideLang('1')">Cymraeg</a></p>
+    </div>
+    <h1>Social Networks</h1>
+    <div id="selectedContent"></div>
+    <div id="section0" style="display: none;">
+        <h2>Introduction:</h2>
+        <p><strong>How do outbreaks move through everyday routines - and how can you trace them back?</strong></p>
+        <p>In <em>epidemiology</em> (the study of how diseases spread and affect populations), an illness rarely moves at random. It follows contact networks: who crosses paths with whom, when those contacts happen, and when groups gather together.</p>
+        <p>On a network map, people or meeting points are drawn as nodes (dots), and links between them are drawn as edges (lines). Adding days of the week and regular club or group sessions turns a static diagram into a timeline—showing why when someone catches an illness matters just as much as who they know.</p>
+        <p>In this activity, you will map out a fictional 10-person network across a single week, combine contact clues with scheduled group meetings and symptom reports, and act as a contact tracer to work out who Patient Zero was and when transmission began. All you need is scrap paper and something to write with.</p>
+        <p class="lineBreak"></p>
+    </div>
+    <div id="section1" style="display: none">
+        <h2>The Cast & Weekly Timeline</h2>
+        <p>Our fictional cast of ten characters is spread across two loosely connected groups over a single Monday - Sunday week:</p>
+        <ul>
+          <li><p>Mared, Dewi, Cadi, Rhys, and Betsan are all members of a Science & Maker Club.</p></li>
+          <li><p>Gethin, Lowri, Owain, Efa, and Carwyn are all members of a Coastal Trail & Photography Group.</p></li>
+        </ul>
+        <h3>How the timeline works:</h3>
+        <p><strong>Scheduled club meetings:</strong> On Tuesday (Science & Maker Club) and Friday (Coastal Trail & Photography Group), members who are already carrying an illness on or before that day can pass it to fellow group members present.</p>
+        <p><strong>Individual & cross-group contacts:</strong> Outside the club nights, pairs meet or cross paths on specific days from Monday to Saturday. A connection can only pass the illness along on its scheduled day—so if someone catches an illness on Wednesday, their Tuesday contact won't happen until next Tuesday, whereas links later in the week can carry it sooner.</p>
+        <p><strong>Step-by-step spread rule:</strong> To keep the map easy to trace on paper, a person can pass the illness on starting on the day they catch it, along scheduled links occurring on or after that day (up to one hop per day).</p>
+        <h3>The timeline:</h3>
+        <ul>
+          <li><p>Mared & Dewi have lunch together every Monday.</p></li>
+          <li><p>Mared & Cadi are working on a project together every Tuesday morning.</p></li>
+          <li><p>Dewi & Rhys conduct robotics testing every Tuesday afternoon.</p></li>
+          <li><p>The Science & Maker Club meets Tuesday evening.</p></li>
+          <li><p>Cadi & Betsan work together every Wednesday morning.</p></li>
+          <li><p>Rhys & Betsan meet to update the club logbooks on Wednesday evening.</p></li>
+          <li><p>Gethin & Lowri walk their dogs together early on Thursday morning.</p></li>
+          <li><p>Betsan gives Gethin a ride home on Thursday afternoon.</p></li>
+          <li><p>On Friday afternoon, Owain & Efa collect and transport the camera equipment first, and then Lowri & Owain set up the room for their group together.</p></li>
+          <li><p>The Coastal Trail & Photography Group meets Friday evening.</p></li>
+          <li><p>Efa & Carwyn go on a weekend trail walk every Saturday.</p></li>
+          <li><p>Rhys & Carwyn work at the community library every Sunday.</p></li>
+        </ul>
+        <p class="lineBreak"></p>
+    </div>
+    <div id="section2" style="display: none;">
+      <h2>Case Notes</h2>
+        <p>Carwyn came down with a nasty stomach bug on Saturday morning and called Efa to cancel their weekly hike, only to find out that she is also feeling unwell.</p>
+        <p>Contacting the rest of his group, he discovers that they are all feeling ill that morning except Gethin, who is starting to feel better having suffered overnight.</p>
+        <p>Feeling better on Sunday, Carwyn goes to work at the community library with Rhys and finds out that two members of Rhys's group had not been ill at all.</p>
+        <p>Can you use this information to trace back contacts and determine who brought the illness into the network and when.</p>
+        <br>
+        <p><button class="revealButton" onclick="reveal('hints')">Hints</button></p>
+        <div id="hints" style="display: none;">
+          <p><strong>Hint 1:</strong> Look at how the illness could reach Gethin who then attends Friday's meeting.</p>
+          <p><strong>Hint 2:</strong> Compare which contacts happened earlier in the week against the note that two members of Rhys's group had not been ill at all - which day's entry fits everyone else catching it from that point onward?</p>
+        </div>
+        <br>
+        <p class="lineBreak"></p>
+    </div>
+    <div id="section3" style="display: none;">
+        <h2>Real-World Links: Networks in Action</h2>
+        <p>Every network is made of <em>nodes</em> (the things in the system) connected by links or edges (how they interact or connect). Tracing how a stomach bug moves across days and groups uses the same core thinking behind a variety of disciplines. See below for a range of examples.</p>
+        <ul>
+          <li>
+            <p><strong>Epidemiology:</strong> Public health teams use contact chains and timelines to trace how an illness spreads, separate an initial entry point from bridge contacts, and see why some people remain unaffected. Researchers at Aberystwyth University study how diseases and parasites move across landscapes and animal or human populations.</p>
+          </li>
+          <li>
+            <p><strong>Sociology:</strong> Sociologists map social ties to see how ideas, trends, or support move through communities - and how <em>bridge</em> individuals who link different groups can pass things across boundaries. At Aberystwyth, researchers across Geography & Earth Sciences also explore human and social connections across places and communities.</p>
+          </li>
+          <li>
+            <p><strong>Computer Networks:</strong> Network engineers trace paths and hops between connected devices - such as routers, servers, or sensors - to follow where data or a fault starts, which links carry it onward, and which nodes are unaffected. In Aberystwyth's Department of Computer Science, teams work with connected data, health informatics, and intelligent systems where signals and information travel across linked nodes.</p>
+          </li>
+          <li>
+            <p><strong>Archaeology:</strong> Settlements, sites, or workshops are nodes, and trade routes, rivers, or shared styles are connections. Mapping when an object or influence appears across sites helps distinguish where an innovation started from the routes that carried it onward.</p>
+          </li>
+          <li>
+            <p><strong>Ecology:</strong> Species or habitats are nodes, and feeding or movement paths are connections. Tracing a toxin, invasive species, or disease through an ecosystem works just like tracing the stomach bug—including spotting bridge species or unaffected populations because of when and where interactions happen. Ecologists at Aberystwyth investigate how species, habitats, and environmental change interact across connected ecosystems.</p>
+          </li>
+          <li>
+            <p><strong>Supply Chains:</strong> Factories, ports, warehouses, and shops are nodes, and shipping routes or deliveries are connections. A delay or contamination at one point shows up downstream at different times depending on which links are active—very close to working backward from Saturday morning.</p>
+          </li>
+          <li>
+            <p><strong>Finance:</strong> Accounts, cards, or businesses are nodes, and transactions or transfers are connections. Investigators look at when links happen and who isn't connected to the chain to separate the original source of a scam or bottleneck from accounts that simply passed money along.</p>
+          </li>
+        </ul>
+        <p class="lineBreak"></p>
+    </div>
+  </div>
+  
+  <div id="homePageButton"></div>
+</body>
+</html>
+

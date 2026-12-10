@@ -1,15 +1,27 @@
 <!doctype html>
 <html>
 <heading>
-  <title>Workshop Menu</title>
-
+  <title></title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!--Meta data required-->
+  <!--For Search Engine Use and Attribution-->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <!--For Twitter and Discord Links-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <!--For Facebook Links-->
+  <meta property="og:url" content="" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:site_name" content="" />
+  <meta property="og:image" content="" />
 
-  <link rel="stylesheet" href="../Templates/Styles/generic.css">
-  <link rel="stylesheet" href="../Templates/Styles/grids.css">
-  <script src="../Templates/Scripts/genericV2.js"></script>
-
+  <link rel="stylesheet" href="https://outreach-hub.aber.ac.uk/Templates/Styles/generic.css">
+  <script src="https://outreach-hub.aber.ac.uk/Templates/Scripts/genericV2.js"></script>
+  
 </heading>
 <body onload="activateJS('homePage', 'done')">
   <div id="aberLogoHeader"></div>
@@ -18,1632 +30,220 @@
 
   <div id="cymraeg" style="display: none;">
     <div class="lang">
-      <p><a class="langTab" href="./index.html">English</a></p>
-    </div>
-    <div class="heading">
-      <h1>Gweithgareddau Allgymorth</h1>
-      <p>Rydym yn cynnig amrywiaeth o wahanol weithdai a gweithgareddau i blant o bob oed. Dyma rai o'n sesiynau mwyaf poblogaidd. Gellir addasu'r rhain fel eu bod yn gweddu i wahanol ofynion oed ac i gyd-fynd ag amrywiaeth o bynciau - rydym wedi gwneud hynny yn y gorffennol a gallwn ei wneud eto.</p>
-      <p>Os hoffech ddysgu mwy am y gwasanaethau yr ydym yn eu cynnig a sut y gallem ddarparu gweithgaredd i gyd-fynd &acirc;'ch anghenion, cysylltwch &acirc; <a href="https://www.aber.ac.uk/cy/contact-us/directory/staff/profile/nar25/" target="_blank" rel="noopener noreferrer">Tally Roberts</a></p>
+      <p><a class="langTab" href="./index.html?cy=0">English</a></p>
     </div>
     <div>
-      <a class="lineBreak"></a>
+        <h1>Gweithgareddau Allgymorth</h1>
+        <p>Rydym yn cynnig amrywiaeth o wahanol sesiynau addysgol i blant o bob oed.</p>
+        <p>Cliciwch ar unrhyw un o'r penawdau isod i ddarganfod beth sydd ar gael ar gyfer pob cam o'r cwricwlwm.</p>
     </div>
-    <br>
-    <div class="twoColumnGrid1to2Left">
-      <div>
-        <br>
-        <button type="button" class="sideMenuHeader">Pynciau</button>
-        <br>
-        <br>        
-        <button type="button" class="sideMenuLink" onclick="contentSelection('csMenu', 'menuArea')">Cyfrifiadureg</button>        
-        <button type="button" class="sideMenuLink" onclick="contentSelection('engMenu', 'menuArea')">Peirianneg</button>
-        <!--<button type="button" class="sideMenuLink" onclick="contentSelection('geoMenu', 'menuArea')">Geography & Earth Sciences</button>-->
-        <!--<button type="button" class="sideMenuLink" onclick="contentSelection('nurseMenu', 'menuArea')">Healthcare Education</button>-->  
-        <!--<button type="button" class="sideMenuLink" onclick="contentSelection('bioMenu', 'menuArea')">Life Sciences</button>-->
-        <button type="button" class="sideMenuLink" onclick="contentSelection('mathsMenu', 'menuArea')">Mathemateg</button>
+    <div>
+        <a onclick="reveal('sect1')" style="cursor: pointer;"><h2>CA1</h2></a>
+        <div id="sect1" style="display: none;">
+            <p>Dyma rai enghreifftiau o sesiynau a ddarperir:</p>
+            <ul>
+                <li><p><strong>Codio Iau:</strong> Sesiwn yn cyflwyno codio sylfaenol gan ddefnyddio Scratch Jr. </p></li>
+                <li><p><strong>Beth yw Robot?</strong> Adnabod bod robotiaid yn dod mewn gwahanol siapiau a meintiau.</p></li>
+                <li><p><strong>Monster Lab:</strong> Creu eu bwystfilod eu hunain ac yna pennu amgylcheddau a deiet addas iddynt.</p></li>
+            </ul>
+            <p>Cysylltwch &acirc; ni i gael rhagor o wybodaeth:  <a href="mailto:allgymorth@aber.ac.uk">allgymorth@aber.ac.uk</a></p>
+        </div>
+    </div>
+    <div>
+        <a onclick="reveal('sect2')" style="cursor: pointer;"><h2>CA2</h2></a>
+        <div id="sect2" style="display: none;">
+            <p>Dyma rai enghreifftiau o sesiynau a ddarperir:</p>
+            <ul>
+                <li><p><strong>Cyflwyniad i BBC Micro:Bits:</strong> Dysgu sut i ddefnyddio Makecode i raglennu Micro:Bits.</p></li>
+                <li><p><strong>Her Lander:</strong> Dylunio ac adeiladu ffordd ddiogel o ollwng Micro:Bit. Defnyddio data a gesglir ar y pryd ('amser real') i fesur llwyddiant.</p></li>
+                <li><p><strong>Monster Lab:</strong> Creu eu bwystfilod eu hunain ac yna pennu amgylcheddau a deiet addas iddynt.</p></li>
+                <li><p><strong>Her Tyrbinau Gwynt:</strong> Dysgu am dyrbinau gwynt, ac yna creu rhai eu hunain. Defnyddio cyfarpar profi i alluogi dysgwyr i fesur eu llwyddiant.</p></li>
+                <li><p><strong>Gweithgareddau Micro:Bit Ychwanegol:</strong> Rydym wedi datblygu amrywiaeth o weithgareddau gwahanol gan gynnwys robotiaid carton llaeth, robotiaid sy'n dilyn llwybrau penodol, tai gwydr awtomataidd, a cherbydau rheoli o bell.</p></li>
+                <li><p><strong>Rocedi:</strong> Dysgu am rocedi cyn creu eu rhai eu hunain i'w lansio gan ddefnyddio canon pwysedd aer.</p></li>
+                <li><p><strong>Animeiddiad Scratch:</strong> O fyrddau stori i animeiddiadau llawn gan ddefnyddio meddalwedd Scratch.</p></li>
+                <li><p><strong>Beth yw Robot?</strong> Chwalu camsyniadau a helpu i ddeall beth sy'n gwneud robot yn fwy na dim ond cyfrifiadur.</p></li>
+            </ul>
+            <p>Cysylltwch &acirc; ni i gael rhagor o wybodaeth:  <a href="mailto:allgymorth@aber.ac.uk">allgymorth@aber.ac.uk</a></p>
+        </div>
+    </div>
+    <div>
+        <a onclick="reveal('sect3')" style="cursor: pointer;"><h2>CA3</h2></a>
+        <div id="sect3" style="display: none;">
+            <p>Dyma rai enghreifftiau o sesiynau a ddarperir:</p>
+            <ul>
+                <li><p><strong>Robotiaid Hunan-yrru:</strong> Defnyddio Micro:Bits ac unedau robot i ddeall cymhlethdod creu ceir hunan-yrru.</p></li>
+                <li><p><strong>Her Lander:</strong> Dylunio ac adeiladu ffordd ddiogel o ollwng Micro:Bit. Defnyddio data a gesglir ar y pryd ('amser real') i fesur llwyddiant.</p></li>
+                <li><p><strong>DNA Estron:</strong> Cyflwyno cysyniadau codio genetig a'r lefel o gyfuniadeg sydd ei hangen.</p></li>
+                <li><p><strong>Her Tyrbinau Gwynt:</strong> Dysgu am dyrbinau gwynt, ac yna creu rhai eu hunain. Defnyddio cyfarpar profi i alluogi dysgwyr i fesur eu llwyddiant.</p></li>
+                <li><p><strong>Cyflwyniad i Electroneg:</strong> Creu cylchedau Micro:Bit y gellir eu rhaglennu sy'n cynnwys mewnbwn ac allbwn.</p></li>
+                <li><p><strong>Gwyddoniaeth Lliwiau: </strong> Sut mae golau a lliw yn effeithio ar yr hyn a welwn.</p></li>
+                <li><p><strong>Animeiddiad Scratch:</strong> O fyrddau stori i animeiddiadau llawn gan ddefnyddio meddalwedd Scratch.</p></li>
+            </ul>
+            <p>Cysylltwch &acirc; ni i gael rhagor o wybodaeth:  <a href="mailto:allgymorth@aber.ac.uk">allgymorth@aber.ac.uk</a></p>
+        </div>
+    </div>
+    <div>
+        <a onclick="reveal('sect4')" style="cursor: pointer;"><h2>TGAU</h2></a>
+        <div id="sect4" style="display: none;">
+            <p><strong>Penodol i'r Pwnc:</strong></p>
+            <p>Cynhelir gweithdai academaidd, ar amrywiaeth o bynciau gwahanol, a gyflwynir gan arbenigwyr o Brifysgol Aberystwyth, wyneb yn wyneb neu yn rhithwir. </p>
+            <p>Gellir dod o hyd i'r rhestr lawn a sut i archebu ar wefan y brifysgol  <a class="brandedLink" href="https://www.aber.ac.uk/cy/study-with-us/ug-studies/hub/gweithdaiaber/" target="_blank">Tudalen GweithdaiAber</a></p>
+            <p><strong>Sesiynau Cyffredinol:</strong></p>
+            <p>Rydym hefyd yn darparu detholiad o weithgareddau sy'n briodol i'r TGAU nad oes angen gwybodaeth flaenorol am y pwnc.  Ceir rhai enghreifftiau isod.</p>
+            <ul>
+                <li><p><strong>Robotiaid Hunan-yrru:</strong> Defnyddio Micro:Bits ac unedau robot i ddeall cymhlethdod creu ceir hunan-yrru.</p></li>
+                <li><p><strong>Her Lander:</strong> Dylunio ac adeiladu ffordd ddiogel o ollwng Micro:Bit. Defnyddio data a gesglir ar y pryd ('amser real') i fesur llwyddiant.</p></li>
+                <li><p><strong>Cyflwyniad i Fiowybodeg:</strong> Cyflwyno cysyniadau codio genetig a'r lefel o gyfuniadeg sy'n gofyn am dechnegau gwyddor data i'w dadansoddi.</p></li>
+                <li><p><strong>Her Tyrbinau Gwynt:</strong> Dysgu am dyrbinau gwynt, ac yna creu rhai eu hunain. Defnyddio cyfarpar profi i alluogi dysgwyr i fesur eu llwyddiant.</p></li>
+                <li><p><strong>Cyflwyniad i Electroneg:</strong> Creu cylchedau Micro:Bit y gellir eu rhaglennu sy'n cynnwys mewnbwn ac allbwn.</p></li>
+                <li><p><strong>Syrcas y Synwyryddion:</strong> Adnabod synwyryddion a dyfeisiau eraill drwy gynnal profion.</p></li>
+                <li><p><strong>Lliw'r blaned Mawrth</strong> Cymhlethdod pennu gwir liw gwrthrychau ar y blaned Mawrth.</p></li>
+                <li><p><strong>Her Cryptograffeg:</strong> Cyflwyno systemau amgryptio clasurol a modern.</p></li>
+                <li><p><strong>A yw DA yn Bodoli:</strong> Dadl ryngweithiol yn holi a yw Deallusrwydd Artiffisial yn bodoli mewn gwirionedd.</p></li>
+                <li><p><strong>Anfanteision a manteision DA:</strong> Edrych ar fodelau iaith LLMs (ChatGPT, Claude, Copilot, Gemini), gan edrych i'r dyfodol, ac ystyried a ydynt yn werth y gost. </p></li>
+                <li><p><strong>Dadansoddiad Python o Droseddau a Chosbau yng Nghymru:</strong> Sut i ddefnyddio Python i adfer gwybodaeth berthnasol o set ddata fawr yn y byd go iawn.</p></li>
+                <li><p><strong>Mathemateg Hynod:</strong> Ymchwilio i stribedi M&ouml;bius a/neu ddisiau anhrosaidd.</p></li>
+            </ul>
+            <p>Cysylltwch &acirc; ni i gael rhagor o wybodaeth:  <a href="mailto:allgymorth@aber.ac.uk">allgymorth@aber.ac.uk</a></p>
+        </div>
+        <div>
+        <a onclick="reveal('sect5')"  style="cursor: pointer;"><h2>Safon Uwch / Lefel A</h2></a>
+        <div id="sect5" style="display: none;">
+            <p><strong>Gwneud cais i'r Brifysgol:</strong></p>
+            <p>Os ydych yn chwilio am sesiynau yn ymwneud &acirc; cheisiadau UCAS, datganiadau personol, a/neu sgyrsiau am gynlluniau gradd - anfonwch e-bost at <a class="brandedLink" href="mailto:denu-myfyrwyr@aber.ac.uk">denu-myfyrwyr@aber.ac.uk</a>.</p>
+            <p><strong>Penodol i'r Pwnc:</strong></p>
+            <p>Cynhelir gweithdai academaidd, ar amrywiaeth o bynciau gwahanol, a gyflwynir gan arbenigwyr o Brifysgol Aberystwyth, wyneb yn wyneb neu yn rhithwir. </p>
+            <p>Gellir dod o hyd i'r rhestr lawn a sut i archebu ar wefan y brifysgol  <a class="brandedLink" href="https://www.aber.ac.uk/cy/study-with-us/ug-studies/hub/gweithdaiaber/" target="_blank">Tudalen GweithdaiAber</a></p>
+            <p><strong>Sesiynau Cyffredinol:</strong></p>
+            <p>Rydym hefyd yn darparu detholiad o weithgareddau sy'n briodol ar gyfer Lefel A nad oes angen gwybodaeth flaenorol am y pwnc.  Dyma rai enghreifftiau:</p>
+            <ul>
+                <li><p><strong>Lliw'r blaned Mawrth</strong> Cymhlethdod pennu gwir liw gwrthrychau ar y blaned Mawrth.</p></li>
+                <li><p><strong>Her Cryptograffeg:</strong> Cyflwyno systemau amgryptio clasurol a modern.</p></li>
+                <li><p><strong>A yw DA yn Bodoli:</strong> Dadl ryngweithiol yn holi a yw Deallusrwydd Artiffisial yn bodoli mewn gwirionedd.</p></li>
+                <li><p><strong>Anfanteision a manteision DA:</strong> Edrych ar fodelau iaith LLMs (ChatGPT, Claude, Copilot, Gemini), gan edrych i'r dyfodol, ac ystyried a ydynt yn werth y gost. </p></li>
+                <li><p><strong>Mathemateg Hynod:</strong> Ymchwilio i stribedi M&ouml;bius a/neu ddisiau anhrosaidd.</p></li>
+            </ul>            
+        </div>
         
-        <button type="button" class="sideMenuLink" onclick="contentSelection('physMenu', 'menuArea')">Ffiseg</button>
-        <button type="button" class="sideMenuLink" onclick="contentSelection('psychMenu', 'menuArea')">Seicoleg</button>
-        <!--<button type="button" class="sideMenuLink" onclick="contentSelection('vetMenu', 'menuArea')">Veterinary Science</button>-->
-        <br>
-        <br>
-        <button type="button" class="sideMenuHeader" onclick="reveal('other')">Arall</button>
-        <br>
-        <br>
-        <div id="other" style="display: none;">
-          <!--<button type="button" class="sideMenuLink">Art</button>-->
-          <a href="https://aber.ac.uk/cy/abs/outreach" target="_blank"><button type="button" class="sideMenuLink" >Busnes</button></a>
-          <!--<button type="button" class="sideMenuLink">Education</button>-->
-          <a href="https://www.aber.ac.uk/cy/english/english-curriculumenrichment/" target="_blank"><button type="button" class="sideMenuLink">Saesneg ac Ysgrifennu Creadigol</button></a>
-          <a href="https://www.aber.ac.uk/cy/dges/outreach/" target="_blank"><button type="button" class="sideMenuLink">Daearyddiaeth a Gwyddorau Daear</button></a>
-          <!--<button type="button" class="sideMenuLink">History & Welsh History</button>-->
-          <!--<button type="button" class="sideMenuLink">Information Studies</button>-->
-          <a href="https://www.aber.ac.uk/cy/interpol/outreach/" target="_blank"><button type="button" class="sideMenuLink" >Gwleidyddiaeth Ryngwladol</button></a>
-          <!--<button type="button" class="sideMenuLink">Law & Criminology</button>-->
-          <!--<button type="button" class="sideMenuLink">Modern Languages</button>-->
-          <a href="https://www.aber.ac.uk/cy/psychology/outreach/" target="_blank"><button type="button" class="sideMenuLink">Seicoleg</button></a>
-          <a href="https://www.aber.ac.uk/cy/tfts/tfts-schools/" target="_blank"><button type="button" class="sideMenuLink">Astudiaethau Theatr, Ffilm a Theledu</button></a>
-          <a href="https://www.aber.ac.uk/en/cymraeg/welsh-ysgolion/" target="_blank"><button type="button" class="sideMenuLink">Gymraeg ac Astudiaethau Celtaidd</button></a>
-        </div>
-      </div>
-      <div id="menuArea">
-        <center><p><strong>Dewiswch bwnc o'r chwith i ddechrau</strong></p></center>
-      </div>      
     </div>
-    <div id="csMenu" style="display: none;">
-      <h2>Cyfrifiadureg</h2>
-      <p>Cliciwch ar bwnc am wybodaeth ychwanegol.</p>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./CompSci/3dDesignCy.html"><h3>Dylunio 3D</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./CompSci/3dDesignCy.html"><img width="100%" src="./Images/3D-Workshop-Tile.jpg" alt="3D Design example"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./CompSci/3dDesignCy.html"><p>Mae'r gweithdy hwn yn cynnig cyfle i ddysgwyr arbrofi gyda thrin siapiau 3-dimensiwn i greu dyluniadau a modelau adnabyddadwy.</p>
-            <p>Oedran isafswm a argymhellir: 8</p></a>
-            <br>
-          </div>
-        </div>
-      </div> 
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./CompSci/aiCy.html"><h3>Deallusrwydd Artiffisial</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./CompSci/aiCy.html"><img width="100%" src="./Images/AI-Workshop-Tile.jpg" alt="A humanoid robot pointing to the camera"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./CompSci/aiCy.html"><p>Mae hwn yn ymarfer rhyngweithiol i drin a thrafod a galluogi myfyrwyr i ymchwilio i gymhlethdodau adnabod deallusrwydd.</p>
-            <p>Oedran isafswm a argymhellir: 15</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./CompSci/introToMicroBitsCy.html"><h3>BBC Micro:Bits</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./CompSci/introToMicroBitsCy.html"><img width="100%" src="./Images/Microbit-Workshop-Tile.jpg" alt="Two BBC Micro:Bits"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./CompSci/introToMicroBitsCy.html"><p>Nod y gweithdy yw cyflwyno ieithoedd rhaglennu bloc sylfaenol a sut y gellir eu defnyddio i raglennu BBC Micro:Bit.</p>
-            <p>Oedran isafswm a argymhellir: 8</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./CompSci/buildingWebsitesCy.html"><h3>Creu Gwefannau</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./CompSci/buildingWebsitesCy.html"><img width="100%" src="./Images/HTML-Tile.jpg" alt="A photo of a webpage editor"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./CompSci/buildingWebsitesCy.html"><p>Erbyn hyn mae'n gymharol hawdd llunio gwefan gan ddefnyddio templedi wedi'u diffinio ymlaen llaw gydag offer golygu sy'n rhoi mynediad rhwydd. Mae'r casgliad hwn o weithdai yn mynd &acirc; disgyblion y tu &ocirc;l i'r llenni, gan roi modd iddynt gael rheolaeth lwyr dros y dyluniad, yn ogystal &acirc;'r cynnwys.</p>
-            <p>Oedran isafswm a argymhellir: 11</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./CompSci/cryptographyCy.html"><h3>Her Cryptograffeg</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./CompSci/cryptographyCy.html"><img width="100%" src="./Images/Cryptography-Tile.jpg" alt="A Scytale"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./CompSci/cryptographyCy.html"><p>Mae'r gweithdy hwn yn cyflwyno myfyrwyr i gryptograffeg. Mae'r gweithgaredd yn cynnwys detholiad o seiffrau amnewid clasurol, seiffrau trawsleoli a steganograffi.</p>
-            <p>Oedran isafswm a argymhellir: 15</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./CompSci/humanoidRobotCy.html"><h3>Robot Dynolffurf</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./CompSci/humanoidRobotCy.html"><img width="100%" src="./Images/Humanoid-Robot-Tile.jpg" alt="A humanoid robot"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./CompSci/humanoidRobotCy.html"><p>Gweithgaredd llawn hwyl i dimau i ddangos cymhlethdodau rhaglennu robotiaid.</p>
-            <p>Oedran isafswm a argymhellir: 8</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./CompSci/mindstormsCy.html"><h3>Lego Mindstorms</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./CompSci/mindstormsCy.html"><img width="100%" src="./Images/Ab3rRov3r-Tile.jpg" alt="A Lego Rover"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./CompSci/mindstormsCy.html"><p>Rhaglennu robotiaid Lego i berfformio tasgau'n annibynnol yn defnyddio rhaglennu bloc.</p>
-            <p>Oedran isafswm a argymhellir: 10</p></a>
-            <br>
-          </div>
-        </div>
-      </div> 
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./Physics/sci-fiCy.html"><h3>O Ffuglen Wyddonol i'r Ffeithiau</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./Physics/sci-fiCy.html"><img width="100%" src="./Images/Sci-Fi-Tile.jpg" alt="Stage presentation"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./Physics/sci-fiCy.html"><p>Dewch i ddarganfod sut mae awduron ffuglen wyddonol wedi dylanwadu ar wyddoniaeth a thechnoleg - heddiw ac ar gyfer y dyfodol.</p>
-            <p>Oedran isafswm a argymhellir: 12</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./CompSci/turtleBlocksCy.html"><h3>Turtle Blocks</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./CompSci/turtleBlocksCy.html"><img width="100%" src="./Images/TurtleBlocks-Tile.jpg" alt="Colourful patterns made of squares"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./CompSci/turtleBlocksCy.html"><p>Dyma weithdy ar ddefnyddio rhaglennu bloc i dynnu llun siapiau a phatrymau penodol. Mae hyn yn dysgu am raglennu a geometreg.</p>
-            <p>Oedran isafswm a argymhellir: 10</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./CompSci/whatIsARobotCy.html"><h3>Beth yw Robot?</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./CompSci/whatIsARobotCy.html"><img width="100%" src="./Images/Robot-Tile.jpg" alt="Our R2D2 Friends"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./CompSci/whatIsARobotCy.html">
-            <p>Mae hwn yn gyflwyniad rhyngweithiol sy'n cynnwys llawer o luniau, clipiau fideo a gêm, i helpu dysgwyr i ddeall beth yw robot mewn gwirionedd.</p>
-            <p>Oedran isafswm a argymhellir: 8</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <br>
-      <br>
-      <p><center><a href="../CompSci/index.html?cy=1"><button class="revealButton">Allgymorth Cyfrifiadureg</button></center></p></a>
+    <div>
+        <h2>Methu dod o hyd i'r hyn rydych chi'n chwilio amdano...</h2>
+        <p>Peidiwch ag oedi cyn cysylltu ag <a class="brandedLink" href="mailto:allgymorth@aber.ac.uk">allgymorth@aber.ac.uk</a>.</p>
+        <p>Rydym yn dylunio sesiynau/adnoddau o gwmpas y cwricwlwm, prosiectau, pynciau, materion cyfoes, ac yn bwysicaf oll - o gwmpas yr hyn mae addysgwyr yn dweud wrthym sydd ei angen arnynt.</p>
     </div>
-    <div id="engMenu" style="display: none;">
-      <h2>Peirianneg</h2>
-      <p>Cliciwch ar bwnc am wybodaeth ychwanegol.</p>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./Engineering/landerChallengeCy.html"><h3>Her Peirianneg Lander</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./Engineering/landerChallengeCy.html"><img width="100%" src="./Images/Lander-Tile.jpg" alt="A model of the Rosalind Franklin Rover"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./Engineering/landerChallengeCy.html">
-            <p>Gweithgaredd i ddylunio a chreu system sy'n galluogi glanio BBC Micro:Bit yn ddiogel o uchder. Yn ystod y profion, mae mesurydd cyflymu y BBC Micro:Bit yn anfon data byw sy'n rhoi mesuriadau gweladwy o'u llwyddiant i'r dysgwyr.</p>
-            <p>Oedran isafswm a argymhellir: 11</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./Engineering/legoChallengesCy.html"><h3>Her Peirianneg Lego</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./Engineering/legoChallengesCy.html"><img width="100%" src="./Images/Ab3rRov3r-Tile.jpg" alt="Our Lego Rover Model"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./Engineering/legoChallengesCy.html">
-            <p>Dylunio ac adeiladu peiriannau Lego sy'n gweithio er mwyn cwblhau amrywiaeth o dasgau.</p>
-            <p>Oedran isafswm a argymhellir: 10</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./Engineering/tinkercadCircuitsCy.html"><h3>Cylchedau Tinkercad</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./Engineering/tinkercadCircuitsCy.html"><img width="100%" src="./Images/Tinkercad-Circuits-Tile.jpg" alt="An example Tinkercad circuit"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./Engineering/tinkercadCircuitsCy.html">
-            <p>Meddalwedd mewn-borwr am ddim yw Tinkercad sy'n cynnwys efelychu a rhaglennu cylched mewn amgylchedd ystafell ddosbarth ar-lein. Nod y gweithdy hwn yw addysgu am gylchedau trydanol a/neu gylchedau electronig rhaglenadwy.</p>
-            <p>Oedran isafswm a argymhellir: 11</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <br>
-      <br>
-      <p><center><a href="../Engineering/index.html?cy=1"><button class="revealButton">Allgymorth Peirianneg</button></center></p></a>
-    </div>
-    <!--<div id="geoMenu" style="display: none;">
-      <h2>Geography & Earth Sciences</h2>
-      NEED TO ADAPT CURRENT RESOURCES ON THEIR OUTREACH PAGE
-      Have put the button into the other section as currently links to dept page on CMS
-    </div>-->
-    <!--<div id="nurseMenu" style="display: none;">
-      <h2>Nursing</h2>
-      NO INFO AVAILABLE YET
-    </div>-->
-    <!--<div id="bioMenu" style="display: none;">
-      <h2>Life Sciences</h2>
-      NO INFO AVAILABLE YET
-    </div>-->
-    <div id="mathsMenu" style="display: none;">
-      <h2>Mathemateg</h2>
-      <p>Cliciwch ar bwnc am wybodaeth ychwanegol.</p>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./Maths/spiderCy.html"><h3>Sgwrs Pry Cop</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./Maths/spiderCy.html"><img width="100%" src="./Images/Infinity-Tile.jpg" alt="The infinity symbol"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./Maths/spiderCy.html">
-            <p>Sgwrs Safon Uwch yw hon am grynhoi cyfres o rifau diddiwedd.</p>
-            <p>Oedran isafswm a argymhellir: 16</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./Maths/bubblesCy.html"><h3>Swigod</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./Maths/bubblesCy.html"><img width="100%" src="./Images/Bubble-Tile.jpg" alt="A large soap bubble"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./Maths/bubblesCy.html">
-            <p>Gweithdy ar fathemateg yn ymwneud &acirc; chaenau neu ffilmiau sebon. Mae hwn yn weithgaredd ymarferol sy'n ymchwilio i sut y gall swigod gynnig atebion naturiol i broblemau mathemategol cymhleth.</p>
-            <p>Oedran isafswm a argymhellir: 11</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./Maths/nonTransitiveDiceCy.html"><h3>Mathemateg Chwilfrydig</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./Maths/nonTransitiveDiceCy.html"><img width="100%" src="./Images/Dice-Tile.jpg" alt="A large number of different dice"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./Maths/nonTransitiveDiceCy.html">
-            <p>Gan blymio i mewn i bosau mathemategol rhyfedd, mae'r gweithdy hwn yn edrych ar annhroseiddiwch a rhyfeddodau Stribedi M&ouml;bius.</p>
-            <p>Oedran isafswm a argymhellir: 11</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./Maths/dragonRacingCy.html"><h3>Rasio'r Ddraig</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./Maths/dragonRacingCy.html"><img width="100%" src="./Images/Dragon-Racing-Tile.jpg" alt="Dice alongside the Welsh dragon"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./Maths/dragonRacingCy.html">
-            <p>Dyma weithdy sy'n mynd ati i ddechrau archwilio tebygolrwydd trwy gemau &acirc; dis. Yn y sesiwn hon gwneir gêm rasio sylfaenol i archwilio sut y gall gwahanol gyfuniadau o ddis effeithio ar y chwarae.</p>
-            <p>Oedran isafswm a argymhellir: 8</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./Maths/fractalsCy.html"><h3>Ffractalau</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./Maths/fractalsCy.html"><img width="100%" src="./Images/Fractal-Tile.jpg" alt="A fractal"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./Maths/fractalsCy.html">
-            <p>Beth yw dimensiwn si&acirc;p? Mae'r gweithdy hwn yn cynnwys cymhwyso ffracsiynau, logarithmau a geometreg.</p>
-            <p>Oedran isafswm a argymhellir: 16</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./Maths/sportMathsCy.html"><h3>Mathemateg mewn Chwaraeon</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./Maths/sportMathsCy.html"><img width="100%" src="./Images/Racing-Maths-Tile.jpg" alt="Racing cars"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./Maths/sportMathsCy.html">
-            <p>Pam mae geometreg a mecaneg yn bwysig mewn pêl-droed a rygbi? Sut y gall algebra a chalcwlws helpu i optimeiddio strategaeth ras mewn rasio moduron?</p>
-            <p>Oedran isafswm a argymhellir: 16</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./Maths/nonPeriodicTilingCy.html"><h3>Teilsio Anghyfnodol</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./Maths/nonPeriodicTilingCy.html"><img width="100%" src="./Images/Tiling-Tile.jpg" alt="Mosaic"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./Maths/nonPeriodicTilingCy.html">
-            <p>Ydy'n bosib teilsio pl&acirc;n anfeidraidd &acirc; phatrwm nad yw byth yn ailadrodd? Wedi'i anelu at fyfyrwyr mathemateg Safon Uwch, mae'r gweithgaredd hwn yn defnyddio syniadau am gymesuredd a dychweliad.</p>
-            <p>Oedran isafswm a argymhellir: 16</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <br>
-      <br>
-      <p><center><a href="../Maths/index.html?cy=1"><button class="revealButton">Allgymorth Mathemateg</button></center></p></a>
-    </div>
-    <div id="physMenu" style="display: none;">
-      <h2>Ffiseg</h2>
-      <p>Cliciwch ar bwnc am wybodaeth ychwanegol.</p>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./Physics/diamondsCy.html"><h3>Diemwntau</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./Physics/diamondsCy.html"><img width="100%" src="./Images/Carbon-Constructs-Tile.jpg" alt="Carbon Construct"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./Physics/diamondsCy.html">
-            <p>Nodweddion diemwntau a sut maen nhw'n cael eu defnyddio mewn technoleg newydd.</p>
-            <p>Oedran isafswm a argymhellir: 16</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./Physics/microBitLabCy.html"><h3>Labordy Micro:Bit</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./Physics/microBitLabCy.html"><img width="100%" src="./Images/Microbit-Workshop-Tile.jpg" alt="Two Micro:Bits"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./Physics/microBitLabCy.html">
-            <p>Mae'r Micro:Bit yn gyfrifiadur addysgol maint poced sydd wedi'i gynhyrchu gan y BBC er mwyn helpu i ddatblygu sgiliau codio a STEM o oedran ifanc. Nod y gweithdy hwn yw dangos sut y gellir ei ddefnyddio mewn arbrofion ffiseg.</p>
-            <p>Oedran isafswm a argymhellir: 9</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./Physics/planetExplorationCy.html"><h3>Taith Ymchwil Blanedol</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./Physics/planetExplorationCy.html"><img width="100%" src="./Images/Planets-Tile.jpg" alt="Planets"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./Physics/planetExplorationCy.html">
-            <p>Ym Mhrifysgol Aberystwyth rydym ni wedi cael y fraint o fod yn rhan o deithiau ymchwil planedol cyfredol a theithiau yn y gorffennol. Nod y sesiwn hon yw rhannu gwybodaeth am y planedau eraill yng nghysawd yr haul a'r ffordd y gallwn ni erbyn hyn ddod o hyd i blanedau sydd yn bellach i ffwrdd.</p>
-            <p>Oedran isafswm a argymhellir: 10</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./Physics/rocketsCy.html"><h3>Gweithdy Roced</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./Physics/rocketsCy.html"><img width="100%" src="./Images/Rocket-Tile.jpg" alt="A space rocket"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./Physics/rocketsCy.html">
-            <p>Cyflwyniad i rocedi gofod, cyn gweithgaredd i gynllunio ac adeiladu rocedi papur/cardiau. Diweddglo'r gweithdy hwn yw profi'r rocedi gyda lansiwr aer cywasgedig.</p>
-            <p>Oedran isafswm a argymhellir: 10</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./Physics/sci-fiCy.html"><h3>O Ffuglen Wyddonol i'r Ffeithiau</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./Physics/sci-fiCy.html"><img width="100%" src="./Images/Sci-Fi-Tile.jpg" alt="Stage presentation"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./Physics/sci-fiCy.html"><p>Dewch i ddarganfod sut mae awduron ffuglen wyddonol wedi dylanwadu ar wyddoniaeth a thechnoleg - heddiw ac ar gyfer y dyfodol.</p>
-            <p>Oedran isafswm a argymhellir: 12</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./Physics/scienceOfColourCy.html"><h3>Gwyddoniaeth Lliw</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./Physics/scienceOfColourCy.html"><img width="100%" src="./Images/Colour-Workshop-Tile.jpg" alt="A prism spliting white light into a rainbow"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./Physics/scienceOfColourCy.html">
-            <p>Edrych yn fwy manwl ar liwiau golau a'u heffaith ar y ffordd rydym ni'n gweld gwrthrychau. Nod y gweithdy hwn yn ymchwilio i beth sy'n cynhyrchu lliw gwrthrych.</p>
-            <p>Oedran isafswm a argymhellir: 10</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <br>
-      <br>
-      <p><center><a href="../Physics/index.html?cy=1"><button class="revealButton">Allgymorth Ffiseg</button></center></p></a>
-    </div>
-    <div id="psychMenu" style="display: none;">
-      <h2>Seicoleg</h2>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>Seicoleg - Mae'n LLAWER mwy nag ydych chi'n feddwl -</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Psych-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>Yn y sesiwn hon byddwn yn dysgu rhywfaint am rai o'r pethau mwy anarferol rydym ni'n eu hastudio ym maes seicoleg. Byddwn yn ystyried sut mae meddwl ychydig yn fwy fel seicolegydd proffesiynol yn rhoi safbwynt unigryw i chi ar y byd.</p>
-            <p>Oedran isafswm a argymhellir: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>How to explain humour and laughter to aliens</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Laughing-Alien-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>Mae hiwmor yn ffenomen mor rhyfedd, pe bai creaduriaid o blaned arall yn ymweld &acirc;'r ddaear, byddai'n anodd iddynt ddeall y s&wcirc;n a'r wynebau y mae pobl yn eu gwneud wrth chwerthin a pham mae pobl yn chwerthin. Yn y sesiwn hon byddaf yn siarad am r&ocirc;l hiwmor yn ein bywydau, a pham ei fod yn ein gwneud ni mor unigryw.</p>
-            <p>Oedran isafswm a argymhellir: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>Couselling and caring for self</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Wellbeing-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>Cyflwyniad i gwnsela, a modelau y gallwch eu defnyddio wrth ofalu amdanoch chi eich hun.</p>
-            <p>Oedran isafswm a argymhellir: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>Who am I? Applying Statistics in Psychology</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Graphs-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>Deallusrwydd dynol yw un o'r pynciau cyntaf a astudiwyd erioed gan seicolegwyr. Fe'i pennir gan eneteg yn rhannol. Bydd y sgwrs hon yn mynd &acirc; chi ar daith i ystyried sut y gellir cymhwyso dulliau ac ystadegau ymchwil meintiol er mwyn astudio datblygiad dynol, gan ganolbwyntio ar Brofion Deallusrwydd Seicometrig.</p>
-            <p>Oedran isafswm a argymhellir: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>Myths and truths about our understanding of other people's minds</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Laughing-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>Byddaf yn sgwrsio am rywfaint o'r ymchwil hynod ddadleuol sydd wedi digwydd dros y 40 mlynedd diwethaf gyda phlant sy'n nodweddiadol eu datblygiad a'r rhai sydd ar y sbectrwm awtistiaeth, er mwyn canfod pa mor dda (neu wael!) yr ydym am ddeall credoau, emosiynau a bwriad pobl eraill - yr hyn a elwir yn ddamcaniaeth darogan meddwl.</p>
-            <p>Oedran isafswm a argymhellir: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>Online identities and social media</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Social-Media-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>Yn y sesiwn hon byddwn yn dysgu am y cyfryngau cymdeithasol a hunaniaeth. Byddwn yn ystyried sut mae pobl yn ymgysylltu ar-lein yn bersonol ac yn broffesiynol yn ogystal &acirc; goblygiadau technoleg yn y dyfodol.</p>
-            <p>Oedran isafswm a argymhellir: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>Hyrwyddo iechyd argyhoeddiadol</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Mindfulness-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>Yn y sesiwn hon byddwn yn edrych ar sut y gall technegau cyfathrebu argyhoeddiadol o'r byd seicoleg helpu i lywio negeseuon iechyd. Byddwn yn ystyried sut mae negeseuon yn cael eu defnyddio i berswadio ymddygiad trwy edrych ar rai ymgyrchoedd hyrwyddo iechyd poblogaidd.</p>
-            <p>Oedran isafswm a argymhellir: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>The Authoritarian Personality</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Protest-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>Yn y sesiwn hon byddwn yn ystyried rhai o agweddau hanesyddol a damcaniaethol y lluniad seicolegol pwysig hwn. Mae'r Bersonoliaeth Awdurdodol - er ei bod yn dyddio'n &ocirc;l i'r 1950au - wedi dod yn fwyfwy perthnasol er mwyn deall llawer o faterion gwleidyddol modern, megis y cynnydd yn y gefnogaeth i bleidiau'r adain dde, agweddau tuag at fewnfudo a hyd yn oed Brexit.  </p>
-            <p>Oedran isafswm a argymhellir: </p></a>
-    
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>Brainspotting</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Brain-Scan-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>Nod y sesiwn hon yw tynnu sylw at bwysigrwydd y rhannau o'r ymennydd (niwroanatomeg) sy'n bwysig ar gyfer ein hymddygiad agored amlwg a'n prosesau seicolegol mewnol. Yn gyntaf, byddwch yn dysgu geiriau Lladin crand sy'n cyfeirio at dirnodau anatomegol pwysig yr ymennydd, a byddwn hefyd yn trafod eu swyddogaeth. Yna, yn ail hanner y sesiwn, byddwch yn cymryd rhan mewn ymarfer difyr i labelu'r ymennydd, ac o fewn dim o dro, byddwch wedi cymryd y camau cyntaf i ddod yn niwrowyddonydd iau!</p>
-            <p>Oedran isafswm a argymhellir: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>Online Friendships - real or fake?</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Friendship-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>Wrth i ni gyfathrebu fwy a mwy ar-lein yn ein bywydau bob dydd, mae gennym nifer cynyddol o ffrindiau ar-lein nad ydym wedi cwrdd &acirc; hwy wyneb yn wyneb erioed. Yn y sesiwn hon byddwn yn edrych ar briodweddau cyfeillgarwch ar-lein o safbwynt seicolegol, i benderfynu a yw cyfeillion ar-lein yn diwallu ein hanghenion seicolegol yn yr un ffordd &acirc; chyfeillgarwch go iawn.</p>
-            <p>Oedran isafswm a argymhellir: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>CBT, Mindfulness and Wellbeing</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Mindfulness-Tile-2.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>Cyflwyniad i rai technegau Therapi Ymddygiad Gwybyddol ac ymwybyddiaeth ofalgar sy'n hawdd eu rhoi ar waith, a sut y gallant helpu gyda chanolbwyntio a lles.</p>
-            <p>Oedran isafswm a argymhellir: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>Language</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Language-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>Mae ein gallu ieithyddol wrth wraidd y profiad dynol. Yn y sesiwn hon, byddwn yn ystyried sut mae ein meddwl a'n hymennydd yn cynrychioli, yn storio ac yn defnyddio iaith er mwyn cyfathrebu.</p>
-            <p>Oedran isafswm a argymhellir: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>The problems of distraction and attention when learning</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Learning-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>Sesiwn yngl&ycirc;n &acirc; deall sut y gall ein cyflwr ffisiolegol ddylanwadu ar allu i dalu sylw a sut mae hynny'n dylanwadu ar ein gallu i ddysgu.</p>
-            <p>Oedran isafswm a argymhellir: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>The life trajectories of military veterans</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Veteran-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>Edrych yn fanylach ar drywydd bywyd cyn-filwyr y lluoedd arfog yn y Deyrnas Unedig.</p>
-            <p>Oedran isafswm a argymhellir: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>Learning and conditioning behaviour</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Learning-Tile-2.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>Mae newidiadau ffisegol yn digwydd yn ein hymennydd wrth i ni ddysgu, ac maent i raddau helaeth yn seiliedig ar ein profiadau. Yn yr arddangosiad hwn byddwn yn edrych ar ddigwyddiad dysgu a all ddangos dysg trwy gyflyru hyd yn oed heb yr ymddygiad osgoi ysgogiad disgwyliedig. Yna byddwn yn trafod sut y gellir a sut y dylid cymhwyso egwyddorion cyflyru i ddeall newidynnau mwy haniaethol mewn Seicoleg, megis Personoliaeth ac agweddau.</p>
-            <p>Oedran isafswm a argymhellir: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>Eye-witness testimony and being passive observers</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Witness-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>Wrth fod yn rhan o fywyd bob dydd rydym yn arsylwi ar ymddygiad yn oddefol, ond pan fyddwn yn bresennol mewn digwyddiadau sydd y tu hwnt i sgriptiau disgwyliedig ymddygiad bob dydd, gall amwysedd y digwyddiadau hyn (e.e. ydw i wir yn dyst i drosedd neu argyfwng) a'r sylw a roddir i brosesu gyfyngu a "baeddu" yr hyn rydym ni'n meddwl ein bod yn ei weld a pheri inni beidio &acirc; gweld yr hyn nad ydym ni eisiau ei weld hefyd. Byddwn yn edrych ar rai astudiaethau clasurol yn y maes galw i gof hwn a sut y gallai effeithio ar ein gallu i fod yn dystion defnyddiol yng nghyd-destunau troseddu.</p>
-            <p>Oedran isafswm a argymhellir: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>How can we catch a liar</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Truth-Lie-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>Gweithdy rhyngweithiol sy'n edrych ar y technegau canfod celwyddau a welir yn gyffredin yn y cyfryngau poblogaidd (e.e. polygraff neu serwm gwirionedd) ac a oes modd gwybod a yw rhywun yn dweud celwydd yn seiliedig ar iaith y corff.</p>
-            <p>Oedran isafswm a argymhellir: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>Health Psychology</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Junkfood-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>Sesiwn ryngweithiol sy'n rhoi golwg gyffredinol ar faes seicoleg iechyd, ac yn annog meddwl yn feirniadol drwy</p>
-            <p>Oedran isafswm a argymhellir: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>Exercise your mind</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Dog-Frisbee-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>Yn y sesiwn ryngweithiol a diddorol hon, byddwn yn dysgu sut mae seicoleg yn gyrru ymddygiad gweithgaredd corfforol a sut mae gweithgaredd corfforol yn effeithio ar ein seicoleg.</p>
-            <p>Oedran isafswm a argymhellir: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>The Psychology of Humour</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Funny-Face-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>Golwg gyffredinol ar seicoleg hiwmor, a r&ocirc;l hiwmor mewn rhyngweithio cymdeithasol a lles.</p>
-            <p>Oedran isafswm a argymhellir: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>Influencing your own and others' behaviour - it's all about technique!</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/No-Planet-B-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>Yn y gweithdy rhyngweithiol hwn byddwn yn canfod materion mawr (neu fach) sy'n rhoi t&acirc;n yn eich bol (e.e. y newid yn yr hinsawdd), yr ymddygiadau dynol sy'n cyfrannu at y materion (e.e. ailgylchu cywir), a byddwn yn edrych ar sut i ddewis a defnyddio'r hyn a elwir yn 'dechnegau newid ymddygiad', sy'n targedu'r seicoleg y tu &ocirc;l i ymddygiad o'r fath ac yn dylanwadu felly ar newid!</p>
-            <p>Oedran isafswm a argymhellir: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>Dwyieithrwydd</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Biling-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>Beth yw'r maintais i'r ymennydd o fod yn dwyieithog.</p>
-            <p>Oedran isafswm a argymhellir: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>Why psychologists are interested in studying music experience and behaviour</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Concert-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>Bydd y sesiwn hon yn cyflwyno pwnc seicoleg cerddoriaeth ac yn ystyried pam mae seicolegwyr yn diddori mewn edrych ar sut y byddwn yn profi ac yn ymgysylltu &acirc; cherddoriaeth fel gwrandawyr a pherfformwyr.</p>
-            <p>Oedran isafswm a argymhellir: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>"If you're thinkin' about my baby; It don't matter if you're black or white" - Or does it?</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/BLM-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>Bydd y sgwrs hon yn cyflwyno'r syniad o ddallineb lliw strategol (pan fo rhywun yn osgoi defnyddio termau cysylltiedig &acirc; hil hyd yn oed pan fyddant yn berthnasol rhag ofn iddynt gael eu hystyried yn berson hiliol), sut y gall hyn effeithio ar gysylltiadau rhwng grwpiau, a sut mae hyn i'w weld yn ein byd (h.y. Mae Bywydau Du o Bwys yn erbyn Mae Pob Bywyd o Bwys; Ariel Ddu; castio amlhiliol fel Bridgerton neu Hamilton).</p>
-            <p>Oedran isafswm a argymhellir: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>What happens when the social brain gets lonely?</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Deserted-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>Yn y sgwrs hon byddwn yn edrych ar yr hyn a olygir pan ddywedwn fod bodau dynol yn greaduriaid cymdeithasol yn eu hanfod. Byddwn yn gweld sut mae ein hymennydd a'n hymddygiad mor amlwg wedi eu mireinio i ryngweithio ag eraill a dysgu ganddynt. Ond beth sy'n digwydd heb ryngweithio cymdeithasol? Beth sy'n digwydd pan fyddwn ni'n dioddef o unigrwydd cronig? </p>
-            <p>Oedran isafswm a argymhellir: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <br>
-      <br>
-    </div>
-    <!--<div id="vetMenu" style="display: none;">
-      <h2>Veterinary Science</h2>
-      NO INFO AVAILABLE YET
-    </div>-->
   </div>
   <div id="english" style="display: none;">
     <div class="lang">
       <p><a class="langTab" href="./index.html?cy=1">Cymraeg</a></p>
     </div>
-    <div class="heading">
-      <h1>Outreach Activities</h1>
-      <p>We offer a selection of different workshops and activities for children of all ages. The below are some of our more popular sessions. These can, will and have been adapted to suit different age requirements and to fit in with a variety of subjects and topics.</p>
-      <p>If you wish to find out more about the services we provide and how we could cater an activity to your needs, please contact <a href="https://www.aber.ac.uk/en/contact-us/directory/staff/profile/nar25/" target="_blank" rel="noopener noreferrer">Tally Roberts</a></p>
+    <div>
+        <h1>Outreach Activities</h1>
+        <p>We offer a wide range of different educational sessions for children of all ages.</p>
+        <p>Click on any of the headings below to find out what is available for each stage of the curriculum</p>
     </div>
     <div>
-      <a class="lineBreak"></a>
+        <a onclick="reveal('sect1')" style="cursor: pointer;"><h2>KS1</h2></a>
+        <div id="sect1" style="display: none;">
+            <p>Here are some examples of sessions provided:</p>
+            <ul>
+                <li><p><strong>Junior Coding:</strong> A session introducing basic coding using Scratch Jr.</p></li>
+                <li><p><strong>What is a Robot?</strong> Recognising that robots come in different shapes and sizes.</p></li>
+                <li><p><strong>Monster Lab:</strong> Creating their own monsters and then determining suitable environments and diets.</p></li>
+            </ul>
+            <p>Contact us on <a href="mailto:outreach@aber.ac.uk">outreach@aber.ac.uk</a> for more information.</p>
+        </div>
     </div>
-    <br>
-    <div class="twoColumnGrid1to2Left">
-      <div>
-        <br>
-        <button type="button" class="sideMenuHeader">Subjects</button>
-        <br>
-        <br>        
-        <button type="button" class="sideMenuLink" onclick="contentSelection('csMenu', 'menuArea')">Computer Science</button>        
-        <button type="button" class="sideMenuLink" onclick="contentSelection('engMenu', 'menuArea')">Engineering</button>
-        <!--<button type="button" class="sideMenuLink" onclick="contentSelection('geoMenu', 'menuArea')">Geography & Earth Sciences</button>-->
-        <!--<button type="button" class="sideMenuLink" onclick="contentSelection('nurseMenu', 'menuArea')">Healthcare Education</button>-->  
-        <!--<button type="button" class="sideMenuLink" onclick="contentSelection('bioMenu', 'menuArea')">Life Sciences</button>-->
-        <button type="button" class="sideMenuLink" onclick="contentSelection('mathsMenu', 'menuArea')">Mathematics</button>
+    <div>
+        <a onclick="reveal('sect2')" style="cursor: pointer;"><h2>KS2</h2></a>
+        <div id="sect2" style="display: none;">
+            <p>Here are some examples of sessions provided:</p>
+            <ul>
+                <li><p><strong>Introduction to BBC Micro:Bits:</strong> Learning how to use Makecode to program Micro:Bits.</p></li>
+                <li><p><strong>Lander Challenge:</strong> Designing and building a safe way to drop a Micro:Bit. Uses real-time data collection to measure success.</p></li>
+                <li><p><strong>Monster Lab:</strong> Creating their own monsters and then determining suitable environments and diets.</p></li>
+                <li><p><strong>Wind Turbine Challenge:</strong> Learning about wind turbines, then engineering their own. A testing rig allows learners to measure their success.</p></li>
+                <li><p><strong>Additional Micro:Bit Activities:</strong> We've developed a range of different activities including milk carton robots, line following robots, automated greenhouses, and remote-control vehicles.</p></li>
+                <li><p><strong>Rockets:</strong> Learning about rockets before creating their own for launch using an air pressure cannon.</p></li>
+                <li><p><strong>Scratch Animation:</strong> From storyboards to full animations using Scratch software.</p></li>
+                <li><p><strong>What is a Robot?</strong> Breaking misconceptions and helping understand what makes a robot more than just a computer.</p></li>
+            </ul>
+            <p>Contact us on <a href="mailto:outreach@aber.ac.uk">outreach@aber.ac.uk</a> for more information.</p>
+        </div>
+    </div>
+    <div>
+        <a onclick="reveal('sect3')" style="cursor: pointer;"><h2>KS3</h2></a>
+        <div id="sect3" style="display: none;">
+            <p>Here are some examples of sessions provided:</p>
+            <ul>
+                <li><p><strong>Self-driving Robots:</strong> Using Micro:Bits and robot units to understand the complexity of creating self-driving cars.</p></li>
+                <li><p><strong>Lander Challenge:</strong> Designing and building a safe way to drop a Micro:Bit. Uses real-time data collection to measure success.</p></li>
+                <li><p><strong>DNA Alien:</strong> Introducing the concepts of genetic coding and the level of combinatorics required.</p></li>
+                <li><p><strong>Wind Turbine Challenge:</strong> Learning about wind turbines, then engineering their own. A testing rig allows learners to measure their success.</p></li>
+                <li><p><strong>Introduction to Electronics:</strong> Creating programmable Micro:Bit circuits involving input and output.</p></li>
+                <li><p><strong>Science of Colours:</strong> How light and colour affect what we see.</p></li>
+                <li><p><strong>Scratch Animation:</strong> From storyboards to full animations using Scratch software.</p></li>
+            </ul>
+            <p>Contact us on <a href="mailto:outreach@aber.ac.uk">outreach@aber.ac.uk</a> for more information.</p>
+        </div>
+    </div>
+    <div>
+        <a onclick="reveal('sect4')" style="cursor: pointer;"><h2>GCSE</h2></a>
+        <div id="sect4" style="display: none;">
+            <p><strong>Subject Specific:</strong></p>
+            <p>Academic workshops, available in a variety of different subjects, delivered by Aberystwyth University experts, conducted face-to-face or virtually.</p>
+            <p>The full list and how to book can be found on the university's <a class="brandedLink" href="https://www.aber.ac.uk/en/study-with-us/ug-studies/hub/aberworkshops/" target="_blank">AberWorkshops page</a></p>
+            <p><strong>General Sessions:</strong></p>
+            <p>We also provide a selection of GCSE appropriate activities that do not require prior knowledge of the subject. Some examples are given below:</p>
+            <ul>
+                <li><p><strong>Self-driving Robots:</strong> Using Micro:Bits and robot units to understand the complexity of creating self-driving cars.</p></li>
+                <li><p><strong>Lander Challenge:</strong> Designing and building a safe way to drop a Micro:Bit. Uses real-time data collection to measure success.</p></li>
+                <li><p><strong>Introduction to Bioinformatics:</strong> Introducing the concepts of genetic coding and the level of combinatorics requiring data science techniques to analyse.</p></li>
+                <li><p><strong>Wind Turbine Challenge:</strong> Learning about wind turbines, then engineering their own. A testing rig allows learners to measure their success.</p></li>
+                <li><p><strong>Introduction to Electronics:</strong> Creating programmable Micro:Bit circuits involving input and output.</p></li>
+                <li><p><strong>Sensor Circus:</strong> Identifying sensors and other devices through testing.</p></li>
+                <li><p><strong>The Colour of Mars:</strong> The complexity of determining the true colour of objects on Mars.</p></li>
+                <li><p><strong>Cryptography Challenge:</strong> Introducing both classic and modern encryption systems.</p></li>
+                <li><p><strong>Does AI Exist:</strong> An interactive debate on whether Artificial Intelligence really exists.</p></li>
+                <li><p><strong>Cost Vs Benefit of AI:</strong> Looking at and beyond LLMs (ChatGPT, Claude, Copilot, Gemini) and whether they are worth the cost.</p></li>
+                <li><p><strong>Python Analysis of Welsh Crime & Punishment:</strong> How to use Python to retreive relevant information from a large real-world dataset.</p></li>
+                <li><p><strong>Curious Mathematics:</strong> Investigating M&ouml;bius strips and/or non-transitive dice.</p></li>
+            </ul>
+            <p>Contact us on <a href="mailto:outreach@aber.ac.uk">outreach@aber.ac.uk</a> for more information.</p>
+        </div>
+    </div>
+    <div>
         
-        <button type="button" class="sideMenuLink" onclick="contentSelection('physMenu', 'menuArea')">Physics</button>
-        <button type="button" class="sideMenuLink" onclick="contentSelection('psychMenu', 'menuArea')">Psychology</button>
-        <!--<button type="button" class="sideMenuLink" onclick="contentSelection('vetMenu', 'menuArea')">Veterinary Science</button>-->
-        <br>
-        <br>
-        <button type="button" class="sideMenuHeader" onclick="reveal('other')">Other</button>
-        <br>
-        <br>
-        <div id="other" style="display: none;">
-          <!--<button type="button" class="sideMenuLink">Art</button>-->
-          <a href="https://aber.ac.uk/en/abs/outreach" target="_blank"><button type="button" class="sideMenuLink" >Business</button></a>
-          <!--<button type="button" class="sideMenuLink">Education</button>-->
-          <a href="https://www.aber.ac.uk/en/english/english-curriculumenrichment/" target="_blank"><button type="button" class="sideMenuLink">English & Creative Writing</button></a>
-          <a href="https://www.aber.ac.uk/en/dges/outreach/" target="_blank"><button type="button" class="sideMenuLink" >Geography & Earth Sciences</button></a>
-          <!--<button type="button" class="sideMenuLink">History & Welsh History</button>-->
-          <!--<button type="button" class="sideMenuLink">Information Studies</button>-->
-          <a href="https://www.aber.ac.uk/en/interpol/outreach/" target="_blank"><button type="button" class="sideMenuLink" >International Politics</button></a>
-          <!--<button type="button" class="sideMenuLink">Law & Criminology</button>-->
-          <!--<button type="button" class="sideMenuLink">Modern Languages</button>-->
-          <a href="https://www.aber.ac.uk/en/psychology/outreach/" target="_blank"><button type="button" class="sideMenuLink">Psychology</button></a>
-          <a href="https://www.aber.ac.uk/en/tfts/tfts-schools/" target="_blank"><button type="button" class="sideMenuLink">Theatre, Film & Television Studies</button></a>
-          <a href="https://www.aber.ac.uk/en/cymraeg/welsh-ysgolion/" target="_blank"><button type="button" class="sideMenuLink">Welsh & Celtic Studies</button></a>
-        </div>
-      </div>
-      <div id="menuArea">
-        <center><p><strong>Select a subject from the left to get started</strong></p></center>
-      </div>      
     </div>
-    <div id="csMenu" style="display: none;">
-      <h2>Computer Science</h2>
-      <p>Click on a topic for additional information.</p>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./CompSci/3dDesign.html"><h3>3D Design</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./CompSci/3dDesign.html"><img width="100%" src="./Images/3D-Workshop-Tile.jpg" alt="3D Design example"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./CompSci/3dDesign.html"><p>This workshop offers learners a chance to experiment with the manipulation of 3-dimensional shapes to create recognisable designs and models.</p>
-            <p>Recommended minimum age: 8</p></a>
-            <br>
-          </div>
+    <div>
+        <a onclick="reveal('sect5')"  style="cursor: pointer;"><h2>A-Level</h2></a>
+        <div id="sect5" style="display: none;">
+            <p><strong>Applying to University:</strong></p>
+            <p>If you are looking for sessions regarding UCAS applications, personal statements, and/or degree scheme talks - please email <a class="brandedLink" href="mailto:student-recruitment@aber.ac.uk">student-recruitment@aber.ac.uk</a>.</p>
+            <p><strong>Subject Specific:</strong></p>
+            <p>Academic workshops, available in a variety of different subjects, delivered by Aberystwyth University experts, conducted face-to-face or virtually.</p>
+            <p>The full list and how to book can be found on the university's <a class="brandedLink" href="https://www.aber.ac.uk/en/study-with-us/ug-studies/hub/aberworkshops/" target="_blank">AberWorkshops page</a></p>
+            <p><strong>General Sessions:</strong></p>
+            <p>We also provide a selection of A-Level appropriate activities that do not require prior knowledge of the subject. Here are some examples:</p>
+            <ul>
+                <li><p><strong>The Colour of Mars:</strong> The complexity of determining the true colour of objects on Mars.</p></li>
+                <li><p><strong>Cryptography Challenge:</strong> Introducing both classic and modern encryption systems.</p></li>
+                <li><p><strong>Does AI Exist:</strong> An interactive debate on whether Artificial Intelligence really exists.</p></li>
+                <li><p><strong>Cost Vs Benefit of AI:</strong> Looking at and beyond LLMs (ChatGPT, Claude, Copilot, Gemini) and whether they are worth the cost.</p></li>
+                <li><p><strong>Curious Mathematics:</strong> Investigating M&ouml;bius strips and/or non-transitive dice.</p></li>
+            </ul>            
         </div>
-      </div> 
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./CompSci/ai.html"><h3>Artificial Intelligence</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./CompSci/ai.html"><img width="100%" src="./Images/AI-Workshop-Tile.jpg" alt="A humanoid robot pointing to the camera"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./CompSci/ai.html"><p>This is an interactive discussion and debating exercise allowing students to investigate the complexities of identifying intelligence.</p>
-            <p>Recommended minimum age: 15</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./CompSci/introToMicroBits.html"><h3>BBC Micro:Bits</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./CompSci/introToMicroBits.html"><img width="100%" src="./Images/Microbit-Workshop-Tile.jpg" alt="Two BBC Micro:Bits"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./CompSci/introToMicroBits.html"><p>The aim of this workshop is to introduce basic block programming languages and how they can be used to program a BBC Micro:Bit</p>
-            <p>Recommended minimum age: 8</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./CompSci/buildingWebsites.html"><h3>Building a Webpage</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./CompSci/buildingWebsites.html"><img width="100%" src="./Images/HTML-Tile.jpg" alt="A photo of a webpage editor"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./CompSci/buildingWebsites.html"><p>It is now relatively easy to put together a website using pre-defined templates with easy access editing tools. This collection of workshops takes pupils behind the scenes, allowing them complete control over the design, as well as the content.</p>
-            <p>Recommended minimum age: 11</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./CompSci/cryptography.html"><h3>Cryptography Challenge</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./CompSci/cryptography.html"><img width="100%" src="./Images/Cryptography-Tile.jpg" alt="A Scytale"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./CompSci/cryptography.html"><p>This workshop introduces students to cryptography. The activity includes a selection of classic substitution ciphers, transposition ciphers and steganography.</p>
-            <p>Recommended minimum age: 15</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./CompSci/humanoidRobot.html"><h3>Humanoid Robot</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./CompSci/humanoidRobot.html"><img width="100%" src="./Images/Humanoid-Robot-Tile.jpg" alt="A humanoid robot"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./CompSci/humanoidRobot.html"><p>A fun team activity to demonstrate the complexities of programming robots.</p>
-            <p>Recommended minimum age: 8</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./CompSci/mindstorms.html"><h3>Lego Mindstorms</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./CompSci/mindstorms.html"><img width="100%" src="./Images/Ab3rRov3r-Tile.jpg" alt="A Lego Rover"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./CompSci/mindstorms.html"><p>Programming Lego robots to perform tasks autonomously using block programming.</p>
-            <p>Recommended minimum age: 10</p></a>
-            <br>
-          </div>
-        </div>
-      </div> 
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./Physics/sci-fi.html"><h3>Sci-Fi to Sci-Fact</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./Physics/sci-fi.html"><img width="100%" src="./Images/Sci-Fi-Tile.jpg" alt="Stage presentation"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./Physics/sci-fi.html"><p>A tour of how science fiction writers have influenced the science and technology of today and the future.</p>
-            <p>Recommended minimum age: 12</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./CompSci/turtleBlocks.html"><h3>Turtle Blocks</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./CompSci/turtleBlocks.html"><img width="100%" src="./Images/TurtleBlocks-Tile.jpg" alt="Colourful patterns made of squares"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./CompSci/turtleBlocks.html"><p>A workshop on using block programming to draw specific shapes and patterns. This teaches about programming and geometry.</p>
-            <p>Recommended minimum age: 10</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./CompSci/whatIsARobot.html"><h3>What is a Robot?</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./CompSci/whatIsARobot.html"><img width="100%" src="./Images/Robot-Tile.jpg" alt="Our R2D2 Friends"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./CompSci/whatIsARobot.html">
-            <p>This is an interactive presentation, featuring lots of pictures, video clips and a game, to help learners understand what a robot actually is.</p>
-            <p>Recommended minimum age: 8</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <br>
-      <br>
-      <p><center><a href="../CompSci/index.html"><button class="revealButton">Computer Science Outreach</button></center></p></a>
+        
     </div>
-    <div id="engMenu" style="display: none;">
-      <h2>Engineering</h2>
-      <p>Click on a topic for additional information.</p>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./Engineering/landerChallenge.html"><h3>Lander Challenge</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./Engineering/landerChallenge.html"><img width="100%" src="./Images/Lander-Tile.jpg" alt="A model of the Rosalind Franklin Rover"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./Engineering/landerChallenge.html">
-            <p>An activity to design and create a system that allows the safe landing of a BBC Micro:Bit from a height. During the testing, the BBC Micro:Bit sends live data from its accelerometer, providing learners with observable measurements of their success.</p>
-            <p>Recommended minimum age: 11</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./Engineering/legoChallenges.html"><h3>Lego Engineering Challenges</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./Engineering/legoChallenges.html"><img width="100%" src="./Images/Ab3rRov3r-Tile.jpg" alt="Our Lego Rover Model"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./Engineering/legoChallenges.html">
-            <p>Designing and building working Lego machines to complete a variety of tasks.</p>
-            <p>Recommended minimum age: 10</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./Engineering/tinkercadCircuits.html"><h3>Tinkercad Circuits</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./Engineering/tinkercadCircuits.html"><img width="100%" src="./Images/Tinkercad-Circuits-Tile.jpg" alt="An example Tinkercad circuit"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./Engineering/tinkercadCircuits.html">
-            <p>Tinkercad is a free in-browser software that includes circuit simulation and programming in an online classroom environment. This workshop aims to tech about electrical and/or programmable electronic circuits.</p>
-            <p>Recommended minimum age: 11</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <p><center><a href="../Engineering/index.html"><button class="revealButton">Engineering Outreach</button></center></p></a>
+    <div>
+        <h2>Cannot find what you're looking for...</h2>
+        <p>Please, do not hesitate to contact <a class="brandedLink" href="mailto:outreach@aber.ac.uk">outreach@aber.ac.uk</a>.</p>
+        <p>We design sessions/resources around curriculum, projects, topics, current affairs, and most importantly - what educators tell us they need.</p>
     </div>
-    <!--<div id="geoMenu" style="display: none;">
-      <h2>Geography & Earth Sciences</h2>
-      NEED TO ADAPT CURRENT RESOURCES ON THEIR OUTREACH PAGE
-      Have put the button into the other section as currently links to dept page on CMS
-    </div>-->
-    <!--<div id="nurseMenu" style="display: none;">
-      <h2>Nursing</h2>
-      NO INFO AVAILABLE YET
-    </div>-->
-    <!--<div id="bioMenu" style="display: none;">
-      <h2>Life Sciences</h2>
-      NO INFO AVAILABLE YET
-    </div>-->
-    <div id="mathsMenu" style="display: none;">
-      <h2>Mathematics</h2>
-      <p>Click on a topic for additional information.</p>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./Maths/spider.html"><h3>Along Came a Spider</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./Maths/spider.html"><img width="100%" src="./Images/Infinity-Tile.jpg" alt="The infinity symbol"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./Maths/spider.html">
-            <p>This is an A-Level talk about summing infinite series of numbers.</p>
-            <p>Recommended minimum age: 16</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./Maths/bubbles.html"><h3>Bubbles</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./Maths/bubbles.html"><img width="100%" src="./Images/Bubble-Tile.jpg" alt="A large soap bubble"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./Maths/bubbles.html">
-            <p>A workshop on the mathematics of soap films. This is a hands-on activity investigating how bubbles can provide natural solutions to complex mathematical problems.</p>
-            <p>Recommended minimum age: 11</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./Maths/nonTransitiveDice.html"><h3>Curious Mathematics</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./Maths/nonTransitiveDice.html"><img width="100%" src="./Images/Dice-Tile.jpg" alt="A large number of different dice"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./Maths/nonTransitiveDice.html">
-            <p>Delving into some curious mathematical conundrums, this workshop explores non-transitivity and the wonders of M&ouml;bius Strips.</p>
-            <p>Recommended minimum age: 11</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./Maths/dragonRacing.html"><h3>Dragon Racing</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./Maths/dragonRacing.html"><img width="100%" src="./Images/Dragon-Racing-Tile.jpg" alt="Dice alongside the Welsh dragon"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./Maths/dragonRacing.html">
-            <p>A workshop to start exploring probability through dice games. This session involves making a basic racing game to explore how different combinations of dice can affect gameplay.</p>
-            <p>Recommended minimum age: 8</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./Maths/fractals.html"><h3>Fractals</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./Maths/fractals.html"><img width="100%" src="./Images/Fractal-Tile.jpg" alt="A fractal"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./Maths/fractals.html">
-            <p>What is the dimension of a shape? This workshop includes the application of fractions, logarithms, and geometry.</p>
-            <p>Recommended minimum age: 16</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./Maths/sportMaths.html"><h3>Mathematics in Sport</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./Maths/sportMaths.html"><img width="100%" src="./Images/Racing-Maths-Tile.jpg" alt="Racing cars"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./Maths/sportMaths.html">
-            <p>Why is geometry and mechanics important in football and rugby? How can algebra and calculus help with optimising race strategy in motor racing?</p>
-            <p>Recommended minimum age: 16</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./Maths/nonPeriodicTiling.html"><h3>Non-Periodic Tiling</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./Maths/nonPeriodicTiling.html"><img width="100%" src="./Images/Tiling-Tile.jpg" alt="Mosaic"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./Maths/nonPeriodicTiling.html">
-            <p>Is it possible to tile an infinite plane with a pattern that never repeats. Aimed at A-Level mathematics students, this activity uses ideas about symmetry and recursion.</p>
-            <p>Recommended minimum age: 16</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <p><center><a href="../Maths/index.html"><button class="revealButton">Mathematics Outreach</button></center></p></a>
-    </div>
-    <div id="physMenu" style="display: none;">
-      <h2>Physics</h2>
-      <p>Click on a topic for additional information.</p>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./Physics/diamonds.html"><h3>Diamonds</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./Physics/diamonds.html"><img width="100%" src="./Images/Carbon-Constructs-Tile.jpg" alt="Carbon Construct"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./Physics/diamonds.html">
-            <p>The properties of diamonds and how they are being used in new technology.</p>
-            <p>Recommended minimum age: 16</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./Physics/microBitLab.html"><h3>Micro:Bit Laboratory</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./Physics/microBitLab.html"><img width="100%" src="./Images/Microbit-Workshop-Tile.jpg" alt="Two Micro:Bits"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./Physics/microBitLab.html">
-            <p>The Micro:Bit is a pocket-sized educational computer, produced by the BBC, to help develop coding and STEM skills from a young age. The aim of this workshop is to demonstrate how these can be used in physics experiments.</p>
-            <p>Recommended minimum age: 9</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./Physics/planetExploration.html"><h3>Planetary Exploration</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./Physics/planetExploration.html"><img width="100%" src="./Images/Planets-Tile.jpg" alt="Planets"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./Physics/planetExploration.html">
-            <p>At Aberystwyth University we are fortunate to have been involved in both current and past planet exploration missions. The aim of this session is to share information about the other planets in our solar system and how we are now able to detect planets further afield.</p>
-            <p>Recommended minimum age: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./Physics/rockets.html"><h3>Rocket Workshop</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./Physics/rockets.html"><img width="100%" src="./Images/Rocket-Tile.jpg" alt="A space rocket"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./Physics/rockets.html">
-            <p>A presentation introducing space rockets, followed by an activity to design and build paper/card rockets. The finale to this workshop is the testing using a compressed air launcher.</p>
-            <p>Recommended minimum age: 10</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./Physics/sci-fi.html"><h3>Sci-Fi to Sci-Fact</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./Physics/sci-fi.html"><img width="100%" src="./Images/Sci-Fi-Tile.jpg" alt="Stage presentation"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./Physics/sci-fi.html"><p>A tour of how science fiction writers have influenced the science and technology of today and the future.</p>
-            <p>Recommended minimum age: 12</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink" href="./Physics/scienceOfColour.html"><h3>Science of Colour</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink" href="./Physics/scienceOfColour.html"><img width="100%" src="./Images/Colour-Workshop-Tile.jpg" alt="A prism spliting white light into a rainbow"></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont" href="./Physics/scienceOfColour.html">
-            <p>Taking a closer look at the colours of light and the effects they can have on how we see objects. This workshop aims to investigate what produces an objects colour.</p>
-            <p>Recommended minimum age: 10</p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <p><center><a href="../Physics/index.html"><button class="revealButton">Physics Outreach</button></center></p></a>
-    </div>
-    <div id="psychMenu" style="display: none;">
-      <h2>Psychology</h2>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>Psychology - It's SO much more than you think</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Psych-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>In this session we'll learn a little about some of the more unusual things we study in psychology. We'll have a think about how thinking a little bit more like a professional psychologist will give you a unique perspective on the world.</p>
-            <p>Recommended minimum age: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>How to explain humour and laughter to aliens</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Laughing-Alien-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>Humour is such an odd phenomenon that if aliens visited earth, they will be confused at the sound and faces people make when they to why people are laughing. In this session I will talk about the role humour plays in our life, and why it makes us so unique.</p>
-            <p>Recommended minimum age: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>Couselling and caring for self</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Wellbeing-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>An introduction to counselling, and models you can use in caring for self.</p>
-            <p>Recommended minimum age: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>Who am I? Applying Statistics in Psychology</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Graphs-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>Human intelligence is one of the first topics ever studied by psychologists. It is partly genetically determined. This talk will take you on a journey exploring how quantitative research methods and statistics can be applied to the study of human development, focusing on Psychometric Tests of Intelligence.</p>
-            <p>Recommended minimum age: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>Myths and truths about our understanding of other people's minds</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Laughing-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>I will talk you through some highly controversial research that has taken place over the past 40 years or so, with typically developing children and those on the autism spectrum, to figure out just how good (or bad!) we are at understanding other people's beliefs, emotions and intentions - what we call theory of mind.</p>
-            <p>Recommended minimum age: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>Online identities and social media</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Social-Media-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>In this session we will learn about social media and identity. We'll have a think about how people engage online personally and professionally and also the implications of future technology</p>
-            <p>Recommended minimum age: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>Persuasive health promotion</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Mindfulness-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>In this session we will look at how persuasive communication techniques from psychology can help to inform health messaging. By looking at some popular health promotion campaigns we will explore how we use messaging to persuade behaviour change.</p>
-            <p>Recommended minimum age: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>The Authoritarian Personality</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Protest-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>In this session we will explore some of the historical and theoretical aspects of this important psychological construct. The Authoritarian Personality - although dating back to the 1950s - has become increasingly relevant for understanding many modern political issues, such as the rise in right-wing party support, attitudes towards immigration and even Brexit. </p>
-            <p>Recommended minimum age: </p></a>
     
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>Brainspotting</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Brain-Scan-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>This session aims to highlight the importance of those brain bits (neuroanatomy) that are important for our most obvious overt behaviours and inner psychological processes. First, you will learn fancy Latin words referring to major anatomical landmarks of the brain, and we will also discuss their function. Then, in the second half of the session, you will engage in a fun brain labelling exercise, and sooner than you realise, you will have made the first steps to becoming a junior neuroscientist! </p>
-            <p>Recommended minimum age: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>Online Friendships - real or fake?</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Friendship-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>As we communicate online more and more in our daily lives, we have an increasing number of online friends who we have never met in person. In this session we'll explore the properties of online friendships from a psychological perspective, to determine whether online friendships meet our psychological needs in the same way as in-person friendships.</p>
-            <p>Recommended minimum age: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>CBT, Mindfulness and Wellbeing</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Mindfulness-Tile-2.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>An introduction to some CBT and mindfulness techniques that are easy to implement, and how these can help with focus and wellbeing.</p>
-            <p>Recommended minimum age: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>Language</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Language-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>Our linguistic abilities are at the core of the human experience. In this session, we will consider how our mind and brain represent, store and use language in order to communicate.</p>
-            <p>Recommended minimum age: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>The problems of distraction and attention when learning</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Learning-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>Session about understanding how our physiological state can influence attention and how that influence our ability to learn.</p>
-            <p>Recommended minimum age: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>The life trajectories of military veterans</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Veteran-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>A closer look at the life trajectories of veterans of the armed services in the UK.</p>
-            <p>Recommended minimum age: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>Learning and conditioning behaviour</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Learning-Tile-2.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>When we learn we make physical changes in our brain, and are in large part based on our experiences. In this demonstration we will examine a learning event that can show learning through conditioning even in the absence of expected avoidance behaviour to a stimuli. We will then discuss how principals of conditioning can and should be applied to understanding more abstract variables in Psychology, such as Personality and attitudes.</p>
-            <p>Recommended minimum age: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>Eye-witness testimony and being passive observers</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Witness-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>When we take part in everyday life we passively observe behaviour, but when we attend to events outside of expected scripts of everyday behaviour the ambiguity of these events (e.g. am I really witnessing a crime or an emergency) the attention to processing can limit and "muddy" what we think we are seeing and not see what we don't want to see, too. We will examine some classic studies in this area of memory recall and how it might impact our ability to be useful witnesses in crime contexts.</p>
-            <p>Recommended minimum age: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>How can we catch a liar</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Truth-Lie-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>An interactive workshop that looks at the common lie detection techniques in popular media (e.g. polygraph or truth-syrum) and whether we can really tell whether someone is lying based on thier body language.</p>
-            <p>Recommended minimum age: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>Health Psychology</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Junkfood-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>Interactive session that gives an overview of the field of health psychology, and encourages critical thinking through examples drawn from research into childhood obesity.</p>
-            <p>Recommended minimum age: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>Exercise your mind</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Dog-Frisbee-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>In this interactive and engaging session, we will learn how psychology drives physical activity behaviour and how physical activity impacts our psychology.</p>
-            <p>Recommended minimum age: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>The Psychology of Humour</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Funny-Face-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>Overview of the scope of the psychology of humour, and humour's role in social interaction and wellbeing.</p>
-            <p>Recommended minimum age: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>Influencing your own and others' behaviour - it's all about technique!</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/No-Planet-B-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>In this interactive workshop we will identify big (or little) issues you are passionate about (e.g., climate change), human behaviours that contribute to the issues (e.g., recycling correctly), and we'll look at how to select and use what we call 'behaviour change techniques,' which target the psychology behind those behaviours and can therefore influence change!</p>
-            <p>Recommended minimum age: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>Dwyieithrwydd</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Biling-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>What is the advantage of being bilingual for the brain?</p>
-            <p>Recommended minimum age: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>Why psychologists are interested in studying music experience and behaviour</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Concert-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>This session will introduce the topic of music psychology and will consider why psychologists might be interested in examining how we experience and engage with music as listeners and performers.</p>
-            <p>Recommended minimum age: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>"If you're thinkin' about my baby; It don't matter if you're black or white" - Or does it?</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/BLM-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>This talk will introduce the concept of strategic colour blindness (avoiding using racial terms even when relevant for fear of being seen as racist), how this can affect intergroup relations, and how we can see this in our world (i.e. Black Lives Matter vs. All Lives Matter; Black Ariel; Multiracial casting like Bridgerton or Hamilton).</p>
-            <p>Recommended minimum age: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <div class="hoverHighLight">
-        <a class="hiddenLink"><h3>What happens when the social brain gets lonely?</h3></a>          
-        <div class="twoColumnGrid1to2Left">
-          <div>
-            <a class="hiddenLink"><img width="100%" src="./Images/Deserted-Tile.jpg" alt=""></a>
-          </div>
-          <div>
-            <a class="hiddenLink blackFont">
-            <p>In this talk we'll see what we mean when we say that humans are inherently social creatures. We'll see how are brain and behavior are so obviously tuned to interact with others and learn from them. But what happens when we are cut away from social interactions? What happens when we get chronically lonely?</p>
-            <p>Recommended minimum age: </p></a>
-            <br>
-          </div>
-        </div>
-      </div>
-      <br>
-      <br>
-    </div>
-    <!--<div id="vetMenu" style="display: none;">
-      <h2>Veterinary Science</h2>
-      NO INFO AVAILABLE YET
-    </div>-->
-  </div>
-  <a class="lineBreak"></a>
+    
+</div>
+  
   <div id="homePageButton"></div>
 </body>
 </html>
 
-<!--<div class="hoverHighLight">
-  <a class="hiddenLink" href=""><h3>Workshop</h3></a>          
-  <div class="twoColumnGrid1to2Left">
-    <div>
-      <a class="hiddenLink" href=""><img width="100%" src="./Images/" alt=""></a>
-    </div>
-    <div>
-      <a class="hiddenLink blackFont" href="">
-      <p>Description goes here</p>
-      <p>Recommended minimum age: </p></a>
-      <br>
-    </div>
-  </div>
-</div>-->

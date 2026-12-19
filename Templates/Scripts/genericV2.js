@@ -448,10 +448,10 @@ function navTo(destination) {
       window.location.href="https://outreach-hub.aber.ac.uk/InSchool/index.html?cy=1"
     }
     else if (location ==="advent") {
-      window.location.href="https://outreach-hub.aber.ac.uk/Seasonal/Xmas/Advent/index.html"
+      window.location.href="../index.html"
     }
     else if (location ==="adventCy") {
-      window.location.href="https://outreach-hub.aber.ac.uk/Seasonal/Xmas/Advent/index.html?cy=1"
+      window.location.href="../index.html?cy=1"
     }
     else if (location ==="engHome") {
       window.location.href="https://outreach-hub.aber.ac.uk/Engineering/index.html"
